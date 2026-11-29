@@ -1,0 +1,37 @@
+{
+ "edition": {
+  "edition_id": "2026-11-29-am",
+  "iso": "2026-11-29",
+  "slot": "10 AM",
+  "dateShort": "29 Nov 2026",
+  "dateLong": "Sunday, 29 November 2026 · Morning edition",
+  "window": "News from 10:00 AM IST, 28 November to 10:00 AM IST, 29 November 2026"
+ },
+ "items": [
+  {
+   "cat": "Judiciary",
+   "region": "All India",
+   "body": "Supreme Court of India",
+   "headline": "Justice Satish Chandra Sharma retires from the Supreme Court; ceremonial Bench marks his last working day",
+   "text": "A ceremonial Bench of CJI Surya Kant with Justices Joymalya Bagchi, V Mohana and Satish Chandra Sharma sat on Saturday, 28 November, to mark Justice Sharma's retirement, which takes effect on 29 November. Justice Sharma, who began practice in Jabalpur 42 years ago and served in the Madhya Pradesh, Karnataka, Telangana and Delhi High Courts before his elevation in November 2023, said the Bar gave him a place and the Bench a purpose. Attorney General R Venkataramani and Solicitor General Tushar Mehta also spoke.",
+   "why": "His retirement creates another vacancy on the Supreme Court bench.",
+   "date": "28 Nov 2026",
+   "src": "https://www.barandbench.com/news/bar-gave-me-a-place-bench-gave-me-a-purpose-supreme-court-justice-satish-chandra-sharma-on-retirement-eve",
+   "srcName": "Bar & Bench",
+   "i18n": {
+    "hi": {
+     "body": "भारत का सर्वोच्च न्यायालय",
+     "headline": "न्यायमूर्ति Satish Chandra Sharma सर्वोच्च न्यायालय से सेवानिवृत्त; अंतिम कार्यदिवस पर औपचारिक पीठ बैठी",
+     "text": "शनिवार, 28 नवंबर को CJI Surya Kant और न्यायमूर्ति Joymalya Bagchi, V Mohana तथा Satish Chandra Sharma की औपचारिक पीठ न्यायमूर्ति Sharma की सेवानिवृत्ति के अवसर पर बैठी; उनकी सेवानिवृत्ति 29 नवंबर से प्रभावी है। 42 वर्ष पहले जबलपुर में वकालत शुरू करने वाले और नवंबर 2023 में पदोन्नति से पहले मध्य प्रदेश, कर्नाटक, तेलंगाना और दिल्ली उच्च न्यायालयों में सेवा दे चुके न्यायमूर्ति Sharma ने कहा कि बार ने उन्हें जगह दी और बेंच ने उद्देश्य। महान्यायवादी R Venkataramani और सॉलिसिटर जनरल Tushar Mehta ने भी संबोधित किया।",
+     "why": "उनकी सेवानिवृत्ति से सर्वोच्च न्यायालय में न्यायाधीश का एक और पद रिक्त होगा।"
+    },
+    "mr": {
+     "body": "भारताचे सर्वोच्च न्यायालय",
+     "headline": "न्यायमूर्ती Satish Chandra Sharma सर्वोच्च न्यायालयातून निवृत्त; शेवटच्या कामकाजाच्या दिवशी औपचारिक खंडपीठ",
+     "text": "शनिवार, 28 नोव्हेंबर रोजी CJI Surya Kant आणि न्यायमूर्ती Joymalya Bagchi, V Mohana व Satish Chandra Sharma यांचे औपचारिक खंडपीठ न्यायमूर्ती Sharma यांच्या निवृत्तीनिमित्त बसले; त्यांची निवृत्ती 29 नोव्हेंबरपासून लागू होते. 42 वर्षांपूर्वी जबलपूर येथे वकिली सुरू केलेले आणि नोव्हेंबर 2023 मध्ये पदोन्नतीपूर्वी मध्य प्रदेश, कर्नाटक, तेलंगणा व दिल्ली उच्च न्यायालयांत काम केलेले न्यायमूर्ती Sharma म्हणाले की बारने त्यांना स्थान दिले आणि खंडपीठाने उद्देश. महान्यायवादी R Venkataramani आणि सॉलिसिटर जनरल Tushar Mehta यांनीही भाषणे केली.",
+     "why": "त्यांच्या निवृत्तीमुळे सर्वोच्च न्यायालयात न्यायाधीशाचे आणखी एक पद रिक्त होईल."
+    }
+   }
+  }
+ ]
+}
