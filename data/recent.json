@@ -1,6 +1,16 @@
 {
- "updated": "2026-11-30T06:13+05:30",
+ "updated": "2026-11-30T10:21+05:30",
  "news": [
+  {
+   "edition": "2026-11-30-am",
+   "headline": "Constitution (132nd Amendment) Bill and Delimitation (Second) Bill listed for introduction in Lok Sabha on 30 November",
+   "src": "https://www.livelaw.in/top-stories/constitution-132nd-amendment-bill-delimitation-second-bill-2026-to-be-introduced-in-lok-sabha-tomorrow-560482"
+  },
+  {
+   "edition": "2026-11-30-am",
+   "headline": "Jammu and Kashmir notifies establishment of its National Law University, with headquarters in Budgam and a campus at Jammu",
+   "src": "https://www.barandbench.com/news/jammu-kashmir-issues-notification-establishing-national-law-university-with-campus-at-jammu"
+  },
   {
    "edition": "2026-11-29-am",
    "headline": "Justice Satish Chandra Sharma retires from the Supreme Court; ceremonial Bench marks his last working day",
@@ -340,16 +350,6 @@
    "edition": "2026-10-22-pm",
    "headline": "Centre notifies qualification rules for Merchant Shipping tribunals; awards due within 90 days",
    "src": "https://www.scconline.com/blog/post/2026/10/22/merchant-shipping-tribunal-members-qualification-rules-2026/"
-  },
-  {
-   "edition": "2026-10-22-am",
-   "headline": "West Bengal forms SIT under a retired judge to probe the Kolkata Durga Puja stampede",
-   "src": "https://www.livelaw.in/high-court/calcutta-high-court/durga-puja-stampede-west-bengal-govt-forms-sit-headed-by-retired-judge-in-consultation-with-calcutta-high-court-555551"
-  },
-  {
-   "edition": "2026-10-22-am",
-   "headline": "Rajasthan State Legal Services Authority invites applications for 3 Legal Researcher posts",
-   "src": "https://www.verdictum.in/job-updates/rajasthan-state-legal-services-authority-1624395"
   }
  ],
  "tribunals": [
@@ -722,22 +722,12 @@
    "edition": "24 Nov 2026",
    "caseName": "Manish Kumar Singh",
    "src": "https://www.taxscan.in/excise-customs/no-consignment-notes-no-gta-service-tax-cestat-set-aside-273-cr-demand-against-truck-operator-read-order"
-  },
-  {
-   "edition": "23 Nov 2026",
-   "caseName": "K. Ravi Shankar v. Basai Steels and Power Private Limited & Anr.",
-   "src": "https://www.livelawbiz.com/nclt/inherent-powers-cannot-be-invoked-to-waive-10-shareholding-threshold-for-objecting-to-amalgamation-scheme-nclt-hyderabad-559520"
-  },
-  {
-   "edition": "23 Nov 2026",
-   "caseName": "Dinesh Singhal (assessee)",
-   "src": "https://www.taxscan.in/income-tax/neft-payment-and-donation-receipt-alone-do-not-establish-genuine-political-contribution-itat-upholds-151-lakh-s80ggc-disallowance-under-income-tax-act-read-order"
   }
  ],
  "latest": {
-  "digest": "29 Nov 2026",
-  "tribunals": "29 Nov 2026",
-  "news": "2026-11-29-am",
+  "digest": "30 Nov 2026",
+  "tribunals": "30 Nov 2026",
+  "news": "2026-11-30-am",
   "careersBooklet": "2026-11-28",
   "careersPool": "2026-11-28"
  }
