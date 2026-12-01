@@ -1,0 +1,203 @@
+{
+ "edition": {
+  "edition_id": "2026-12-01-am",
+  "iso": "2026-12-01",
+  "slot": "10 AM",
+  "dateShort": "1 Dec 2026",
+  "dateLong": "Tuesday, 1 December 2026 · Morning edition",
+  "window": "News from 10:00 AM IST, 30 November to 10:00 AM IST, 1 December 2026"
+ },
+ "items": [
+  {
+   "cat": "Judiciary",
+   "region": "All India",
+   "body": "Supreme Court of India",
+   "headline": "Supreme Court asks High Courts to make sure judgments and orders are uploaded on time",
+   "text": "A Bench of Justices Dipankar Datta and Sheel Nagu asked High Court judges to set up a system for uploading judgments and orders promptly, while accepting that they carry heavy workloads. The reminder came in a case where a September 2026 Madras High Court order went online only in November, and only after the Supreme Court asked the High Court's Registrar General for a copy. The Bench said that if a judgment is unavailable for more than six weeks, litigants can be harmed and doubts and criticism follow, and that a right to a reasoned order means little if the order cannot be obtained to file an appeal.",
+   "why": "Late uploading holds up appeals, and the Court has raised it with High Courts across the country.",
+   "date": "30 Nov 2026",
+   "src": "https://www.livelaw.in/supreme-court/supreme-court-urges-high-courts-to-ensure-timely-uploading-of-judgmentsorders-560555",
+   "srcName": "LiveLaw",
+   "i18n": {
+    "hi": {
+     "body": "भारत का सर्वोच्च न्यायालय",
+     "headline": "सर्वोच्च न्यायालय ने उच्च न्यायालयों से कहा, निर्णय और आदेश समय पर अपलोड हों",
+     "text": "न्यायमूर्ति Dipankar Datta और न्यायमूर्ति Sheel Nagu की पीठ ने उच्च न्यायालय के न्यायाधीशों से निर्णय और आदेश जल्दी अपलोड करने की व्यवस्था बनाने को कहा, यह मानते हुए कि उन पर काम का भारी बोझ है। यह बात उस मामले में कही गई जिसमें मद्रास उच्च न्यायालय का सितंबर 2026 का आदेश नवंबर में ही ऑनलाइन आया, और वह भी तब जब सर्वोच्च न्यायालय ने उच्च न्यायालय के रजिस्ट्रार जनरल से उसकी प्रति मांगी। पीठ ने कहा कि अगर निर्णय छह हफ़्ते से ज़्यादा उपलब्ध न हो तो पक्षकारों का नुकसान होता है और शंकाएँ व आलोचना होती है, और अगर अपील के लिए आदेश ही न मिले तो कारणयुक्त आदेश के अधिकार का कोई मतलब नहीं रहता।",
+     "why": "देर से अपलोड होने से अपीलें अटकती हैं, और न्यायालय ने यह मुद्दा देश भर के उच्च न्यायालयों के सामने रखा है।"
+    },
+    "mr": {
+     "body": "भारताचे सर्वोच्च न्यायालय",
+     "headline": "निकाल आणि आदेश वेळेवर अपलोड करा, सर्वोच्च न्यायालयाची उच्च न्यायालयांना सूचना",
+     "text": "न्यायमूर्ती Dipankar Datta आणि न्यायमूर्ती Sheel Nagu यांच्या खंडपीठाने उच्च न्यायालयातील न्यायाधीशांवर कामाचा मोठा ताण असल्याचे मान्य करत निकाल आणि आदेश तत्परतेने अपलोड करण्याची व्यवस्था उभारण्यास सांगितले. मद्रास उच्च न्यायालयाचा सप्टेंबर 2026 चा आदेश नोव्हेंबरमध्येच, आणि तोही सर्वोच्च न्यायालयाने उच्च न्यायालयाच्या रजिस्ट्रार जनरलकडे प्रत मागितल्यानंतर, ऑनलाइन आला, त्या प्रकरणात ही सूचना देण्यात आली. निकाल सहा आठवड्यांपेक्षा जास्त काळ उपलब्ध नसेल तर पक्षकारांचे नुकसान होते आणि शंका व टीका होते, तसेच अपील करण्यासाठी आदेशच मिळत नसेल तर कारणमीमांसा असलेल्या आदेशाच्या हक्काला अर्थ उरत नाही, असे खंडपीठाने म्हटले.",
+     "why": "उशिरा अपलोड झाल्याने अपील रखडतात, आणि न्यायालयाने हा मुद्दा देशभरातील उच्च न्यायालयांसमोर मांडला आहे."
+    }
+   }
+  },
+  {
+   "cat": "Judiciary",
+   "region": "Chandigarh",
+   "body": "Punjab and Haryana High Court",
+   "headline": "Punjab and Haryana High Court says lack of space is 'severely curtailing' its work, asks Centre to approve expansion plan",
+   "text": "A Division Bench of Chief Justice Ashwani Kumar Mishra and Justice Sanjiv Berry said the High Court has 85 sanctioned judges but far fewer courtrooms, and too little room for Bar offices and parking. It asked the Union government to give priority to approving the Holistic Development Plan for the High Court, which sits in Chandigarh's Capitol Complex, a UNESCO World Heritage Site. The Bench asked Additional Solicitor General Satya Pal Jain to meet the Union Home Secretary in person, and noted that the UT Administration is to consult Punjab and Haryana on sharing the cost. The matter is next listed on 11 December.",
+   "why": "The Bench warned that the administration of justice may suffer unless the plan is carried out.",
+   "date": "30 Nov 2026",
+   "src": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-urges-centre-to-approve-holistic-plan-for-high-court-infrastructure-560492",
+   "srcName": "LiveLaw",
+   "i18n": {
+    "hi": {
+     "body": "पंजाब एवं हरियाणा उच्च न्यायालय",
+     "headline": "पंजाब एवं हरियाणा उच्च न्यायालय ने कहा, जगह की कमी से काम 'गंभीर रूप से बाधित', केंद्र से विस्तार योजना मंज़ूर करने को कहा",
+     "text": "मुख्य न्यायाधीश Ashwani Kumar Mishra और न्यायमूर्ति Sanjiv Berry की खंडपीठ ने कहा कि उच्च न्यायालय में न्यायाधीशों के 85 स्वीकृत पद हैं, पर अदालत कक्ष इससे बहुत कम हैं और बार के दफ़्तरों व पार्किंग के लिए भी जगह नहीं है। पीठ ने केंद्र सरकार से उच्च न्यायालय की Holistic Development Plan को प्राथमिकता से मंज़ूरी देने को कहा; उच्च न्यायालय चंडीगढ़ के Capitol Complex में है, जो UNESCO विश्व धरोहर स्थल है। पीठ ने अतिरिक्त सॉलिसिटर जनरल Satya Pal Jain से केंद्रीय गृह सचिव से व्यक्तिगत रूप से मिलने को कहा, और दर्ज किया कि UT प्रशासन खर्च बाँटने पर पंजाब और हरियाणा से परामर्श करेगा। मामला अब 11 दिसंबर को सूचीबद्ध है।",
+     "why": "पीठ ने चेतावनी दी कि योजना लागू न हुई तो न्याय प्रशासन पर असर पड़ सकता है।"
+    },
+    "mr": {
+     "body": "पंजाब आणि हरियाणा उच्च न्यायालय",
+     "headline": "जागेच्या कमतरतेमुळे कामकाज 'गंभीरपणे बाधित', पंजाब आणि हरियाणा उच्च न्यायालयाची केंद्राकडे विस्तार आराखडा मंजूर करण्याची मागणी",
+     "text": "मुख्य न्यायमूर्ती Ashwani Kumar Mishra आणि न्यायमूर्ती Sanjiv Berry यांच्या खंडपीठाने सांगितले की उच्च न्यायालयात न्यायाधीशांची 85 मंजूर पदे आहेत, पण न्यायालय कक्ष त्याहून खूप कमी आहेत आणि बारची कार्यालये व पार्किंगसाठीही पुरेशी जागा नाही. उच्च न्यायालयाच्या Holistic Development Plan ला प्राधान्याने मंजुरी द्यावी, असे खंडपीठाने केंद्र सरकारला सांगितले; उच्च न्यायालय चंडीगडच्या Capitol Complex मध्ये आहे, जे UNESCO जागतिक वारसा स्थळ आहे. खंडपीठाने अतिरिक्त सॉलिसिटर जनरल Satya Pal Jain यांना केंद्रीय गृह सचिवांना प्रत्यक्ष भेटण्यास सांगितले आणि खर्च वाटपाबाबत UT प्रशासन पंजाब व हरियाणाशी सल्लामसलत करणार असल्याची नोंद घेतली. पुढील सुनावणी 11 डिसेंबरला आहे.",
+     "why": "आराखडा अमलात आला नाही तर न्यायप्रशासनावर परिणाम होऊ शकतो, असा इशारा खंडपीठाने दिला."
+    }
+   }
+  },
+  {
+   "cat": "Judiciary",
+   "region": "West Bengal",
+   "body": "Calcutta High Court",
+   "headline": "Former Calcutta High Court judge and BJP MP Abhijit Gangopadhyay dies at 64",
+   "text": "Abhijit Gangopadhyay, a former judge of the Calcutta High Court and the sitting BJP Lok Sabha MP for Tamluk, died in the early hours of 1 December at Ram Manohar Lohia Hospital in Delhi. LiveLaw reports that he had attended the Lok Sabha debate on the delimitation Bills on Monday and collapsed in Parliament that evening. He resigned as a High Court judge in March 2024 to join the BJP, after a tenure marked by orders in the West Bengal school jobs case and by controversy over a TV interview he gave as a sitting judge.",
+   "date": "1 Dec 2026",
+   "src": "https://www.livelaw.in/top-stories/bjp-mp-former-calcutta-hc-judge-abhijit-gangopadhyay-passes-away-560689",
+   "srcName": "LiveLaw",
+   "i18n": {
+    "hi": {
+     "body": "कलकत्ता उच्च न्यायालय",
+     "headline": "कलकत्ता उच्च न्यायालय के पूर्व न्यायाधीश और BJP सांसद Abhijit Gangopadhyay का 64 वर्ष की आयु में निधन",
+     "text": "कलकत्ता उच्च न्यायालय के पूर्व न्यायाधीश और तमलुक से BJP के मौजूदा लोकसभा सांसद Abhijit Gangopadhyay का 1 दिसंबर की तड़के दिल्ली के राम मनोहर लोहिया अस्पताल में निधन हो गया। LiveLaw के अनुसार वे सोमवार को परिसीमन विधेयकों पर लोकसभा की बहस में मौजूद थे और उसी शाम संसद में गिर पड़े थे। उन्होंने मार्च 2024 में BJP में शामिल होने के लिए उच्च न्यायालय के न्यायाधीश पद से इस्तीफ़ा दिया था; उनका कार्यकाल पश्चिम बंगाल स्कूल नौकरी मामले में दिए आदेशों और पद पर रहते हुए दिए गए एक TV इंटरव्यू पर हुए विवाद के लिए जाना गया।"
+    },
+    "mr": {
+     "body": "कलकत्ता उच्च न्यायालय",
+     "headline": "कलकत्ता उच्च न्यायालयाचे माजी न्यायाधीश आणि BJP खासदार Abhijit Gangopadhyay यांचे 64 व्या वर्षी निधन",
+     "text": "कलकत्ता उच्च न्यायालयाचे माजी न्यायाधीश आणि तमलुकचे विद्यमान BJP लोकसभा खासदार Abhijit Gangopadhyay यांचे 1 डिसेंबरच्या पहाटे दिल्लीतील राम मनोहर लोहिया रुग्णालयात निधन झाले. LiveLaw नुसार ते सोमवारी परिसीमन विधेयकांवरील लोकसभेतील चर्चेला उपस्थित होते आणि त्याच संध्याकाळी संसदेत कोसळले. BJP मध्ये प्रवेश करण्यासाठी त्यांनी मार्च 2024 मध्ये उच्च न्यायालयाच्या न्यायाधीशपदाचा राजीनामा दिला होता; पश्चिम बंगाल शाळा नोकरी प्रकरणातील आदेश आणि पदावर असताना दिलेल्या TV मुलाखतीवरील वाद यांमुळे त्यांचा कार्यकाळ गाजला."
+    }
+   }
+  },
+  {
+   "cat": "Legislature",
+   "region": "All India",
+   "body": "Parliament of India",
+   "headline": "Constitution (132nd Amendment), Delimitation (Second) and UT Laws Bills introduced in Lok Sabha; vote on Amendment Bill set for 1 December",
+   "text": "On 30 November the Lok Sabha passed the motion to introduce the Constitution (132nd Amendment) Bill, 2026, the Delimitation (Second) Bill, 2026 and the Union Territories Laws (Amendment) Second Bill, 2026, and debate began straight away, with 14 hours set aside. The package would raise the maximum strength of the Lok Sabha to 850 and of State Assemblies to 650, add 50% more seats in every State and UT, keep each State's share of seats frozen until 2051, and bring in one-third reservation for women after the first delimitation, using the latest published census. LawBeat reports that voting on the Amendment Bill is set for 4 pm on 1 December, with the Rajya Sabha due to take up the package from 2 December.",
+   "why": "This is the government's second attempt, after the 131st Amendment Bill failed to get the special majority in April 2026.",
+   "date": "30 Nov 2026",
+   "src": "https://lawbeat.in/top-stories/amit-shah-rejects-gerrymandering-charge-says-50-lok-sabha-seat-increase-was-opposition-demand-1656599",
+   "srcName": "LawBeat",
+   "i18n": {
+    "hi": {
+     "body": "भारत की संसद",
+     "headline": "संविधान (132वां संशोधन), परिसीमन (द्वितीय) और केंद्र शासित प्रदेश विधि विधेयक लोकसभा में पेश; संशोधन विधेयक पर मतदान 1 दिसंबर को तय",
+     "text": "30 नवंबर को लोकसभा ने संविधान (132वां संशोधन) विधेयक, 2026, परिसीमन (द्वितीय) विधेयक, 2026 और केंद्र शासित प्रदेश विधि (संशोधन) द्वितीय विधेयक, 2026 को पेश करने का प्रस्ताव पारित किया और तुरंत बहस शुरू हुई, जिसके लिए 14 घंटे तय किए गए। इन विधेयकों से लोकसभा की अधिकतम सदस्य संख्या 850 और विधानसभाओं की 650 होगी, हर राज्य और केंद्र शासित प्रदेश में 50% सीटें बढ़ेंगी, 2051 तक हर राज्य का सीटों में हिस्सा स्थिर रहेगा, और पहले परिसीमन के बाद नवीनतम प्रकाशित जनगणना के आधार पर महिलाओं के लिए एक-तिहाई आरक्षण लागू होगा। LawBeat के अनुसार संशोधन विधेयक पर मतदान 1 दिसंबर को शाम 4 बजे होना तय है, और राज्यसभा 2 दिसंबर से इन विधेयकों पर विचार करेगी।",
+     "why": "यह सरकार का दूसरा प्रयास है; अप्रैल 2026 में 131वां संशोधन विधेयक विशेष बहुमत न मिलने से गिर गया था।"
+    },
+    "mr": {
+     "body": "भारताची संसद",
+     "headline": "संविधान (132 वी सुधारणा), परिसीमन (द्वितीय) आणि केंद्रशासित प्रदेश कायदे विधेयके लोकसभेत मांडली; सुधारणा विधेयकावर 1 डिसेंबरला मतदान",
+     "text": "30 नोव्हेंबरला लोकसभेने संविधान (132 वी सुधारणा) विधेयक, 2026, परिसीमन (द्वितीय) विधेयक, 2026 आणि केंद्रशासित प्रदेश कायदे (सुधारणा) द्वितीय विधेयक, 2026 मांडण्याचा प्रस्ताव मंजूर केला आणि लगेच चर्चा सुरू झाली, त्यासाठी 14 तास ठरवण्यात आले. या विधेयकांमुळे लोकसभेची कमाल सदस्यसंख्या 850 आणि विधानसभांची 650 होईल, प्रत्येक राज्य व केंद्रशासित प्रदेशात 50% जागा वाढतील, 2051 पर्यंत प्रत्येक राज्याचा जागांमधील वाटा स्थिर राहील, आणि पहिल्या परिसीमनानंतर नवीनतम प्रकाशित जनगणनेच्या आधारे महिलांसाठी एक-तृतीयांश आरक्षण लागू होईल. LawBeat नुसार सुधारणा विधेयकावर 1 डिसेंबरला दुपारी 4 वाजता मतदान ठरले आहे आणि राज्यसभा 2 डिसेंबरपासून ही विधेयके विचारात घेईल.",
+     "why": "हा सरकारचा दुसरा प्रयत्न आहे; एप्रिल 2026 मध्ये 131 वे सुधारणा विधेयक विशेष बहुमत न मिळाल्याने फेटाळले गेले होते."
+    }
+   }
+  },
+  {
+   "cat": "Legal Education & Careers",
+   "region": "Tripura",
+   "body": "National Law University Tripura",
+   "headline": "NLU Tripura launches Nyaya Sangam 2.0 to spread constitutional literacy in villages",
+   "text": "The Pro Bono Club of NLU Tripura opened Nyaya Sangam 2.0 at the Tripura Judicial Academy in Agartala, on the theme of constitutional literacy in the rural North-East. Tripura High Court Chief Justice M S Ramachandra Rao, who is also the university's Chancellor, said constitutional literacy has to go beyond reading the text to living its values. Vice-Chancellor Prof. Yogesh Pratap Singh said the university is giving technical and legal help to about 1,200 Gram Panchayats and Village Committees in the State.",
+   "date": "30 Nov 2026",
+   "src": "https://www.scconline.com/blog/post/2026/11/30/nyaya-sangam-2-0-nlu-tripura-constitution-villages/",
+   "srcName": "SCC Online Blog",
+   "i18n": {
+    "hi": {
+     "body": "National Law University Tripura",
+     "headline": "NLU Tripura ने गाँवों में संवैधानिक साक्षरता के लिए Nyaya Sangam 2.0 शुरू किया",
+     "text": "NLU Tripura के Pro Bono Club ने अगरतला की Tripura Judicial Academy में ग्रामीण पूर्वोत्तर में संवैधानिक साक्षरता विषय पर Nyaya Sangam 2.0 की शुरुआत की। त्रिपुरा उच्च न्यायालय के मुख्य न्यायाधीश और विश्वविद्यालय के कुलाधिपति M S Ramachandra Rao ने कहा कि संवैधानिक साक्षरता का मतलब केवल पाठ पढ़ना नहीं, बल्कि उसके मूल्यों को जीना है। कुलपति Prof. Yogesh Pratap Singh ने बताया कि विश्वविद्यालय राज्य की लगभग 1,200 ग्राम पंचायतों और ग्राम समितियों को तकनीकी और कानूनी मदद दे रहा है।"
+    },
+    "mr": {
+     "body": "National Law University Tripura",
+     "headline": "गावांमध्ये संविधान साक्षरतेसाठी NLU Tripura चा Nyaya Sangam 2.0 उपक्रम सुरू",
+     "text": "NLU Tripura च्या Pro Bono Club ने आगरतळा येथील Tripura Judicial Academy मध्ये ग्रामीण ईशान्य भारतातील संविधान साक्षरता या विषयावर Nyaya Sangam 2.0 सुरू केला. त्रिपुरा उच्च न्यायालयाचे मुख्य न्यायमूर्ती आणि विद्यापीठाचे कुलपती M S Ramachandra Rao म्हणाले की संविधान साक्षरता म्हणजे केवळ मजकूर वाचणे नव्हे, तर त्यातील मूल्ये जगणे. कुलगुरू Prof. Yogesh Pratap Singh यांनी सांगितले की विद्यापीठ राज्यातील सुमारे 1,200 ग्रामपंचायती आणि ग्राम समित्यांना तांत्रिक व कायदेशीर मदत देत आहे."
+    }
+   }
+  },
+  {
+   "cat": "Other Legal News",
+   "region": "All India",
+   "body": "Supreme Court of India",
+   "headline": "Supreme Court refuses to stay Home Ministry orders requiring all six stanzas of Vande Mataram at State events",
+   "text": "A Bench of Justices Joymalya Bagchi and V Mohana declined to stay, at the interim stage, the Union Home Ministry orders of 28 January and 9 July 2026. These require all six stanzas of Vande Mataram to be sung or played at formal State events, in place of the two stanzas used so far. The petitions also challenge a 2026 amendment to the Prevention of Insults to National Honour Act that makes preventing the singing of the song punishable with up to three years in jail. The Court said it will examine whether the orders breach fundamental rights, and allowed the petitioners to seek an early hearing.",
+   "why": "For now the orders stay in force across the country while their validity is tested.",
+   "date": "30 Nov 2026",
+   "src": "https://www.barandbench.com/news/supreme-court-declines-to-stay-centres-memo-on-compulsory-singing-of-full-version-of-vande-mataram",
+   "srcName": "Bar & Bench",
+   "i18n": {
+    "hi": {
+     "body": "भारत का सर्वोच्च न्यायालय",
+     "headline": "सरकारी कार्यक्रमों में वंदे मातरम के सभी छह छंद अनिवार्य करने वाले गृह मंत्रालय के आदेशों पर रोक से सर्वोच्च न्यायालय का इनकार",
+     "text": "न्यायमूर्ति Joymalya Bagchi और न्यायमूर्ति V Mohana की पीठ ने अंतरिम स्तर पर केंद्रीय गृह मंत्रालय के 28 जनवरी और 9 जुलाई 2026 के आदेशों पर रोक लगाने से इनकार कर दिया। इन आदेशों के तहत औपचारिक सरकारी कार्यक्रमों में अब तक गाए जाने वाले दो छंदों की जगह वंदे मातरम के सभी छह छंद गाए या बजाए जाने हैं। याचिकाओं में राष्ट्रीय गौरव अपमान निवारण अधिनियम में 2026 के उस संशोधन को भी चुनौती दी गई है, जिसमें इस गीत के गायन को रोकने पर तीन साल तक की जेल का प्रावधान है। न्यायालय ने कहा कि वह जाँच करेगा कि क्या ये आदेश मौलिक अधिकारों का उल्लंघन करते हैं, और याचिकाकर्ताओं को जल्दी सुनवाई की माँग करने की छूट दी।",
+     "why": "फ़िलहाल ये आदेश पूरे देश में लागू रहेंगे, जबकि उनकी वैधता की जाँच होगी।"
+    },
+    "mr": {
+     "body": "भारताचे सर्वोच्च न्यायालय",
+     "headline": "शासकीय कार्यक्रमांत वंदे मातरमची सर्व सहा कडवी बंधनकारक करणाऱ्या गृह मंत्रालयाच्या आदेशांना स्थगिती देण्यास सर्वोच्च न्यायालयाचा नकार",
+     "text": "न्यायमूर्ती Joymalya Bagchi आणि न्यायमूर्ती V Mohana यांच्या खंडपीठाने केंद्रीय गृह मंत्रालयाच्या 28 जानेवारी आणि 9 जुलै 2026 च्या आदेशांना अंतरिम टप्प्यावर स्थगिती देण्यास नकार दिला. या आदेशांनुसार औपचारिक शासकीय कार्यक्रमांत आतापर्यंत गायल्या जाणाऱ्या दोन कडव्यांऐवजी वंदे मातरमची सर्व सहा कडवी गायली किंवा वाजवली जावीत. राष्ट्रीय सन्मान अपमान प्रतिबंधक कायद्यातील 2026 च्या सुधारणेलाही याचिकांमध्ये आव्हान देण्यात आले आहे, ज्यात हे गीत गाण्यापासून रोखल्यास तीन वर्षांपर्यंत तुरुंगवासाची तरतूद आहे. हे आदेश मूलभूत हक्कांचे उल्लंघन करतात का, याची तपासणी करू, असे न्यायालयाने सांगितले आणि याचिकाकर्त्यांना लवकर सुनावणीची मागणी करण्याची मुभा दिली.",
+     "why": "सध्या हे आदेश देशभर लागू राहतील, तर त्यांच्या वैधतेची तपासणी होईल."
+    }
+   }
+  },
+  {
+   "cat": "Other Legal News",
+   "region": "All India",
+   "body": "Supreme Court of India",
+   "headline": "Digital arrest scams: banks must release frozen money to victims within 48 hours of a refund order, says Supreme Court",
+   "text": "In its suo motu case on digital arrest scams, a Bench of Justices Joymalya Bagchi and V Mohana directed that money frozen or held under lien in accounts linked to cyber-fraud probes be released to victims within 48 hours of the bank receiving a refund or release order from the competent authority. A bank may hold back only for specific reasons, recorded in writing and sent to that authority. The Court also asked the RBI to consider strengthening its proposed framework on bank liability, including checks to spot suspicious transactions.",
+   "why": "Fraud victims could get their money back faster, and banks could face more responsibility for missed warning signs.",
+   "date": "30 Nov 2026",
+   "src": "https://www.barandbench.com/news/digital-arrest-scams-supreme-court-says-banks-should-release-frozen-funds-to-victims-within-48-hours-of-refund-orders",
+   "srcName": "Bar & Bench",
+   "i18n": {
+    "hi": {
+     "body": "भारत का सर्वोच्च न्यायालय",
+     "headline": "डिजिटल अरेस्ट घोटाले: रिफ़ंड आदेश मिलने के 48 घंटे में बैंक पीड़ितों का फ़्रीज़ पैसा लौटाएँ, सर्वोच्च न्यायालय का निर्देश",
+     "text": "डिजिटल अरेस्ट घोटालों पर स्वतः संज्ञान मामले में न्यायमूर्ति Joymalya Bagchi और न्यायमूर्ति V Mohana की पीठ ने निर्देश दिया कि साइबर धोखाधड़ी की जाँच से जुड़े खातों में फ़्रीज़ या लियन पर रखी गई राशि, सक्षम प्राधिकारी का रिफ़ंड या रिलीज़ आदेश बैंक को मिलने के 48 घंटे के भीतर पीड़ितों को लौटाई जाए। बैंक केवल विशिष्ट कारणों से ही पैसा रोक सकता है, जिन्हें लिखित रूप में दर्ज करके उस प्राधिकारी को भेजना होगा। न्यायालय ने RBI से बैंक की ज़िम्मेदारी पर प्रस्तावित ढांचे को मज़बूत करने पर विचार करने को भी कहा, जिसमें संदिग्ध लेन-देन पकड़ने की जाँच शामिल है।",
+     "why": "धोखाधड़ी के शिकार लोगों को पैसा जल्दी वापस मिल सकता है, और चेतावनी संकेत न पकड़ने पर बैंकों की ज़िम्मेदारी बढ़ सकती है।"
+    },
+    "mr": {
+     "body": "भारताचे सर्वोच्च न्यायालय",
+     "headline": "डिजिटल अरेस्ट घोटाळे: परताव्याचा आदेश मिळाल्यापासून 48 तासांत बँकांनी पीडितांचे गोठवलेले पैसे परत करावेत, सर्वोच्च न्यायालयाचे निर्देश",
+     "text": "डिजिटल अरेस्ट घोटाळ्यांवरील स्वतःहून दाखल प्रकरणात न्यायमूर्ती Joymalya Bagchi आणि न्यायमूर्ती V Mohana यांच्या खंडपीठाने निर्देश दिले की सायबर फसवणूक तपासाशी संबंधित खात्यांमध्ये गोठवलेली किंवा लियनवर ठेवलेली रक्कम, सक्षम प्राधिकाऱ्याचा परतावा किंवा मुक्तता आदेश बँकेला मिळाल्यापासून 48 तासांत पीडितांना परत करावी. बँक केवळ विशिष्ट कारणांसाठीच रक्कम रोखू शकते, आणि ती कारणे लेखी नोंदवून त्या प्राधिकाऱ्याला पाठवावी लागतील. बँकांच्या जबाबदारीबाबतचा प्रस्तावित आराखडा, संशयास्पद व्यवहार ओळखण्याच्या तपासणीसह, अधिक मजबूत करण्याचा विचार करावा, असेही न्यायालयाने RBI ला सांगितले.",
+     "why": "फसवणुकीला बळी पडलेल्यांना पैसे लवकर परत मिळू शकतात, आणि धोक्याचे संकेत न ओळखल्यास बँकांची जबाबदारी वाढू शकते."
+    }
+   }
+  },
+  {
+   "cat": "Other Legal News",
+   "region": "Madhya Pradesh",
+   "body": "Madhya Pradesh State Legal Services Authority",
+   "headline": "MP Legal Services Authority and State police begin 40-hour community mediation training",
+   "text": "The Madhya Pradesh State Legal Services Authority and the Community Policing Wing of Madhya Pradesh Police have started a 40-hour community mediation training programme in Jabalpur, under the Supreme Court's Mediation and Conciliation Project Committee. Participants include Nagar Suraksha Samiti members, community representatives and voluntary groups. The aim is to build a network of trained mediators who can settle local disputes through dialogue.",
+   "date": "30 Nov 2026",
+   "src": "https://www.livelaw.in/news-updates/madhya-pradesh-slsa-organises-40-hour-community-mediation-training-programme-560610",
+   "srcName": "LiveLaw",
+   "i18n": {
+    "hi": {
+     "body": "मध्य प्रदेश राज्य विधिक सेवा प्राधिकरण",
+     "headline": "मध्य प्रदेश विधिक सेवा प्राधिकरण और राज्य पुलिस ने 40 घंटे का सामुदायिक मध्यस्थता प्रशिक्षण शुरू किया",
+     "text": "मध्य प्रदेश राज्य विधिक सेवा प्राधिकरण और मध्य प्रदेश पुलिस की Community Policing Wing ने सर्वोच्च न्यायालय की Mediation and Conciliation Project Committee के तहत जबलपुर में 40 घंटे का सामुदायिक मध्यस्थता प्रशिक्षण कार्यक्रम शुरू किया है। इसमें नगर सुरक्षा समिति के सदस्य, समुदाय के प्रतिनिधि और स्वयंसेवी समूह भाग ले रहे हैं। उद्देश्य प्रशिक्षित मध्यस्थों का ऐसा नेटवर्क बनाना है जो स्थानीय विवादों को बातचीत से सुलझा सके।"
+    },
+    "mr": {
+     "body": "मध्य प्रदेश राज्य विधी सेवा प्राधिकरण",
+     "headline": "मध्य प्रदेश विधी सेवा प्राधिकरण आणि राज्य पोलिसांचे 40 तासांचे सामुदायिक मध्यस्थी प्रशिक्षण सुरू",
+     "text": "मध्य प्रदेश राज्य विधी सेवा प्राधिकरण आणि मध्य प्रदेश पोलिसांच्या Community Policing Wing ने सर्वोच्च न्यायालयाच्या Mediation and Conciliation Project Committee अंतर्गत जबलपूर येथे 40 तासांचा सामुदायिक मध्यस्थी प्रशिक्षण कार्यक्रम सुरू केला आहे. यात नगर सुरक्षा समितीचे सदस्य, समाजाचे प्रतिनिधी आणि स्वयंसेवी गट सहभागी आहेत. स्थानिक वाद संवादातून मिटवू शकतील अशा प्रशिक्षित मध्यस्थांचे जाळे उभारणे हा उद्देश आहे."
+    }
+   }
+  }
+ ]
+}
