@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-02T20:47+05:30",
+ "updated": "2026-12-03T10:50+05:30",
  "news": [
+  {
+   "edition": "2026-12-03-am",
+   "headline": "CJI Surya Kant lays foundation stone for ₹479-crore lawyers' chambers and arbitration-mediation complex in Delhi",
+   "src": "https://www.barandbench.com/news/litigation/cji-surya-kant-performs-groundbreaking-ceremony-for-new-lawyers-chambers-arbitration-and-mediation-centres"
+  },
+  {
+   "edition": "2026-12-03-am",
+   "headline": "Democracy can be weakened by steps that look lawful, warns Justice Vikram Nath",
+   "src": "https://www.barandbench.com/news/litigation/coups-not-sole-way-to-weaken-democracy-seemingly-lawful-measures-can-also-undermine-it-justice-vikram-nath"
+  },
+  {
+   "edition": "2026-12-03-am",
+   "headline": "Winning an election does not free a government from constitutional limits, says Justice BV Nagarathna",
+   "src": "https://www.barandbench.com/news/election-victories-do-not-relieve-governments-of-obligation-to-exercise-power-within-constitutional-limits-justice-bv-nagarathna"
+  },
+  {
+   "edition": "2026-12-03-am",
+   "headline": "Advocate asks BCI to act against GAIL condition that counts legal experience only from large law firms",
+   "src": "https://www.barandbench.com/news/advocate-moves-bci-against-gail-recruitment-condition-alleges-discrimination-against-lawyers-from-small-law-firms"
+  },
+  {
+   "edition": "2026-12-03-am",
+   "headline": "P&H High Court Bar Association issues show-cause notice to Senior Advocate over separate event with CJI",
+   "src": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-bar-association-issues-show-cause-notice-to-senior-advocate-over-senior-advocates-associations-event-inviting-cji-surya-kant-560952"
+  },
+  {
+   "edition": "2026-12-03-am",
+   "headline": "Rajya Sabha takes up Constitution (132nd Amendment) Bill and the two delimitation-linked Bills",
+   "src": "https://lawbeat.in/top-stories/women-reservation-biggest-decision-on-women-empowerment-since-independence-pm-modi-in-rajya-sabha-1657273"
+  },
+  {
+   "edition": "2026-12-03-am",
+   "headline": "SEBI extends its IT and cybersecurity frameworks to subsidiaries of stock exchanges and other market institutions from 1 April 2027",
+   "src": "https://www.livelawbiz.com/securities-law/sebi/securities-and-exchange-board-of-india-it-cybersecurity-framework-to-apply-to-mii-subsidiaries-from-april-2027-560926"
+  },
+  {
+   "edition": "2026-12-03-am",
+   "headline": "JGU announces Global Academy for Lawyers and Judges at its first Global Lawyers Fellowship Programme",
+   "src": "https://www.barandbench.com/Law-School/jgu-announces-global-academy-for-lawyers-and-judges-at-first-global-lawyers-fellowship-programme"
+  },
   {
    "edition": "2026-12-02-am",
    "headline": "Supreme Court sets up seven-judge committee to pick new Senior Advocates; 357 lawyers have applied",
@@ -415,19 +455,44 @@
    "edition": "2026-10-24-am",
    "headline": "Tata Memorial Centre invites applications for an Assistant Administrative Officer (Legal) post in Varanasi; apply by 28 October",
    "src": "https://www.verdictum.in/job-updates/tata-memorial-centre-1624540"
-  },
-  {
-   "edition": "2026-10-23-pm",
-   "headline": "Bombay High Court confiscates phone and fines junior lawyer and clerk for recording a hearing",
-   "src": "https://www.verdictum.in/bombay-high-court/confiscates-mobile-fines-junior-lawyer-clerk-illegal-courtroom-recording-1624478"
-  },
-  {
-   "edition": "2026-10-23-pm",
-   "headline": "Maharashtra challenges FSSAI in Bombay High Court, says the Centre has taken over the State's food-safety powers",
-   "src": "https://barandbench.com/news/maharashtra-moves-bombay-high-court-against-fssai-says-it-usurped-states-powers"
   }
  ],
  "tribunals": [
+  {
+   "edition": "3 Dec 2026",
+   "caseName": "State Bank of India and Ors. v. Manoj Kumar Das & Ors.",
+   "src": "https://www.livelawbiz.com/ibc/jet-airways-liquidation-nclat-directs-release-of-722-crore-to-sbi-orders-payment-of-employee-dues-560883"
+  },
+  {
+   "edition": "3 Dec 2026",
+   "caseName": "Shib Sanker Mukherji v. Oberoi Hotels Private Ltd",
+   "src": "https://www.barandbench.com/news/nclt-grants-oberoi-hotels-9-days-to-respond-to-57-crore-insolvency-plea-by-former-executives"
+  },
+  {
+   "edition": "3 Dec 2026",
+   "caseName": "Boston Ivy Healthcare Solutions Pvt Ltd v. Delius Pharmaceuticals Pvt Ltd",
+   "src": "https://www.barandbench.com/news/nclt-rejects-whatsapp-chat-defence-admits-delius-pharma-into-insolvency"
+  },
+  {
+   "edition": "3 Dec 2026",
+   "caseName": "Bharti Airtel Limited v. DSM Infocom Private Limited",
+   "src": "https://www.livelawbiz.com/nclt/nclt-mumbai-dismisses-bharti-airtels-530-crore-insolvency-plea-against-dsm-infocom-560984"
+  },
+  {
+   "edition": "3 Dec 2026",
+   "caseName": "Kundra Construction Limited v. Telecommunications Consultants India Limited",
+   "src": "https://www.livelawbiz.com/nclt/nclt-rejects-insolvency-plea-against-telecommunications-consultants-india-limited-over-pre-existing-dispute-560939"
+  },
+  {
+   "edition": "3 Dec 2026",
+   "caseName": "Aakam Exim Pvt. Ltd. v. Commissioner of Customs (Port)",
+   "src": "https://www.livelawbiz.com/custom-excise-service-tax/importer-cannot-be-penalised-for-goods-cleared-by-customs-despite-fssai-rejection-report-560994"
+  },
+  {
+   "edition": "3 Dec 2026",
+   "caseName": "Flexible Foam Products Pvt. Ltd. v. Commissioner of Central GST & Central Excise, Jamshedpur",
+   "src": "https://www.livelawbiz.com/custom-excise-service-tax/cestat-kolkata-holds-ssi-exemption-cannot-be-denied-on-entire-clearances-by-classifying-all-goods-under-chapter-39-560953"
+  },
   {
    "edition": "1 Dec 2026",
    "caseName": "Naren Sheth Resolution Professional of Resurgere Mines and Minerals India Limited",
@@ -627,92 +692,12 @@
    "edition": "27 Nov 2026",
    "caseName": "The Institution Management Committee of ITI",
    "src": "https://www.taxscan.in/income-tax/wrong-itr-form-cannot-deny-s-1023ciiiad-exemption-to-registered-society-itat-allows-2258-lakh-claim-under-income-tax-act-read-order"
-  },
-  {
-   "edition": "26 Nov 2026",
-   "caseName": "Shree Varun Infratech v. Jigar Pradipchandra Shah & Ors.",
-   "src": "https://www.livelawbiz.com/ibc/delay-in-plan-approval-alone-cannot-justify-fresh-valuation-of-corporate-debtors-assets-nclat-559923"
-  },
-  {
-   "edition": "26 Nov 2026",
-   "caseName": "Vijay Kumar Agarwal v. Balajidham Build Estate Pvt. Ltd.",
-   "src": "https://www.livelawbiz.com/ibc/courts-must-prefer-adjudication-on-merits-unless-grave-prejudice-is-caused-nclat-559950"
-  },
-  {
-   "edition": "26 Nov 2026",
-   "caseName": "Harri Wind Farms v. Suzlon Energy Ltd.",
-   "src": "https://www.livelawbiz.com/ibc/nclat-gives-suzlon-energy-three-weeks-to-reply-to-operational-creditors-appeal-against-cirp-rejection-559881"
-  },
-  {
-   "edition": "26 Nov 2026",
-   "caseName": "Arvind Mithailal Agarwal",
-   "src": "https://www.livelawbiz.com/nclt/co-borrowers-independent-repayment-liability-cannot-be-treated-as-personal-guarantee-nclt-mumbai-559928"
-  },
-  {
-   "edition": "26 Nov 2026",
-   "caseName": "Metro Infratech v. Jaishnavi Eminence Pvt. Ltd.",
-   "src": "https://www.livelawbiz.com/nclt/contractor-cannot-claim-royalty-separately-if-included-in-quoted-rates-nclt-delhi-559889"
-  },
-  {
-   "edition": "26 Nov 2026",
-   "caseName": "Arun Kumar Mishra (Personal Guarantor) v. Hindustan Buildcon Pvt. Ltd. & Ors.",
-   "src": "https://www.livelawbiz.com/nclt/outstanding-debt-of-borrower-companies-not-enough-to-initiate-insolvency-against-personal-guarantor-nclt-new-delhi-559850"
-  },
-  {
-   "edition": "26 Nov 2026",
-   "caseName": "Globe Enterprises (India) Limited & Morabia Creations Limited",
-   "src": "https://www.livelawbiz.com/company-law/nclt-ahmedabad-allows-first-motion-in-demerger-of-textile-trading-business-of-globe-enterprises-to-morabia-creations-559955"
-  },
-  {
-   "edition": "26 Nov 2026",
-   "caseName": "Cella Warehousing Private Limited v. Income-tax Officer",
-   "src": "https://www.livelawbiz.com/income-tax/itat-delhi-treats-parents-4165-crore-fccds-in-indian-subsidiary-as-equity-for-transfer-pricing-559970"
-  },
-  {
-   "edition": "26 Nov 2026",
-   "caseName": "Hero MotoCorp",
-   "src": "https://www.taxscan.in/income-tax/no-additional-charter-cost-established-for-accompanying-family-members-itat-deletes-297-cr-disallowance-on-hero-motocorp-cmds-foreign-travel-read-order"
-  },
-  {
-   "edition": "26 Nov 2026",
-   "caseName": "Vinod Jhamamlal Lulla",
-   "src": "https://www.taxscan.in/income-tax/s-151-approval-is-a-condition-precedent-to-reopening-not-an-internal-administrative-formality-itat-quashes-s-148-assessment"
-  },
-  {
-   "edition": "26 Nov 2026",
-   "caseName": "Vinod Prabhudayal Agrawal (legal heir of late Rama Vinod Agrawal)",
-   "src": "https://www.taxscan.in/income-tax/section-96-rfctlarr-act-overrides-section-562viii-of-it-act-itat-quashes-addition-in-respect-of-interest-for-compulsorily-acquired-land-read-order"
-  },
-  {
-   "edition": "26 Nov 2026",
-   "caseName": "Anand Balvantrai Boghani",
-   "src": "https://www.taxscan.in/income-tax/income-tax-addition-should-not-be-based-on-unsigned-third-party-excel-sheet-itat-deletes-addition-despite-high-risk-flag-read-order"
-  },
-  {
-   "edition": "26 Nov 2026",
-   "caseName": "Vikram Muradia",
-   "src": "https://www.taxscan.in/income-tax/ao-cannot-travel-beyond-show-cause-notice-to-deny-section-80ggc-political-donation-deduction-itat-deletes-addition-read-order"
-  },
-  {
-   "edition": "26 Nov 2026",
-   "caseName": "Wockhardt Limited v. Commissioner of Central GST & Central Excise, Vadodara-II",
-   "src": "https://www.livelawbiz.com/custom-excise-service-tax/eou-status-alleged-safety-lapses-cannot-bar-duty-remission-for-goods-destroyed-in-fire-cestat-ahmedabad-559977"
-  },
-  {
-   "edition": "26 Nov 2026",
-   "caseName": "Sansin Enterprises & Ors. v. Commissioner of Customs, Chennai-II",
-   "src": "https://www.livelawbiz.com/custom-excise-service-tax/cestat-chennai-sets-aside-customs-duty-demand-on-60-bills-of-entry-over-discrepancies-in-10-559975"
-  },
-  {
-   "edition": "26 Nov 2026",
-   "caseName": "Mrs. Jagyanseni Dash, Managing Director, M/s Jagynaseni Infra Projects Pvt. Ltd. v. Mrs. Jharashree Das & Odisha Real Estate Regulatory Authority",
-   "src": "https://www.livelawbiz.com/rera/builder-cannot-cancel-flat-booking-and-force-a-refund-after-taking-over-10-without-a-registered-sale-agreement-odisha-reat-559952"
   }
  ],
  "latest": {
-  "digest": "2 Dec 2026",
-  "tribunals": "2 Dec 2026",
-  "news": "2026-12-02-am",
+  "digest": "3 Dec 2026",
+  "tribunals": "3 Dec 2026",
+  "news": "2026-12-03-am",
   "careersBooklet": "2026-11-28",
   "careersPool": "2026-11-28"
  }

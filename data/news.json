@@ -1,279 +1,189 @@
 {
  "edition": {
-  "edition_id": "2026-12-02-am",
-  "iso": "2026-12-02",
+  "edition_id": "2026-12-03-am",
+  "iso": "2026-12-03",
   "slot": "10 AM",
-  "dateShort": "2 Dec 2026",
-  "dateLong": "Wednesday, 2 December 2026 · Morning edition",
-  "window": "News from 10:00 AM IST, 1 December to 10:00 AM IST, 2 December 2026"
+  "dateShort": "3 Dec 2026",
+  "dateLong": "Thursday, 3 December 2026 · Morning edition",
+  "window": "News from 10:00 AM IST, 2 December to 10:00 AM IST, 3 December 2026"
  },
  "items": [
   {
    "cat": "Judiciary",
-   "region": "All India",
+   "region": "Delhi",
    "body": "Supreme Court of India",
-   "headline": "Supreme Court sets up seven-judge committee to pick new Senior Advocates; 357 lawyers have applied",
-   "text": "The Supreme Court has formed a committee of seven judges, including Justices JB Pardiwala and Dipankar Datta, to screen applications for Senior Advocate designation. 357 lawyers have applied. The committee will prepare a final list for the Full Court, which takes the final decision, and the exercise is expected to finish before CJI Surya Kant retires on 9 February 2027.",
-   "why": "This is the first round of designations under the new guidelines laid down in the Jitender @ Kalla judgment of May 2025, which did away with the old points-based system.",
-   "date": "1 Dec 2026",
-   "src": "https://www.barandbench.com/news/litigation/supreme-court-forms-7-judge-committee-to-designate-senior-advocates-357-lawyers-apply",
+   "headline": "CJI Surya Kant lays foundation stone for ₹479-crore lawyers' chambers and arbitration-mediation complex in Delhi",
+   "text": "CJI Surya Kant and other Supreme Court judges performed the groundbreaking ceremony on 2 December for a new building at IP Estate, New Delhi, on a 1.92-acre site. The ₹479.28-crore project is to be completed within 36 months and will have 449 lawyers' chambers, each shared by two lawyers. The upper floors will house two arbitration centres, 12 mediation rooms and court offices.",
+   "date": "2 Dec 2026",
+   "src": "https://www.barandbench.com/news/litigation/cji-surya-kant-performs-groundbreaking-ceremony-for-new-lawyers-chambers-arbitration-and-mediation-centres",
    "srcName": "Bar & Bench",
    "i18n": {
     "hi": {
      "body": "भारत का सर्वोच्च न्यायालय",
-     "headline": "नए वरिष्ठ अधिवक्ता चुनने के लिए सर्वोच्च न्यायालय ने सात न्यायाधीशों की समिति बनाई; 357 वकीलों ने आवेदन किया",
-     "text": "सर्वोच्च न्यायालय ने वरिष्ठ अधिवक्ता पदनाम के आवेदनों की जांच के लिए सात न्यायाधीशों की एक समिति बनाई है, जिसमें न्यायमूर्ति JB Pardiwala और न्यायमूर्ति Dipankar Datta शामिल हैं। 357 वकीलों ने आवेदन किया है। समिति पूर्ण न्यायालय (Full Court) के लिए अंतिम सूची तैयार करेगी, जो अंतिम निर्णय लेगा, और यह प्रक्रिया 9 फ़रवरी 2027 को CJI Surya Kant के सेवानिवृत्त होने से पहले पूरी होने की उम्मीद है।",
-     "why": "Jitender @ Kalla निर्णय (मई 2025) में तय नए दिशानिर्देशों के तहत यह पदनाम का पहला दौर है, जिसने पुरानी अंक-आधारित प्रणाली को खत्म कर दिया था।"
+     "headline": "CJI Surya Kant ने दिल्ली में ₹479 करोड़ के वकील चैंबर और मध्यस्थता-सुलह परिसर की नींव रखी",
+     "text": "CJI Surya Kant और सर्वोच्च न्यायालय के अन्य न्यायाधीशों ने 2 दिसंबर को IP Estate, नई दिल्ली में 1.92 एकड़ ज़मीन पर बनने वाली नई इमारत का भूमि-पूजन (groundbreaking) किया। ₹479.28 करोड़ की यह परियोजना 36 महीनों में पूरी होनी है और इसमें वकीलों के 449 चैंबर होंगे, हर चैंबर दो वकीलों के लिए। ऊपरी मंज़िलों पर दो मध्यस्थता (arbitration) केंद्र, 12 सुलह (mediation) कक्ष और न्यायालय कार्यालय होंगे।"
     },
     "mr": {
      "body": "भारताचे सर्वोच्च न्यायालय",
-     "headline": "नवीन ज्येष्ठ वकील निवडण्यासाठी सर्वोच्च न्यायालयाने सात न्यायमूर्तींची समिती नेमली; 357 वकिलांचे अर्ज",
-     "text": "ज्येष्ठ वकील पदनामासाठी आलेल्या अर्जांची छाननी करण्यासाठी सर्वोच्च न्यायालयाने सात न्यायमूर्तींची समिती स्थापन केली आहे, ज्यात न्यायमूर्ती JB Pardiwala आणि न्यायमूर्ती Dipankar Datta यांचा समावेश आहे. 357 वकिलांनी अर्ज केले आहेत. समिती पूर्ण न्यायालयासाठी (Full Court) अंतिम यादी तयार करेल, अंतिम निर्णय पूर्ण न्यायालय घेईल, आणि ही प्रक्रिया 9 फेब्रुवारी 2027 रोजी CJI Surya Kant निवृत्त होण्यापूर्वी पूर्ण होणे अपेक्षित आहे.",
-     "why": "मे 2025 च्या Jitender @ Kalla निकालात ठरवलेल्या नवीन मार्गदर्शक तत्त्वांनुसार होणारी ही पहिलीच पदनाम फेरी आहे; त्या निकालाने जुनी गुणांवर आधारित पद्धत रद्द केली होती."
+     "headline": "CJI Surya Kant यांच्या हस्ते दिल्लीत ₹479 कोटींच्या वकील चेंबर आणि लवाद-मध्यस्थी संकुलाचे भूमिपूजन",
+     "text": "CJI Surya Kant आणि सर्वोच्च न्यायालयाच्या इतर न्यायमूर्तींनी 2 डिसेंबर रोजी IP Estate, नवी दिल्ली येथे 1.92 एकर जागेवर उभारल्या जाणाऱ्या नव्या इमारतीचे भूमिपूजन केले. ₹479.28 कोटींचा हा प्रकल्प 36 महिन्यांत पूर्ण होणार असून त्यात वकिलांसाठी 449 चेंबर असतील, प्रत्येक चेंबर दोन वकिलांसाठी. वरच्या मजल्यांवर दोन लवाद (arbitration) केंद्रे, 12 मध्यस्थी (mediation) कक्ष आणि न्यायालयीन कार्यालये असतील."
     }
    }
   },
   {
    "cat": "Judiciary",
-   "region": "Karnataka",
-   "body": "Karnataka High Court",
-   "headline": "Karnataka High Court's Justice HP Sandesh retires; urges judges to stay firm before power",
-   "text": "Justice HP Sandesh of the Karnataka High Court retired on 1 December 2026 after a farewell in court. He joined the Bar in 1992, became a district judge in 2002 and was elevated to the High Court in 2018. In 2022 he had said publicly that he faced threats of transfer over his monitoring of Anti-Corruption Bureau cases.",
-   "date": "1 Dec 2026",
-   "src": "https://www.barandbench.com/news/litigation/karnataka-high-court-judge-who-had-raised-allegations-of-transfer-threat-in-2022-retires",
+   "region": "All India",
+   "body": "Supreme Court of India",
+   "headline": "Democracy can be weakened by steps that look lawful, warns Justice Vikram Nath",
+   "text": "Speaking at the 12th Dr. LM Singhvi Memorial Lecture at Bharat Mandapam, New Delhi, Justice Vikram Nath said democracy can be eroded by measures that seem legal on their own but slowly remove checks on power. He said courts should help other institutions work properly rather than take over their roles, but must act firmly when rights or constitutional limits are breached. He added that courts which demand reasons from the State must hold themselves to the same standard.",
+   "date": "2 Dec 2026",
+   "src": "https://www.barandbench.com/news/litigation/coups-not-sole-way-to-weaken-democracy-seemingly-lawful-measures-can-also-undermine-it-justice-vikram-nath",
    "srcName": "Bar & Bench",
    "i18n": {
     "hi": {
-     "body": "कर्नाटक उच्च न्यायालय",
-     "headline": "कर्नाटक उच्च न्यायालय के न्यायमूर्ति HP Sandesh सेवानिवृत्त; न्यायाधीशों से सत्ता के आगे न झुकने की अपील",
-     "text": "कर्नाटक उच्च न्यायालय के न्यायमूर्ति HP Sandesh अदालत में विदाई समारोह के बाद 1 दिसंबर 2026 को सेवानिवृत्त हुए। वे 1992 में वकालत में आए, 2002 में ज़िला न्यायाधीश बने और 2018 में उच्च न्यायालय में पदोन्नत हुए। 2022 में उन्होंने सार्वजनिक रूप से कहा था कि भ्रष्टाचार निरोधक ब्यूरो (ACB) के मामलों की निगरानी के कारण उन्हें तबादले की धमकी मिली थी।"
+     "body": "भारत का सर्वोच्च न्यायालय",
+     "headline": "कानूनी दिखने वाले कदमों से भी लोकतंत्र कमज़ोर हो सकता है: न्यायमूर्ति Vikram Nath",
+     "text": "भारत मंडपम, नई दिल्ली में 12वें Dr. LM Singhvi स्मृति व्याख्यान में न्यायमूर्ति Vikram Nath ने कहा कि ऐसे कदमों से भी लोकतंत्र कमज़ोर हो सकता है जो अलग-अलग देखने पर कानूनी लगते हैं, पर धीरे-धीरे सत्ता पर लगे नियंत्रण हटा देते हैं। उन्होंने कहा कि अदालतों को दूसरी संस्थाओं का काम अपने हाथ में लेने के बजाय उन्हें ठीक से काम करने में मदद करनी चाहिए, लेकिन अधिकारों या संवैधानिक सीमाओं का उल्लंघन होने पर दृढ़ता से कार्रवाई करनी चाहिए। उन्होंने यह भी कहा कि जो अदालतें राज्य से कारण माँगती हैं, उन्हें खुद भी उसी कसौटी पर खरा उतरना चाहिए।"
     },
     "mr": {
-     "body": "कर्नाटक उच्च न्यायालय",
-     "headline": "कर्नाटक उच्च न्यायालयाचे न्यायमूर्ती HP Sandesh निवृत्त; सत्तेपुढे ठाम राहण्याचे न्यायाधीशांना आवाहन",
-     "text": "कर्नाटक उच्च न्यायालयाचे न्यायमूर्ती HP Sandesh न्यायालयातील निरोप समारंभानंतर 1 डिसेंबर 2026 रोजी निवृत्त झाले. त्यांनी 1992 मध्ये वकिली सुरू केली, 2002 मध्ये ते जिल्हा न्यायाधीश झाले आणि 2018 मध्ये उच्च न्यायालयात त्यांची नियुक्ती झाली. 2022 मध्ये त्यांनी जाहीरपणे सांगितले होते की लाचलुचपत प्रतिबंधक ब्युरोच्या (ACB) प्रकरणांवर देखरेख ठेवल्यामुळे त्यांना बदलीची धमकी मिळाली होती."
+     "body": "भारताचे सर्वोच्च न्यायालय",
+     "headline": "कायदेशीर वाटणाऱ्या पावलांनीही लोकशाही कमकुवत होऊ शकते: न्यायमूर्ती Vikram Nath",
+     "text": "भारत मंडपम, नवी दिल्ली येथे 12व्या Dr. LM Singhvi स्मृती व्याख्यानात न्यायमूर्ती Vikram Nath म्हणाले की स्वतंत्रपणे पाहता कायदेशीर वाटणारी पण हळूहळू सत्तेवरील नियंत्रणे काढून टाकणारी पावलेही लोकशाही कमकुवत करू शकतात. न्यायालयांनी इतर संस्थांची भूमिका स्वतः घेण्याऐवजी त्यांना नीट काम करण्यास मदत करावी, मात्र अधिकारांचे किंवा घटनात्मक मर्यादांचे उल्लंघन झाल्यास ठामपणे कारवाई करावी, असे ते म्हणाले. राज्याकडून कारणे मागणाऱ्या न्यायालयांनी स्वतःलाही तोच निकष लावला पाहिजे, असेही त्यांनी सांगितले."
+    }
+   }
+  },
+  {
+   "cat": "Judiciary",
+   "region": "All India",
+   "body": "Supreme Court of India",
+   "headline": "Winning an election does not free a government from constitutional limits, says Justice BV Nagarathna",
+   "text": "At the same Dr. LM Singhvi Memorial Lecture in New Delhi, Justice BV Nagarathna said a majority cannot treat its mandate as unlimited power and must act within the Constitution. She said courts that stay passive when constitutional limits are threatened risk losing public trust, and that their real test is whether they can hold power to account. She added that judges need not fear deciding cases in line with the rule of law.",
+   "date": "2 Dec 2026",
+   "src": "https://www.barandbench.com/news/election-victories-do-not-relieve-governments-of-obligation-to-exercise-power-within-constitutional-limits-justice-bv-nagarathna",
+   "srcName": "Bar & Bench",
+   "i18n": {
+    "hi": {
+     "body": "भारत का सर्वोच्च न्यायालय",
+     "headline": "चुनाव जीतने से सरकार संवैधानिक सीमाओं से मुक्त नहीं हो जाती: न्यायमूर्ति BV Nagarathna",
+     "text": "नई दिल्ली में उसी Dr. LM Singhvi स्मृति व्याख्यान में न्यायमूर्ति BV Nagarathna ने कहा कि बहुमत अपने जनादेश को असीमित शक्ति नहीं मान सकता और उसे संविधान के भीतर रहकर काम करना होगा। उन्होंने कहा कि संवैधानिक सीमाओं पर ख़तरा होने पर चुप रहने वाली अदालतें जनता का भरोसा खो सकती हैं, और उनकी असली परीक्षा यह है कि क्या वे सत्ता को जवाबदेह ठहरा सकती हैं। उन्होंने यह भी कहा कि न्यायाधीशों को कानून के शासन के अनुरूप निर्णय देने से डरने की ज़रूरत नहीं है।"
+    },
+    "mr": {
+     "body": "भारताचे सर्वोच्च न्यायालय",
+     "headline": "निवडणूक जिंकल्याने सरकार घटनात्मक मर्यादांतून मुक्त होत नाही: न्यायमूर्ती BV Nagarathna",
+     "text": "नवी दिल्लीतील त्याच Dr. LM Singhvi स्मृती व्याख्यानात न्यायमूर्ती BV Nagarathna म्हणाल्या की बहुमत आपला जनादेश अमर्याद सत्ता समजू शकत नाही आणि त्याने संविधानाच्या चौकटीतच काम केले पाहिजे. घटनात्मक मर्यादा धोक्यात असताना निष्क्रिय राहणारी न्यायालये लोकांचा विश्वास गमावू शकतात आणि सत्तेला जबाबदार धरू शकणे हीच त्यांची खरी कसोटी आहे, असे त्या म्हणाल्या. कायद्याच्या राज्याला अनुसरून निकाल देण्यास न्यायमूर्तींनी घाबरण्याचे कारण नाही, असेही त्यांनी सांगितले."
     }
    }
   },
   {
    "cat": "Bar & Bar Councils",
    "region": "All India",
-   "body": "Supreme Court of India",
-   "headline": "Supreme Court starts contempt case against advocate Mathews Nedumpara for uploading court hearing clips",
-   "text": "A Bench of Justices Dipankar Datta and Sheel Nagu began suo motu contempt proceedings against advocate Mathews J. Nedumpara, who said he was not bound by the Court's July 2026 order barring recording and sharing of court proceedings on social media without the Registrar's permission. The Bench said his conduct is prima facie contempt and also a breach of the Kerala High Court's video-conferencing rules, and gave him time till 5 March 2027 to reply.",
-   "why": "The case shows the Court is ready to act against lawyers who post clips of hearings online without permission.",
-   "date": "1 Dec 2026",
-   "src": "https://www.livelaw.in/amp/top-stories/supreme-court-suo-motu-initiates-contempt-proceedings-against-mathews-nedumpara-over-defying-bar-on-uploading-hearing-clips-560827",
-   "srcName": "LiveLaw",
+   "body": "Bar Council of India",
+   "headline": "Advocate asks BCI to act against GAIL condition that counts legal experience only from large law firms",
+   "text": "Advocate Aniket Goyal has complained to the Bar Council of India about GAIL's recruitment condition for the Chief General Manager (Law) post. The condition counts up to eight years of advocate experience only if it was gained at a firm with annual turnover above ₹10 crore, which he says discriminates against lawyers in small firms or independent practice. He has asked the BCI to examine it under the Advocates Act, 1961, write to GAIL and the Petroleum Ministry, and consider an advisory against judging advocates' experience by firm size.",
+   "date": "3 Dec 2026",
+   "src": "https://www.barandbench.com/news/advocate-moves-bci-against-gail-recruitment-condition-alleges-discrimination-against-lawyers-from-small-law-firms",
+   "srcName": "Bar & Bench",
    "i18n": {
     "hi": {
-     "body": "भारत का सर्वोच्च न्यायालय",
-     "headline": "अदालती सुनवाई के वीडियो क्लिप अपलोड करने पर सर्वोच्च न्यायालय ने अधिवक्ता Mathews Nedumpara के खिलाफ अवमानना की कार्यवाही शुरू की",
-     "text": "न्यायमूर्ति Dipankar Datta और न्यायमूर्ति Sheel Nagu की पीठ ने अधिवक्ता Mathews J. Nedumpara के खिलाफ स्वतः संज्ञान लेकर अवमानना की कार्यवाही शुरू की। उन्होंने कहा था कि वे न्यायालय के जुलाई 2026 के उस आदेश से बंधे नहीं हैं, जो रजिस्ट्रार की अनुमति के बिना अदालती कार्यवाही को रिकॉर्ड करने और सोशल मीडिया पर साझा करने पर रोक लगाता है। पीठ ने कहा कि उनका आचरण प्रथम दृष्टया अवमानना है और केरल उच्च न्यायालय के वीडियो-कॉन्फ्रेंसिंग नियमों का उल्लंघन भी है, और उन्हें 5 मार्च 2027 तक जवाब देने का समय दिया।",
-     "why": "यह मामला दिखाता है कि बिना अनुमति सुनवाई के क्लिप ऑनलाइन डालने वाले वकीलों के खिलाफ न्यायालय कार्रवाई करने को तैयार है।"
+     "body": "बार काउंसिल ऑफ इंडिया",
+     "headline": "केवल बड़ी लॉ फर्मों के अनुभव को गिनने वाली GAIL की शर्त के खिलाफ वकील ने BCI से कार्रवाई की माँग की",
+     "text": "अधिवक्ता Aniket Goyal ने GAIL में Chief General Manager (Law) पद की भर्ती शर्त को लेकर बार काउंसिल ऑफ इंडिया में शिकायत की है। इस शर्त के अनुसार वकील के रूप में आठ साल तक का अनुभव तभी गिना जाएगा जब वह ₹10 करोड़ से अधिक वार्षिक टर्नओवर वाली फर्म में हासिल किया गया हो; उनका कहना है कि यह छोटी फर्मों या स्वतंत्र रूप से वकालत करने वालों के साथ भेदभाव है। उन्होंने BCI से इसे Advocates Act, 1961 के तहत जाँचने, GAIL और पेट्रोलियम मंत्रालय को लिखने और फर्म के आकार के आधार पर वकीलों के अनुभव को आँकने के खिलाफ परामर्श (advisory) जारी करने पर विचार करने को कहा है।"
     },
     "mr": {
-     "body": "भारताचे सर्वोच्च न्यायालय",
-     "headline": "न्यायालयीन सुनावणीच्या क्लिप अपलोड केल्याबद्दल सर्वोच्च न्यायालयाने वकील Mathews Nedumpara यांच्याविरुद्ध अवमान कारवाई सुरू केली",
-     "text": "न्यायमूर्ती Dipankar Datta आणि न्यायमूर्ती Sheel Nagu यांच्या खंडपीठाने वकील Mathews J. Nedumpara यांच्याविरुद्ध स्वतःहून अवमान कारवाई सुरू केली. रजिस्ट्रारच्या परवानगीशिवाय न्यायालयीन कामकाज रेकॉर्ड करून सोशल मीडियावर टाकण्यास मनाई करणारा न्यायालयाचा जुलै 2026 चा आदेश आपल्याला लागू होत नाही, असे त्यांनी म्हटले होते. त्यांचे वर्तन प्रथमदर्शनी अवमान असून केरळ उच्च न्यायालयाच्या व्हिडिओ-कॉन्फरन्सिंग नियमांचेही उल्लंघन आहे, असे खंडपीठाने म्हटले आणि त्यांना 5 मार्च 2027 पर्यंत उत्तर देण्यास वेळ दिला.",
-     "why": "परवानगीशिवाय सुनावणीच्या क्लिप ऑनलाइन टाकणाऱ्या वकिलांविरुद्ध न्यायालय कारवाई करण्यास तयार आहे, हे या प्रकरणातून दिसते."
+     "body": "बार कौन्सिल ऑफ इंडिया",
+     "headline": "फक्त मोठ्या लॉ फर्ममधील अनुभव ग्राह्य धरणाऱ्या GAIL च्या अटीविरुद्ध वकिलाची BCI कडे तक्रार",
+     "text": "वकील Aniket Goyal यांनी GAIL मधील Chief General Manager (Law) पदाच्या भरती अटीबाबत बार कौन्सिल ऑफ इंडियाकडे तक्रार केली आहे. या अटीनुसार वकील म्हणून आठ वर्षांपर्यंतचा अनुभव तो ₹10 कोटींपेक्षा जास्त वार्षिक उलाढाल असलेल्या फर्ममध्ये मिळवला असेल तरच ग्राह्य धरला जातो; हे लहान फर्ममधील किंवा स्वतंत्रपणे वकिली करणाऱ्यांवर अन्याय करणारे आहे, असे त्यांचे म्हणणे आहे. त्यांनी BCI ला ही अट Advocates Act, 1961 नुसार तपासण्याची, GAIL आणि पेट्रोलियम मंत्रालयाला कळवण्याची आणि फर्मच्या आकारावरून वकिलांचा अनुभव ठरवू नये अशी सूचना (advisory) काढण्याचा विचार करण्याची विनंती केली आहे."
     }
    }
   },
   {
    "cat": "Bar & Bar Councils",
-   "region": "Jammu and Kashmir",
-   "body": "J&K High Court Bar Association, Jammu",
-   "headline": "Jammu lawyers stop work, demand full National Law University with headquarters in Jammu",
-   "text": "The Jammu and Kashmir High Court Bar Association, Jammu, abstained from judicial work in protest against the government's notification placing the new J&K National Law University's headquarters in Budgam, with only a campus at Jammu. The association called the decision discriminatory, asked the government to reconsider it, and said it will seek support from all 43 MLAs of Jammu province.",
-   "why": "The protest could delay or reshape the setting up of the new NLU in the Union Territory.",
-   "date": "1 Dec 2026",
-   "src": "https://www.barandbench.com/news/jammu-lawyers-demand-full-fledged-nlu-with-headquarters-in-jammu-abstain-from-work",
-   "srcName": "Bar & Bench",
+   "region": "Punjab & Haryana",
+   "body": "Punjab and Haryana High Court Bar Association",
+   "headline": "P&H High Court Bar Association issues show-cause notice to Senior Advocate over separate event with CJI",
+   "text": "The Punjab and Haryana High Court Bar Association has issued a show-cause notice, dated 1 December, to Senior Advocate Atul Lakhanpal. It questions the Senior Advocates Association's own invitation for a 'Speedy Justice: Challenges and Remedies' event featuring CJI Surya Kant, citing a March 2026 resolution that recognises only the Bar Association. He has been asked to reply within one week of receiving the notice.",
+   "date": "2 Dec 2026",
+   "src": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-bar-association-issues-show-cause-notice-to-senior-advocate-over-senior-advocates-associations-event-inviting-cji-surya-kant-560952",
+   "srcName": "LiveLaw",
    "i18n": {
     "hi": {
-     "body": "J&K High Court Bar Association, Jammu",
-     "headline": "जम्मू के वकीलों ने काम रोका, जम्मू में मुख्यालय वाली पूर्ण राष्ट्रीय विधि विश्वविद्यालय की मांग",
-     "text": "जम्मू-कश्मीर उच्च न्यायालय बार एसोसिएशन, जम्मू ने सरकार की उस अधिसूचना के विरोध में न्यायिक कार्य से दूरी बनाई, जिसमें नई J&K राष्ट्रीय विधि विश्वविद्यालय (NLU) का मुख्यालय बडगाम में रखा गया है और जम्मू में केवल एक परिसर दिया गया है। एसोसिएशन ने इस फैसले को भेदभावपूर्ण बताया, सरकार से इस पर पुनर्विचार करने को कहा, और कहा कि वह जम्मू संभाग के सभी 43 विधायकों से समर्थन मांगेगी।",
-     "why": "इस विरोध से केंद्र शासित प्रदेश में नई NLU की स्थापना में देरी हो सकती है या उसका स्वरूप बदल सकता है।"
+     "body": "Punjab and Haryana High Court Bar Association",
+     "headline": "CJI के साथ अलग कार्यक्रम को लेकर P&H उच्च न्यायालय बार एसोसिएशन ने वरिष्ठ अधिवक्ता को कारण बताओ नोटिस दिया",
+     "text": "पंजाब और हरियाणा उच्च न्यायालय बार एसोसिएशन ने वरिष्ठ अधिवक्ता Atul Lakhanpal को 1 दिसंबर की तारीख वाला कारण बताओ नोटिस जारी किया है। नोटिस में Senior Advocates Association द्वारा CJI Surya Kant की उपस्थिति वाले 'Speedy Justice: Challenges and Remedies' कार्यक्रम के लिए अलग से निमंत्रण भेजने पर सवाल उठाया गया है, और मार्च 2026 के उस प्रस्ताव का हवाला दिया गया है जो केवल बार एसोसिएशन को मान्यता देता है। उन्हें नोटिस मिलने के एक सप्ताह के भीतर जवाब देने को कहा गया है।"
     },
     "mr": {
-     "body": "J&K High Court Bar Association, Jammu",
-     "headline": "जम्मूतील वकिलांनी काम थांबवले; जम्मूत मुख्यालय असलेले पूर्ण राष्ट्रीय विधि विद्यापीठ हवे",
-     "text": "नवीन J&K राष्ट्रीय विधि विद्यापीठाचे (NLU) मुख्यालय बडगाम येथे ठेवून जम्मूला फक्त एक कॅम्पस देणाऱ्या सरकारी अधिसूचनेच्या निषेधार्थ जम्मू-काश्मीर उच्च न्यायालय बार असोसिएशन, जम्मूने न्यायालयीन कामकाजापासून दूर राहण्याचा निर्णय घेतला. असोसिएशनने हा निर्णय भेदभाव करणारा असल्याचे सांगत सरकारने त्यावर पुनर्विचार करावा अशी मागणी केली आणि जम्मू विभागातील सर्व 43 आमदारांचा पाठिंबा मागणार असल्याचे सांगितले.",
-     "why": "या आंदोलनामुळे केंद्रशासित प्रदेशातील नवीन NLU च्या स्थापनेला विलंब होऊ शकतो किंवा तिचे स्वरूप बदलू शकते."
+     "body": "Punjab and Haryana High Court Bar Association",
+     "headline": "CJI सोबतच्या स्वतंत्र कार्यक्रमावरून P&H उच्च न्यायालय बार असोसिएशनची ज्येष्ठ वकिलाला कारणे दाखवा नोटीस",
+     "text": "पंजाब आणि हरियाणा उच्च न्यायालय बार असोसिएशनने ज्येष्ठ वकील Atul Lakhanpal यांना 1 डिसेंबरची कारणे दाखवा नोटीस बजावली आहे. CJI Surya Kant उपस्थित राहणाऱ्या 'Speedy Justice: Challenges and Remedies' कार्यक्रमासाठी Senior Advocates Association ने स्वतंत्रपणे निमंत्रण दिल्याबद्दल नोटिशीत प्रश्न विचारला असून फक्त बार असोसिएशनला मान्यता देणाऱ्या मार्च 2026 च्या ठरावाचा उल्लेख केला आहे. नोटीस मिळाल्यापासून एका आठवड्यात उत्तर देण्यास त्यांना सांगितले आहे."
     }
    }
   },
   {
    "cat": "Legislature",
    "region": "All India",
-   "body": "Lok Sabha",
-   "headline": "Lok Sabha passes Constitution (132nd Amendment) Bill 363–166, along with Delimitation (Second) Bill",
-   "text": "The Lok Sabha passed the Constitution (132nd Amendment) Bill, 2026 by the required special majority, with 363 votes for and 166 against, after a two-day debate. The Delimitation (Second) Bill, 2026 and the Union Territories Laws (Amendment) Second Bill, 2026 were passed by voice vote. The package raises the Lok Sabha's maximum strength to 850 and State Assemblies' to 650, gives every State and UT a 50% increase in seats, and aims to bring in one-third reservation for women.",
-   "why": "The constitutional amendment still needs a special majority in the Rajya Sabha and ratification by at least half of the State legislatures before it takes effect.",
-   "date": "1 Dec 2026",
-   "src": "https://www.livelaw.in/top-stories/delimitation-lok-sabha-passes-constitution-132nd-amendment-bill-by-363-166-560828",
-   "srcName": "LiveLaw",
+   "body": "Rajya Sabha",
+   "headline": "Rajya Sabha takes up Constitution (132nd Amendment) Bill and the two delimitation-linked Bills",
+   "text": "On 2 December the Rajya Sabha took up the Constitution (132nd Amendment) Bill, 2026, the Delimitation (Second) Bill, 2026 and the Union Territories Laws (Amendment) Second Bill, 2026 for discussion. The Lok Sabha had passed all three Bills on 1 December, the Constitution Amendment Bill by 363 votes to 166. The Rajya Sabha vote had not been reported by the time of this edition.",
+   "why": "A Constitution amendment must be passed by both Houses with the special majority, so the Rajya Sabha vote decides whether the delimitation package goes ahead.",
+   "date": "2 Dec 2026",
+   "src": "https://lawbeat.in/top-stories/women-reservation-biggest-decision-on-women-empowerment-since-independence-pm-modi-in-rajya-sabha-1657273",
+   "srcName": "LawBeat",
    "i18n": {
     "hi": {
-     "body": "लोकसभा",
-     "headline": "लोकसभा ने संविधान (132वां संशोधन) विधेयक 363–166 से पारित किया, परिसीमन (द्वितीय) विधेयक भी पास",
-     "text": "दो दिन की बहस के बाद लोकसभा ने संविधान (132वां संशोधन) विधेयक, 2026 को आवश्यक विशेष बहुमत से पारित किया; पक्ष में 363 और विरोध में 166 वोट पड़े। परिसीमन (द्वितीय) विधेयक, 2026 और केंद्र शासित प्रदेश विधि (संशोधन) द्वितीय विधेयक, 2026 ध्वनिमत से पारित हुए। इन विधेयकों से लोकसभा की अधिकतम सदस्य संख्या 850 और राज्य विधानसभाओं की 650 हो जाएगी, हर राज्य और केंद्र शासित प्रदेश की सीटें 50% बढ़ेंगी, और महिलाओं के लिए एक-तिहाई आरक्षण लागू करने का लक्ष्य है।",
-     "why": "यह संविधान संशोधन लागू होने से पहले राज्यसभा में विशेष बहुमत से पारित होना और कम से कम आधे राज्य विधानमंडलों द्वारा अनुसमर्थित होना ज़रूरी है।"
+     "body": "राज्यसभा",
+     "headline": "राज्यसभा में संविधान (132वाँ संशोधन) विधेयक और परिसीमन से जुड़े दो विधेयकों पर चर्चा शुरू",
+     "text": "2 दिसंबर को राज्यसभा ने संविधान (132वाँ संशोधन) विधेयक, 2026, परिसीमन (द्वितीय) विधेयक, 2026 और केंद्र शासित प्रदेश कानून (संशोधन) द्वितीय विधेयक, 2026 को चर्चा के लिए लिया। लोकसभा ने 1 दिसंबर को तीनों विधेयक पारित किए थे, संविधान संशोधन विधेयक 363 के मुकाबले 166 मतों से। इस संस्करण के समय तक राज्यसभा में मतदान की खबर नहीं आई थी।",
+     "why": "संविधान संशोधन को दोनों सदनों में विशेष बहुमत से पारित होना ज़रूरी है, इसलिए राज्यसभा का मतदान तय करेगा कि परिसीमन से जुड़े ये विधेयक आगे बढ़ेंगे या नहीं।"
     },
     "mr": {
-     "body": "लोकसभा",
-     "headline": "लोकसभेने संविधान (132 वी दुरुस्ती) विधेयक 363–166 मतांनी मंजूर केले; परिसीमन (द्वितीय) विधेयकही मंजूर",
-     "text": "दोन दिवसांच्या चर्चेनंतर लोकसभेने संविधान (132 वी दुरुस्ती) विधेयक, 2026 आवश्यक विशेष बहुमताने मंजूर केले; बाजूने 363 आणि विरोधात 166 मते पडली. परिसीमन (द्वितीय) विधेयक, 2026 आणि केंद्रशासित प्रदेश कायदे (दुरुस्ती) द्वितीय विधेयक, 2026 आवाजी मतदानाने मंजूर झाले. या विधेयकांमुळे लोकसभेची कमाल सदस्यसंख्या 850 आणि राज्य विधानसभांची 650 होईल, प्रत्येक राज्य व केंद्रशासित प्रदेशाच्या जागा 50% वाढतील, आणि महिलांसाठी एक-तृतीयांश आरक्षण लागू करण्याचे उद्दिष्ट आहे.",
-     "why": "ही संविधान दुरुस्ती लागू होण्यापूर्वी राज्यसभेत विशेष बहुमताने मंजूर होणे आणि किमान निम्म्या राज्य विधिमंडळांनी तिला मान्यता देणे आवश्यक आहे."
+     "body": "राज्यसभा",
+     "headline": "राज्यसभेत संविधान (132वी सुधारणा) विधेयक आणि परिसीमनाशी संबंधित दोन विधेयकांवर चर्चा सुरू",
+     "text": "2 डिसेंबर रोजी राज्यसभेने संविधान (132वी सुधारणा) विधेयक, 2026, परिसीमन (द्वितीय) विधेयक, 2026 आणि केंद्रशासित प्रदेश कायदे (सुधारणा) द्वितीय विधेयक, 2026 चर्चेसाठी घेतली. लोकसभेने 1 डिसेंबर रोजी ही तिन्ही विधेयके मंजूर केली होती, संविधान सुधारणा विधेयक 363 विरुद्ध 166 मतांनी. या आवृत्तीपर्यंत राज्यसभेतील मतदानाचे वृत्त आले नव्हते.",
+     "why": "संविधान सुधारणा दोन्ही सभागृहांत विशेष बहुमताने मंजूर व्हावी लागते, त्यामुळे परिसीमनाशी संबंधित ही विधेयके पुढे जातील की नाही हे राज्यसभेतील मतदान ठरवेल."
     }
    }
   },
   {
    "cat": "Executive & Government",
    "region": "All India",
-   "body": "Central Drugs Standard Control Organisation (CDSCO)",
-   "headline": "CDSCO brings a uniform numbering format for drug manufacturing licences issued online",
-   "text": "The Central Drugs Standard Control Organisation has issued a circular introducing a standard format for drug manufacturing licence numbers generated through the Online National Drugs Licensing System (ONDLS). The new number combines the form number, the last two digits of the year, a two-letter State code and a four-digit serial number. Licence numbers already issued stay valid, and test licences are not covered.",
-   "why": "A single format across all licensing authorities should make it easier to track and verify drug makers' licences.",
+   "body": "SEBI",
+   "headline": "SEBI extends its IT and cybersecurity frameworks to subsidiaries of stock exchanges and other market institutions from 1 April 2027",
+   "text": "By a circular dated 1 December, SEBI has extended its IT framework and its Cybersecurity and Cyber Resilience Framework to subsidiaries of Market Infrastructure Institutions (MIIs) that do MII-related work, handle data the MII must manage, or share infrastructure with the parent. Clearing corporations that are themselves MIIs stay under their own frameworks. An MII may seek an exemption for a subsidiary covered only because of shared infrastructure, if compensatory controls are in place; the circular takes effect on 1 April 2027.",
    "date": "2 Dec 2026",
-   "src": "https://www.scconline.com/blog/post/2026/12/02/cdsco-revises-drug-manufacturing-licence-number-format-ondls/",
-   "srcName": "SCC Online",
+   "src": "https://www.livelawbiz.com/securities-law/sebi/securities-and-exchange-board-of-india-it-cybersecurity-framework-to-apply-to-mii-subsidiaries-from-april-2027-560926",
+   "srcName": "LiveLaw Business",
    "i18n": {
     "hi": {
-     "body": "Central Drugs Standard Control Organisation (CDSCO)",
-     "headline": "ऑनलाइन जारी दवा निर्माण लाइसेंसों के लिए CDSCO ने एक समान नंबर प्रणाली लागू की",
-     "text": "केंद्रीय औषधि मानक नियंत्रण संगठन (CDSCO) ने एक परिपत्र जारी कर ऑनलाइन नेशनल ड्रग्स लाइसेंसिंग सिस्टम (ONDLS) से बनने वाले दवा निर्माण लाइसेंस नंबरों के लिए एक मानक प्रारूप तय किया है। नए नंबर में फ़ॉर्म नंबर, वर्ष के अंतिम दो अंक, दो अक्षरों का राज्य कोड और चार अंकों की क्रम संख्या होगी। पहले जारी लाइसेंस नंबर मान्य रहेंगे, और टेस्ट लाइसेंस पर यह लागू नहीं होगा।",
-     "why": "सभी लाइसेंसिंग प्राधिकरणों में एक ही प्रारूप होने से दवा निर्माताओं के लाइसेंस को ट्रैक और सत्यापित करना आसान होगा।"
+     "body": "SEBI",
+     "headline": "SEBI ने अपने IT और साइबर सुरक्षा ढाँचे को 1 अप्रैल 2027 से स्टॉक एक्सचेंजों व अन्य बाज़ार संस्थाओं की सहायक कंपनियों पर लागू किया",
+     "text": "1 दिसंबर के परिपत्र (circular) द्वारा SEBI ने अपने IT ढाँचे और साइबर सुरक्षा एवं साइबर लचीलापन ढाँचे को उन Market Infrastructure Institutions (MIIs) की सहायक कंपनियों पर लागू कर दिया है जो MII से जुड़ा काम करती हैं, MII का डेटा संभालती हैं या मूल संस्था के साथ बुनियादी ढाँचा साझा करती हैं। जो क्लियरिंग कॉरपोरेशन स्वयं MII हैं, वे अपने अलग ढाँचे के तहत रहेंगे। केवल साझा बुनियादी ढाँचे के कारण दायरे में आने वाली सहायक कंपनी के लिए MII छूट माँग सकती है, बशर्ते वैकल्पिक नियंत्रण मौजूद हों; यह परिपत्र 1 अप्रैल 2027 से लागू होगा।"
     },
     "mr": {
-     "body": "Central Drugs Standard Control Organisation (CDSCO)",
-     "headline": "ऑनलाइन दिल्या जाणाऱ्या औषध उत्पादन परवान्यांसाठी CDSCO ची एकसमान क्रमांक पद्धत",
-     "text": "केंद्रीय औषध मानक नियंत्रण संघटनेने (CDSCO) परिपत्रक काढून ऑनलाइन नॅशनल ड्रग्स लायसन्सिंग सिस्टममधून (ONDLS) तयार होणाऱ्या औषध उत्पादन परवाना क्रमांकांसाठी एक प्रमाणित स्वरूप ठरवले आहे. नवीन क्रमांकात फॉर्म क्रमांक, वर्षाचे शेवटचे दोन अंक, दोन अक्षरी राज्य कोड आणि चार अंकी अनुक्रमांक असेल. आधी दिलेले परवाना क्रमांक वैध राहतील, आणि चाचणी परवान्यांना (Test Licence) हे लागू नाही.",
-     "why": "सर्व परवाना प्राधिकरणांमध्ये एकच स्वरूप असल्याने औषध उत्पादकांचे परवाने शोधणे आणि पडताळणे सोपे होईल."
+     "body": "SEBI",
+     "headline": "SEBI चे IT आणि सायबर सुरक्षा नियम 1 एप्रिल 2027 पासून स्टॉक एक्सचेंज व इतर बाजार संस्थांच्या उपकंपन्यांना लागू",
+     "text": "1 डिसेंबरच्या परिपत्रकाद्वारे (circular) SEBI ने आपली IT चौकट आणि सायबर सुरक्षा व सायबर लवचिकता चौकट अशा Market Infrastructure Institutions (MIIs) च्या उपकंपन्यांना लागू केली आहे ज्या MII शी संबंधित काम करतात, MII ची माहिती हाताळतात किंवा मूळ संस्थेसोबत पायाभूत सुविधा वापरतात. जी क्लिअरिंग कॉर्पोरेशन्स स्वतःच MII आहेत, त्या त्यांच्या स्वतंत्र चौकटीतच राहतील. केवळ सामायिक पायाभूत सुविधेमुळे कक्षेत येणाऱ्या उपकंपनीसाठी पर्यायी नियंत्रणे असल्यास MII सूट मागू शकते; हे परिपत्रक 1 एप्रिल 2027 पासून लागू होईल."
     }
    }
   },
   {
    "cat": "Legal Education & Careers",
-   "region": "All India",
-   "body": "Bar Council of India",
-   "headline": "BCI tells law aspirants to check a college's approval before taking admission or paying fees",
-   "text": "The Bar Council of India has issued an advisory asking prospective law students and parents to check, through official records, a college's legal status, BCI approval, approved courses and sanctioned seats before admission or any payment. It makes clear that university affiliation or a State NOC does not replace BCI approval under the Rules of Legal Education, 2008, and that a pending application or inspection is not approval.",
-   "why": "The advisory follows the Supreme Court's 9 October 2026 order in Ayesha Jain v. Amity University and aims to protect students from enrolling in unapproved courses.",
+   "region": "Haryana",
+   "body": "O.P. Jindal Global University",
+   "headline": "JGU announces Global Academy for Lawyers and Judges at its first Global Lawyers Fellowship Programme",
+   "text": "O.P. Jindal Global University announced a Global Academy for Lawyers and Judges (GALJ) at its inaugural Global Lawyers Fellowship Programme, being held from 1 to 7 December 2026. The university said it received 1,254 applications and selected 880 fellows. The first cohort includes 12 judges, and nearly 52% of participants are women.",
    "date": "2 Dec 2026",
-   "src": "https://www.scconline.com/blog/post/2026/12/02/bci-advisory-law-college-approval-verification/",
-   "srcName": "SCC Online",
-   "i18n": {
-    "hi": {
-     "body": "बार काउंसिल ऑफ इंडिया",
-     "headline": "BCI ने विधि छात्रों से कहा: दाखिला लेने या फीस देने से पहले कॉलेज की मान्यता जांचें",
-     "text": "बार काउंसिल ऑफ इंडिया (BCI) ने एक सलाह जारी कर भावी विधि छात्रों और अभिभावकों से कहा है कि दाखिले या किसी भी भुगतान से पहले आधिकारिक रिकॉर्ड से कॉलेज की कानूनी स्थिति, BCI मान्यता, स्वीकृत पाठ्यक्रम और स्वीकृत सीटों की जांच करें। इसमें साफ़ किया गया है कि विश्वविद्यालय से संबद्धता या राज्य सरकार का NOC, Rules of Legal Education, 2008 के तहत ज़रूरी BCI मान्यता की जगह नहीं ले सकता, और लंबित आवेदन या निरीक्षण को मान्यता नहीं माना जाएगा।",
-     "why": "यह सलाह Ayesha Jain v. Amity University मामले में सर्वोच्च न्यायालय के 9 अक्टूबर 2026 के आदेश के बाद आई है, ताकि छात्र बिना मान्यता वाले पाठ्यक्रमों में दाखिला लेने से बचें।"
-    },
-    "mr": {
-     "body": "बार कौन्सिल ऑफ इंडिया",
-     "headline": "प्रवेश घेण्यापूर्वी किंवा फी भरण्यापूर्वी कॉलेजची मान्यता तपासा: विधि विद्यार्थ्यांना BCI चा सल्ला",
-     "text": "बार कौन्सिल ऑफ इंडियाने (BCI) सूचना जारी करून भावी विधि विद्यार्थी आणि पालकांना सांगितले आहे की प्रवेश किंवा कोणतेही पैसे भरण्यापूर्वी अधिकृत नोंदींमधून कॉलेजचा कायदेशीर दर्जा, BCI मान्यता, मान्य अभ्यासक्रम आणि मंजूर जागा तपासाव्यात. विद्यापीठ संलग्नता किंवा राज्य सरकारचे NOC हे Rules of Legal Education, 2008 नुसार आवश्यक असलेल्या BCI मान्यतेची जागा घेऊ शकत नाही, आणि प्रलंबित अर्ज किंवा तपासणी म्हणजे मान्यता नव्हे, असे त्यात स्पष्ट केले आहे.",
-     "why": "Ayesha Jain v. Amity University प्रकरणातील सर्वोच्च न्यायालयाच्या 9 ऑक्टोबर 2026 च्या आदेशानंतर ही सूचना आली असून, विद्यार्थ्यांनी मान्यता नसलेल्या अभ्यासक्रमांत प्रवेश घेऊ नये हा तिचा उद्देश आहे."
-    }
-   }
-  },
-  {
-   "cat": "Legal Education & Careers",
-   "region": "Delhi",
-   "body": "National Law University Delhi",
-   "headline": "NLU Delhi launches online certificate course on corporate litigation, starting 5 December",
-   "text": "NLU Delhi's Centre for Regulatory Studies, with mentblue, has opened the first batch of a Certificate Course on Corporate Litigation and Practice. The course has 20 live online weekend sessions from 5 December 2026 to 21 February 2027. The fee is ₹10,000 for students and ₹12,000 for professionals, and at least 75% attendance is needed for the certificate.",
-   "date": "1 Dec 2026",
-   "src": "https://www.barandbench.com/Law-School/nlu-delhi-mentblue-launch-batch-1-of-certificate-course-on-corporate-litigation-and-practice",
+   "src": "https://www.barandbench.com/Law-School/jgu-announces-global-academy-for-lawyers-and-judges-at-first-global-lawyers-fellowship-programme",
    "srcName": "Bar & Bench",
    "i18n": {
     "hi": {
-     "body": "National Law University Delhi",
-     "headline": "NLU Delhi ने कॉर्पोरेट मुकदमेबाज़ी पर ऑनलाइन सर्टिफ़िकेट कोर्स शुरू किया, 5 दिसंबर से कक्षाएं",
-     "text": "NLU Delhi के Centre for Regulatory Studies ने mentblue के साथ मिलकर Certificate Course on Corporate Litigation and Practice का पहला बैच शुरू किया है। इसमें 5 दिसंबर 2026 से 21 फ़रवरी 2027 तक सप्ताहांत पर 20 लाइव ऑनलाइन सत्र होंगे। फीस छात्रों के लिए ₹10,000 और पेशेवरों के लिए ₹12,000 है, और प्रमाणपत्र के लिए कम से कम 75% उपस्थिति ज़रूरी है।"
+     "body": "O.P. Jindal Global University",
+     "headline": "JGU ने अपने पहले Global Lawyers Fellowship Programme में वकीलों और न्यायाधीशों के लिए Global Academy की घोषणा की",
+     "text": "O.P. Jindal Global University ने 1 से 7 दिसंबर 2026 तक चल रहे अपने पहले Global Lawyers Fellowship Programme में Global Academy for Lawyers and Judges (GALJ) की घोषणा की। विश्वविद्यालय के अनुसार 1,254 आवेदन आए और 880 फेलो चुने गए। पहले समूह में 12 न्यायाधीश शामिल हैं और लगभग 52% प्रतिभागी महिलाएँ हैं।"
     },
     "mr": {
-     "body": "National Law University Delhi",
-     "headline": "NLU Delhi चा कॉर्पोरेट खटल्यांवरील ऑनलाइन प्रमाणपत्र अभ्यासक्रम, 5 डिसेंबरपासून सुरू",
-     "text": "NLU Delhi च्या Centre for Regulatory Studies ने mentblue सोबत Certificate Course on Corporate Litigation and Practice ची पहिली तुकडी सुरू केली आहे. यात 5 डिसेंबर 2026 ते 21 फेब्रुवारी 2027 या काळात आठवड्याच्या शेवटी 20 थेट ऑनलाइन सत्रे होतील. विद्यार्थ्यांसाठी फी ₹10,000 आणि व्यावसायिकांसाठी ₹12,000 आहे, आणि प्रमाणपत्रासाठी किमान 75% उपस्थिती आवश्यक आहे."
-    }
-   }
-  },
-  {
-   "cat": "Other Legal News",
-   "region": "Jharkhand",
-   "body": "Jharkhand High Court",
-   "headline": "Jharkhand High Court starts contempt action against Chief Secretary after State abruptly removes its panel lawyers",
-   "text": "Justice Deepak Roshan of the Jharkhand High Court directed suo motu contempt proceedings after the State Law Department, by an order of 29 November 2026, removed its Additional Advocates General, standing counsel and government pleaders, leaving only the Advocate General and Senior Additional Advocate General. About 90 listed cases involving the State could not go ahead, and the court said the Chief Secretary, on whose directions the order was issued, had hindered court proceedings. The matter was listed again on 2 December 2026.",
-   "why": "Without lawyers to represent it, the State's cases across the High Court can stall, adding to delays for litigants.",
-   "date": "1 Dec 2026",
-   "src": "https://www.livelaw.in/high-court/jharkhand-high-court/jharkhand-high-court-initiates-suo-motu-contempt-proceedings-removal-state-law-officers-560808",
-   "srcName": "LiveLaw",
-   "i18n": {
-    "hi": {
-     "body": "झारखंड उच्च न्यायालय",
-     "headline": "राज्य ने अचानक अपने सरकारी वकील हटाए, झारखंड उच्च न्यायालय ने मुख्य सचिव के खिलाफ अवमानना की कार्यवाही शुरू की",
-     "text": "झारखंड उच्च न्यायालय के न्यायमूर्ति Deepak Roshan ने स्वतः संज्ञान लेकर अवमानना की कार्यवाही शुरू करने का निर्देश दिया। राज्य के विधि विभाग ने 29 नवंबर 2026 के आदेश से अपने अपर महाधिवक्ताओं, स्थायी अधिवक्ताओं और सरकारी वकीलों को हटा दिया था, और केवल महाधिवक्ता तथा वरिष्ठ अपर महाधिवक्ता को रखा था। राज्य से जुड़े लगभग 90 सूचीबद्ध मामलों की सुनवाई नहीं हो सकी, और न्यायालय ने कहा कि मुख्य सचिव, जिनके निर्देश पर यह आदेश जारी हुआ, ने अदालती कार्यवाही में बाधा डाली। मामला 2 दिसंबर 2026 को फिर सूचीबद्ध किया गया।",
-     "why": "राज्य की ओर से पैरवी करने वाले वकील न होने से उच्च न्यायालय में राज्य के मामले अटक सकते हैं और पक्षकारों के लिए देरी बढ़ सकती है।"
-    },
-    "mr": {
-     "body": "झारखंड उच्च न्यायालय",
-     "headline": "राज्याने अचानक सरकारी वकील हटवले; झारखंड उच्च न्यायालयाची मुख्य सचिवांविरुद्ध अवमान कारवाई",
-     "text": "झारखंड उच्च न्यायालयाचे न्यायमूर्ती Deepak Roshan यांनी स्वतःहून अवमान कारवाई सुरू करण्याचे निर्देश दिले. राज्याच्या विधि विभागाने 29 नोव्हेंबर 2026 च्या आदेशाने अतिरिक्त महाधिवक्ता, स्थायी वकील आणि सरकारी वकिलांना हटवले होते आणि फक्त महाधिवक्ता व ज्येष्ठ अतिरिक्त महाधिवक्ता यांना ठेवले होते. राज्याशी संबंधित सुमारे 90 सूचीबद्ध प्रकरणांची सुनावणी होऊ शकली नाही, आणि ज्यांच्या निर्देशावरून हा आदेश निघाला त्या मुख्य सचिवांनी न्यायालयीन कामकाजात अडथळा आणला, असे न्यायालयाने म्हटले. हे प्रकरण 2 डिसेंबर 2026 रोजी पुन्हा सूचीबद्ध करण्यात आले.",
-     "why": "राज्याची बाजू मांडणारे वकील नसल्यास उच्च न्यायालयातील राज्याची प्रकरणे रखडू शकतात आणि पक्षकारांना अधिक विलंब होऊ शकतो."
-    }
-   }
-  },
-  {
-   "cat": "Other Legal News",
-   "region": "Uttar Pradesh",
-   "body": "Allahabad High Court",
-   "headline": "UP Chief Minister Yogi Adityanath criticises Allahabad High Court rulings that cancelled UPPSC exam results",
-   "text": "Speaking at a party event in Lucknow, UP Chief Minister Yogi Adityanath questioned the Allahabad High Court's recent rulings setting aside UPPSC recruitment results, saying one judge's view is often overturned by another and that this obstructs recruitment. On 30 November a single judge had quashed the final result of the UPPSC PCS 2024 exam and ordered a fresh mains, holding that reservation rules were wrongly applied while preparing merit lists.",
-   "why": "Public criticism of court rulings by a sitting Chief Minister raises questions about executive–judiciary relations in the State.",
-   "date": "1 Dec 2026",
-   "src": "https://www.livelaw.in/news-updates/yogi-allahabad-hc-uppsc-exam-cancellation-recruitment-560844",
-   "srcName": "LiveLaw",
-   "i18n": {
-    "hi": {
-     "body": "इलाहाबाद उच्च न्यायालय",
-     "headline": "UPPSC परीक्षा परिणाम रद्द करने वाले इलाहाबाद उच्च न्यायालय के निर्णयों पर मुख्यमंत्री Yogi Adityanath ने सवाल उठाए",
-     "text": "लखनऊ में एक पार्टी कार्यक्रम में उत्तर प्रदेश के मुख्यमंत्री Yogi Adityanath ने UPPSC भर्ती परिणाम रद्द करने वाले इलाहाबाद उच्च न्यायालय के हाल के निर्णयों पर सवाल उठाए और कहा कि एक न्यायाधीश की राय अक्सर दूसरा न्यायाधीश पलट देता है, जिससे भर्ती में बाधा आती है। 30 नवंबर को एकल न्यायाधीश ने UPPSC PCS 2024 परीक्षा का अंतिम परिणाम रद्द कर नए सिरे से मुख्य परीक्षा कराने का आदेश दिया था, यह कहते हुए कि मेरिट सूची बनाते समय आरक्षण के नियम गलत तरीके से लागू किए गए।",
-     "why": "किसी पदासीन मुख्यमंत्री द्वारा अदालती निर्णयों की सार्वजनिक आलोचना राज्य में कार्यपालिका और न्यायपालिका के संबंधों पर सवाल खड़े करती है।"
-    },
-    "mr": {
-     "body": "अलाहाबाद उच्च न्यायालय",
-     "headline": "UPPSC परीक्षेचे निकाल रद्द करणाऱ्या अलाहाबाद उच्च न्यायालयाच्या निकालांवर मुख्यमंत्री Yogi Adityanath यांची टीका",
-     "text": "लखनौ येथील पक्षाच्या कार्यक्रमात उत्तर प्रदेशचे मुख्यमंत्री Yogi Adityanath यांनी UPPSC भरतीचे निकाल रद्द करणाऱ्या अलाहाबाद उच्च न्यायालयाच्या अलीकडील निकालांवर प्रश्न उपस्थित केले; एका न्यायाधीशांचे मत दुसरे न्यायाधीश अनेकदा उलटवतात आणि त्यामुळे भरतीत अडथळा येतो, असे ते म्हणाले. 30 नोव्हेंबर रोजी एकल न्यायाधीशांनी UPPSC PCS 2024 परीक्षेचा अंतिम निकाल रद्द करून मुख्य परीक्षा पुन्हा घेण्याचा आदेश दिला होता; गुणवत्ता यादी तयार करताना आरक्षणाचे नियम चुकीच्या पद्धतीने लावले गेले, असे न्यायालयाने म्हटले होते.",
-     "why": "पदावर असलेल्या मुख्यमंत्र्यांनी न्यायालयीन निकालांवर जाहीर टीका केल्याने राज्यातील कार्यकारी मंडळ आणि न्यायपालिका यांच्या संबंधांबाबत प्रश्न निर्माण होतात."
-    }
-   }
-  },
-  {
-   "cat": "Other Legal News",
-   "region": "Madhya Pradesh",
-   "body": "Madhya Pradesh High Court",
-   "headline": "Madhya Pradesh High Court order ends with a chatbot-style question, suggesting AI was used to draft it",
-   "text": "A single-judge order of the Madhya Pradesh High Court in a court-fee dispute ends with a line asking the user whether they would like to review the legal provisions or more details on court-fee valuation, the kind of question an AI chatbot typically asks. The order itself held that ad valorem court fee is payable on the relief of declaration of title and dismissed the petition. No inquiry into the apparent AI use has been reported.",
-   "why": "It adds to growing concern over unchecked use of AI tools in drafting court orders and pleadings.",
-   "date": "1 Dec 2026",
-   "src": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-indicates-use-of-ai-to-draft-order-560833",
-   "srcName": "LiveLaw",
-   "i18n": {
-    "hi": {
-     "body": "मध्य प्रदेश उच्च न्यायालय",
-     "headline": "मध्य प्रदेश उच्च न्यायालय का आदेश चैटबॉट जैसे सवाल पर खत्म, AI से मसौदा तैयार करने का संकेत",
-     "text": "कोर्ट फीस विवाद में मध्य प्रदेश उच्च न्यायालय के एकल न्यायाधीश का एक आदेश इस पंक्ति पर समाप्त होता है जिसमें उपयोगकर्ता से पूछा गया है कि क्या वह कानूनी प्रावधानों या कोर्ट फीस मूल्यांकन के बारे में और जानकारी देखना चाहेगा, जैसा सवाल आम तौर पर AI चैटबॉट पूछते हैं। आदेश में कहा गया कि स्वामित्व की घोषणा (declaration of title) की राहत पर मूल्यानुसार (ad valorem) कोर्ट फीस देय है और याचिका खारिज कर दी गई। AI के इस्तेमाल की किसी जांच की खबर नहीं है।",
-     "why": "इससे अदालती आदेश और याचिकाएं तैयार करने में AI उपकरणों के बिना जांचे इस्तेमाल को लेकर चिंता और बढ़ती है।"
-    },
-    "mr": {
-     "body": "मध्य प्रदेश उच्च न्यायालय",
-     "headline": "मध्य प्रदेश उच्च न्यायालयाचा आदेश चॅटबॉटसारख्या प्रश्नाने संपतो; AI ने मसुदा केल्याचे संकेत",
-     "text": "कोर्ट फी वादातील मध्य प्रदेश उच्च न्यायालयाच्या एकल न्यायाधीशांचा एक आदेश अशा ओळीने संपतो ज्यात वापरकर्त्याला कायदेशीर तरतुदी किंवा कोर्ट फी मूल्यांकनाबद्दल अधिक माहिती पाहायची आहे का, असे विचारले आहे; असा प्रश्न सहसा AI चॅटबॉट विचारतात. आदेशात मालकी हक्काच्या घोषणेच्या (declaration of title) मागणीवर मूल्यानुसार (ad valorem) कोर्ट फी भरावी लागेल असे सांगून याचिका फेटाळली. AI वापराबाबत कोणतीही चौकशी झाल्याचे वृत्त नाही.",
-     "why": "न्यायालयीन आदेश आणि याचिकांचे मसुदे करताना AI साधनांच्या तपासणीशिवाय वापराबद्दलची चिंता यामुळे आणखी वाढते."
+     "body": "O.P. Jindal Global University",
+     "headline": "JGU कडून पहिल्या Global Lawyers Fellowship Programme मध्ये वकील व न्यायाधीशांसाठी Global Academy ची घोषणा",
+     "text": "O.P. Jindal Global University ने 1 ते 7 डिसेंबर 2026 दरम्यान होत असलेल्या आपल्या पहिल्या Global Lawyers Fellowship Programme मध्ये Global Academy for Lawyers and Judges (GALJ) ची घोषणा केली. विद्यापीठाच्या माहितीनुसार 1,254 अर्ज आले आणि 880 फेलो निवडले गेले. पहिल्या तुकडीत 12 न्यायाधीश असून सुमारे 52% सहभागी महिला आहेत."
     }
    }
   }

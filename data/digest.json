@@ -1,48 +1,42 @@
 {
  "edition": {
-  "vol": "Vol. I · No. 37",
+  "vol": "Vol. I · No. 38",
   "badge": "",
-  "dateLong": "Wednesday, 2 December 2026",
-  "dateShort": "2 Dec 2026",
-  "window": "Judgments and orders passed between 10:00 AM IST on 1 December 2026 and 10:00 AM IST on 2 December 2026",
+  "dateLong": "Thursday, 3 December 2026",
+  "dateShort": "3 Dec 2026",
+  "window": "Judgments and orders passed between 10:00 AM IST on 2 December 2026 and 10:00 AM IST on 3 December 2026",
   "next": "Next edition: tomorrow at 10:00 AM IST"
  },
  "highlights": [
   {
    "court": "Supreme Court of India",
-   "caseName": "Prakash Singh v. Union of India",
-   "text": "Supreme Court sets nationwide rules for picking state police chiefs (DGPs)",
+   "caseName": "M/s Indian Oil Corporation Limited v. The State of Karnataka",
+   "text": "LPG cylinders are not 'packing materials'; Karnataka cannot levy entry tax on them",
    "ref": "sc:0"
   },
   {
    "court": "Supreme Court of India",
-   "caseName": "The State of Tripura & Ors. v. Sri Sajal Deb",
-   "text": "Teachers who got NCTE qualifications after recruitment cannot claim exemption from TET",
+   "caseName": "Shivmurat Saket v. The State of Madhya Pradesh & Anr.",
+   "text": "FIR cannot be quashed only because an officer without authority investigated the case",
    "ref": "sc:0"
   },
   {
    "court": "Supreme Court of India",
-   "caseName": "Rajesh Bothra v. Central Bureau of Investigation",
-   "text": "Right to travel abroad under Article 21 covers foreigners too; Singapore accused allowed to travel",
+   "caseName": "M/s Kashish Developers Limited v. Union of India and Ors.",
+   "text": "Registration of an FIR is not a pre-condition for ordering an SFIO probe",
    "ref": "sc:1"
   },
   {
-   "court": "High Court of Calcutta",
-   "caseName": "Case title not yet reported",
-   "text": "West Bengal police barred for now from home visits to verify documents of voters appealing SIR deletions",
-   "ref": "hc:Calcutta"
+   "court": "High Court of Delhi",
+   "caseName": "RG v. Divisional Commissioner Delhi & Ors.",
+   "text": "Daughter-in-law's right to residence does not give her ownership of in-laws' house",
+   "ref": "hc:Delhi"
   },
   {
-   "court": "High Court of Karnataka",
-   "caseName": "Jayamma S v. State by Jnanabharathi Police",
-   "text": "Police told to set up a system of check-ins for elderly people who live alone",
-   "ref": "hc:Karnataka"
-  },
-  {
-   "court": "High Court of Kerala",
-   "caseName": "Varish K. v. Union of India and Ors.",
-   "text": "CMRL-Exalogic case: the court records ED's statement that associates of former minister Mohammed Riyas are summoned only as witnesses",
-   "ref": "hc:Kerala"
+   "court": "High Court of Bombay",
+   "caseName": "Jiostar India Private Limited v. Competition Commission of India and Others",
+   "text": "CCI cannot force an informant to continue after unconditional withdrawal; proceedings against JioStar quashed",
+   "ref": "hc:Bombay"
   }
  ],
  "chapters": [
@@ -58,54 +52,30 @@
      "title": "Judgments",
      "items": [
       {
-       "caseName": "Prakash Singh v. Union of India",
-       "citation": "2026 LiveLaw (SC) 1235",
-       "coram": "Chief Justice Surya Kant and Justices Joymalya Bagchi and V Mohana",
-       "date": "Decided 1 Dec 2026",
-       "headline": "Supreme Court sets nationwide rules for picking state police chiefs (DGPs)",
+       "caseName": "M/s Indian Oil Corporation Limited v. The State of Karnataka",
+       "citation": "2026 INSC 1311 / 2026 LiveLaw (SC) 1241",
+       "caseNo": "C.A. Nos. 11435-11436 of 2011 (with connected matters)",
+       "coram": "Justices JB Pardiwala and K Vinod Chandran",
+       "date": "Decided 2 Dec 2026",
+       "headline": "LPG cylinders are not 'packing materials'; Karnataka cannot levy entry tax on them",
        "kind": "Held",
-       "text": "States must first consider only eligible Level 16 officers for the DGP post; Level 15 officers can be looked at only if no suitable Level 16 officer is available, with reasons in writing. States cannot send a mixed Level 16/Level 15 list to the UPSC or change the list once sent without the Court's permission, and the UPSC must amend its guidelines within eight weeks. In the Odisha dispute, the Court restored the State's original May 2026 proposal and ordered a DGP to be appointed within a week of receiving the UPSC panel.",
-       "why": "The directions apply to every State and tighten the Prakash Singh framework on police leadership appointments.",
-       "tag": "Police reforms / Service law",
-       "src": "https://www.barandbench.com/news/litigation/supreme-court-issues-nationwide-directions-to-govern-dgp-appointments",
-       "srcName": "Bar & Bench"
-      },
-      {
-       "caseName": "The State of Tripura & Ors. v. Sri Sajal Deb",
-       "citation": "2026 LiveLaw (SC) 1236",
-       "coram": "Justices Dipankar Datta and Sheel Nagu",
-       "date": "Decided 1 Dec 2026",
-       "headline": "Teachers who got NCTE qualifications after recruitment cannot claim exemption from TET",
-       "kind": "Held",
-       "text": "Sarva Shiksha Abhiyan teachers in Tripura cannot escape the Teacher Eligibility Test merely because they acquired the required NCTE qualifications after being recruited, since qualifications are judged at the time of recruitment. The Court set aside the Tripura High Court ruling but modified the State's 2021 regularisation scheme: teachers aged 55+ with under five years left are exempt from TET for regularisation (not promotion), and some teachers get until 31 August 2028 to clear TET. The State was asked to try to hold TET twice a year.",
-       "why": "It settles the TET exemption question for thousands of contractual teachers while softening the impact through Article 142 relief.",
-       "tag": "Education / Service law",
-       "src": "https://www.livelaw.in/supreme-court/teachers-must-possess-ncte-qualifications-at-time-of-recruitment-to-claim-exemption-from-teachers-eligibility-test-supreme-court-560856",
+       "text": "The Court held that LPG cylinders do not fall within 'packing materials' under the Karnataka Tax on Entry of Goods Act, 1979. The words 'and the like' must be read with the listed items such as drums, barrels and crates, and special pressure-storage cylinders do not belong to that class just because they are made of steel. The appeals of Indian Oil and other assessees were allowed and the High Court's contrary ruling was set aside.",
+       "why": "Oil companies and other users of gas cylinders in Karnataka are freed from entry tax on cylinders brought into local areas.",
+       "tag": "Tax / Entry tax",
+       "src": "https://www.livelaw.in/supreme-court/lpg-cylinders-not-packing-materials-cannot-be-taxed-under-karnataka-entry-tax-act-supreme-court-561008",
        "srcName": "LiveLaw"
       },
       {
-       "caseName": "Union of India v. Kanwarjeet Singh Batth",
-       "caseNo": "SLP(Crl) No. 18224/2026",
-       "coram": "Justices Joymalya Bagchi and V Mohana",
-       "date": "Decided 1 Dec 2026",
-       "headline": "Extradition to UK restored; courts cannot hold a 'mini-trial' in extradition inquiry",
+       "caseName": "Shivmurat Saket v. The State of Madhya Pradesh & Anr.",
+       "citation": "2026 INSC 1312 / 2026 LiveLaw (SC) 1240",
+       "caseNo": "Crl.A. No. 5765 of 2026",
+       "coram": "Justices JB Pardiwala and K Vinod Chandran",
+       "date": "Decided 2 Dec 2026",
+       "headline": "FIR cannot be quashed only because an officer without authority investigated the case",
        "kind": "Held",
-       "text": "The Supreme Court set aside a Delhi High Court order that had quashed the magistrate's recommendation to extradite Batth to the UK for a 2010 murder. An inquiry under Section 7 of the Extradition Act cannot weigh the credibility of evidence or pick between rival versions of events, as that is for the trial court of the requesting country. His bail bonds were cancelled and he was told to surrender immediately.",
-       "why": "It clarifies the narrow scope of Indian courts' review in extradition inquiries.",
-       "tag": "Extradition / Criminal law",
-       "src": "https://www.livelaw.in/top-stories/supreme-court-kanwarjeet-singh-batth-extradition-united-kingdom-murder-case-section-7-extradition-act-rival-versions-assessment-mini-trial-560819",
-       "srcName": "LiveLaw"
-      },
-      {
-       "caseName": "Optimal Power Synergy India Pvt. Ltd. v. Bharat Heavy Electricals Limited - Electronics Division",
-       "citation": "2026 LiveLaw (SC) 1230",
-       "coram": "Justices BV Nagarathna and R Mahadevan",
-       "date": "Reported 1 Dec 2026",
-       "headline": "A case specially assigned by the Chief Justice to a bench cannot later be challenged as without jurisdiction",
-       "kind": "Held",
-       "text": "When a High Court Chief Justice, as Master of the Roster, specially assigns a case to a Single Judge, a party cannot attack that assignment in appeal, especially if it raised no objection before the Single Judge. The Court set aside a Calcutta High Court Division Bench ruling that had sent BHEL's arbitration challenge to the Commercial Division. The Section 37 arbitration appeals were restored to the Division Bench for decision on merits.",
-       "tag": "Arbitration / Court procedure",
-       "src": "https://www.livelaw.in/top-stories/specific-assignment-of-case-by-chief-justice-as-master-of-roster-to-particular-bench-cannot-be-challenged-supreme-court-560713",
+       "text": "The Court held that a criminal case does not become invalid merely because the probe was done by an officer not authorised to investigate the offence. If the defect is raised early, the court can cure it, including by ordering a fresh investigation. The Madhya Pradesh High Court's order quashing attempt-to-murder and SC/ST Act charges was set aside, and the Special Judge will decide whether reinvestigation by an officer of Dy. SP rank or above is needed.",
+       "tag": "Criminal procedure / SC-ST Act",
+       "src": "https://www.livelaw.in/supreme-court/fir-cant-be-quashed-merely-because-investigation-was-carried-out-by-unauthorised-police-officer-supreme-court-560993",
        "srcName": "LiveLaw"
       }
      ]
@@ -114,64 +84,99 @@
      "title": "Orders",
      "items": [
       {
-       "caseName": "Rajesh Bothra v. Central Bureau of Investigation",
-       "caseNo": "Diary No. 69440-2026",
+       "caseName": "M/s Kashish Developers Limited v. Union of India and Ors.",
+       "caseNo": "SLP (Crl) No. 22639 of 2026",
        "coram": "Justices Joymalya Bagchi and V Mohana",
-       "date": "Decided 1 Dec 2026",
-       "headline": "Right to travel abroad under Article 21 covers foreigners too; Singapore accused allowed to travel",
+       "date": "Decided 2 Dec 2026",
+       "headline": "Registration of an FIR is not a pre-condition for ordering an SFIO probe",
        "kind": "Held",
-       "text": "The Court said the right to travel abroad, part of Article 21, also belongs to foreigners, including those facing criminal cases in India, but can be reasonably restricted. It relaxed a bail condition and let Singapore citizen Rajesh Bothra, who faces nine CBI cases, travel to Singapore and Nepal. Conditions include a Rs 10 crore deposit, his wife surrendering her passport, sharing his itinerary with the CBI and returning by 3 January.",
-       "why": "It confirms that fundamental-right protection of foreign travel is not limited to citizens.",
-       "tag": "Constitutional law / Bail",
-       "src": "https://www.livelaw.in/top-stories/supreme-court-article-21-right-to-travel-abroad-available-to-foreigners-singapore-citizen-9-criminal-cases-allowed-to-travel-560831",
+       "text": "The Court held that the Centre does not need a registered or pending FIR before ordering an SFIO investigation under Section 212 of the Companies Act. The notice rested on facts such as alleged loan fraud against DHFL and diversion of ₹180 crore of homebuyers' money, not on the FIR. It declined to interfere with the Jharkhand High Court's dismissal of the writ petition, leaving the company free to raise all defences in the inquiry.",
+       "tag": "Company law / SFIO",
+       "src": "https://www.livelaw.in/top-stories/supreme-court-section-212-companies-act-fir-not-a-pre-condition-for-serious-fraud-investigation-office-probe-loan-fraud-kashish-developers-limited-560921",
        "srcName": "LiveLaw"
       },
       {
-       "caseName": "Case title not yet reported",
-       "coram": "Justices Joymalya Bagchi and V Mohana",
-       "date": "Decided 1 Dec 2026",
-       "headline": "Notice issued on retired judge Giribala Singh's bail plea in Twisha Sharma death case",
-       "kind": "Notice",
-       "text": "The Supreme Court issued notice on retired judge Giribala Singh's challenge to the Madhya Pradesh High Court's refusal of regular bail. The deceased's family was allowed to intervene, the CBI must file its reply by Monday, and the matter will be heard on 11 December. The Court said it was not commenting on the merits or the investigation.",
-       "tag": "Criminal law / Bail",
-       "src": "https://www.livelaw.in/amp/top-stories/supreme-court-issues-notice-on-bail-plea-of-retired-judge-giribala-singh-in-twisha-sharma-death-case-560718",
-       "srcName": "LiveLaw"
-      },
-      {
-       "caseName": "Ashwini Kumar Upadhyay v. Union of India",
-       "caseNo": "W.P. (Crl.) No. 483/2026",
-       "coram": "Justices BV Nagarathna, R Mahadevan and DK Upadhyay",
-       "date": "Decided 1 Dec 2026",
-       "headline": "Court declines to order a central law against black magic, witchcraft and human sacrifice",
+       "caseName": "Jaspreet Singh Dhawan @ Shanky v. State of Punjab & Anr.",
+       "citation": "2026 LiveLaw (SC) 1239",
+       "caseNo": "SLP (Crl.) No. 20609 of 2026",
+       "coram": "Justices JB Pardiwala and K Vinod Chandran",
+       "date": "Reported 2 Dec 2026",
+       "headline": "Courts should not turn civil disputes into criminal cases through bail conditions; ₹10 lakh deposit condition set aside",
        "kind": "Held",
-       "text": "A three-judge bench refused to entertain a PIL asking the Centre to enact a national law against black magic and superstitious practices, saying courts cannot direct the legislature to make a particular law. The petition was dismissed as withdrawn, with liberty to approach the Centre and the Law Commission.",
-       "tag": "Constitutional law / PIL",
-       "src": "https://www.livelaw.in/top-stories/scientific-temper-must-come-from-education-supreme-court-refuses-to-entertain-plea-seeking-law-against-black-magic-superstitions-560803",
+       "text": "The Court set aside the Punjab and Haryana High Court's condition that the accused deposit ₹10 lakh to get interim anticipatory bail in a cheating case over a ₹20 lakh committee dispute. It said bail pleas must be decided on merits and not on an offer to deposit money. The parties have been sent to mediation.",
+       "tag": "Criminal law / Anticipatory bail",
+       "src": "https://www.livelaw.in/supreme-court/courts-cannot-encourage-conversion-of-civil-disputes-into-criminal-cases-supreme-court-sets-aside-condition-to-deposit-rs-10-lakh-in-anticipatory-bail-560964",
        "srcName": "LiveLaw"
       },
       {
-       "caseName": "Dumpala Meenavathi and Another v. Union of India and Others",
+       "caseName": "Harisharan Devgan v. Union of India",
        "coram": "Justices PS Narasimha and Alok Aradhe",
-       "date": "Decided 1 Dec 2026",
-       "headline": "Notice on parents' plea alleging illegal confinement of daughter at Delhi ashram",
-       "kind": "Notice",
-       "text": "The Supreme Court issued notice on a plea by parents who allege their daughter is being illegally confined at a Delhi ashram. The Centre, Delhi government, CBI and the ashram must respond within two weeks. The plea seeks steps such as a private meeting between the daughter and a judicial officer and a CBI status report.",
-       "tag": "Habeas corpus / Personal liberty",
-       "src": "https://www.barandbench.com/news/litigation/plea-in-supreme-court-alleges-illegal-confinement-of-woman-at-delhi-ashram",
+       "date": "Decided 2 Dec 2026",
+       "headline": "NEET-PG cut-off case: Court to frame directions to stop litigation every year; amicus appointed",
+       "kind": "Pending",
+       "text": "Hearing the challenge to the lowering of NEET-PG 2025 qualifying percentiles, the Court said it will issue directions rather than decide case by case, and will ask the Union to frame enforceable rules. Senior Advocate Maninder Singh, as amicus curiae, will prepare a note on the issues. The matter is listed on 19 January 2027.",
+       "tag": "Education / Medical admissions",
+       "src": "https://www.barandbench.com/news/litigation/will-issue-directions-to-prevent-litigation-year-after-year-supreme-court-in-neet-pg-admissions-cut-off-case",
        "srcName": "Bar & Bench"
       },
       {
-       "caseName": "Jagran Media Network Investment Private Limited v. Jagran Prakashan Limited & Ors.",
-       "citation": "2026 LLBiz SC 371",
-       "caseNo": "Civil Appeal No. 9185 of 2026",
-       "coram": "Justices Sanjay Kumar and Sanjeev Sachdeva",
-       "date": "Decided 1 Dec 2026",
-       "headline": "Jagran Prakashan board dispute closed after Gupta family factions settle; NCLAT order set aside",
+       "caseName": "In Re: Recent Rape Incidents in Delhi NCR",
+       "coram": "Justices JB Pardiwala and K Vinod Chandran",
+       "date": "Decided 2 Dec 2026",
+       "headline": "Women's safety in Delhi: Centre and Delhi Police told to file notes on steps taken",
+       "kind": "Pending",
+       "text": "In the suo motu case on rape incidents in Delhi-NCR, the Court asked the Centre to file a short note on steps taken and planned. Delhi Police must file a four-to-five-page note on its measures and future plans, to be read with the amicus report. The matter is likely to be taken up in February 2027.",
+       "tag": "Women's safety / Policing",
+       "src": "https://lawbeat.in/top-stories/delhi-rape-cases-supreme-court-seeks-notes-from-centre-police-on-safety-steps-lists-matter-in-february-2027-1657089",
+       "srcName": "LawBeat"
+      },
+      {
+       "caseName": "Balram Jakhar v. Virendra Agarwal and Ors.",
+       "caseNo": "Diary No. 74402 of 2026",
+       "coram": "Justices Joymalya Bagchi and V Mohana",
+       "date": "Decided 2 Dec 2026",
+       "headline": "Supreme Court refuses to stop Rajasthan High Court Bar Association elections due on 11 December",
        "kind": "Held",
-       "text": "The Court disposed of the holding company's appeal after the rival family groups settled the fight over who could exercise its voting rights at Jagran Prakashan's meetings and a move to remove seven independent directors and a whole-time director. The settlement terms were recorded as undertakings and the NCLAT's 26 May 2026 order was set aside. The parties may go back to the NCLAT if the settlement is breached.",
-       "tag": "Company Law",
-       "src": "https://www.livelawbiz.com/company-law/supreme-court/supreme-court-disposes-jagran-family-dispute-over-jpl-board-after-settlement-sets-aside-nclat-order-560854",
-       "srcName": "LiveLaw Biz"
+       "text": "The Court declined to halt the Rajasthan High Court Bar Association elections despite a dispute over linking voting rights to a minimum number of court appearances or vakalatnamas. It praised the Election Committee's proposal and suggested the new committee consider adding it to the bye-laws for future elections. It said it would not upset an election process that was already well advanced.",
+       "tag": "Bar associations / Elections",
+       "src": "https://www.livelaw.in/top-stories/supreme-court-refuses-to-interfere-with-rajasthan-high-court-bar-association-elections-lauds-election-committee-proposal-voter-eligibility-court-appearances-560902",
+       "srcName": "LiveLaw"
+      },
+      {
+       "caseName": "Commissioner State Taxes v. M/s Reliance Jio Infocomm Limited",
+       "caseNo": "Diary No. 37197 of 2026",
+       "coram": "Justices SVN Bhatti and NV Anjaria",
+       "date": "Decided 2 Dec 2026",
+       "headline": "State's appeal against quashing of ₹1.48 crore check-post penalty on Reliance Jio dismissed for delay",
+       "kind": "Held",
+       "text": "The Court dismissed, on the ground of delay, the State's petition against the Jammu & Kashmir and Ladakh High Court order that quashed a ₹1.48 crore penalty on Reliance Jio for allegedly bypassing a tax check post. The High Court had held that the Entry Tax Act allows a penalty only where accompanying documents are fake or false.",
+       "tag": "Tax / Entry tax penalty",
+       "src": "https://www.livelawbiz.com/others-taxes/supreme-court-declines-to-interfere-with-hc-order-quashing-148-crore-penalty-on-reliance-jio-infocomm-for-check-post-violation-560896",
+       "srcName": "LiveLaw Business"
+      },
+      {
+       "caseName": "P.I. Polymers v. The Commercial Tax Officer",
+       "caseNo": "Diary No. 52894 of 2026",
+       "coram": "Justices Ujjal Bhuyan and Atul S Chandurkar",
+       "date": "Decided 2 Dec 2026",
+       "headline": "Notice on challenge to Madras High Court ruling denying input tax credit on DEPB licences under TNVAT Act",
+       "kind": "Notice",
+       "text": "The Court issued notice on a plea against the Madras High Court's July 2026 judgment that upheld denial of input tax credit on purchases of DEPB licences under the TNVAT Act. The petitioner argues the tax paid on the licences should be set off against output tax on its sales of imported plastic granules. The matter is listed in March 2027.",
+       "tag": "Tax / VAT",
+       "src": "https://www.livelawbiz.com/vat/supreme-court/supreme-court-issues-notice-on-challenge-to-hc-ruling-denying-itc-on-depb-licences-under-tnvat-act-560891",
+       "srcName": "LiveLaw Business"
+      },
+      {
+       "caseName": "T.M. Manju v. Bar Council of Kerala & Ors.",
+       "caseNo": "SLP(C) Nos. 41927-41928 of 2026",
+       "coram": "Justices Vikram Nath and Aparesh Kumar Singh",
+       "date": "Reported 2 Dec 2026",
+       "headline": "Homeopath must give up medical registration before enrolling as an advocate; plea dismissed",
+       "kind": "Held",
+       "text": "The Court dismissed a petition against the Kerala High Court ruling that a registered homeopathic practitioner cannot enrol as an advocate while her name stays on the medical register. The petitioner had completed LL.B. and cleared the AIBE but must first cancel her medical registration.",
+       "tag": "Advocates / Enrolment",
+       "src": "https://www.livelaw.in/top-stories/homeopath-must-suspend-medical-registration-to-enrol-as-advocate-supreme-court-560992",
+       "srcName": "LiveLaw"
       }
      ]
     }
@@ -239,18 +244,30 @@
    },
    "pages": [
     {
-     "court": "Andhra Pradesh",
+     "court": "Allahabad",
      "items": [
       {
-       "caseName": "Sub Divisional Officer, Telecommunications and Others v. B. Pethuru and Others",
-       "caseNo": "W.P. No. 36641 of 2012",
-       "coram": "Justice Ravi Nath Tilhari and Justice Alapati Giridhar",
+       "caseName": "Gagan Kumar Singhal v. State of U.P. and 3 Others",
+       "citation": "2026 LiveLaw (AB) 1005",
+       "coram": "Justice Saurabh Srivastava",
        "date": "Reported 2 Dec 2026",
-       "headline": "Employee dismissed only because of a conviction must be taken back once acquitted in appeal",
+       "headline": "High Court quashes preventive proceedings against advocate, warns Ghaziabad administration against 'personal vendetta'",
        "kind": "Held",
-       "text": "The Division Bench dismissed BSNL's writ petition and upheld the CAT's order reinstating an employee whose dismissal rested only on a criminal conviction later set aside in appeal. The period from dismissal until acquittal is treated as dies non without back wages, but back wages are payable from the acquittal until reinstatement because BSNL did not let him rejoin. BSNL must pay the amount to the employee's widow within four weeks.",
-       "tag": "Service Law",
-       "src": "https://www.verdictum.in/andhra-pradesh-high-court/sub-divisional-officer-telecommunications-v-b-pethuru-bsnl-immediately-on-acquittal-in-appeal-1626857",
+       "text": "The Court quashed preventive proceedings against an advocate practising in the Delhi High Court and Ghaziabad courts, as CCTV footage showed he was at the police station shortly before the alleged incident. It warned the Ghaziabad administration against using legal process to settle scores with advocates. It also directed that police station CCTV footage be kept for at least 18 months.",
+       "tag": "Criminal procedure / Preventive action",
+       "src": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-ghaziabad-administration-advocates-preventive-proceedings-560985",
+       "srcName": "LiveLaw"
+      },
+      {
+       "caseName": "Suo Moto v. Sanjeev Tandon",
+       "caseNo": "Contempt Application (Criminal) No. 21 of 2026",
+       "coram": "Justices Rajiv Gupta and Devendra Singh-I",
+       "date": "Reported 2 Dec 2026",
+       "headline": "Criminal contempt notice to Moradabad man over social media post calling judges corruptible and advocates brokers",
+       "kind": "Notice",
+       "text": "The Court took suo motu cognisance of a social media post making disparaging claims about judges and advocates, and the Chief Justice approved registering it as a criminal contempt case. Notice has been sent through the CJM, Moradabad, returnable in three weeks. The matter is listed on 22 December 2026.",
+       "tag": "Contempt of court",
+       "src": "https://www.verdictum.in/allahabad-high-court/suo-moto-v-sanjeev-tandon-notice-social-media-post-judges-corruptible-advocates-brokers-1626938",
        "srcName": "Verdictum"
       }
      ]
@@ -259,53 +276,27 @@
      "court": "Bombay",
      "items": [
       {
-       "caseName": "Tejal Minerals & Grinders Private Limited and Others v. Mohammed Eqbal Patel",
-       "citation": "2026:BHC-OS:25021",
-       "caseNo": "Commercial Arbitration Petition No. 1089 of 2026",
-       "coram": "Justice N.J. Jamadar",
-       "date": "Reported 1 Dec 2026",
-       "headline": "A party that joins arbitration without objecting to the tribunal cannot challenge its make-up later",
+       "caseName": "Jiostar India Private Limited v. Competition Commission of India and Others",
+       "citation": "2026:BHC-OS:25144-DB",
+       "coram": "Justices Suman Shyam and Gautam A. Ankhad",
+       "date": "Reported 2 Dec 2026",
+       "headline": "CCI cannot force an informant to continue after unconditional withdrawal; proceedings against JioStar quashed",
        "kind": "Held",
-       "text": "The court said a party that takes part in arbitration without objecting to how the tribunal was formed, within the time Section 16(2) of the Arbitration Act allows, loses the right to raise that objection later. The agreement provided for a sole arbitrator, and the petitioners had accepted that reference. The Section 34 challenge was dismissed with costs, and the court found the compensation award was backed by evidence.",
-       "why": "It stops parties from holding back objections to the tribunal and raising them only after losing.",
-       "tag": "Arbitration",
-       "src": "https://www.verdictum.in/bombay-high-court/tejal-minerals-grinders-private-limited-and-others-v-mohammed-eqbal-patel-2026bhc-os25021-1626837",
+       "text": "The Court quashed CCI proceedings against JioStar after the informant, Asianet Digital Network, unconditionally withdrew its information. It held that the CCI cannot compel an informant to carry on a withdrawn case. The Commission's own powers to act in the public interest remain intact.",
+       "tag": "Competition law",
+       "src": "https://www.verdictum.in/bombay-high-court/jiostar-india-private-limited-v-competition-commission-of-india-competition-act-being-in-rem-1626901",
        "srcName": "Verdictum"
-      }
-     ]
-    },
-    {
-     "court": "Calcutta",
-     "items": [
+      },
       {
-       "caseName": "Case title not yet reported",
-       "coram": "Justice Rai Chattopadhyay",
-       "date": "Decided 1 Dec 2026",
-       "headline": "West Bengal police barred for now from home visits to verify documents of voters appealing SIR deletions",
-       "kind": "Pending",
-       "text": "As an interim step, the High Court stopped West Bengal Police from entering the homes of voters whose appeals against removal from the electoral rolls are pending before the SIR appellate tribunals. The petitions alleged that police and civic volunteers were checking documents at voters' homes without authority. The State denied any link to the SIR process. The bar stays in place until the next hearing on 7 December, when the State is to reply.",
-       "why": "It protects voters who are challenging their removal from the rolls from police visits at home while their appeals are pending.",
-       "tag": "Election Law",
-       "src": "https://www.barandbench.com/news/litigation/west-bengal-sir-calcutta-high-court-bars-for-now-door-to-door-police-verification-of-voters-who-have-filed-appeals",
-       "srcName": "Bar & Bench"
-      }
-     ]
-    },
-    {
-     "court": "Chhattisgarh",
-     "items": [
-      {
-       "caseName": "Laxminath Chakole v. State of Chhattisgarh & Ors.",
-       "citation": "2026:CGHC:46387",
-       "caseNo": "WPC No. 4927 of 2022",
-       "coram": "Justice Amitendra Kishore Prasad",
-       "date": "Reported 1 Dec 2026",
-       "headline": "Snakebite death aid cannot be refused because the person who died was from another State",
+       "caseName": "Anjali Hanmant Kadav and Others v. Union of India",
+       "citation": "2026:BHC-AS:47210",
+       "coram": "Justice Sandeep V. Marne",
+       "date": "Reported 2 Dec 2026",
+       "headline": "Railway Claims Tribunal cannot presume murder to deny compensation for death on track",
        "kind": "Held",
-       "text": "The court held that financial help for a snakebite death inside Chhattisgarh cannot be refused only because the person was a resident of another State. It quashed the Khairagarh Tahsildar's rejection, which had told the family to approach the Nagpur Collector. The Rajnandgaon Collector must pay Rs 4 lakh within 60 days.",
-       "why": "What decides the claim is where the death happened, not where the person lived.",
-       "tag": "Administrative Law",
-       "src": "https://www.verdictum.in/chhattisgarh-high-court/2026-cghc-46387-laxminath-chakole-v-state-of-chhattisgarh-1626841",
+       "text": "The Court set aside a 2018 Railway Claims Tribunal order that denied compensation for a teacher whose headless body was found near the track at Daund station in 2009. There was no FIR, police investigation or prosecution to support a murder theory. Relying on the inquest panchanama, which recorded injuries consistent with being hit by a train, the Court allowed the claim.",
+       "tag": "Railways / Compensation",
+       "src": "https://www.verdictum.in/bombay-high-court/anjali-hanmant-kadav-v-union-of-india-headless-body-found-near-track-with-railway-grease-bruises-1626927",
        "srcName": "Verdictum"
       }
      ]
@@ -314,35 +305,88 @@
      "court": "Delhi",
      "items": [
       {
-       "caseName": "Man Singh v. Central Information Commission & Anr.",
-       "citation": "2026:DHC:10582",
+       "caseName": "Tahir Hussain v. State",
+       "coram": "Justices Prathiba M Singh and Dinesh Bhatt",
+       "date": "Decided 2 Dec 2026",
+       "headline": "Delhi riots: notice on Tahir Hussain's interim bail plea in Ankit Sharma murder case",
+       "kind": "Notice",
+       "text": "The Court issued notice on former councillor Tahir Hussain's plea for interim bail on the ground of his wife's surgery, and sought a status report from Delhi Police. The case concerns the killing of IB staffer Ankit Sharma during the 2020 North-East Delhi riots. The plea is listed on 22 December, and his appeal against conviction and life sentence on 15 February 2027.",
+       "tag": "Criminal law / Bail",
+       "src": "https://www.livelaw.in/high-court/delhi-high-court/delhi-riots-high-court-issues-notice-on-tahir-hussains-interim-bail-plea-in-ankit-sharma-murder-case-560918",
+       "srcName": "LiveLaw"
+      },
+      {
+       "caseName": "RG v. Divisional Commissioner Delhi & Ors.",
+       "citation": "2026:DHC:10635",
+       "caseNo": "W.P.(C) 8330 of 2023",
        "coram": "Justice Amit Mahajan",
-       "date": "Reported 1 Dec 2026",
-       "headline": "RTI cannot be used to get names of CBI officers for a personal defamation grievance",
+       "date": "Reported 2 Dec 2026",
+       "headline": "Daughter-in-law's right to residence does not give her ownership of in-laws' house",
        "kind": "Held",
-       "text": "A former Army Major used RTI to ask the CBI for the names and ranks of the officers behind a press release about an FIR against him, which he said defamed him. The High Court upheld the Information Commission's view that the CBI is exempt from the RTI Act, and that the exception for corruption and human-rights information does not cover this request. It dismissed his petition as a personal grievance.",
-       "tag": "Right to Information",
-       "src": "https://www.verdictum.in/delhi-high-court/man-singh-v-central-information-commission-2026dhc10582-rti-cbi-defamation-1626849",
+       "text": "The Court held that a daughter-in-law's right to residence protects her from being made homeless but does not give her ownership of the in-laws' house or a right to another property. It set aside the Divisional Commissioner's conditions requiring a house to be bought in her name and the property to be shared floor-wise. The son was directed to provide her comparable rented accommodation, and the elderly owner gets her home back.",
+       "tag": "Senior citizens / Domestic violence",
+       "src": "https://www.verdictum.in/delhi-high-court/rg-v-divisional-commissioner-delhi-ors-2026dhc10635-right-to-residence-1626919",
+       "srcName": "Verdictum"
+      },
+      {
+       "caseName": "Avijeet Mullick v. Union of India Through The Chief Secretary, Ministry of Social Justice And Empowerment And Ors.",
+       "citation": "2026:DHC:10665-DB",
+       "coram": "Acting Chief Justice Nitin Wasudeo Sambre and Justice Sanjay Sharma",
+       "date": "Reported 2 Dec 2026",
+       "headline": "Being 'hale and hearty' is no ground to deny back wages after reinstatement",
+       "kind": "Held",
+       "text": "The Court held that a reinstated employee cannot be denied back wages just because he was 'hale and hearty' or did not file a separate affidavit; a plain statement that he was not gainfully employed shifts the burden to the employer. His removal had been set aside for procedural lapses and a fresh inquiry was barred by delay. He was awarded 50% back wages from 13 January 2010 till reinstatement, payable within 16 weeks.",
+       "tag": "Service law / Back wages",
+       "src": "https://www.verdictum.in/delhi-high-court/avijeet-mullick-v-union-of-india-through-the-chief-secretary-ministry-of-social-justice-and-empowerment-women-safety-at-workplace-1626928",
        "srcName": "Verdictum"
       }
      ]
     },
     {
-     "court": "Gauhati",
+     "court": "Gujarat",
      "items": [
       {
-       "caseName": "K v. State of Assam & Ors.",
-       "citation": "2026 LiveLaw (Gau) 237",
-       "caseNo": "WP(C) No. 2441/2024",
-       "coram": "Justice Manish Choudhury",
-       "date": "Reported 1 Dec 2026",
-       "headline": "A Women Cell can try to settle disputes but cannot award maintenance",
+       "caseName": "Rameshbhai Mansangbhai Chaudhari v. State of Gujarat & Anr.",
+       "citation": "2026 LiveLaw (Guj) 231",
+       "caseNo": "R/Special Civil Application No. 15785 of 2026",
+       "coram": "Justice Aniruddha P. Mayee",
+       "date": "Reported 2 Dec 2026",
+       "headline": "Flaws in POSH committee inquiry no ground to stop later departmental action without proof of prejudice",
        "kind": "Held",
-       "text": "A member of a Women Cell in Lakhimpur had told a railway employee's employer to cut Rs 5,000 a month from his salary as maintenance for his daughter. The wife's earlier maintenance claim under Section 125 CrPC had already been rejected by the courts. The High Court quashed the Women Cell's order, holding that the Cell can only try to bring the parties to a settlement and cannot decide maintenance claims.",
-       "why": "It stops informal bodies from overriding final court decisions on maintenance.",
-       "tag": "Family Law",
-       "src": "https://www.livelaw.in/high-court/gauhati-high-court/women-cell-cant-grant-maintenance-claim-already-rejected-by-court-560705",
+       "text": "The Court dismissed a DSP's challenge to a final show-cause notice proposing his dismissal over sexual harassment charges. He had a fair chance to defend himself in the departmental inquiry, and alleged irregularities in the earlier ICC inquiry did not justify interference without shown prejudice. The interim stay was vacated, leaving him free to challenge any final adverse order.",
+       "tag": "Service law / POSH",
+       "src": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-rejects-retired-dsps-petition-challenging-dismissal-notice-over-sexual-harassment-charges-560972",
        "srcName": "LiveLaw"
+      },
+      {
+       "caseName": "Jagdishbhai Thakorbhai Desai & Ors. v. State of Gujarat & Anr.",
+       "citation": "2026 LiveLaw (Guj) 330",
+       "caseNo": "R/Criminal Misc. Application No. 7312 of 2018",
+       "coram": "Justice PM Raval",
+       "date": "Reported 2 Dec 2026",
+       "headline": "Losing litigants cannot throw mud at judges; two FIRs in land dispute quashed",
+       "kind": "Held",
+       "text": "The Court quashed two successive FIRs alleging cheating, forgery and conspiracy over land bought through registered sale deeds, finding them mala fide and filed after about two decades. It strongly criticised the complainant for making sweeping corruption allegations against judges after losing earlier cases. His demand for a CBI probe was rejected as it was raised only in a reply affidavit.",
+       "tag": "Criminal law / Quashing",
+       "src": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-slams-party-for-alleging-judicial-corruption-after-failing-to-secure-favourable-order-560960",
+       "srcName": "LiveLaw"
+      }
+     ]
+    },
+    {
+     "court": "Jammu & Kashmir and Ladakh",
+     "items": [
+      {
+       "caseName": "Dilshad Khan v. Shabir Ahmed Shah",
+       "caseNo": "CRMC No. 168 of 2015",
+       "coram": "Justice Rajesh Sekhri",
+       "date": "Reported 2 Dec 2026",
+       "headline": "Sanction needed to prosecute officer for allegedly defamatory official reply; complaint quashed",
+       "kind": "Held",
+       "text": "The Court quashed a defamation complaint under Section 500 of the Ranbir Penal Code against a former Transport Commissioner. Her reply was issued in her official capacity, so prior sanction was required before the Magistrate could take cognisance. The order issuing process was set aside and she was discharged.",
+       "tag": "Criminal law / Sanction",
+       "src": "https://www.verdictum.in/jammu-ladakh-high-court/dilshad-khan-v-shabir-ahmed-shah-prosecution-public-servant-defamation-1626924",
+       "srcName": "Verdictum"
       }
      ]
     },
@@ -350,31 +394,16 @@
      "court": "Karnataka",
      "items": [
       {
-       "caseName": "Jayamma S v. State by Jnanabharathi Police",
-       "caseNo": "Criminal Petition No. 6639 of 2025",
-       "coram": "Justice Suraj Govindaraj",
-       "date": "Reported 1 Dec 2026",
-       "headline": "Police told to set up a system of check-ins for elderly people who live alone",
+       "caseName": "Shivakumar v. State of Karnataka & Ors",
+       "caseNo": "W.P. No. 25346 of 2026 c/w W.P. No. 27244 of 2026",
+       "coram": "Justices S.G. Pandit and Chillakur Sumalatha",
+       "date": "Decided 2 Dec 2026",
+       "headline": "Zilla Panchayat CEO can suspend a Group-B PDO even though the Commissioner is the appointing authority",
        "kind": "Held",
-       "text": "The court directed the Additional Chief Secretary (Home) and the DG&IGP to set up, by 15 December, a system to identify vulnerable senior citizens and keep in touch with them. It includes station registers, nodal officers, welfare visits or phone calls, and quick action on complaints involving caregivers or property. The court refused to quash the case against a woman accused of winning an 87-year-old man's trust and getting him to sign documents under threat. Whether she knew and intended the wrongdoing will be decided at trial.",
-       "why": "It sets out protections for elderly people living alone, and says they must not be put under compulsory watch.",
-       "tag": "Criminal Law",
-       "src": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-directs-state-police-undertake-periodic-welfare-visits-senior-citizens-560822",
+       "text": "The Division Bench held that the CEO of a Zilla Panchayat can suspend a Group-B Panchayat Development Officer whose services are lent to the Zilla Panchayat. The CCA Rules allow the CEO to use the appointing authority's powers for suspension and to start minor-penalty proceedings against such officers. The writ petitions were rejected, the Court noting that an executive order cannot override the Rules.",
+       "tag": "Service law / Panchayats",
+       "src": "https://www.livelaw.in/high-court/karnataka-high-court/ceo-of-zilla-panchayat-can-suspend-group-b-pdo-despite-commissioner-being-the-appointing-authority-karnataka-high-court-561010",
        "srcName": "LiveLaw"
-      },
-      {
-       "caseName": "XXX v. State of Karnataka & Ors.",
-       "citation": "2026:KHC:65934",
-       "caseNo": "WP No. 35769 of 2026",
-       "coram": "Justice C.M. Poonacha",
-       "date": "Reported 1 Dec 2026",
-       "headline": "Unmarried woman allowed to end a late-stage pregnancy caused by contraceptive failure",
-       "kind": "Held",
-       "text": "A 31-year-old unmarried woman did not know she was pregnant until 25 weeks and 4 days because her periods were irregular. She said the contraception had failed and that she was not ready, mentally or financially, to continue. After a Medical Board examined her, the court allowed her to end the pregnancy at a private hospital of her choice.",
-       "why": "It confirms that a woman's reproductive choice applies whether or not she is married.",
-       "tag": "Constitutional Law",
-       "src": "https://www.verdictum.in/supreme-court/2026-khc-65934-ms-xxx-xxx-v-state-of-karnataka-1626840",
-       "srcName": "Verdictum"
       }
      ]
     },
@@ -382,15 +411,40 @@
      "court": "Kerala",
      "items": [
       {
-       "caseName": "Varish K. v. Union of India and Ors.",
-       "caseNo": "WP(C) 41760/2026 (with WP(C) 41675/2026, Nikhil P. v. Union of India and Ors.)",
+       "caseName": "Suo Motu v. State of Kerala and Ors.",
+       "caseNo": "SSCR 50/2026",
+       "coram": "Justices Raja Vijayaraghavan V and K.V. Jayakumar",
+       "date": "Reported 2 Dec 2026",
+       "headline": "Cyber police to probe alleged sale of free Sabarimala virtual-queue darshan bookings",
+       "kind": "Held",
+       "text": "The Court directed the Cyber Wing of Kerala Police to investigate allegations that free Sabarimala Virtual Queue bookings were being sold for money. The probe will look at unauthorised access to or tampering with the booking platform and any exploitation of pilgrims. A report is due within ten days.",
+       "tag": "Temples / Cyber crime",
+       "src": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-cyber-wing-probe-sabarimala-virtual-queue-tickets-560980",
+       "srcName": "LiveLaw"
+      },
+      {
+       "caseName": "Padma Lakshmi v. State of Kerala and Ors.",
+       "caseNo": "WP(C) 41736/2026",
        "coram": "Justice Murali Purushothaman",
-       "date": "Decided 1 Dec 2026",
-       "headline": "CMRL-Exalogic case: the court records ED's statement that associates of former minister Mohammed Riyas are summoned only as witnesses",
-       "kind": "Pending",
-       "text": "The High Court admitted petitions by three associates of former minister Mohammed Riyas against the ED's summonses. It recorded the Additional Solicitor General's statement that they have been called only as witnesses. The ED was asked to issue a fresh summons to Varish K., and the cases were posted to 18 December. Two other judges had earlier stepped away from hearing the matters.",
-       "tag": "Money Laundering",
-       "src": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-cmrl-exalogic-ed-investigation-summons-560820",
+       "date": "Decided 2 Dec 2026",
+       "headline": "State asked to respond to transgender advocate's plea for police protection and status of gun licence",
+       "kind": "Notice",
+       "text": "Transgender advocate Padma Lakshmi sought police protection citing threats linked to her gender identity, and a faster decision on her arms licence application. The Court admitted the petition, sought the State's response and asked the government pleader to get instructions on the licence application. The case is listed on 11 December.",
+       "tag": "Transgender rights / Protection",
+       "src": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-transgender-advocate-arms-licence-application-560997",
+       "srcName": "LiveLaw"
+      },
+      {
+       "caseName": "Hari R. v. State of Kerala",
+       "citation": "2026 LiveLaw (Ker) 663",
+       "caseNo": "Bail Appl. Nos. 7620 and 7534 of 2026",
+       "coram": "Justice Kauser Edappagath",
+       "date": "Decided 2 Dec 2026",
+       "headline": "Bail for two Kerala PSC officials in Planning Board exam irregularities case",
+       "kind": "Held",
+       "text": "The Court granted regular bail to a suspended Additional Secretary and a retired Deputy Secretary of the Kerala Public Service Commission accused in the Crime Branch case over the Planning Board examination. It noted that the investigation is nearly complete and key electronic and documentary evidence has been seized. Neither accused has criminal antecedents or a specific allegation of taking bribes.",
+       "tag": "Criminal law / Bail",
+       "src": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-bail-granted-psc-exam-irregularities-560945",
        "srcName": "LiveLaw"
       }
      ]
@@ -399,34 +453,34 @@
      "court": "Madhya Pradesh",
      "items": [
       {
-       "caseName": "Shailendra Bhargav v. State of Madhya Pradesh and Others",
-       "citation": "2026:MPHC-GWL:33211",
-       "caseNo": "Writ Petition No. 2404 of 2008",
-       "coram": "Justice Anand Singh Bahrawat",
-       "date": "Reported 1 Dec 2026",
-       "headline": "Long delay does not make an arbitrary decision valid: candidate who cleared the written test under court orders gets a fresh look",
+       "caseName": "Shyamveer Singh Tomar v. State of MP",
+       "citation": "2026 LiveLaw (MP) 480",
+       "caseNo": "CRR-5270-2026",
+       "coram": "Justice Milind Ramesh Phadke",
+       "date": "Reported 2 Dec 2026",
+       "headline": "Owning a seized firearm does not by itself entitle the accused to its interim custody",
        "kind": "Held",
-       "text": "In a 2008 hiring for Sub Engineer (Civil), the candidate passed the written exam under interim court orders, but was refused an interview without any specific reason being given. The court set aside that refusal. It ordered the authorities to examine his claim to age relaxation under the 2008 conditions and, if he qualifies, to hold a special interview within three months. Existing appointments will not be disturbed, and the order does not guarantee him a job or back pay.",
-       "tag": "Service Law",
-       "src": "https://www.verdictum.in/madhya-pradesh-high-court/shailendra-bhargav-v-state-of-madhya-pradesh-and-others-2026mphc-gwl33211-1626855",
-       "srcName": "Verdictum"
+       "text": "The Court held that ownership of a seized firearm, or an undertaking to produce it in court, is not enough for interim release. The court must also weigh the allegations, the risk of misuse and the safety of witnesses. The criminal revision against the Special Judge's order was dismissed.",
+       "tag": "Criminal procedure / Arms",
+       "src": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-ownership-and-willingness-to-produce-not-enough-for-interim-release-of-firearm-560967",
+       "srcName": "LiveLaw"
       }
      ]
     },
     {
-     "court": "Rajasthan",
+     "court": "Telangana",
      "items": [
       {
-       "caseName": "Kumari Itli v. State of Rajasthan",
-       "citation": "2026:RJ-JD:57680",
-       "coram": "Justice Sanjeet Purohit",
-       "date": "Reported 1 Dec 2026",
-       "headline": "Bail in murder case where the only link is that she was last seen with the victim; preparing a police report is not a formality",
+       "caseName": "A Dhruva Kumar and Others v. Union of India and Others",
+       "caseNo": "Writ Petition No. 23124 of 2018",
+       "coram": "Acting Chief Justice P. Sam Koshy and Justice Narsing Rao Nandikonda",
+       "date": "Reported 2 Dec 2026",
+       "headline": "Ex-servicemen below officer rank have no automatic right to last-pay protection on re-employment",
        "kind": "Held",
-       "text": "The court granted bail to a woman accused of murder in a case that rests only on indirect evidence. It found that being last seen with the victim was not enough on its own to tie her to the crime. It added that, under Section 23 of the Bharatiya Sakshya Adhiniyam, the memo of the place of the incident cannot be used as substantive evidence against her. The order was sent to the DGP to consider issuing circulars requiring police reports to set out each accused's role and the material linking them to the crime.",
-       "tag": "Criminal Law",
-       "src": "https://www.verdictum.in/rajasthan-high-court/2026rj-jd-57680-kumari-itli-v-state-of-rajasthan-1626854",
-       "srcName": "Verdictum"
+       "text": "The Court held that ex-servicemen who retired below Commissioned Officer rank before 55 and were re-employed as Social Security Assistants in EPFO cannot claim protection of their last Defence pay as of right. Ignoring pension while fixing initial pay does not by itself give that protection. The writ petition was dismissed, upholding the Tribunal's view on pay fixation.",
+       "tag": "Service law / Ex-servicemen",
+       "src": "https://www.livelaw.in/high-court/telangana-high-court/ex-servicemen-below-commissioned-officer-rank-not-entitled-to-last-pay-protection-upon-re-employment-in-civil-posts-telangana-high-court-560969",
+       "srcName": "LiveLaw"
       }
      ]
     }
@@ -448,108 +502,28 @@
  ],
  "sources": [
   {
-   "title": "LiveLaw: DGP Appointments - 2026 LiveLaw (SC) 1235",
-   "url": "https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1235-prakash-singh-v-union-of-india-560800"
+   "title": "Supreme Court of India: Latest judgments (official list)",
+   "url": "https://www.sci.gov.in/"
   },
   {
-   "title": "Bar & Bench: Supreme Court issues nationwide directions to govern DGP appointments",
-   "url": "https://www.barandbench.com/news/litigation/supreme-court-issues-nationwide-directions-to-govern-dgp-appointments"
+   "title": "LiveLaw: SC Judgments",
+   "url": "https://www.livelaw.in/sc-judgments"
   },
   {
-   "title": "LiveLaw: Teachers must possess NCTE qualifications at time of recruitment",
-   "url": "https://www.livelaw.in/supreme-court/teachers-must-possess-ncte-qualifications-at-time-of-recruitment-to-claim-exemption-from-teachers-eligibility-test-supreme-court-560856"
+   "title": "LiveLaw: High Courts",
+   "url": "https://www.livelaw.in/high-court"
   },
   {
-   "title": "LiveLaw: Supreme Court approves extradition of man to UK",
-   "url": "https://www.livelaw.in/top-stories/supreme-court-kanwarjeet-singh-batth-extradition-united-kingdom-murder-case-section-7-extradition-act-rival-versions-assessment-mini-trial-560819"
-  },
-  {
-   "title": "LiveLaw: Specific assignment of case by Chief Justice cannot be challenged",
-   "url": "https://www.livelaw.in/top-stories/specific-assignment-of-case-by-chief-justice-as-master-of-roster-to-particular-bench-cannot-be-challenged-supreme-court-560713"
-  },
-  {
-   "title": "LiveLaw: Foreigner also entitled to fundamental right to travel abroad",
-   "url": "https://www.livelaw.in/top-stories/supreme-court-article-21-right-to-travel-abroad-available-to-foreigners-singapore-citizen-9-criminal-cases-allowed-to-travel-560831"
-  },
-  {
-   "title": "Bar & Bench: Right to travel abroad under Article 21 applicable to foreigners also",
-   "url": "https://www.barandbench.com/news/right-to-travel-abroad-under-article-21-applicable-to-foreigners-also-supreme-court"
-  },
-  {
-   "title": "LiveLaw: Notice on bail plea of retired judge Giribala Singh",
-   "url": "https://www.livelaw.in/amp/top-stories/supreme-court-issues-notice-on-bail-plea-of-retired-judge-giribala-singh-in-twisha-sharma-death-case-560718"
-  },
-  {
-   "title": "LiveLaw: Supreme Court refuses to entertain plea seeking law against black magic",
-   "url": "https://www.livelaw.in/top-stories/scientific-temper-must-come-from-education-supreme-court-refuses-to-entertain-plea-seeking-law-against-black-magic-superstitions-560803"
-  },
-  {
-   "title": "Bar & Bench: Plea alleges illegal confinement of woman at Delhi ashram",
-   "url": "https://www.barandbench.com/news/litigation/plea-in-supreme-court-alleges-illegal-confinement-of-woman-at-delhi-ashram"
-  },
-  {
-   "title": "LiveLaw High Courts Daily Highlights: December 01, 2026",
-   "url": "https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-01-2026-560850"
-  },
-  {
-   "title": "Verdictum - High Courts",
+   "title": "Verdictum: High Courts",
    "url": "https://www.verdictum.in/court-updates/high-courts"
   },
   {
-   "title": "Bar & Bench - Litigation",
-   "url": "https://www.barandbench.com/news/litigation"
+   "title": "Bar & Bench: Latest legal news",
+   "url": "https://www.barandbench.com/latest-legal-news"
   },
   {
-   "title": "LawBeat - News updates",
-   "url": "https://lawbeat.in/news-updates"
-  },
-  {
-   "title": "Tejal Minerals & Grinders Private Limited and Others v. Mohammed Eqbal Patel (Bombay HC)",
-   "url": "https://www.verdictum.in/bombay-high-court/tejal-minerals-grinders-private-limited-and-others-v-mohammed-eqbal-patel-2026bhc-os25021-1626837"
-  },
-  {
-   "title": "Case title not yet reported (Calcutta HC)",
-   "url": "https://www.barandbench.com/news/litigation/west-bengal-sir-calcutta-high-court-bars-for-now-door-to-door-police-verification-of-voters-who-have-filed-appeals"
-  },
-  {
-   "title": "Laxminath Chakole v. State of Chhattisgarh & Ors. (Chhattisgarh HC)",
-   "url": "https://www.verdictum.in/chhattisgarh-high-court/2026-cghc-46387-laxminath-chakole-v-state-of-chhattisgarh-1626841"
-  },
-  {
-   "title": "Man Singh v. Central Information Commission & Anr. (Delhi HC)",
-   "url": "https://www.verdictum.in/delhi-high-court/man-singh-v-central-information-commission-2026dhc10582-rti-cbi-defamation-1626849"
-  },
-  {
-   "title": "K v. State of Assam & Ors. (Gauhati HC)",
-   "url": "https://www.livelaw.in/high-court/gauhati-high-court/women-cell-cant-grant-maintenance-claim-already-rejected-by-court-560705"
-  },
-  {
-   "title": "Jayamma S v. State by Jnanabharathi Police (Karnataka HC)",
-   "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-directs-state-police-undertake-periodic-welfare-visits-senior-citizens-560822"
-  },
-  {
-   "title": "XXX v. State of Karnataka & Ors. (Karnataka HC)",
-   "url": "https://www.verdictum.in/supreme-court/2026-khc-65934-ms-xxx-xxx-v-state-of-karnataka-1626840"
-  },
-  {
-   "title": "Varish K. v. Union of India and Ors. (Kerala HC)",
-   "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-cmrl-exalogic-ed-investigation-summons-560820"
-  },
-  {
-   "title": "Shailendra Bhargav v. State of Madhya Pradesh and Others (Madhya Pradesh HC)",
-   "url": "https://www.verdictum.in/madhya-pradesh-high-court/shailendra-bhargav-v-state-of-madhya-pradesh-and-others-2026mphc-gwl33211-1626855"
-  },
-  {
-   "title": "Kumari Itli v. State of Rajasthan (Rajasthan HC)",
-   "url": "https://www.verdictum.in/rajasthan-high-court/2026rj-jd-57680-kumari-itli-v-state-of-rajasthan-1626854"
-  },
-  {
-   "title": "LiveLaw Biz: Jagran Prakashan dispute disposed after settlement",
-   "url": "https://www.livelawbiz.com/company-law/supreme-court/supreme-court-disposes-jagran-family-dispute-over-jpl-board-after-settlement-sets-aside-nclat-order-560854"
-  },
-  {
-   "title": "Verdictum: AP High Court on reinstatement after acquittal",
-   "url": "https://www.verdictum.in/andhra-pradesh-high-court/sub-divisional-officer-telecommunications-v-b-pethuru-bsnl-immediately-on-acquittal-in-appeal-1626857"
+   "title": "LiveLaw Business: Corporate Legal News Daily Round-Up, 2 December 2026",
+   "url": "https://www.livelawbiz.com/digests/corporate-legal-news-daily-round-up-december-02-2026-561028"
   }
  ]
 }
