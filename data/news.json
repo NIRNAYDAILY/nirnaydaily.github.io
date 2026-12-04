@@ -1,98 +1,79 @@
 {
  "edition": {
-  "edition_id": "2026-12-03-am",
-  "iso": "2026-12-03",
+  "edition_id": "2026-12-04-am",
+  "iso": "2026-12-04",
   "slot": "10 AM",
-  "dateShort": "3 Dec 2026",
-  "dateLong": "Thursday, 3 December 2026 · Morning edition",
-  "window": "News from 10:00 AM IST, 2 December to 10:00 AM IST, 3 December 2026"
+  "dateShort": "4 Dec 2026",
+  "dateLong": "Friday, 4 December 2026 · Morning edition",
+  "window": "News from 10:00 AM IST, 3 December to 10:00 AM IST, 4 December 2026"
  },
  "items": [
   {
    "cat": "Judiciary",
-   "region": "Delhi",
+   "region": "All India",
    "body": "Supreme Court of India",
-   "headline": "CJI Surya Kant lays foundation stone for ₹479-crore lawyers' chambers and arbitration-mediation complex in Delhi",
-   "text": "CJI Surya Kant and other Supreme Court judges performed the groundbreaking ceremony on 2 December for a new building at IP Estate, New Delhi, on a 1.92-acre site. The ₹479.28-crore project is to be completed within 36 months and will have 449 lawyers' chambers, each shared by two lawyers. The upper floors will house two arbitration centres, 12 mediation rooms and court offices.",
-   "date": "2 Dec 2026",
-   "src": "https://www.barandbench.com/news/litigation/cji-surya-kant-performs-groundbreaking-ceremony-for-new-lawyers-chambers-arbitration-and-mediation-centres",
-   "srcName": "Bar & Bench",
+   "headline": "Supreme Court: extra time to file counter or rejoinder affidavits needs a court order, not a circulated letter",
+   "text": "A Supreme Court Bench of Justices Ujjal Bhuyan and Atul S. Chandurkar has said lawyers can no longer circulate letters to get more time for filing counter affidavits, rejoinder affidavits or additional documents; such time can be given only by a judicial order. Letters may still be circulated for other reasons, such as a counsel being unwell or facing personal difficulty. The direction was given on 30 November in Irshad Khan v. State of U.P., and the Registry has been asked to inform the Supreme Court Bar Association and the Supreme Court Advocates-on-Record Association.",
+   "why": "Lawyers practising in the Supreme Court must now apply to the Bench for more time instead of sending letters.",
+   "date": "3 Dec 2026",
+   "src": "https://lawbeat.in/top-stories/a-judicial-order-is-required-supreme-court-says-no-circulation-of-letters-to-seek-time-for-counter-or-rejoinder-affidavits-1657464",
+   "srcName": "LawBeat",
    "i18n": {
     "hi": {
-     "body": "भारत का सर्वोच्च न्यायालय",
-     "headline": "CJI Surya Kant ने दिल्ली में ₹479 करोड़ के वकील चैंबर और मध्यस्थता-सुलह परिसर की नींव रखी",
-     "text": "CJI Surya Kant और सर्वोच्च न्यायालय के अन्य न्यायाधीशों ने 2 दिसंबर को IP Estate, नई दिल्ली में 1.92 एकड़ ज़मीन पर बनने वाली नई इमारत का भूमि-पूजन (groundbreaking) किया। ₹479.28 करोड़ की यह परियोजना 36 महीनों में पूरी होनी है और इसमें वकीलों के 449 चैंबर होंगे, हर चैंबर दो वकीलों के लिए। ऊपरी मंज़िलों पर दो मध्यस्थता (arbitration) केंद्र, 12 सुलह (mediation) कक्ष और न्यायालय कार्यालय होंगे।"
+     "body": "सर्वोच्च न्यायालय",
+     "headline": "सर्वोच्च न्यायालय: जवाबी या प्रत्युत्तर हलफ़नामा दाखिल करने के लिए अतिरिक्त समय के लिए अदालत का आदेश ज़रूरी, पत्र भेजना नहीं चलेगा",
+     "text": "सर्वोच्च न्यायालय की Justices Ujjal Bhuyan और Atul S. Chandurkar की पीठ ने कहा है कि वकील अब जवाबी हलफ़नामा, प्रत्युत्तर हलफ़नामा या अतिरिक्त दस्तावेज़ दाखिल करने का समय पाने के लिए पत्र सर्कुलेट नहीं कर सकते; ऐसा समय केवल न्यायिक आदेश से ही मिलेगा। पत्र भेजने की व्यवस्था अन्य कारणों के लिए बनी रहेगी, जैसे वकील की तबीयत ख़राब होना या निजी असुविधा। यह निर्देश 30 नवंबर को Irshad Khan v. State of U.P. मामले में दिया गया और रजिस्ट्री को Supreme Court Bar Association तथा Supreme Court Advocates-on-Record Association को सूचित करने को कहा गया है।",
+     "why": "सर्वोच्च न्यायालय में प्रैक्टिस करने वाले वकीलों को अब अधिक समय के लिए पत्र भेजने के बजाय पीठ के सामने आवेदन करना होगा।"
     },
     "mr": {
-     "body": "भारताचे सर्वोच्च न्यायालय",
-     "headline": "CJI Surya Kant यांच्या हस्ते दिल्लीत ₹479 कोटींच्या वकील चेंबर आणि लवाद-मध्यस्थी संकुलाचे भूमिपूजन",
-     "text": "CJI Surya Kant आणि सर्वोच्च न्यायालयाच्या इतर न्यायमूर्तींनी 2 डिसेंबर रोजी IP Estate, नवी दिल्ली येथे 1.92 एकर जागेवर उभारल्या जाणाऱ्या नव्या इमारतीचे भूमिपूजन केले. ₹479.28 कोटींचा हा प्रकल्प 36 महिन्यांत पूर्ण होणार असून त्यात वकिलांसाठी 449 चेंबर असतील, प्रत्येक चेंबर दोन वकिलांसाठी. वरच्या मजल्यांवर दोन लवाद (arbitration) केंद्रे, 12 मध्यस्थी (mediation) कक्ष आणि न्यायालयीन कार्यालये असतील."
+     "body": "सर्वोच्च न्यायालय",
+     "headline": "सर्वोच्च न्यायालय: उत्तरादाखल किंवा प्रत्युत्तर प्रतिज्ञापत्रासाठी जादा वेळ हवा असल्यास न्यायालयाचा आदेश आवश्यक, पत्र पाठवून चालणार नाही",
+     "text": "सर्वोच्च न्यायालयाच्या Justices Ujjal Bhuyan आणि Atul S. Chandurkar यांच्या खंडपीठाने सांगितले की वकिलांना आता उत्तरादाखल प्रतिज्ञापत्र, प्रत्युत्तर प्रतिज्ञापत्र किंवा अतिरिक्त कागदपत्रे दाखल करण्यासाठी वेळ मिळवण्यासाठी पत्र फिरवता येणार नाही; असा वेळ फक्त न्यायिक आदेशानेच मिळेल. वकील आजारी असणे किंवा वैयक्तिक अडचण अशा इतर कारणांसाठी पत्र पाठवण्याची पद्धत चालू राहील. हा निर्देश 30 नोव्हेंबर रोजी Irshad Khan v. State of U.P. प्रकरणात देण्यात आला असून रजिस्ट्रीला Supreme Court Bar Association आणि Supreme Court Advocates-on-Record Association यांना कळवण्यास सांगितले आहे.",
+     "why": "सर्वोच्च न्यायालयात काम करणाऱ्या वकिलांना आता जादा वेळेसाठी पत्र पाठवण्याऐवजी खंडपीठासमोर अर्ज करावा लागेल."
     }
    }
   },
   {
    "cat": "Judiciary",
-   "region": "All India",
-   "body": "Supreme Court of India",
-   "headline": "Democracy can be weakened by steps that look lawful, warns Justice Vikram Nath",
-   "text": "Speaking at the 12th Dr. LM Singhvi Memorial Lecture at Bharat Mandapam, New Delhi, Justice Vikram Nath said democracy can be eroded by measures that seem legal on their own but slowly remove checks on power. He said courts should help other institutions work properly rather than take over their roles, but must act firmly when rights or constitutional limits are breached. He added that courts which demand reasons from the State must hold themselves to the same standard.",
-   "date": "2 Dec 2026",
-   "src": "https://www.barandbench.com/news/litigation/coups-not-sole-way-to-weaken-democracy-seemingly-lawful-measures-can-also-undermine-it-justice-vikram-nath",
+   "region": "Sikkim",
+   "body": "Sikkim High Court",
+   "headline": "Suspended Sikkim district judge moves High Court against disciplinary case, seeks ₹5 crore compensation",
+   "text": "Suspended District and Sessions Judge Prajwal Khatiwada has asked the Sikkim High Court to quash the disciplinary proceedings against him and award ₹5 crore for alleged harassment and damage to his reputation. He says the action began after he complained in December 2025 about his treatment by Justice Meenakshi Madan Rai, now Chief Justice of the Patna High Court. A charge memo with 33 articles was issued in September 2026 and he was suspended on 4 November.",
+   "date": "3 Dec 2026",
+   "src": "https://www.barandbench.com/news/litigation/suspended-sikkim-judge-moves-high-court-alleging-victimisation-after-complaint-against-ex-acj-meenakshi-rai",
    "srcName": "Bar & Bench",
    "i18n": {
     "hi": {
-     "body": "भारत का सर्वोच्च न्यायालय",
-     "headline": "कानूनी दिखने वाले कदमों से भी लोकतंत्र कमज़ोर हो सकता है: न्यायमूर्ति Vikram Nath",
-     "text": "भारत मंडपम, नई दिल्ली में 12वें Dr. LM Singhvi स्मृति व्याख्यान में न्यायमूर्ति Vikram Nath ने कहा कि ऐसे कदमों से भी लोकतंत्र कमज़ोर हो सकता है जो अलग-अलग देखने पर कानूनी लगते हैं, पर धीरे-धीरे सत्ता पर लगे नियंत्रण हटा देते हैं। उन्होंने कहा कि अदालतों को दूसरी संस्थाओं का काम अपने हाथ में लेने के बजाय उन्हें ठीक से काम करने में मदद करनी चाहिए, लेकिन अधिकारों या संवैधानिक सीमाओं का उल्लंघन होने पर दृढ़ता से कार्रवाई करनी चाहिए। उन्होंने यह भी कहा कि जो अदालतें राज्य से कारण माँगती हैं, उन्हें खुद भी उसी कसौटी पर खरा उतरना चाहिए।"
+     "body": "Sikkim High Court",
+     "headline": "निलंबित सिक्किम ज़िला न्यायाधीश ने अनुशासनात्मक कार्यवाही के ख़िलाफ़ उच्च न्यायालय का रुख़ किया, ₹5 करोड़ मुआवज़ा माँगा",
+     "text": "निलंबित ज़िला एवं सत्र न्यायाधीश Prajwal Khatiwada ने Sikkim High Court से अपने ख़िलाफ़ चल रही अनुशासनात्मक कार्यवाही रद्द करने और कथित उत्पीड़न तथा प्रतिष्ठा को हुए नुक़सान के लिए ₹5 करोड़ मुआवज़ा देने की माँग की है। उनका कहना है कि यह कार्रवाई दिसंबर 2025 में Justice Meenakshi Madan Rai, जो अब Patna High Court की मुख्य न्यायाधीश हैं, के व्यवहार के बारे में उनकी शिकायत के बाद शुरू हुई। सितंबर 2026 में उन्हें 33 आरोपों वाला आरोप-पत्र दिया गया और 4 नवंबर को उन्हें निलंबित कर दिया गया।"
     },
     "mr": {
-     "body": "भारताचे सर्वोच्च न्यायालय",
-     "headline": "कायदेशीर वाटणाऱ्या पावलांनीही लोकशाही कमकुवत होऊ शकते: न्यायमूर्ती Vikram Nath",
-     "text": "भारत मंडपम, नवी दिल्ली येथे 12व्या Dr. LM Singhvi स्मृती व्याख्यानात न्यायमूर्ती Vikram Nath म्हणाले की स्वतंत्रपणे पाहता कायदेशीर वाटणारी पण हळूहळू सत्तेवरील नियंत्रणे काढून टाकणारी पावलेही लोकशाही कमकुवत करू शकतात. न्यायालयांनी इतर संस्थांची भूमिका स्वतः घेण्याऐवजी त्यांना नीट काम करण्यास मदत करावी, मात्र अधिकारांचे किंवा घटनात्मक मर्यादांचे उल्लंघन झाल्यास ठामपणे कारवाई करावी, असे ते म्हणाले. राज्याकडून कारणे मागणाऱ्या न्यायालयांनी स्वतःलाही तोच निकष लावला पाहिजे, असेही त्यांनी सांगितले."
-    }
-   }
-  },
-  {
-   "cat": "Judiciary",
-   "region": "All India",
-   "body": "Supreme Court of India",
-   "headline": "Winning an election does not free a government from constitutional limits, says Justice BV Nagarathna",
-   "text": "At the same Dr. LM Singhvi Memorial Lecture in New Delhi, Justice BV Nagarathna said a majority cannot treat its mandate as unlimited power and must act within the Constitution. She said courts that stay passive when constitutional limits are threatened risk losing public trust, and that their real test is whether they can hold power to account. She added that judges need not fear deciding cases in line with the rule of law.",
-   "date": "2 Dec 2026",
-   "src": "https://www.barandbench.com/news/election-victories-do-not-relieve-governments-of-obligation-to-exercise-power-within-constitutional-limits-justice-bv-nagarathna",
-   "srcName": "Bar & Bench",
-   "i18n": {
-    "hi": {
-     "body": "भारत का सर्वोच्च न्यायालय",
-     "headline": "चुनाव जीतने से सरकार संवैधानिक सीमाओं से मुक्त नहीं हो जाती: न्यायमूर्ति BV Nagarathna",
-     "text": "नई दिल्ली में उसी Dr. LM Singhvi स्मृति व्याख्यान में न्यायमूर्ति BV Nagarathna ने कहा कि बहुमत अपने जनादेश को असीमित शक्ति नहीं मान सकता और उसे संविधान के भीतर रहकर काम करना होगा। उन्होंने कहा कि संवैधानिक सीमाओं पर ख़तरा होने पर चुप रहने वाली अदालतें जनता का भरोसा खो सकती हैं, और उनकी असली परीक्षा यह है कि क्या वे सत्ता को जवाबदेह ठहरा सकती हैं। उन्होंने यह भी कहा कि न्यायाधीशों को कानून के शासन के अनुरूप निर्णय देने से डरने की ज़रूरत नहीं है।"
-    },
-    "mr": {
-     "body": "भारताचे सर्वोच्च न्यायालय",
-     "headline": "निवडणूक जिंकल्याने सरकार घटनात्मक मर्यादांतून मुक्त होत नाही: न्यायमूर्ती BV Nagarathna",
-     "text": "नवी दिल्लीतील त्याच Dr. LM Singhvi स्मृती व्याख्यानात न्यायमूर्ती BV Nagarathna म्हणाल्या की बहुमत आपला जनादेश अमर्याद सत्ता समजू शकत नाही आणि त्याने संविधानाच्या चौकटीतच काम केले पाहिजे. घटनात्मक मर्यादा धोक्यात असताना निष्क्रिय राहणारी न्यायालये लोकांचा विश्वास गमावू शकतात आणि सत्तेला जबाबदार धरू शकणे हीच त्यांची खरी कसोटी आहे, असे त्या म्हणाल्या. कायद्याच्या राज्याला अनुसरून निकाल देण्यास न्यायमूर्तींनी घाबरण्याचे कारण नाही, असेही त्यांनी सांगितले."
+     "body": "Sikkim High Court",
+     "headline": "निलंबित सिक्कीम जिल्हा न्यायाधीशांची शिस्तभंग कारवाईविरोधात उच्च न्यायालयात धाव, ₹5 कोटी भरपाईची मागणी",
+     "text": "निलंबित जिल्हा व सत्र न्यायाधीश Prajwal Khatiwada यांनी Sikkim High Court कडे आपल्याविरुद्धची शिस्तभंग कारवाई रद्द करावी आणि कथित छळ व प्रतिष्ठेच्या नुकसानीसाठी ₹5 कोटी भरपाई द्यावी, अशी मागणी केली आहे. डिसेंबर 2025 मध्ये Justice Meenakshi Madan Rai (आता Patna High Court च्या मुख्य न्यायाधीश) यांच्या वागणुकीबद्दल तक्रार केल्यानंतर ही कारवाई सुरू झाली, असे त्यांचे म्हणणे आहे. सप्टेंबर 2026 मध्ये त्यांना 33 आरोपांचे दोषारोपपत्र देण्यात आले आणि 4 नोव्हेंबर रोजी त्यांना निलंबित करण्यात आले."
     }
    }
   },
   {
    "cat": "Bar & Bar Councils",
    "region": "All India",
-   "body": "Bar Council of India",
-   "headline": "Advocate asks BCI to act against GAIL condition that counts legal experience only from large law firms",
-   "text": "Advocate Aniket Goyal has complained to the Bar Council of India about GAIL's recruitment condition for the Chief General Manager (Law) post. The condition counts up to eight years of advocate experience only if it was gained at a firm with annual turnover above ₹10 crore, which he says discriminates against lawyers in small firms or independent practice. He has asked the BCI to examine it under the Advocates Act, 1961, write to GAIL and the Petroleum Ministry, and consider an advisory against judging advocates' experience by firm size.",
+   "body": "Supreme Court Bar Association",
+   "headline": "SCBA rift: 17 of 21 Executive Committee members object to President Pradeep Rai's letter crediting only the Treasurer",
+   "text": "Most members of the Supreme Court Bar Association's Executive Committee have objected to President Pradeep Kumar Rai's letter that gave Treasurer Reepak Kansal sole credit for expanding medical facilities on the Supreme Court premises. A circular issued by Secretary Pragya Baghel on 3 December said the work was the joint effort of the previous and present committees, including meetings with CJI Surya Kant. It added that letters on personal letterheads, even with the SCBA logo, are not official communications of the Association.",
    "date": "3 Dec 2026",
-   "src": "https://www.barandbench.com/news/advocate-moves-bci-against-gail-recruitment-condition-alleges-discrimination-against-lawyers-from-small-law-firms",
+   "src": "https://www.barandbench.com/news/rift-in-scba-as-17-of-21-executive-committee-members-object-to-president-pradeep-rais-unilateral-letter-on-medical-facility-expansion",
    "srcName": "Bar & Bench",
    "i18n": {
     "hi": {
-     "body": "बार काउंसिल ऑफ इंडिया",
-     "headline": "केवल बड़ी लॉ फर्मों के अनुभव को गिनने वाली GAIL की शर्त के खिलाफ वकील ने BCI से कार्रवाई की माँग की",
-     "text": "अधिवक्ता Aniket Goyal ने GAIL में Chief General Manager (Law) पद की भर्ती शर्त को लेकर बार काउंसिल ऑफ इंडिया में शिकायत की है। इस शर्त के अनुसार वकील के रूप में आठ साल तक का अनुभव तभी गिना जाएगा जब वह ₹10 करोड़ से अधिक वार्षिक टर्नओवर वाली फर्म में हासिल किया गया हो; उनका कहना है कि यह छोटी फर्मों या स्वतंत्र रूप से वकालत करने वालों के साथ भेदभाव है। उन्होंने BCI से इसे Advocates Act, 1961 के तहत जाँचने, GAIL और पेट्रोलियम मंत्रालय को लिखने और फर्म के आकार के आधार पर वकीलों के अनुभव को आँकने के खिलाफ परामर्श (advisory) जारी करने पर विचार करने को कहा है।"
+     "body": "Supreme Court Bar Association",
+     "headline": "SCBA में मतभेद: कार्यकारी समिति के 21 में से 17 सदस्यों ने केवल कोषाध्यक्ष को श्रेय देने वाले अध्यक्ष Pradeep Rai के पत्र पर आपत्ति जताई",
+     "text": "Supreme Court Bar Association की कार्यकारी समिति के अधिकांश सदस्यों ने अध्यक्ष Pradeep Kumar Rai के उस पत्र पर आपत्ति जताई है, जिसमें सर्वोच्च न्यायालय परिसर में चिकित्सा सुविधाओं के विस्तार का पूरा श्रेय कोषाध्यक्ष Reepak Kansal को दिया गया था। सचिव Pragya Baghel द्वारा 3 दिसंबर को जारी परिपत्र में कहा गया कि यह पिछली और वर्तमान समितियों का संयुक्त प्रयास था, जिसमें CJI Surya Kant से मुलाक़ातें भी शामिल थीं। परिपत्र में यह भी कहा गया कि निजी लेटरहेड पर जारी पत्र, भले ही उन पर SCBA का लोगो हो, एसोसिएशन का आधिकारिक संचार नहीं माने जाएँगे।"
     },
     "mr": {
-     "body": "बार कौन्सिल ऑफ इंडिया",
-     "headline": "फक्त मोठ्या लॉ फर्ममधील अनुभव ग्राह्य धरणाऱ्या GAIL च्या अटीविरुद्ध वकिलाची BCI कडे तक्रार",
-     "text": "वकील Aniket Goyal यांनी GAIL मधील Chief General Manager (Law) पदाच्या भरती अटीबाबत बार कौन्सिल ऑफ इंडियाकडे तक्रार केली आहे. या अटीनुसार वकील म्हणून आठ वर्षांपर्यंतचा अनुभव तो ₹10 कोटींपेक्षा जास्त वार्षिक उलाढाल असलेल्या फर्ममध्ये मिळवला असेल तरच ग्राह्य धरला जातो; हे लहान फर्ममधील किंवा स्वतंत्रपणे वकिली करणाऱ्यांवर अन्याय करणारे आहे, असे त्यांचे म्हणणे आहे. त्यांनी BCI ला ही अट Advocates Act, 1961 नुसार तपासण्याची, GAIL आणि पेट्रोलियम मंत्रालयाला कळवण्याची आणि फर्मच्या आकारावरून वकिलांचा अनुभव ठरवू नये अशी सूचना (advisory) काढण्याचा विचार करण्याची विनंती केली आहे."
+     "body": "Supreme Court Bar Association",
+     "headline": "SCBA मध्ये मतभेद: कार्यकारी समितीच्या 21 पैकी 17 सदस्यांचा फक्त खजिनदाराला श्रेय देणाऱ्या अध्यक्ष Pradeep Rai यांच्या पत्राला आक्षेप",
+     "text": "Supreme Court Bar Association च्या कार्यकारी समितीच्या बहुतांश सदस्यांनी अध्यक्ष Pradeep Kumar Rai यांच्या पत्राला आक्षेप घेतला आहे, ज्यात सर्वोच्च न्यायालय परिसरातील वैद्यकीय सुविधांच्या विस्ताराचे संपूर्ण श्रेय खजिनदार Reepak Kansal यांना देण्यात आले होते. सचिव Pragya Baghel यांनी 3 डिसेंबर रोजी काढलेल्या परिपत्रकात हे काम मागील आणि सध्याच्या समित्यांचे एकत्रित प्रयत्न असल्याचे आणि त्यात CJI Surya Kant यांच्याशी झालेल्या भेटींचाही समावेश असल्याचे म्हटले आहे. वैयक्तिक लेटरहेडवरील पत्रे, त्यावर SCBA चा लोगो असला तरी, असोसिएशनचा अधिकृत पत्रव्यवहार मानला जाणार नाही, असेही परिपत्रकात म्हटले आहे."
     }
    }
   },
@@ -100,21 +81,24 @@
    "cat": "Bar & Bar Councils",
    "region": "Punjab & Haryana",
    "body": "Punjab and Haryana High Court Bar Association",
-   "headline": "P&H High Court Bar Association issues show-cause notice to Senior Advocate over separate event with CJI",
-   "text": "The Punjab and Haryana High Court Bar Association has issued a show-cause notice, dated 1 December, to Senior Advocate Atul Lakhanpal. It questions the Senior Advocates Association's own invitation for a 'Speedy Justice: Challenges and Remedies' event featuring CJI Surya Kant, citing a March 2026 resolution that recognises only the Bar Association. He has been asked to reply within one week of receiving the notice.",
-   "date": "2 Dec 2026",
-   "src": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-bar-association-issues-show-cause-notice-to-senior-advocate-over-senior-advocates-associations-event-inviting-cji-surya-kant-560952",
-   "srcName": "LiveLaw",
+   "headline": "Punjab & Haryana HC Bar Association withdraws show-cause notice over Senior Advocates' Association event with CJI",
+   "text": "The Punjab and Haryana High Court Bar Association has withdrawn the show-cause notice it issued over the Senior Advocates' Association's event on 5 December, which CJI Surya Kant and two other Supreme Court judges are expected to attend. In reply, Senior Advocate Vikas Chatrath said senior advocates remain part of the Bar Association and the event is an academic one organised in their individual capacity. Accepting the reply, the Association withdrew the notice, though its Secretary said there is only one Bar Association.",
+   "why": "This ends the dispute over the notice reported earlier this week, so the event can go ahead without a clash.",
+   "date": "4 Dec 2026",
+   "src": "https://www.barandbench.com/news/punjab-haryana-high-court-bar-association-withdraws-show-cause-notice-against-senior-advocates-association-event",
+   "srcName": "Bar & Bench",
    "i18n": {
     "hi": {
      "body": "Punjab and Haryana High Court Bar Association",
-     "headline": "CJI के साथ अलग कार्यक्रम को लेकर P&H उच्च न्यायालय बार एसोसिएशन ने वरिष्ठ अधिवक्ता को कारण बताओ नोटिस दिया",
-     "text": "पंजाब और हरियाणा उच्च न्यायालय बार एसोसिएशन ने वरिष्ठ अधिवक्ता Atul Lakhanpal को 1 दिसंबर की तारीख वाला कारण बताओ नोटिस जारी किया है। नोटिस में Senior Advocates Association द्वारा CJI Surya Kant की उपस्थिति वाले 'Speedy Justice: Challenges and Remedies' कार्यक्रम के लिए अलग से निमंत्रण भेजने पर सवाल उठाया गया है, और मार्च 2026 के उस प्रस्ताव का हवाला दिया गया है जो केवल बार एसोसिएशन को मान्यता देता है। उन्हें नोटिस मिलने के एक सप्ताह के भीतर जवाब देने को कहा गया है।"
+     "headline": "Punjab & Haryana HC Bar Association ने CJI वाले Senior Advocates' Association कार्यक्रम पर जारी कारण बताओ नोटिस वापस लिया",
+     "text": "Punjab and Haryana High Court Bar Association ने Senior Advocates' Association के 5 दिसंबर के कार्यक्रम को लेकर जारी कारण बताओ नोटिस वापस ले लिया है; इस कार्यक्रम में CJI Surya Kant और सर्वोच्च न्यायालय के दो अन्य न्यायाधीशों के शामिल होने की उम्मीद है। अपने जवाब में वरिष्ठ अधिवक्ता Vikas Chatrath ने कहा कि वरिष्ठ अधिवक्ता बार एसोसिएशन का ही हिस्सा हैं और यह एक शैक्षणिक कार्यक्रम है, जिसे वे व्यक्तिगत हैसियत से आयोजित कर रहे हैं। जवाब स्वीकार करते हुए एसोसिएशन ने नोटिस वापस लिया, हालाँकि उसके सचिव ने कहा कि बार एसोसिएशन केवल एक ही है।",
+     "why": "इस हफ़्ते की शुरुआत में जारी नोटिस से उठा विवाद अब शांत हुआ है और कार्यक्रम बिना टकराव के हो सकेगा।"
     },
     "mr": {
      "body": "Punjab and Haryana High Court Bar Association",
-     "headline": "CJI सोबतच्या स्वतंत्र कार्यक्रमावरून P&H उच्च न्यायालय बार असोसिएशनची ज्येष्ठ वकिलाला कारणे दाखवा नोटीस",
-     "text": "पंजाब आणि हरियाणा उच्च न्यायालय बार असोसिएशनने ज्येष्ठ वकील Atul Lakhanpal यांना 1 डिसेंबरची कारणे दाखवा नोटीस बजावली आहे. CJI Surya Kant उपस्थित राहणाऱ्या 'Speedy Justice: Challenges and Remedies' कार्यक्रमासाठी Senior Advocates Association ने स्वतंत्रपणे निमंत्रण दिल्याबद्दल नोटिशीत प्रश्न विचारला असून फक्त बार असोसिएशनला मान्यता देणाऱ्या मार्च 2026 च्या ठरावाचा उल्लेख केला आहे. नोटीस मिळाल्यापासून एका आठवड्यात उत्तर देण्यास त्यांना सांगितले आहे."
+     "headline": "Punjab & Haryana HC Bar Association ने CJI उपस्थित राहणाऱ्या Senior Advocates' Association कार्यक्रमावरील कारणे दाखवा नोटीस मागे घेतली",
+     "text": "Punjab and Haryana High Court Bar Association ने Senior Advocates' Association च्या 5 डिसेंबरच्या कार्यक्रमाबाबत दिलेली कारणे दाखवा नोटीस मागे घेतली आहे; या कार्यक्रमाला CJI Surya Kant आणि सर्वोच्च न्यायालयाचे आणखी दोन न्यायाधीश उपस्थित राहणे अपेक्षित आहे. आपल्या उत्तरात ज्येष्ठ वकील Vikas Chatrath यांनी सांगितले की ज्येष्ठ वकील बार असोसिएशनचाच भाग आहेत आणि हा शैक्षणिक कार्यक्रम ते वैयक्तिक पातळीवर आयोजित करत आहेत. उत्तर स्वीकारून असोसिएशनने नोटीस मागे घेतली, मात्र बार असोसिएशन एकच आहे, असे तिच्या सचिवांनी म्हटले.",
+     "why": "या आठवड्याच्या सुरुवातीला दिलेल्या नोटिशीमुळे निर्माण झालेला वाद आता मिटला असून कार्यक्रम संघर्षाशिवाय पार पडू शकेल."
     }
    }
   },
@@ -122,68 +106,46 @@
    "cat": "Legislature",
    "region": "All India",
    "body": "Rajya Sabha",
-   "headline": "Rajya Sabha takes up Constitution (132nd Amendment) Bill and the two delimitation-linked Bills",
-   "text": "On 2 December the Rajya Sabha took up the Constitution (132nd Amendment) Bill, 2026, the Delimitation (Second) Bill, 2026 and the Union Territories Laws (Amendment) Second Bill, 2026 for discussion. The Lok Sabha had passed all three Bills on 1 December, the Constitution Amendment Bill by 363 votes to 166. The Rajya Sabha vote had not been reported by the time of this edition.",
-   "why": "A Constitution amendment must be passed by both Houses with the special majority, so the Rajya Sabha vote decides whether the delimitation package goes ahead.",
-   "date": "2 Dec 2026",
-   "src": "https://lawbeat.in/top-stories/women-reservation-biggest-decision-on-women-empowerment-since-independence-pm-modi-in-rajya-sabha-1657273",
+   "headline": "Parliament clears delimitation package: Rajya Sabha passes Constitution (132nd Amendment) Bill 177–65",
+   "text": "On 3 December the Rajya Sabha passed the Constitution (132nd Amendment) Bill, 2026 by 177 votes to 65, clearing the two-thirds mark, along with the Delimitation (Second) Bill, 2026 and the Union Territories Laws (Amendment) Second Bill, 2026. The package raises the maximum strength of the Lok Sabha to 850 and of State Assemblies to 650, gives every State and UT 50% more Lok Sabha seats and keeps States' relative shares fixed until 2051. A Delimitation Commission will redraw constituencies on the latest Census figures and reserve seats for women by rotation.",
+   "why": "The amendment now needs ratification by at least half of the State legislatures before it can go to the President for assent.",
+   "date": "3 Dec 2026",
+   "src": "https://lawbeat.in/top-stories/women-reservation-after-lok-sabha-rajya-sabha-passes-three-bills-to-expand-legislative-strength-by-50-1657560",
    "srcName": "LawBeat",
    "i18n": {
     "hi": {
      "body": "राज्यसभा",
-     "headline": "राज्यसभा में संविधान (132वाँ संशोधन) विधेयक और परिसीमन से जुड़े दो विधेयकों पर चर्चा शुरू",
-     "text": "2 दिसंबर को राज्यसभा ने संविधान (132वाँ संशोधन) विधेयक, 2026, परिसीमन (द्वितीय) विधेयक, 2026 और केंद्र शासित प्रदेश कानून (संशोधन) द्वितीय विधेयक, 2026 को चर्चा के लिए लिया। लोकसभा ने 1 दिसंबर को तीनों विधेयक पारित किए थे, संविधान संशोधन विधेयक 363 के मुकाबले 166 मतों से। इस संस्करण के समय तक राज्यसभा में मतदान की खबर नहीं आई थी।",
-     "why": "संविधान संशोधन को दोनों सदनों में विशेष बहुमत से पारित होना ज़रूरी है, इसलिए राज्यसभा का मतदान तय करेगा कि परिसीमन से जुड़े ये विधेयक आगे बढ़ेंगे या नहीं।"
+     "headline": "संसद से परिसीमन पैकेज पास: राज्यसभा ने संविधान (132वाँ संशोधन) विधेयक 177–65 से पारित किया",
+     "text": "3 दिसंबर को राज्यसभा ने संविधान (132वाँ संशोधन) विधेयक, 2026 को 177 के मुक़ाबले 65 मतों से, दो-तिहाई बहुमत के साथ पारित किया; साथ ही Delimitation (Second) Bill, 2026 और Union Territories Laws (Amendment) Second Bill, 2026 भी पारित हुए। इनसे लोकसभा की अधिकतम सदस्य संख्या 850 और राज्य विधानसभाओं की 650 होगी, हर राज्य और केंद्र शासित प्रदेश की लोकसभा सीटें 50% बढ़ेंगी और राज्यों का आपसी अनुपात 2051 तक स्थिर रहेगा। एक परिसीमन आयोग नवीनतम जनगणना के आंकड़ों के आधार पर निर्वाचन क्षेत्र फिर से तय करेगा और महिलाओं के लिए सीटें बारी-बारी से आरक्षित करेगा।",
+     "why": "संविधान संशोधन को राष्ट्रपति की स्वीकृति के लिए भेजे जाने से पहले अब कम से कम आधे राज्य विधानमंडलों की पुष्टि चाहिए।"
     },
     "mr": {
      "body": "राज्यसभा",
-     "headline": "राज्यसभेत संविधान (132वी सुधारणा) विधेयक आणि परिसीमनाशी संबंधित दोन विधेयकांवर चर्चा सुरू",
-     "text": "2 डिसेंबर रोजी राज्यसभेने संविधान (132वी सुधारणा) विधेयक, 2026, परिसीमन (द्वितीय) विधेयक, 2026 आणि केंद्रशासित प्रदेश कायदे (सुधारणा) द्वितीय विधेयक, 2026 चर्चेसाठी घेतली. लोकसभेने 1 डिसेंबर रोजी ही तिन्ही विधेयके मंजूर केली होती, संविधान सुधारणा विधेयक 363 विरुद्ध 166 मतांनी. या आवृत्तीपर्यंत राज्यसभेतील मतदानाचे वृत्त आले नव्हते.",
-     "why": "संविधान सुधारणा दोन्ही सभागृहांत विशेष बहुमताने मंजूर व्हावी लागते, त्यामुळे परिसीमनाशी संबंधित ही विधेयके पुढे जातील की नाही हे राज्यसभेतील मतदान ठरवेल."
+     "headline": "संसदेत परिसीमन विधेयके मंजूर: राज्यसभेने संविधान (132 वी दुरुस्ती) विधेयक 177–65 ने मंजूर केले",
+     "text": "3 डिसेंबर रोजी राज्यसभेने संविधान (132 वी दुरुस्ती) विधेयक, 2026 हे 177 विरुद्ध 65 मतांनी, दोन-तृतीयांश बहुमताने मंजूर केले; त्यासोबत Delimitation (Second) Bill, 2026 आणि Union Territories Laws (Amendment) Second Bill, 2026 ही विधेयकेही मंजूर झाली. यामुळे लोकसभेची कमाल सदस्यसंख्या 850 आणि राज्य विधानसभांची 650 होईल, प्रत्येक राज्य व केंद्रशासित प्रदेशाच्या लोकसभा जागा 50% वाढतील आणि राज्यांचे परस्पर प्रमाण 2051 पर्यंत कायम राहील. परिसीमन आयोग ताज्या जनगणनेच्या आकडेवारीच्या आधारे मतदारसंघांची फेररचना करेल आणि महिलांसाठी जागा आळीपाळीने राखीव ठेवेल.",
+     "why": "ही घटनादुरुस्ती राष्ट्रपतींच्या संमतीसाठी पाठवण्यापूर्वी आता किमान निम्म्या राज्य विधिमंडळांची मान्यता आवश्यक आहे."
     }
    }
   },
   {
    "cat": "Executive & Government",
-   "region": "All India",
-   "body": "SEBI",
-   "headline": "SEBI extends its IT and cybersecurity frameworks to subsidiaries of stock exchanges and other market institutions from 1 April 2027",
-   "text": "By a circular dated 1 December, SEBI has extended its IT framework and its Cybersecurity and Cyber Resilience Framework to subsidiaries of Market Infrastructure Institutions (MIIs) that do MII-related work, handle data the MII must manage, or share infrastructure with the parent. Clearing corporations that are themselves MIIs stay under their own frameworks. An MII may seek an exemption for a subsidiary covered only because of shared infrastructure, if compensatory controls are in place; the circular takes effect on 1 April 2027.",
-   "date": "2 Dec 2026",
-   "src": "https://www.livelawbiz.com/securities-law/sebi/securities-and-exchange-board-of-india-it-cybersecurity-framework-to-apply-to-mii-subsidiaries-from-april-2027-560926",
-   "srcName": "LiveLaw Business",
+   "region": "Maharashtra",
+   "body": "Government of Maharashtra",
+   "headline": "Maharashtra brings Social Security Code into force through new State Rules",
+   "text": "The Maharashtra government has notified the Social Security (Maharashtra) Rules, 2026 under the Code on Social Security, 2020, in force from 1 December 2026. They set up boards for unorganised and building workers, require cess to be paid within 60 days with 1% monthly interest on delay, require gratuity claims to be decided within six months, and create a Maharashtra Social Security Fund for unorganised workers. The Rules replace older State rules on employees' insurance courts, maternity benefit, gratuity, unorganised workers and workmen's compensation.",
+   "date": "3 Dec 2026",
+   "src": "https://www.scconline.com/blog/post/2026/12/03/social-security-maharashtra-rules-2026-notified/",
+   "srcName": "SCC Online",
    "i18n": {
     "hi": {
-     "body": "SEBI",
-     "headline": "SEBI ने अपने IT और साइबर सुरक्षा ढाँचे को 1 अप्रैल 2027 से स्टॉक एक्सचेंजों व अन्य बाज़ार संस्थाओं की सहायक कंपनियों पर लागू किया",
-     "text": "1 दिसंबर के परिपत्र (circular) द्वारा SEBI ने अपने IT ढाँचे और साइबर सुरक्षा एवं साइबर लचीलापन ढाँचे को उन Market Infrastructure Institutions (MIIs) की सहायक कंपनियों पर लागू कर दिया है जो MII से जुड़ा काम करती हैं, MII का डेटा संभालती हैं या मूल संस्था के साथ बुनियादी ढाँचा साझा करती हैं। जो क्लियरिंग कॉरपोरेशन स्वयं MII हैं, वे अपने अलग ढाँचे के तहत रहेंगे। केवल साझा बुनियादी ढाँचे के कारण दायरे में आने वाली सहायक कंपनी के लिए MII छूट माँग सकती है, बशर्ते वैकल्पिक नियंत्रण मौजूद हों; यह परिपत्र 1 अप्रैल 2027 से लागू होगा।"
+     "body": "Government of Maharashtra",
+     "headline": "महाराष्ट्र ने नए राज्य नियमों के ज़रिए सामाजिक सुरक्षा संहिता लागू की",
+     "text": "महाराष्ट्र सरकार ने Code on Social Security, 2020 के तहत Social Security (Maharashtra) Rules, 2026 की अधिसूचना जारी की है, जो 1 दिसंबर 2026 से लागू हैं। इनमें असंगठित और भवन निर्माण श्रमिकों के लिए बोर्ड बनाए गए हैं, उपकर 60 दिनों में भरना होगा और देरी पर हर महीने 1% ब्याज लगेगा, ग्रेच्युटी के दावे छह महीने में तय करने होंगे, और असंगठित श्रमिकों के लिए Maharashtra Social Security Fund बनाया गया है। ये नियम कर्मचारी बीमा अदालतों, मातृत्व लाभ, ग्रेच्युटी, असंगठित श्रमिकों और कामगार मुआवज़े से जुड़े पुराने राज्य नियमों की जगह लेते हैं।"
     },
     "mr": {
-     "body": "SEBI",
-     "headline": "SEBI चे IT आणि सायबर सुरक्षा नियम 1 एप्रिल 2027 पासून स्टॉक एक्सचेंज व इतर बाजार संस्थांच्या उपकंपन्यांना लागू",
-     "text": "1 डिसेंबरच्या परिपत्रकाद्वारे (circular) SEBI ने आपली IT चौकट आणि सायबर सुरक्षा व सायबर लवचिकता चौकट अशा Market Infrastructure Institutions (MIIs) च्या उपकंपन्यांना लागू केली आहे ज्या MII शी संबंधित काम करतात, MII ची माहिती हाताळतात किंवा मूळ संस्थेसोबत पायाभूत सुविधा वापरतात. जी क्लिअरिंग कॉर्पोरेशन्स स्वतःच MII आहेत, त्या त्यांच्या स्वतंत्र चौकटीतच राहतील. केवळ सामायिक पायाभूत सुविधेमुळे कक्षेत येणाऱ्या उपकंपनीसाठी पर्यायी नियंत्रणे असल्यास MII सूट मागू शकते; हे परिपत्रक 1 एप्रिल 2027 पासून लागू होईल."
-    }
-   }
-  },
-  {
-   "cat": "Legal Education & Careers",
-   "region": "Haryana",
-   "body": "O.P. Jindal Global University",
-   "headline": "JGU announces Global Academy for Lawyers and Judges at its first Global Lawyers Fellowship Programme",
-   "text": "O.P. Jindal Global University announced a Global Academy for Lawyers and Judges (GALJ) at its inaugural Global Lawyers Fellowship Programme, being held from 1 to 7 December 2026. The university said it received 1,254 applications and selected 880 fellows. The first cohort includes 12 judges, and nearly 52% of participants are women.",
-   "date": "2 Dec 2026",
-   "src": "https://www.barandbench.com/Law-School/jgu-announces-global-academy-for-lawyers-and-judges-at-first-global-lawyers-fellowship-programme",
-   "srcName": "Bar & Bench",
-   "i18n": {
-    "hi": {
-     "body": "O.P. Jindal Global University",
-     "headline": "JGU ने अपने पहले Global Lawyers Fellowship Programme में वकीलों और न्यायाधीशों के लिए Global Academy की घोषणा की",
-     "text": "O.P. Jindal Global University ने 1 से 7 दिसंबर 2026 तक चल रहे अपने पहले Global Lawyers Fellowship Programme में Global Academy for Lawyers and Judges (GALJ) की घोषणा की। विश्वविद्यालय के अनुसार 1,254 आवेदन आए और 880 फेलो चुने गए। पहले समूह में 12 न्यायाधीश शामिल हैं और लगभग 52% प्रतिभागी महिलाएँ हैं।"
-    },
-    "mr": {
-     "body": "O.P. Jindal Global University",
-     "headline": "JGU कडून पहिल्या Global Lawyers Fellowship Programme मध्ये वकील व न्यायाधीशांसाठी Global Academy ची घोषणा",
-     "text": "O.P. Jindal Global University ने 1 ते 7 डिसेंबर 2026 दरम्यान होत असलेल्या आपल्या पहिल्या Global Lawyers Fellowship Programme मध्ये Global Academy for Lawyers and Judges (GALJ) ची घोषणा केली. विद्यापीठाच्या माहितीनुसार 1,254 अर्ज आले आणि 880 फेलो निवडले गेले. पहिल्या तुकडीत 12 न्यायाधीश असून सुमारे 52% सहभागी महिला आहेत."
+     "body": "Government of Maharashtra",
+     "headline": "महाराष्ट्रात नव्या राज्य नियमांद्वारे सामाजिक सुरक्षा संहिता लागू",
+     "text": "महाराष्ट्र सरकारने Code on Social Security, 2020 अंतर्गत Social Security (Maharashtra) Rules, 2026 ची अधिसूचना काढली असून हे नियम 1 डिसेंबर 2026 पासून लागू आहेत. यात असंघटित आणि बांधकाम कामगारांसाठी मंडळे स्थापन केली आहेत, उपकर 60 दिवसांत भरावा लागेल आणि उशीर झाल्यास दरमहा 1% व्याज लागेल, ग्रॅच्युइटीचे दावे सहा महिन्यांत निकाली काढावे लागतील, तसेच असंघटित कामगारांसाठी Maharashtra Social Security Fund तयार करण्यात आला आहे. हे नियम कर्मचारी विमा न्यायालये, मातृत्व लाभ, ग्रॅच्युइटी, असंघटित कामगार आणि कामगार भरपाईविषयीच्या जुन्या राज्य नियमांची जागा घेतात."
     }
    }
   }

@@ -1,6 +1,197 @@
 [
  {
   "edition": {
+   "edition_id": "2026-12-03-am",
+   "iso": "2026-12-03",
+   "slot": "10 AM",
+   "dateShort": "3 Dec 2026",
+   "dateLong": "Thursday, 3 December 2026 · Morning edition",
+   "window": "News from 10:00 AM IST, 2 December to 10:00 AM IST, 3 December 2026"
+  },
+  "items": [
+   {
+    "cat": "Judiciary",
+    "region": "Delhi",
+    "body": "Supreme Court of India",
+    "headline": "CJI Surya Kant lays foundation stone for ₹479-crore lawyers' chambers and arbitration-mediation complex in Delhi",
+    "text": "CJI Surya Kant and other Supreme Court judges performed the groundbreaking ceremony on 2 December for a new building at IP Estate, New Delhi, on a 1.92-acre site. The ₹479.28-crore project is to be completed within 36 months and will have 449 lawyers' chambers, each shared by two lawyers. The upper floors will house two arbitration centres, 12 mediation rooms and court offices.",
+    "date": "2 Dec 2026",
+    "src": "https://www.barandbench.com/news/litigation/cji-surya-kant-performs-groundbreaking-ceremony-for-new-lawyers-chambers-arbitration-and-mediation-centres",
+    "srcName": "Bar & Bench",
+    "i18n": {
+     "hi": {
+      "body": "भारत का सर्वोच्च न्यायालय",
+      "headline": "CJI Surya Kant ने दिल्ली में ₹479 करोड़ के वकील चैंबर और मध्यस्थता-सुलह परिसर की नींव रखी",
+      "text": "CJI Surya Kant और सर्वोच्च न्यायालय के अन्य न्यायाधीशों ने 2 दिसंबर को IP Estate, नई दिल्ली में 1.92 एकड़ ज़मीन पर बनने वाली नई इमारत का भूमि-पूजन (groundbreaking) किया। ₹479.28 करोड़ की यह परियोजना 36 महीनों में पूरी होनी है और इसमें वकीलों के 449 चैंबर होंगे, हर चैंबर दो वकीलों के लिए। ऊपरी मंज़िलों पर दो मध्यस्थता (arbitration) केंद्र, 12 सुलह (mediation) कक्ष और न्यायालय कार्यालय होंगे।"
+     },
+     "mr": {
+      "body": "भारताचे सर्वोच्च न्यायालय",
+      "headline": "CJI Surya Kant यांच्या हस्ते दिल्लीत ₹479 कोटींच्या वकील चेंबर आणि लवाद-मध्यस्थी संकुलाचे भूमिपूजन",
+      "text": "CJI Surya Kant आणि सर्वोच्च न्यायालयाच्या इतर न्यायमूर्तींनी 2 डिसेंबर रोजी IP Estate, नवी दिल्ली येथे 1.92 एकर जागेवर उभारल्या जाणाऱ्या नव्या इमारतीचे भूमिपूजन केले. ₹479.28 कोटींचा हा प्रकल्प 36 महिन्यांत पूर्ण होणार असून त्यात वकिलांसाठी 449 चेंबर असतील, प्रत्येक चेंबर दोन वकिलांसाठी. वरच्या मजल्यांवर दोन लवाद (arbitration) केंद्रे, 12 मध्यस्थी (mediation) कक्ष आणि न्यायालयीन कार्यालये असतील."
+     }
+    }
+   },
+   {
+    "cat": "Judiciary",
+    "region": "All India",
+    "body": "Supreme Court of India",
+    "headline": "Democracy can be weakened by steps that look lawful, warns Justice Vikram Nath",
+    "text": "Speaking at the 12th Dr. LM Singhvi Memorial Lecture at Bharat Mandapam, New Delhi, Justice Vikram Nath said democracy can be eroded by measures that seem legal on their own but slowly remove checks on power. He said courts should help other institutions work properly rather than take over their roles, but must act firmly when rights or constitutional limits are breached. He added that courts which demand reasons from the State must hold themselves to the same standard.",
+    "date": "2 Dec 2026",
+    "src": "https://www.barandbench.com/news/litigation/coups-not-sole-way-to-weaken-democracy-seemingly-lawful-measures-can-also-undermine-it-justice-vikram-nath",
+    "srcName": "Bar & Bench",
+    "i18n": {
+     "hi": {
+      "body": "भारत का सर्वोच्च न्यायालय",
+      "headline": "कानूनी दिखने वाले कदमों से भी लोकतंत्र कमज़ोर हो सकता है: न्यायमूर्ति Vikram Nath",
+      "text": "भारत मंडपम, नई दिल्ली में 12वें Dr. LM Singhvi स्मृति व्याख्यान में न्यायमूर्ति Vikram Nath ने कहा कि ऐसे कदमों से भी लोकतंत्र कमज़ोर हो सकता है जो अलग-अलग देखने पर कानूनी लगते हैं, पर धीरे-धीरे सत्ता पर लगे नियंत्रण हटा देते हैं। उन्होंने कहा कि अदालतों को दूसरी संस्थाओं का काम अपने हाथ में लेने के बजाय उन्हें ठीक से काम करने में मदद करनी चाहिए, लेकिन अधिकारों या संवैधानिक सीमाओं का उल्लंघन होने पर दृढ़ता से कार्रवाई करनी चाहिए। उन्होंने यह भी कहा कि जो अदालतें राज्य से कारण माँगती हैं, उन्हें खुद भी उसी कसौटी पर खरा उतरना चाहिए।"
+     },
+     "mr": {
+      "body": "भारताचे सर्वोच्च न्यायालय",
+      "headline": "कायदेशीर वाटणाऱ्या पावलांनीही लोकशाही कमकुवत होऊ शकते: न्यायमूर्ती Vikram Nath",
+      "text": "भारत मंडपम, नवी दिल्ली येथे 12व्या Dr. LM Singhvi स्मृती व्याख्यानात न्यायमूर्ती Vikram Nath म्हणाले की स्वतंत्रपणे पाहता कायदेशीर वाटणारी पण हळूहळू सत्तेवरील नियंत्रणे काढून टाकणारी पावलेही लोकशाही कमकुवत करू शकतात. न्यायालयांनी इतर संस्थांची भूमिका स्वतः घेण्याऐवजी त्यांना नीट काम करण्यास मदत करावी, मात्र अधिकारांचे किंवा घटनात्मक मर्यादांचे उल्लंघन झाल्यास ठामपणे कारवाई करावी, असे ते म्हणाले. राज्याकडून कारणे मागणाऱ्या न्यायालयांनी स्वतःलाही तोच निकष लावला पाहिजे, असेही त्यांनी सांगितले."
+     }
+    }
+   },
+   {
+    "cat": "Judiciary",
+    "region": "All India",
+    "body": "Supreme Court of India",
+    "headline": "Winning an election does not free a government from constitutional limits, says Justice BV Nagarathna",
+    "text": "At the same Dr. LM Singhvi Memorial Lecture in New Delhi, Justice BV Nagarathna said a majority cannot treat its mandate as unlimited power and must act within the Constitution. She said courts that stay passive when constitutional limits are threatened risk losing public trust, and that their real test is whether they can hold power to account. She added that judges need not fear deciding cases in line with the rule of law.",
+    "date": "2 Dec 2026",
+    "src": "https://www.barandbench.com/news/election-victories-do-not-relieve-governments-of-obligation-to-exercise-power-within-constitutional-limits-justice-bv-nagarathna",
+    "srcName": "Bar & Bench",
+    "i18n": {
+     "hi": {
+      "body": "भारत का सर्वोच्च न्यायालय",
+      "headline": "चुनाव जीतने से सरकार संवैधानिक सीमाओं से मुक्त नहीं हो जाती: न्यायमूर्ति BV Nagarathna",
+      "text": "नई दिल्ली में उसी Dr. LM Singhvi स्मृति व्याख्यान में न्यायमूर्ति BV Nagarathna ने कहा कि बहुमत अपने जनादेश को असीमित शक्ति नहीं मान सकता और उसे संविधान के भीतर रहकर काम करना होगा। उन्होंने कहा कि संवैधानिक सीमाओं पर ख़तरा होने पर चुप रहने वाली अदालतें जनता का भरोसा खो सकती हैं, और उनकी असली परीक्षा यह है कि क्या वे सत्ता को जवाबदेह ठहरा सकती हैं। उन्होंने यह भी कहा कि न्यायाधीशों को कानून के शासन के अनुरूप निर्णय देने से डरने की ज़रूरत नहीं है।"
+     },
+     "mr": {
+      "body": "भारताचे सर्वोच्च न्यायालय",
+      "headline": "निवडणूक जिंकल्याने सरकार घटनात्मक मर्यादांतून मुक्त होत नाही: न्यायमूर्ती BV Nagarathna",
+      "text": "नवी दिल्लीतील त्याच Dr. LM Singhvi स्मृती व्याख्यानात न्यायमूर्ती BV Nagarathna म्हणाल्या की बहुमत आपला जनादेश अमर्याद सत्ता समजू शकत नाही आणि त्याने संविधानाच्या चौकटीतच काम केले पाहिजे. घटनात्मक मर्यादा धोक्यात असताना निष्क्रिय राहणारी न्यायालये लोकांचा विश्वास गमावू शकतात आणि सत्तेला जबाबदार धरू शकणे हीच त्यांची खरी कसोटी आहे, असे त्या म्हणाल्या. कायद्याच्या राज्याला अनुसरून निकाल देण्यास न्यायमूर्तींनी घाबरण्याचे कारण नाही, असेही त्यांनी सांगितले."
+     }
+    }
+   },
+   {
+    "cat": "Bar & Bar Councils",
+    "region": "All India",
+    "body": "Bar Council of India",
+    "headline": "Advocate asks BCI to act against GAIL condition that counts legal experience only from large law firms",
+    "text": "Advocate Aniket Goyal has complained to the Bar Council of India about GAIL's recruitment condition for the Chief General Manager (Law) post. The condition counts up to eight years of advocate experience only if it was gained at a firm with annual turnover above ₹10 crore, which he says discriminates against lawyers in small firms or independent practice. He has asked the BCI to examine it under the Advocates Act, 1961, write to GAIL and the Petroleum Ministry, and consider an advisory against judging advocates' experience by firm size.",
+    "date": "3 Dec 2026",
+    "src": "https://www.barandbench.com/news/advocate-moves-bci-against-gail-recruitment-condition-alleges-discrimination-against-lawyers-from-small-law-firms",
+    "srcName": "Bar & Bench",
+    "i18n": {
+     "hi": {
+      "body": "बार काउंसिल ऑफ इंडिया",
+      "headline": "केवल बड़ी लॉ फर्मों के अनुभव को गिनने वाली GAIL की शर्त के खिलाफ वकील ने BCI से कार्रवाई की माँग की",
+      "text": "अधिवक्ता Aniket Goyal ने GAIL में Chief General Manager (Law) पद की भर्ती शर्त को लेकर बार काउंसिल ऑफ इंडिया में शिकायत की है। इस शर्त के अनुसार वकील के रूप में आठ साल तक का अनुभव तभी गिना जाएगा जब वह ₹10 करोड़ से अधिक वार्षिक टर्नओवर वाली फर्म में हासिल किया गया हो; उनका कहना है कि यह छोटी फर्मों या स्वतंत्र रूप से वकालत करने वालों के साथ भेदभाव है। उन्होंने BCI से इसे Advocates Act, 1961 के तहत जाँचने, GAIL और पेट्रोलियम मंत्रालय को लिखने और फर्म के आकार के आधार पर वकीलों के अनुभव को आँकने के खिलाफ परामर्श (advisory) जारी करने पर विचार करने को कहा है।"
+     },
+     "mr": {
+      "body": "बार कौन्सिल ऑफ इंडिया",
+      "headline": "फक्त मोठ्या लॉ फर्ममधील अनुभव ग्राह्य धरणाऱ्या GAIL च्या अटीविरुद्ध वकिलाची BCI कडे तक्रार",
+      "text": "वकील Aniket Goyal यांनी GAIL मधील Chief General Manager (Law) पदाच्या भरती अटीबाबत बार कौन्सिल ऑफ इंडियाकडे तक्रार केली आहे. या अटीनुसार वकील म्हणून आठ वर्षांपर्यंतचा अनुभव तो ₹10 कोटींपेक्षा जास्त वार्षिक उलाढाल असलेल्या फर्ममध्ये मिळवला असेल तरच ग्राह्य धरला जातो; हे लहान फर्ममधील किंवा स्वतंत्रपणे वकिली करणाऱ्यांवर अन्याय करणारे आहे, असे त्यांचे म्हणणे आहे. त्यांनी BCI ला ही अट Advocates Act, 1961 नुसार तपासण्याची, GAIL आणि पेट्रोलियम मंत्रालयाला कळवण्याची आणि फर्मच्या आकारावरून वकिलांचा अनुभव ठरवू नये अशी सूचना (advisory) काढण्याचा विचार करण्याची विनंती केली आहे."
+     }
+    }
+   },
+   {
+    "cat": "Bar & Bar Councils",
+    "region": "Punjab & Haryana",
+    "body": "Punjab and Haryana High Court Bar Association",
+    "headline": "P&H High Court Bar Association issues show-cause notice to Senior Advocate over separate event with CJI",
+    "text": "The Punjab and Haryana High Court Bar Association has issued a show-cause notice, dated 1 December, to Senior Advocate Atul Lakhanpal. It questions the Senior Advocates Association's own invitation for a 'Speedy Justice: Challenges and Remedies' event featuring CJI Surya Kant, citing a March 2026 resolution that recognises only the Bar Association. He has been asked to reply within one week of receiving the notice.",
+    "date": "2 Dec 2026",
+    "src": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-bar-association-issues-show-cause-notice-to-senior-advocate-over-senior-advocates-associations-event-inviting-cji-surya-kant-560952",
+    "srcName": "LiveLaw",
+    "i18n": {
+     "hi": {
+      "body": "Punjab and Haryana High Court Bar Association",
+      "headline": "CJI के साथ अलग कार्यक्रम को लेकर P&H उच्च न्यायालय बार एसोसिएशन ने वरिष्ठ अधिवक्ता को कारण बताओ नोटिस दिया",
+      "text": "पंजाब और हरियाणा उच्च न्यायालय बार एसोसिएशन ने वरिष्ठ अधिवक्ता Atul Lakhanpal को 1 दिसंबर की तारीख वाला कारण बताओ नोटिस जारी किया है। नोटिस में Senior Advocates Association द्वारा CJI Surya Kant की उपस्थिति वाले 'Speedy Justice: Challenges and Remedies' कार्यक्रम के लिए अलग से निमंत्रण भेजने पर सवाल उठाया गया है, और मार्च 2026 के उस प्रस्ताव का हवाला दिया गया है जो केवल बार एसोसिएशन को मान्यता देता है। उन्हें नोटिस मिलने के एक सप्ताह के भीतर जवाब देने को कहा गया है।"
+     },
+     "mr": {
+      "body": "Punjab and Haryana High Court Bar Association",
+      "headline": "CJI सोबतच्या स्वतंत्र कार्यक्रमावरून P&H उच्च न्यायालय बार असोसिएशनची ज्येष्ठ वकिलाला कारणे दाखवा नोटीस",
+      "text": "पंजाब आणि हरियाणा उच्च न्यायालय बार असोसिएशनने ज्येष्ठ वकील Atul Lakhanpal यांना 1 डिसेंबरची कारणे दाखवा नोटीस बजावली आहे. CJI Surya Kant उपस्थित राहणाऱ्या 'Speedy Justice: Challenges and Remedies' कार्यक्रमासाठी Senior Advocates Association ने स्वतंत्रपणे निमंत्रण दिल्याबद्दल नोटिशीत प्रश्न विचारला असून फक्त बार असोसिएशनला मान्यता देणाऱ्या मार्च 2026 च्या ठरावाचा उल्लेख केला आहे. नोटीस मिळाल्यापासून एका आठवड्यात उत्तर देण्यास त्यांना सांगितले आहे."
+     }
+    }
+   },
+   {
+    "cat": "Legislature",
+    "region": "All India",
+    "body": "Rajya Sabha",
+    "headline": "Rajya Sabha takes up Constitution (132nd Amendment) Bill and the two delimitation-linked Bills",
+    "text": "On 2 December the Rajya Sabha took up the Constitution (132nd Amendment) Bill, 2026, the Delimitation (Second) Bill, 2026 and the Union Territories Laws (Amendment) Second Bill, 2026 for discussion. The Lok Sabha had passed all three Bills on 1 December, the Constitution Amendment Bill by 363 votes to 166. The Rajya Sabha vote had not been reported by the time of this edition.",
+    "why": "A Constitution amendment must be passed by both Houses with the special majority, so the Rajya Sabha vote decides whether the delimitation package goes ahead.",
+    "date": "2 Dec 2026",
+    "src": "https://lawbeat.in/top-stories/women-reservation-biggest-decision-on-women-empowerment-since-independence-pm-modi-in-rajya-sabha-1657273",
+    "srcName": "LawBeat",
+    "i18n": {
+     "hi": {
+      "body": "राज्यसभा",
+      "headline": "राज्यसभा में संविधान (132वाँ संशोधन) विधेयक और परिसीमन से जुड़े दो विधेयकों पर चर्चा शुरू",
+      "text": "2 दिसंबर को राज्यसभा ने संविधान (132वाँ संशोधन) विधेयक, 2026, परिसीमन (द्वितीय) विधेयक, 2026 और केंद्र शासित प्रदेश कानून (संशोधन) द्वितीय विधेयक, 2026 को चर्चा के लिए लिया। लोकसभा ने 1 दिसंबर को तीनों विधेयक पारित किए थे, संविधान संशोधन विधेयक 363 के मुकाबले 166 मतों से। इस संस्करण के समय तक राज्यसभा में मतदान की खबर नहीं आई थी।",
+      "why": "संविधान संशोधन को दोनों सदनों में विशेष बहुमत से पारित होना ज़रूरी है, इसलिए राज्यसभा का मतदान तय करेगा कि परिसीमन से जुड़े ये विधेयक आगे बढ़ेंगे या नहीं।"
+     },
+     "mr": {
+      "body": "राज्यसभा",
+      "headline": "राज्यसभेत संविधान (132वी सुधारणा) विधेयक आणि परिसीमनाशी संबंधित दोन विधेयकांवर चर्चा सुरू",
+      "text": "2 डिसेंबर रोजी राज्यसभेने संविधान (132वी सुधारणा) विधेयक, 2026, परिसीमन (द्वितीय) विधेयक, 2026 आणि केंद्रशासित प्रदेश कायदे (सुधारणा) द्वितीय विधेयक, 2026 चर्चेसाठी घेतली. लोकसभेने 1 डिसेंबर रोजी ही तिन्ही विधेयके मंजूर केली होती, संविधान सुधारणा विधेयक 363 विरुद्ध 166 मतांनी. या आवृत्तीपर्यंत राज्यसभेतील मतदानाचे वृत्त आले नव्हते.",
+      "why": "संविधान सुधारणा दोन्ही सभागृहांत विशेष बहुमताने मंजूर व्हावी लागते, त्यामुळे परिसीमनाशी संबंधित ही विधेयके पुढे जातील की नाही हे राज्यसभेतील मतदान ठरवेल."
+     }
+    }
+   },
+   {
+    "cat": "Executive & Government",
+    "region": "All India",
+    "body": "SEBI",
+    "headline": "SEBI extends its IT and cybersecurity frameworks to subsidiaries of stock exchanges and other market institutions from 1 April 2027",
+    "text": "By a circular dated 1 December, SEBI has extended its IT framework and its Cybersecurity and Cyber Resilience Framework to subsidiaries of Market Infrastructure Institutions (MIIs) that do MII-related work, handle data the MII must manage, or share infrastructure with the parent. Clearing corporations that are themselves MIIs stay under their own frameworks. An MII may seek an exemption for a subsidiary covered only because of shared infrastructure, if compensatory controls are in place; the circular takes effect on 1 April 2027.",
+    "date": "2 Dec 2026",
+    "src": "https://www.livelawbiz.com/securities-law/sebi/securities-and-exchange-board-of-india-it-cybersecurity-framework-to-apply-to-mii-subsidiaries-from-april-2027-560926",
+    "srcName": "LiveLaw Business",
+    "i18n": {
+     "hi": {
+      "body": "SEBI",
+      "headline": "SEBI ने अपने IT और साइबर सुरक्षा ढाँचे को 1 अप्रैल 2027 से स्टॉक एक्सचेंजों व अन्य बाज़ार संस्थाओं की सहायक कंपनियों पर लागू किया",
+      "text": "1 दिसंबर के परिपत्र (circular) द्वारा SEBI ने अपने IT ढाँचे और साइबर सुरक्षा एवं साइबर लचीलापन ढाँचे को उन Market Infrastructure Institutions (MIIs) की सहायक कंपनियों पर लागू कर दिया है जो MII से जुड़ा काम करती हैं, MII का डेटा संभालती हैं या मूल संस्था के साथ बुनियादी ढाँचा साझा करती हैं। जो क्लियरिंग कॉरपोरेशन स्वयं MII हैं, वे अपने अलग ढाँचे के तहत रहेंगे। केवल साझा बुनियादी ढाँचे के कारण दायरे में आने वाली सहायक कंपनी के लिए MII छूट माँग सकती है, बशर्ते वैकल्पिक नियंत्रण मौजूद हों; यह परिपत्र 1 अप्रैल 2027 से लागू होगा।"
+     },
+     "mr": {
+      "body": "SEBI",
+      "headline": "SEBI चे IT आणि सायबर सुरक्षा नियम 1 एप्रिल 2027 पासून स्टॉक एक्सचेंज व इतर बाजार संस्थांच्या उपकंपन्यांना लागू",
+      "text": "1 डिसेंबरच्या परिपत्रकाद्वारे (circular) SEBI ने आपली IT चौकट आणि सायबर सुरक्षा व सायबर लवचिकता चौकट अशा Market Infrastructure Institutions (MIIs) च्या उपकंपन्यांना लागू केली आहे ज्या MII शी संबंधित काम करतात, MII ची माहिती हाताळतात किंवा मूळ संस्थेसोबत पायाभूत सुविधा वापरतात. जी क्लिअरिंग कॉर्पोरेशन्स स्वतःच MII आहेत, त्या त्यांच्या स्वतंत्र चौकटीतच राहतील. केवळ सामायिक पायाभूत सुविधेमुळे कक्षेत येणाऱ्या उपकंपनीसाठी पर्यायी नियंत्रणे असल्यास MII सूट मागू शकते; हे परिपत्रक 1 एप्रिल 2027 पासून लागू होईल."
+     }
+    }
+   },
+   {
+    "cat": "Legal Education & Careers",
+    "region": "Haryana",
+    "body": "O.P. Jindal Global University",
+    "headline": "JGU announces Global Academy for Lawyers and Judges at its first Global Lawyers Fellowship Programme",
+    "text": "O.P. Jindal Global University announced a Global Academy for Lawyers and Judges (GALJ) at its inaugural Global Lawyers Fellowship Programme, being held from 1 to 7 December 2026. The university said it received 1,254 applications and selected 880 fellows. The first cohort includes 12 judges, and nearly 52% of participants are women.",
+    "date": "2 Dec 2026",
+    "src": "https://www.barandbench.com/Law-School/jgu-announces-global-academy-for-lawyers-and-judges-at-first-global-lawyers-fellowship-programme",
+    "srcName": "Bar & Bench",
+    "i18n": {
+     "hi": {
+      "body": "O.P. Jindal Global University",
+      "headline": "JGU ने अपने पहले Global Lawyers Fellowship Programme में वकीलों और न्यायाधीशों के लिए Global Academy की घोषणा की",
+      "text": "O.P. Jindal Global University ने 1 से 7 दिसंबर 2026 तक चल रहे अपने पहले Global Lawyers Fellowship Programme में Global Academy for Lawyers and Judges (GALJ) की घोषणा की। विश्वविद्यालय के अनुसार 1,254 आवेदन आए और 880 फेलो चुने गए। पहले समूह में 12 न्यायाधीश शामिल हैं और लगभग 52% प्रतिभागी महिलाएँ हैं।"
+     },
+     "mr": {
+      "body": "O.P. Jindal Global University",
+      "headline": "JGU कडून पहिल्या Global Lawyers Fellowship Programme मध्ये वकील व न्यायाधीशांसाठी Global Academy ची घोषणा",
+      "text": "O.P. Jindal Global University ने 1 ते 7 डिसेंबर 2026 दरम्यान होत असलेल्या आपल्या पहिल्या Global Lawyers Fellowship Programme मध्ये Global Academy for Lawyers and Judges (GALJ) ची घोषणा केली. विद्यापीठाच्या माहितीनुसार 1,254 अर्ज आले आणि 880 फेलो निवडले गेले. पहिल्या तुकडीत 12 न्यायाधीश असून सुमारे 52% सहभागी महिला आहेत."
+     }
+    }
+   }
+  ]
+ },
+ {
+  "edition": {
    "edition_id": "2026-12-02-am",
    "iso": "2026-12-02",
    "slot": "10 AM",

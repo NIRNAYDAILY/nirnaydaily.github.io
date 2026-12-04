@@ -1,6 +1,116 @@
 [
  {
   "edition": {
+   "dateLong": "Thursday, 3 December 2026",
+   "dateShort": "3 Dec 2026",
+   "window": "Orders and decisions passed or reported between 10:00 AM IST on 2 December 2026 and 10:00 AM IST on 3 December 2026"
+  },
+  "items": [
+   {
+    "tribunal": "NCLAT",
+    "bench": "Principal Bench, New Delhi",
+    "caseName": "State Bank of India and Ors. v. Manoj Kumar Das & Ors.",
+    "citation": "2026 LLBiz NCLAT 460",
+    "caseNo": "I.As. in Comp. App. (AT) (Ins.) Nos. 419, 420 and 440 of 2026",
+    "coram": "Justice Rajesh Bindal (Chairperson), Barun Mitra and Indevar Pandey (Technical Members)",
+    "date": "Reported 2 Dec 2026",
+    "headline": "Jet Airways liquidation: ₹722 crore released to SBI; employees' PF and gratuity dues to be paid",
+    "kind": "Held",
+    "text": "NCLAT directed the liquidator to pay ₹722.13 crore from the sale proceeds to SBI, the largest secured lender, as verified details of other secured creditors were not available; SBI must return any amount later found due to others. It also approved payment of undisputed gratuity and provident fund dues of employees and undisputed costs owed to the Mumbai and Delhi airports, within two weeks.",
+    "tag": "Insolvency / Liquidation",
+    "src": "https://www.livelawbiz.com/ibc/jet-airways-liquidation-nclat-directs-release-of-722-crore-to-sbi-orders-payment-of-employee-dues-560883",
+    "srcName": "LiveLaw Business"
+   },
+   {
+    "tribunal": "NCLT",
+    "bench": "Kolkata",
+    "caseName": "Shib Sanker Mukherji v. Oberoi Hotels Private Ltd",
+    "coram": "Bidisha Banerjee (Judicial Member) and Rekha Kantilal Shah (Technical Member)",
+    "date": "Reported 2 Dec 2026",
+    "headline": "Oberoi Hotels given nine days to reply to former executive's $3 million insolvency plea",
+    "kind": "Pending",
+    "text": "A former senior executive of the Oberoi group has asked NCLT Kolkata to start insolvency proceedings against Oberoi Hotels Private Limited, based on a 2001 agreement promising him $3 million. The tribunal gave the company nine days to file its reply. The company disputes the claim.",
+    "tag": "Insolvency",
+    "src": "https://www.barandbench.com/news/nclt-grants-oberoi-hotels-9-days-to-respond-to-57-crore-insolvency-plea-by-former-executives",
+    "srcName": "Bar & Bench"
+   },
+   {
+    "tribunal": "NCLT",
+    "bench": "New Delhi",
+    "caseName": "Boston Ivy Healthcare Solutions Pvt Ltd v. Delius Pharmaceuticals Pvt Ltd",
+    "coram": "Justice Anupinder Singh Grewal (President) and Ravindra Chaturvedi (Technical Member)",
+    "date": "Reported 2 Dec 2026",
+    "headline": "WhatsApp chats captured after filing do not prove a pre-existing dispute; Delius Pharma admitted to insolvency",
+    "kind": "Held",
+    "text": "The tribunal admitted Delius Pharmaceuticals into insolvency over about ₹3.18 crore of unpaid principal dues. It rejected the plea of a pre-existing dispute based on WhatsApp chats, as the screenshots were taken after the petition was filed and lacked support. Neha Bhasin was appointed interim resolution professional.",
+    "tag": "Insolvency",
+    "src": "https://www.barandbench.com/news/nclt-rejects-whatsapp-chat-defence-admits-delius-pharma-into-insolvency",
+    "srcName": "Bar & Bench"
+   },
+   {
+    "tribunal": "NCLT",
+    "bench": "Mumbai Bench-I",
+    "caseName": "Bharti Airtel Limited v. DSM Infocom Private Limited",
+    "citation": "2026 LLBiz NCLT (MUM) 1221",
+    "caseNo": "CP (IB) No. 779 (MB) 2025",
+    "coram": "Sushil Mahadeorao Kochey (Judicial Member) and Prabhat Kumar (Technical Member)",
+    "date": "Reported 2 Dec 2026",
+    "headline": "Bharti Airtel's ₹5.30 crore insolvency plea against DSM Infocom dismissed as undisputed debt is below ₹1 crore",
+    "kind": "Held",
+    "text": "The tribunal excluded ₹1.37 crore of claimed interest as no contract provided for it, and set aside a disputed ₹3.09 crore adjustment. The remaining undisputed debt of about ₹84.09 lakh was below the ₹1 crore threshold under Section 4 of the IBC, so the petition was dismissed.",
+    "tag": "Insolvency",
+    "src": "https://www.livelawbiz.com/nclt/nclt-mumbai-dismisses-bharti-airtels-530-crore-insolvency-plea-against-dsm-infocom-560984",
+    "srcName": "LiveLaw Business"
+   },
+   {
+    "tribunal": "NCLT",
+    "bench": "New Delhi",
+    "caseName": "Kundra Construction Limited v. Telecommunications Consultants India Limited",
+    "citation": "2026 LLBiz NCLT (DEL) 1216",
+    "caseNo": "C.P. (IB) No. 300 (PB)/2026",
+    "coram": "Justice Anupinder Singh Grewal (Judicial Member) and Ravindra Chaturvedi (Technical Member)",
+    "date": "Decided 1 Dec 2026",
+    "headline": "Insolvency plea against TCIL rejected over pre-existing dispute and limitation",
+    "kind": "Held",
+    "text": "The tribunal rejected an insolvency petition seeking recovery of an alleged ₹1.35 crore operational debt from TCIL. It found a genuine pre-existing dispute over the amount and over a full-and-final settlement undertaking, and held the petition time-barred. It did not decide the merits of the underlying claim.",
+    "tag": "Insolvency",
+    "src": "https://www.livelawbiz.com/nclt/nclt-rejects-insolvency-plea-against-telecommunications-consultants-india-limited-over-pre-existing-dispute-560939",
+    "srcName": "LiveLaw Business"
+   },
+   {
+    "tribunal": "CESTAT",
+    "bench": "Kolkata",
+    "caseName": "Aakam Exim Pvt. Ltd. v. Commissioner of Customs (Port)",
+    "citation": "2026 LLBiz CESTAT(KOL) 687",
+    "caseNo": "Customs Appeal No. 75813 of 2023",
+    "coram": "R. Muralidhar (Judicial Member) and K. Anpazhakan (Technical Member)",
+    "date": "Reported 2 Dec 2026",
+    "headline": "Importer cannot be penalised when Customs itself cleared goods despite FSSAI rejection report",
+    "kind": "Held",
+    "text": "The tribunal set aside a ₹6 lakh redemption fine and ₹5 lakh penalty on a betel nut importer whose consignment Customs had cleared despite an FSSAI rejection report. It found no concealment by the importer and faulted Customs for starting proceedings about a year and a half after clearance. As the goods were already sold, confiscation could not be sustained.",
+    "tag": "Customs",
+    "src": "https://www.livelawbiz.com/custom-excise-service-tax/importer-cannot-be-penalised-for-goods-cleared-by-customs-despite-fssai-rejection-report-560994",
+    "srcName": "LiveLaw Business"
+   },
+   {
+    "tribunal": "CESTAT",
+    "bench": "Kolkata",
+    "caseName": "Flexible Foam Products Pvt. Ltd. v. Commissioner of Central GST & Central Excise, Jamshedpur",
+    "citation": "2026 LLBiz CESTAT(KOL) 684",
+    "caseNo": "Excise Appeal Nos. 75926 and 75928 of 2023",
+    "coram": "Ashok Jindal (Judicial Member) and K. Anpazhakan (Technical Member)",
+    "date": "Decided 1 Dec 2026",
+    "headline": "SSI exemption must be judged separately for each kind of goods made",
+    "kind": "Held",
+    "text": "The tribunal held that SSI exemption under Notification No. 08/2003-CE cannot be denied on all clearances by treating every product alike. Polyurethane foam sheets under Chapter 39 are not eligible, but mattresses and bedding under Chapter 94 are. The ₹53.05 lakh demand and penalties were set aside and the duty on foam sheets alone will be recalculated.",
+    "tag": "Central excise",
+    "src": "https://www.livelawbiz.com/custom-excise-service-tax/cestat-kolkata-holds-ssi-exemption-cannot-be-denied-on-entire-clearances-by-classifying-all-goods-under-chapter-39-560953",
+    "srcName": "LiveLaw Business"
+   }
+  ]
+ },
+ {
+  "edition": {
    "dateLong": "Wednesday, 2 December 2026",
    "dateShort": "2 Dec 2026",
    "window": "Orders and decisions passed or reported between 10:00 AM IST on 1 December 2026 and 10:00 AM IST on 2 December 2026"

@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-04T01:27+05:30",
+ "updated": "2026-12-04T10:35+05:30",
  "news": [
+  {
+   "edition": "2026-12-04-am",
+   "headline": "Supreme Court: extra time to file counter or rejoinder affidavits needs a court order, not a circulated letter",
+   "src": "https://lawbeat.in/top-stories/a-judicial-order-is-required-supreme-court-says-no-circulation-of-letters-to-seek-time-for-counter-or-rejoinder-affidavits-1657464"
+  },
+  {
+   "edition": "2026-12-04-am",
+   "headline": "Suspended Sikkim district judge moves High Court against disciplinary case, seeks ₹5 crore compensation",
+   "src": "https://www.barandbench.com/news/litigation/suspended-sikkim-judge-moves-high-court-alleging-victimisation-after-complaint-against-ex-acj-meenakshi-rai"
+  },
+  {
+   "edition": "2026-12-04-am",
+   "headline": "SCBA rift: 17 of 21 Executive Committee members object to President Pradeep Rai's letter crediting only the Treasurer",
+   "src": "https://www.barandbench.com/news/rift-in-scba-as-17-of-21-executive-committee-members-object-to-president-pradeep-rais-unilateral-letter-on-medical-facility-expansion"
+  },
+  {
+   "edition": "2026-12-04-am",
+   "headline": "Punjab & Haryana HC Bar Association withdraws show-cause notice over Senior Advocates' Association event with CJI",
+   "src": "https://www.barandbench.com/news/punjab-haryana-high-court-bar-association-withdraws-show-cause-notice-against-senior-advocates-association-event"
+  },
+  {
+   "edition": "2026-12-04-am",
+   "headline": "Parliament clears delimitation package: Rajya Sabha passes Constitution (132nd Amendment) Bill 177–65",
+   "src": "https://lawbeat.in/top-stories/women-reservation-after-lok-sabha-rajya-sabha-passes-three-bills-to-expand-legislative-strength-by-50-1657560"
+  },
+  {
+   "edition": "2026-12-04-am",
+   "headline": "Maharashtra brings Social Security Code into force through new State Rules",
+   "src": "https://www.scconline.com/blog/post/2026/12/03/social-security-maharashtra-rules-2026-notified/"
+  },
   {
    "edition": "2026-12-03-am",
    "headline": "CJI Surya Kant lays foundation stone for ₹479-crore lawyers' chambers and arbitration-mediation complex in Delhi",
@@ -450,14 +480,94 @@
    "edition": "2026-11-21-am",
    "headline": "MP High Court flags fake Supreme Court citation in State's reply, warns against unverified AI drafting",
    "src": "https://www.verdictum.in/madhya-pradesh-high-court/piyush-mani-tiwari-v-state-of-madhya-pradesh-and-others-2026mphc-jbp91141-1626095"
-  },
-  {
-   "edition": "2026-10-24-am",
-   "headline": "Tata Memorial Centre invites applications for an Assistant Administrative Officer (Legal) post in Varanasi; apply by 28 October",
-   "src": "https://www.verdictum.in/job-updates/tata-memorial-centre-1624540"
   }
  ],
  "tribunals": [
+  {
+   "edition": "4 Dec 2026",
+   "caseName": "Sunstar Home Appliances Pvt. Ltd. v. Ritu Rastogi",
+   "src": "https://www.livelawbiz.com/ibc/syska-led-cirp-nclat-sets-aside-780-crore-refund-order-against-sunstar-561120"
+  },
+  {
+   "edition": "4 Dec 2026",
+   "caseName": "Chandrashekhar B. Panchal v. CA Vineeta Maheshwari & Ors.",
+   "src": "https://www.livelawbiz.com/ibc/creditors-abstention-from-voting-on-personal-guarantors-repayment-plan-cannot-mean-approval-nclat-561112"
+  },
+  {
+   "edition": "4 Dec 2026",
+   "caseName": "KNAV Corporate Finance v. Brooks Laboratories Limited",
+   "src": "https://www.livelawbiz.com/ibc/nclt-chandigarh-rejects-insolvency-plea-against-brooks-laboratories-561098"
+  },
+  {
+   "edition": "4 Dec 2026",
+   "caseName": "Enertech Distribution Management Pvt. Ltd & IRM Energy Limited",
+   "src": "https://www.livelawbiz.com/company-law/nclt-ahmedabad-approves-enertech-irm-energy-amalgamation-scheme-561107"
+  },
+  {
+   "edition": "4 Dec 2026",
+   "caseName": "Central Coalfields Limited v. Commissioner of CGST & Central Excise, Ranchi",
+   "src": "https://www.livelawbiz.com/custom-excise-service-tax/coal-rejects-used-for-captive-power-generation-must-be-valued-at-cost-plus-10-cestat-kolkata-561106"
+  },
+  {
+   "edition": "4 Dec 2026",
+   "caseName": "Gangotri Metals & Alloys India Pvt. Ltd. v. Commissioner, Customs, Central Excise & Service Tax, Raipur",
+   "src": "https://www.livelawbiz.com/custom-excise-service-tax/shortage-of-raw-material-alone-cannot-establish-its-use-in-manufacture-and-removal-of-finished-goods-561105"
+  },
+  {
+   "edition": "4 Dec 2026",
+   "caseName": "Century Plyboards (India) Ltd.",
+   "src": "https://www.taxscan.in/excise-customs/cenvat-credit-on-special-additional-duty-cannot-be-denied-on-imported-timber-sold-after-sawing-where-vat-is-paid-cestat"
+  },
+  {
+   "edition": "4 Dec 2026",
+   "caseName": "Madan Mohan & Vijay Sharma",
+   "src": "https://www.taxscan.in/excise-customs/burden-of-proof-us-123-customs-act-does-not-shift-without-proof-of-foreign-origin-cestat-sets-aside-confiscation-of-1162g-unmarked-gold-read-order"
+  },
+  {
+   "edition": "4 Dec 2026",
+   "caseName": "Mukesh Hyundai",
+   "src": "https://www.taxscan.in/excise-customs/sales-target-based-incentives-received-by-hyundai-dealer-not-liable-to-service-tax-cestat"
+  },
+  {
+   "edition": "4 Dec 2026",
+   "caseName": "Emmsons International Limited",
+   "src": "https://www.taxscan.in/income-tax/revenue-cannot-sit-in-businessmen-armchair-to-disallow-genuine-retainership-fees-during-financial-distress-us-371-itat-read-order"
+  },
+  {
+   "edition": "4 Dec 2026",
+   "caseName": "Neeraj Rathore",
+   "src": "https://www.taxscan.in/income-tax/no-proof-for-cash-return-of-donation-to-political-parties-notes-donations-paid-via-banking-channels-itat-allows-80ggc-matter-deduction-read-order"
+  },
+  {
+   "edition": "4 Dec 2026",
+   "caseName": "Cane Development Council",
+   "src": "https://www.taxscan.in/income-tax/cane-development-councils-qualify-as-local-authority-us-1020-itat-deletes-addition-on-surplus-and-santage-charges-read-order"
+  },
+  {
+   "edition": "4 Dec 2026",
+   "caseName": "Stackflow Technologies LLP v. Commissioner, CGST, Chandigarh",
+   "src": "https://www.livelawbiz.com/gst-vat-cst/firc-cannot-be-rejected-merely-because-it-carries-registered-office-address-instead-of-principal-place-of-business-561084"
+  },
+  {
+   "edition": "4 Dec 2026",
+   "caseName": "Poonam Rice Industries v. Commissioner of Central Tax",
+   "src": "https://www.livelawbiz.com/gstat/custom-milling-transportation-and-packing-materials-may-form-composite-supply-but-evidence-must-establish-link-561075"
+  },
+  {
+   "edition": "4 Dec 2026",
+   "caseName": "Jai Bhawani Enterprises",
+   "src": "https://www.taxscan.in/gst/suppliers-payment-of-gst-to-government-mandatory-for-itc-eligibility-for-purchasers-us-162c-gstat"
+  },
+  {
+   "edition": "4 Dec 2026",
+   "caseName": "Kappa Traders",
+   "src": "https://www.taxscan.in/gst/authorisation-issued-after-filing-cannot-retrospectively-validate-departmental-gst-appeal-gstat"
+  },
+  {
+   "edition": "4 Dec 2026",
+   "caseName": "Nimish B. Desai v. Rare Townships Private Limited",
+   "src": "https://www.livelawbiz.com/rera/commercial-and-regulatory-risks-are-the-promoters-responsibility-maharashtra-reat-561122"
+  },
   {
    "edition": "3 Dec 2026",
    "caseName": "State Bank of India and Ors. v. Manoj Kumar Das & Ors.",
@@ -632,72 +742,12 @@
    "edition": "28 Nov 2026",
    "caseName": "Optival Health Solutions Private Limited",
    "src": "https://www.taxscan.in/gst/transitional-itc-claims-cannot-be-allowed-solely-on-randomly-selected-invoices-without-corroborating-financial-records-gstat-read-order"
-  },
-  {
-   "edition": "27 Nov 2026",
-   "caseName": "Pashupati Corporation v. Rakesh Dugar & Uttam Tekriwal",
-   "src": "https://livelawbiz.com/ibc/rp-cannot-use-cirp-proceedings-of-a-cd-to-collaterally-challenge-sale-conducted-in-separate-liquidation-nclat-560152"
-  },
-  {
-   "edition": "27 Nov 2026",
-   "caseName": "Microtek International Pvt. Ltd. v. Anil Gupta & Ors.",
-   "src": "https://livelawbiz.com/company-law/taking-ey-benchmarking-report-on-record-in-microtek-oppression-case-causes-no-prejudice-nclat-560170"
-  },
-  {
-   "edition": "27 Nov 2026",
-   "caseName": "Jineshwar Siddagouda Patil v. Jamakhandi Sugars Ltd. & Ors.",
-   "src": "https://livelawbiz.com/company-law/nclt/national-company-law-tribunal-bengaluru-allows-jamakhandi-sugars-egm-keeps-resolution-abeyance-share-payment-verification-560112"
-  },
-  {
-   "edition": "27 Nov 2026",
-   "caseName": "Neyveli Lignite Corporation v. Commissioner of GST & Central Excise",
-   "src": "https://www.livelawbiz.com/service-tax/cestat/service-tax-not-payable-on-free-accommodation-and-other-facilities-provided-to-cisf-personnel-cestat-chennai-560155"
-  },
-  {
-   "edition": "27 Nov 2026",
-   "caseName": "Tirumala Tirupati Devasthanams v. Commissioner of Central Tax, Tirupati - CGST",
-   "src": "https://www.livelawbiz.com/custom-excise-service-tax/cestat-hyderabad-sets-aside-225-crore-service-tax-demand-against-tirumala-tirupati-devasthanam-560164"
-  },
-  {
-   "edition": "27 Nov 2026",
-   "caseName": "Maruti Suzuki India Limited",
-   "src": "https://www.taxscan.in/excise-customs/natural-gas-short-off-take-compensation-eligible-for-cenvat-credit-cestat-allows-maruti-suzukis-appeal-read-order"
-  },
-  {
-   "edition": "27 Nov 2026",
-   "caseName": "Vera Display and Storage Products Private Limited v. The Commissioner of Keralam State GST, Thiruvananthapuram",
-   "src": "https://www.livelawbiz.com/gstat/non-generation-of-e-way-bill-for-igst-paid-imported-goods-a-procedural-lapse-not-tax-evasion-gstat-ernakulam-560189"
-  },
-  {
-   "edition": "27 Nov 2026",
-   "caseName": "Rajnish Jha & Anr. v. Maharashtra Real Estate Regulatory Authority & Ors.",
-   "src": "https://www.livelawbiz.com/rera/two-thirds-homebuyer-consent-not-required-for-promoters-conversion-into-company-if-ownership-remains-unchanged-maharashtra-reat-560144"
-  },
-  {
-   "edition": "27 Nov 2026",
-   "caseName": "Kavita Jalan",
-   "src": "https://www.taxscan.in/income-tax/sale-proceeds-of-flat-given-to-director-by-company-not-taxable-as-other-income-itat-deletes-220-cr-income-tax-addition-read-order"
-  },
-  {
-   "edition": "27 Nov 2026",
-   "caseName": "Kamlesh Chandra",
-   "src": "https://www.taxscan.in/income-tax/advance-payment-by-cheque-before-agreement-itat-directs-adoption-of-stamp-duty-value-on-agreement-date-us-562x-of-income-tax-act-read-order"
-  },
-  {
-   "edition": "27 Nov 2026",
-   "caseName": "Jyotsna Lamps Caps Private Limited",
-   "src": "https://www.taxscan.in/income-tax/capital-gain-taxation-on-sale-of-agri-land-itat-orders-to-reassess-distance-of-land-from-municipal-limits-based-on-rti-record-read-order"
-  },
-  {
-   "edition": "27 Nov 2026",
-   "caseName": "The Institution Management Committee of ITI",
-   "src": "https://www.taxscan.in/income-tax/wrong-itr-form-cannot-deny-s-1023ciiiad-exemption-to-registered-society-itat-allows-2258-lakh-claim-under-income-tax-act-read-order"
   }
  ],
  "latest": {
-  "digest": "3 Dec 2026",
-  "tribunals": "3 Dec 2026",
-  "news": "2026-12-03-am",
+  "digest": "4 Dec 2026",
+  "tribunals": "4 Dec 2026",
+  "news": "2026-12-04-am",
   "careersBooklet": "2026-11-28",
   "careersPool": "2026-11-28"
  }
