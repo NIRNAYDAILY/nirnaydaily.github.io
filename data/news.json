@@ -1,151 +1,192 @@
 {
  "edition": {
-  "edition_id": "2026-12-04-am",
-  "iso": "2026-12-04",
+  "edition_id": "2026-12-05-am",
+  "iso": "2026-12-05",
   "slot": "10 AM",
-  "dateShort": "4 Dec 2026",
-  "dateLong": "Friday, 4 December 2026 · Morning edition",
-  "window": "News from 10:00 AM IST, 3 December to 10:00 AM IST, 4 December 2026"
+  "dateShort": "5 Dec 2026",
+  "dateLong": "Saturday, 5 December 2026 · Morning edition",
+  "window": "News from 10:00 AM IST, 4 December to 10:00 AM IST, 5 December 2026"
  },
  "items": [
   {
    "cat": "Judiciary",
    "region": "All India",
    "body": "Supreme Court of India",
-   "headline": "Supreme Court: extra time to file counter or rejoinder affidavits needs a court order, not a circulated letter",
-   "text": "A Supreme Court Bench of Justices Ujjal Bhuyan and Atul S. Chandurkar has said lawyers can no longer circulate letters to get more time for filing counter affidavits, rejoinder affidavits or additional documents; such time can be given only by a judicial order. Letters may still be circulated for other reasons, such as a counsel being unwell or facing personal difficulty. The direction was given on 30 November in Irshad Khan v. State of U.P., and the Registry has been asked to inform the Supreme Court Bar Association and the Supreme Court Advocates-on-Record Association.",
-   "why": "Lawyers practising in the Supreme Court must now apply to the Bench for more time instead of sending letters.",
-   "date": "3 Dec 2026",
-   "src": "https://lawbeat.in/top-stories/a-judicial-order-is-required-supreme-court-says-no-circulation-of-letters-to-seek-time-for-counter-or-rejoinder-affidavits-1657464",
-   "srcName": "LawBeat",
+   "headline": "Supreme Court sets up five-judge Constitution Bench to decide validity of 2023 law on appointing Election Commissioners",
+   "text": "The Supreme Court has formed a Constitution Bench of Justices MM Sundresh, Manoj Misra, Prasanna B Varale, Vijay Bishnoi and Devendra Kumar Upadhyaya to examine the Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023. The petitioners object that the Act leaves the Chief Justice of India off the selection committee, which now has the Prime Minister, a Union Minister he nominates and the Leader of Opposition. The Bench will begin hearing the case on 8 December.",
+   "why": "The ruling will decide who picks India's election commissioners and whether the 2023 law can stand.",
+   "date": "4 Dec 2026",
+   "src": "https://www.livelaw.in/top-stories/supreme-court-constitutes-5-judge-constitution-bench-to-hear-challenge-to-election-commission-appointments-act-561278",
+   "srcName": "LiveLaw",
    "i18n": {
     "hi": {
-     "body": "सर्वोच्च न्यायालय",
-     "headline": "सर्वोच्च न्यायालय: जवाबी या प्रत्युत्तर हलफ़नामा दाखिल करने के लिए अतिरिक्त समय के लिए अदालत का आदेश ज़रूरी, पत्र भेजना नहीं चलेगा",
-     "text": "सर्वोच्च न्यायालय की Justices Ujjal Bhuyan और Atul S. Chandurkar की पीठ ने कहा है कि वकील अब जवाबी हलफ़नामा, प्रत्युत्तर हलफ़नामा या अतिरिक्त दस्तावेज़ दाखिल करने का समय पाने के लिए पत्र सर्कुलेट नहीं कर सकते; ऐसा समय केवल न्यायिक आदेश से ही मिलेगा। पत्र भेजने की व्यवस्था अन्य कारणों के लिए बनी रहेगी, जैसे वकील की तबीयत ख़राब होना या निजी असुविधा। यह निर्देश 30 नवंबर को Irshad Khan v. State of U.P. मामले में दिया गया और रजिस्ट्री को Supreme Court Bar Association तथा Supreme Court Advocates-on-Record Association को सूचित करने को कहा गया है।",
-     "why": "सर्वोच्च न्यायालय में प्रैक्टिस करने वाले वकीलों को अब अधिक समय के लिए पत्र भेजने के बजाय पीठ के सामने आवेदन करना होगा।"
+     "body": "Supreme Court of India",
+     "headline": "चुनाव आयुक्तों की नियुक्ति से जुड़े 2023 के क़ानून की वैधता तय करने के लिए सर्वोच्च न्यायालय ने पाँच न्यायाधीशों की संविधान पीठ बनाई",
+     "text": "सर्वोच्च न्यायालय ने Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023 की जाँच के लिए Justices MM Sundresh, Manoj Misra, Prasanna B Varale, Vijay Bishnoi और Devendra Kumar Upadhyaya की संविधान पीठ बनाई है। याचिकाकर्ताओं की आपत्ति है कि इस क़ानून में भारत के मुख्य न्यायाधीश को चयन समिति से बाहर रखा गया है; अब समिति में प्रधानमंत्री, उनके द्वारा नामित एक केंद्रीय मंत्री और विपक्ष के नेता हैं। पीठ 8 दिसंबर से मामले की सुनवाई शुरू करेगी।",
+     "why": "यह फ़ैसला तय करेगा कि भारत के चुनाव आयुक्तों को कौन चुनेगा और 2023 का क़ानून टिकेगा या नहीं।"
     },
     "mr": {
-     "body": "सर्वोच्च न्यायालय",
-     "headline": "सर्वोच्च न्यायालय: उत्तरादाखल किंवा प्रत्युत्तर प्रतिज्ञापत्रासाठी जादा वेळ हवा असल्यास न्यायालयाचा आदेश आवश्यक, पत्र पाठवून चालणार नाही",
-     "text": "सर्वोच्च न्यायालयाच्या Justices Ujjal Bhuyan आणि Atul S. Chandurkar यांच्या खंडपीठाने सांगितले की वकिलांना आता उत्तरादाखल प्रतिज्ञापत्र, प्रत्युत्तर प्रतिज्ञापत्र किंवा अतिरिक्त कागदपत्रे दाखल करण्यासाठी वेळ मिळवण्यासाठी पत्र फिरवता येणार नाही; असा वेळ फक्त न्यायिक आदेशानेच मिळेल. वकील आजारी असणे किंवा वैयक्तिक अडचण अशा इतर कारणांसाठी पत्र पाठवण्याची पद्धत चालू राहील. हा निर्देश 30 नोव्हेंबर रोजी Irshad Khan v. State of U.P. प्रकरणात देण्यात आला असून रजिस्ट्रीला Supreme Court Bar Association आणि Supreme Court Advocates-on-Record Association यांना कळवण्यास सांगितले आहे.",
-     "why": "सर्वोच्च न्यायालयात काम करणाऱ्या वकिलांना आता जादा वेळेसाठी पत्र पाठवण्याऐवजी खंडपीठासमोर अर्ज करावा लागेल."
+     "body": "Supreme Court of India",
+     "headline": "निवडणूक आयुक्तांच्या नियुक्तीविषयीच्या 2023 च्या कायद्याची वैधता ठरवण्यासाठी सर्वोच्च न्यायालयाचे पाच न्यायाधीशांचे घटनापीठ स्थापन",
+     "text": "सर्वोच्च न्यायालयाने Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023 ची तपासणी करण्यासाठी Justices MM Sundresh, Manoj Misra, Prasanna B Varale, Vijay Bishnoi आणि Devendra Kumar Upadhyaya यांचे घटनापीठ स्थापन केले आहे. या कायद्यात भारताच्या सरन्यायाधीशांना निवड समितीतून वगळले आहे, असा याचिकाकर्त्यांचा आक्षेप आहे; सध्या समितीत पंतप्रधान, त्यांनी नामनिर्देशित केलेले एक केंद्रीय मंत्री आणि विरोधी पक्षनेते आहेत. घटनापीठ 8 डिसेंबरपासून सुनावणी सुरू करेल.",
+     "why": "भारताचे निवडणूक आयुक्त कोण निवडणार आणि 2023 चा कायदा टिकणार का, हे या निकालातून ठरेल."
     }
    }
   },
   {
    "cat": "Judiciary",
-   "region": "Sikkim",
-   "body": "Sikkim High Court",
-   "headline": "Suspended Sikkim district judge moves High Court against disciplinary case, seeks ₹5 crore compensation",
-   "text": "Suspended District and Sessions Judge Prajwal Khatiwada has asked the Sikkim High Court to quash the disciplinary proceedings against him and award ₹5 crore for alleged harassment and damage to his reputation. He says the action began after he complained in December 2025 about his treatment by Justice Meenakshi Madan Rai, now Chief Justice of the Patna High Court. A charge memo with 33 articles was issued in September 2026 and he was suspended on 4 November.",
-   "date": "3 Dec 2026",
-   "src": "https://www.barandbench.com/news/litigation/suspended-sikkim-judge-moves-high-court-alleging-victimisation-after-complaint-against-ex-acj-meenakshi-rai",
-   "srcName": "Bar & Bench",
-   "i18n": {
-    "hi": {
-     "body": "Sikkim High Court",
-     "headline": "निलंबित सिक्किम ज़िला न्यायाधीश ने अनुशासनात्मक कार्यवाही के ख़िलाफ़ उच्च न्यायालय का रुख़ किया, ₹5 करोड़ मुआवज़ा माँगा",
-     "text": "निलंबित ज़िला एवं सत्र न्यायाधीश Prajwal Khatiwada ने Sikkim High Court से अपने ख़िलाफ़ चल रही अनुशासनात्मक कार्यवाही रद्द करने और कथित उत्पीड़न तथा प्रतिष्ठा को हुए नुक़सान के लिए ₹5 करोड़ मुआवज़ा देने की माँग की है। उनका कहना है कि यह कार्रवाई दिसंबर 2025 में Justice Meenakshi Madan Rai, जो अब Patna High Court की मुख्य न्यायाधीश हैं, के व्यवहार के बारे में उनकी शिकायत के बाद शुरू हुई। सितंबर 2026 में उन्हें 33 आरोपों वाला आरोप-पत्र दिया गया और 4 नवंबर को उन्हें निलंबित कर दिया गया।"
-    },
-    "mr": {
-     "body": "Sikkim High Court",
-     "headline": "निलंबित सिक्कीम जिल्हा न्यायाधीशांची शिस्तभंग कारवाईविरोधात उच्च न्यायालयात धाव, ₹5 कोटी भरपाईची मागणी",
-     "text": "निलंबित जिल्हा व सत्र न्यायाधीश Prajwal Khatiwada यांनी Sikkim High Court कडे आपल्याविरुद्धची शिस्तभंग कारवाई रद्द करावी आणि कथित छळ व प्रतिष्ठेच्या नुकसानीसाठी ₹5 कोटी भरपाई द्यावी, अशी मागणी केली आहे. डिसेंबर 2025 मध्ये Justice Meenakshi Madan Rai (आता Patna High Court च्या मुख्य न्यायाधीश) यांच्या वागणुकीबद्दल तक्रार केल्यानंतर ही कारवाई सुरू झाली, असे त्यांचे म्हणणे आहे. सप्टेंबर 2026 मध्ये त्यांना 33 आरोपांचे दोषारोपपत्र देण्यात आले आणि 4 नोव्हेंबर रोजी त्यांना निलंबित करण्यात आले."
-    }
-   }
-  },
-  {
-   "cat": "Bar & Bar Councils",
-   "region": "All India",
-   "body": "Supreme Court Bar Association",
-   "headline": "SCBA rift: 17 of 21 Executive Committee members object to President Pradeep Rai's letter crediting only the Treasurer",
-   "text": "Most members of the Supreme Court Bar Association's Executive Committee have objected to President Pradeep Kumar Rai's letter that gave Treasurer Reepak Kansal sole credit for expanding medical facilities on the Supreme Court premises. A circular issued by Secretary Pragya Baghel on 3 December said the work was the joint effort of the previous and present committees, including meetings with CJI Surya Kant. It added that letters on personal letterheads, even with the SCBA logo, are not official communications of the Association.",
-   "date": "3 Dec 2026",
-   "src": "https://www.barandbench.com/news/rift-in-scba-as-17-of-21-executive-committee-members-object-to-president-pradeep-rais-unilateral-letter-on-medical-facility-expansion",
-   "srcName": "Bar & Bench",
-   "i18n": {
-    "hi": {
-     "body": "Supreme Court Bar Association",
-     "headline": "SCBA में मतभेद: कार्यकारी समिति के 21 में से 17 सदस्यों ने केवल कोषाध्यक्ष को श्रेय देने वाले अध्यक्ष Pradeep Rai के पत्र पर आपत्ति जताई",
-     "text": "Supreme Court Bar Association की कार्यकारी समिति के अधिकांश सदस्यों ने अध्यक्ष Pradeep Kumar Rai के उस पत्र पर आपत्ति जताई है, जिसमें सर्वोच्च न्यायालय परिसर में चिकित्सा सुविधाओं के विस्तार का पूरा श्रेय कोषाध्यक्ष Reepak Kansal को दिया गया था। सचिव Pragya Baghel द्वारा 3 दिसंबर को जारी परिपत्र में कहा गया कि यह पिछली और वर्तमान समितियों का संयुक्त प्रयास था, जिसमें CJI Surya Kant से मुलाक़ातें भी शामिल थीं। परिपत्र में यह भी कहा गया कि निजी लेटरहेड पर जारी पत्र, भले ही उन पर SCBA का लोगो हो, एसोसिएशन का आधिकारिक संचार नहीं माने जाएँगे।"
-    },
-    "mr": {
-     "body": "Supreme Court Bar Association",
-     "headline": "SCBA मध्ये मतभेद: कार्यकारी समितीच्या 21 पैकी 17 सदस्यांचा फक्त खजिनदाराला श्रेय देणाऱ्या अध्यक्ष Pradeep Rai यांच्या पत्राला आक्षेप",
-     "text": "Supreme Court Bar Association च्या कार्यकारी समितीच्या बहुतांश सदस्यांनी अध्यक्ष Pradeep Kumar Rai यांच्या पत्राला आक्षेप घेतला आहे, ज्यात सर्वोच्च न्यायालय परिसरातील वैद्यकीय सुविधांच्या विस्ताराचे संपूर्ण श्रेय खजिनदार Reepak Kansal यांना देण्यात आले होते. सचिव Pragya Baghel यांनी 3 डिसेंबर रोजी काढलेल्या परिपत्रकात हे काम मागील आणि सध्याच्या समित्यांचे एकत्रित प्रयत्न असल्याचे आणि त्यात CJI Surya Kant यांच्याशी झालेल्या भेटींचाही समावेश असल्याचे म्हटले आहे. वैयक्तिक लेटरहेडवरील पत्रे, त्यावर SCBA चा लोगो असला तरी, असोसिएशनचा अधिकृत पत्रव्यवहार मानला जाणार नाही, असेही परिपत्रकात म्हटले आहे."
-    }
-   }
-  },
-  {
-   "cat": "Bar & Bar Councils",
-   "region": "Punjab & Haryana",
-   "body": "Punjab and Haryana High Court Bar Association",
-   "headline": "Punjab & Haryana HC Bar Association withdraws show-cause notice over Senior Advocates' Association event with CJI",
-   "text": "The Punjab and Haryana High Court Bar Association has withdrawn the show-cause notice it issued over the Senior Advocates' Association's event on 5 December, which CJI Surya Kant and two other Supreme Court judges are expected to attend. In reply, Senior Advocate Vikas Chatrath said senior advocates remain part of the Bar Association and the event is an academic one organised in their individual capacity. Accepting the reply, the Association withdrew the notice, though its Secretary said there is only one Bar Association.",
-   "why": "This ends the dispute over the notice reported earlier this week, so the event can go ahead without a clash.",
+   "region": "Bihar",
+   "body": "Supreme Court of India",
+   "headline": "Supreme Court refuses urgent hearing for Bihar judicial officers disputing Higher Judicial Service seniority list",
+   "text": "A Bench of CJI Surya Kant and Justices Joymalya Bagchi and V Mohana declined to list urgently a plea by promotee judicial officers in Bihar who say they have been placed below direct recruits in the Higher Judicial Service seniority list. The CJI again criticised serving judicial officers for coming to the Court individually over service matters despite being told not to. The issue falls within the long-running All India Judges Association case, in which a Constitution Bench laid down a uniform four-point roster for District Judge seniority in November 2025.",
    "date": "4 Dec 2026",
-   "src": "https://www.barandbench.com/news/punjab-haryana-high-court-bar-association-withdraws-show-cause-notice-against-senior-advocates-association-event",
+   "src": "https://www.barandbench.com/news/supreme-court-refuses-urgent-hearing-in-bihar-judges-plea-questioning-seniority-list",
    "srcName": "Bar & Bench",
    "i18n": {
     "hi": {
-     "body": "Punjab and Haryana High Court Bar Association",
-     "headline": "Punjab & Haryana HC Bar Association ने CJI वाले Senior Advocates' Association कार्यक्रम पर जारी कारण बताओ नोटिस वापस लिया",
-     "text": "Punjab and Haryana High Court Bar Association ने Senior Advocates' Association के 5 दिसंबर के कार्यक्रम को लेकर जारी कारण बताओ नोटिस वापस ले लिया है; इस कार्यक्रम में CJI Surya Kant और सर्वोच्च न्यायालय के दो अन्य न्यायाधीशों के शामिल होने की उम्मीद है। अपने जवाब में वरिष्ठ अधिवक्ता Vikas Chatrath ने कहा कि वरिष्ठ अधिवक्ता बार एसोसिएशन का ही हिस्सा हैं और यह एक शैक्षणिक कार्यक्रम है, जिसे वे व्यक्तिगत हैसियत से आयोजित कर रहे हैं। जवाब स्वीकार करते हुए एसोसिएशन ने नोटिस वापस लिया, हालाँकि उसके सचिव ने कहा कि बार एसोसिएशन केवल एक ही है।",
-     "why": "इस हफ़्ते की शुरुआत में जारी नोटिस से उठा विवाद अब शांत हुआ है और कार्यक्रम बिना टकराव के हो सकेगा।"
+     "body": "Supreme Court of India",
+     "headline": "उच्च न्यायिक सेवा की वरिष्ठता सूची पर आपत्ति करने वाले बिहार के न्यायिक अधिकारियों की याचिका पर सर्वोच्च न्यायालय ने तुरंत सुनवाई से इनकार किया",
+     "text": "CJI Surya Kant तथा Justices Joymalya Bagchi और V Mohana की पीठ ने बिहार के पदोन्नत न्यायिक अधिकारियों की याचिका को तुरंत सूचीबद्ध करने से इनकार कर दिया; इन अधिकारियों का कहना है कि उच्च न्यायिक सेवा की वरिष्ठता सूची में उन्हें सीधी भर्ती वाले अधिकारियों से नीचे रखा गया है। CJI ने फिर कहा कि मना करने के बावजूद सेवारत न्यायिक अधिकारी सेवा संबंधी मामलों को लेकर अलग-अलग अदालत आ रहे हैं। यह मुद्दा लंबे समय से चल रहे All India Judges Association मामले का हिस्सा है, जिसमें नवंबर 2025 में संविधान पीठ ने ज़िला न्यायाधीशों की वरिष्ठता के लिए एक समान चार-बिंदु रोस्टर तय किया था।"
     },
     "mr": {
-     "body": "Punjab and Haryana High Court Bar Association",
-     "headline": "Punjab & Haryana HC Bar Association ने CJI उपस्थित राहणाऱ्या Senior Advocates' Association कार्यक्रमावरील कारणे दाखवा नोटीस मागे घेतली",
-     "text": "Punjab and Haryana High Court Bar Association ने Senior Advocates' Association च्या 5 डिसेंबरच्या कार्यक्रमाबाबत दिलेली कारणे दाखवा नोटीस मागे घेतली आहे; या कार्यक्रमाला CJI Surya Kant आणि सर्वोच्च न्यायालयाचे आणखी दोन न्यायाधीश उपस्थित राहणे अपेक्षित आहे. आपल्या उत्तरात ज्येष्ठ वकील Vikas Chatrath यांनी सांगितले की ज्येष्ठ वकील बार असोसिएशनचाच भाग आहेत आणि हा शैक्षणिक कार्यक्रम ते वैयक्तिक पातळीवर आयोजित करत आहेत. उत्तर स्वीकारून असोसिएशनने नोटीस मागे घेतली, मात्र बार असोसिएशन एकच आहे, असे तिच्या सचिवांनी म्हटले.",
-     "why": "या आठवड्याच्या सुरुवातीला दिलेल्या नोटिशीमुळे निर्माण झालेला वाद आता मिटला असून कार्यक्रम संघर्षाशिवाय पार पडू शकेल."
+     "body": "Supreme Court of India",
+     "headline": "उच्च न्यायिक सेवेच्या ज्येष्ठता यादीवर आक्षेप घेणाऱ्या बिहारच्या न्यायिक अधिकाऱ्यांच्या याचिकेवर तातडीची सुनावणी घेण्यास सर्वोच्च न्यायालयाचा नकार",
+     "text": "CJI Surya Kant आणि Justices Joymalya Bagchi व V Mohana यांच्या खंडपीठाने बिहारमधील पदोन्नत न्यायिक अधिकाऱ्यांची याचिका तातडीने सूचीबद्ध करण्यास नकार दिला; उच्च न्यायिक सेवेच्या ज्येष्ठता यादीत आपल्याला थेट भरती झालेल्या अधिकाऱ्यांच्या खाली ठेवले आहे, असे या अधिकाऱ्यांचे म्हणणे आहे. मनाई करूनही सेवेतील न्यायिक अधिकारी सेवाविषयक प्रश्नांसाठी वैयक्तिकरीत्या न्यायालयात येत असल्याबद्दल CJI यांनी पुन्हा नाराजी व्यक्त केली. हा मुद्दा दीर्घकाळ चाललेल्या All India Judges Association प्रकरणाचा भाग असून त्यात नोव्हेंबर 2025 मध्ये घटनापीठाने जिल्हा न्यायाधीशांच्या ज्येष्ठतेसाठी एकसमान चार-बिंदू रोस्टर ठरवला होता."
     }
    }
   },
   {
-   "cat": "Legislature",
-   "region": "All India",
-   "body": "Rajya Sabha",
-   "headline": "Parliament clears delimitation package: Rajya Sabha passes Constitution (132nd Amendment) Bill 177–65",
-   "text": "On 3 December the Rajya Sabha passed the Constitution (132nd Amendment) Bill, 2026 by 177 votes to 65, clearing the two-thirds mark, along with the Delimitation (Second) Bill, 2026 and the Union Territories Laws (Amendment) Second Bill, 2026. The package raises the maximum strength of the Lok Sabha to 850 and of State Assemblies to 650, gives every State and UT 50% more Lok Sabha seats and keeps States' relative shares fixed until 2051. A Delimitation Commission will redraw constituencies on the latest Census figures and reserve seats for women by rotation.",
-   "why": "The amendment now needs ratification by at least half of the State legislatures before it can go to the President for assent.",
-   "date": "3 Dec 2026",
-   "src": "https://lawbeat.in/top-stories/women-reservation-after-lok-sabha-rajya-sabha-passes-three-bills-to-expand-legislative-strength-by-50-1657560",
+   "cat": "Judiciary",
+   "region": "Madhya Pradesh",
+   "body": "Madhya Pradesh High Court",
+   "headline": "MP High Court tells State that lack of resources is no excuse for denying judges safe housing; asks for 'Judicial Enclaves' plan",
+   "text": "In a suo motu case on the housing and security of district judges, a Bench of Justices Anand Pathak and B. P. Sharma has asked the Chief Secretary to file a fresh affidavit, with the Law Department, on providing accommodation and setting up 'Judicial Enclaves' for judicial officers. Registry figures show 1,361 government houses and 414 rented houses in use, while 2 district courts and 38 tehsil courts work from other departments' buildings. Security is to be based on actual threat, reviewed jointly by the Principal District Judge and the District SP; the case will be heard again in the week starting 14 December.",
+   "date": "4 Dec 2026",
+   "src": "https://lawbeat.in/news-updates/lack-of-resources-is-no-excuse-for-denying-judges-safe-housing-mp-high-court-tells-state-1657897",
    "srcName": "LawBeat",
    "i18n": {
     "hi": {
-     "body": "राज्यसभा",
-     "headline": "संसद से परिसीमन पैकेज पास: राज्यसभा ने संविधान (132वाँ संशोधन) विधेयक 177–65 से पारित किया",
-     "text": "3 दिसंबर को राज्यसभा ने संविधान (132वाँ संशोधन) विधेयक, 2026 को 177 के मुक़ाबले 65 मतों से, दो-तिहाई बहुमत के साथ पारित किया; साथ ही Delimitation (Second) Bill, 2026 और Union Territories Laws (Amendment) Second Bill, 2026 भी पारित हुए। इनसे लोकसभा की अधिकतम सदस्य संख्या 850 और राज्य विधानसभाओं की 650 होगी, हर राज्य और केंद्र शासित प्रदेश की लोकसभा सीटें 50% बढ़ेंगी और राज्यों का आपसी अनुपात 2051 तक स्थिर रहेगा। एक परिसीमन आयोग नवीनतम जनगणना के आंकड़ों के आधार पर निर्वाचन क्षेत्र फिर से तय करेगा और महिलाओं के लिए सीटें बारी-बारी से आरक्षित करेगा।",
-     "why": "संविधान संशोधन को राष्ट्रपति की स्वीकृति के लिए भेजे जाने से पहले अब कम से कम आधे राज्य विधानमंडलों की पुष्टि चाहिए।"
+     "body": "Madhya Pradesh High Court",
+     "headline": "मध्य प्रदेश उच्च न्यायालय ने राज्य से कहा, संसाधनों की कमी न्यायाधीशों को सुरक्षित आवास न देने का बहाना नहीं; 'Judicial Enclaves' की योजना माँगी",
+     "text": "ज़िला न्यायाधीशों के आवास और सुरक्षा से जुड़े स्वतः संज्ञान मामले में Justices Anand Pathak और B. P. Sharma की पीठ ने मुख्य सचिव से कहा है कि वे विधि विभाग के साथ मिलकर न्यायिक अधिकारियों को आवास देने और 'Judicial Enclaves' बनाने के क़दमों पर नया हलफ़नामा दें। रजिस्ट्री के आँकड़ों के अनुसार 1,361 सरकारी और 414 किराए के मकान उपयोग में हैं, जबकि 2 ज़िला अदालतें और 38 तहसील अदालतें दूसरे विभागों की इमारतों में चल रही हैं। सुरक्षा वास्तविक ख़तरे के आधार पर दी जाएगी, जिसकी समीक्षा प्रधान ज़िला न्यायाधीश और ज़िला SP मिलकर करेंगे; मामले की अगली सुनवाई 14 दिसंबर से शुरू होने वाले सप्ताह में होगी।"
     },
     "mr": {
-     "body": "राज्यसभा",
-     "headline": "संसदेत परिसीमन विधेयके मंजूर: राज्यसभेने संविधान (132 वी दुरुस्ती) विधेयक 177–65 ने मंजूर केले",
-     "text": "3 डिसेंबर रोजी राज्यसभेने संविधान (132 वी दुरुस्ती) विधेयक, 2026 हे 177 विरुद्ध 65 मतांनी, दोन-तृतीयांश बहुमताने मंजूर केले; त्यासोबत Delimitation (Second) Bill, 2026 आणि Union Territories Laws (Amendment) Second Bill, 2026 ही विधेयकेही मंजूर झाली. यामुळे लोकसभेची कमाल सदस्यसंख्या 850 आणि राज्य विधानसभांची 650 होईल, प्रत्येक राज्य व केंद्रशासित प्रदेशाच्या लोकसभा जागा 50% वाढतील आणि राज्यांचे परस्पर प्रमाण 2051 पर्यंत कायम राहील. परिसीमन आयोग ताज्या जनगणनेच्या आकडेवारीच्या आधारे मतदारसंघांची फेररचना करेल आणि महिलांसाठी जागा आळीपाळीने राखीव ठेवेल.",
-     "why": "ही घटनादुरुस्ती राष्ट्रपतींच्या संमतीसाठी पाठवण्यापूर्वी आता किमान निम्म्या राज्य विधिमंडळांची मान्यता आवश्यक आहे."
+     "body": "Madhya Pradesh High Court",
+     "headline": "संसाधनांची कमतरता हे न्यायाधीशांना सुरक्षित निवास न देण्याचे कारण नाही, मध्य प्रदेश उच्च न्यायालयाचे राज्याला निर्देश; 'Judicial Enclaves' चा आराखडा मागवला",
+     "text": "जिल्हा न्यायाधीशांच्या निवास व सुरक्षेविषयीच्या स्वतःहून दाखल प्रकरणात Justices Anand Pathak आणि B. P. Sharma यांच्या खंडपीठाने मुख्य सचिवांना विधी विभागाशी समन्वय साधून न्यायिक अधिकाऱ्यांना निवासस्थान देणे आणि 'Judicial Enclaves' उभारण्याबाबतच्या उपाययोजनांवर नवे प्रतिज्ञापत्र दाखल करण्यास सांगितले आहे. रजिस्ट्रीच्या आकडेवारीनुसार 1,361 सरकारी आणि 414 भाड्याची घरे वापरात आहेत, तर 2 जिल्हा न्यायालये आणि 38 तहसील न्यायालये इतर विभागांच्या इमारतींमध्ये चालतात. सुरक्षा प्रत्यक्ष धोक्याच्या आधारे दिली जाईल आणि त्याचा आढावा प्रधान जिल्हा न्यायाधीश व जिल्हा SP संयुक्तपणे घेतील; पुढील सुनावणी 14 डिसेंबरपासून सुरू होणाऱ्या आठवड्यात होईल."
     }
    }
   },
   {
-   "cat": "Executive & Government",
-   "region": "Maharashtra",
-   "body": "Government of Maharashtra",
-   "headline": "Maharashtra brings Social Security Code into force through new State Rules",
-   "text": "The Maharashtra government has notified the Social Security (Maharashtra) Rules, 2026 under the Code on Social Security, 2020, in force from 1 December 2026. They set up boards for unorganised and building workers, require cess to be paid within 60 days with 1% monthly interest on delay, require gratuity claims to be decided within six months, and create a Maharashtra Social Security Fund for unorganised workers. The Rules replace older State rules on employees' insurance courts, maternity benefit, gratuity, unorganised workers and workmen's compensation.",
-   "date": "3 Dec 2026",
-   "src": "https://www.scconline.com/blog/post/2026/12/03/social-security-maharashtra-rules-2026-notified/",
+   "cat": "Judiciary",
+   "region": "Andaman and Nicobar Islands",
+   "body": "Calcutta High Court",
+   "headline": "Calcutta High Court seeks administrative action against Port Blair judge who copied a set-aside decree in the same case",
+   "text": "A Division Bench of Justices Ravi Kishan Kapur and Uday Kumar found that an Additional District Judge in Port Blair passed a land-compensation decree of about ₹28 crore in December 2025 that largely copied the court's own 2022 decree in the same case, which had already been set aside, down to its grammatical errors. The Bench set aside the decree, sent the case back for a fresh hearing within eight weeks, and asked that the matter be placed before the High Court's Administrative Committee for action against the judicial officer.",
+   "date": "4 Dec 2026",
+   "src": "https://www.barandbench.com/news/litigation/calcutta-high-court-recommends-action-against-judge-for-copying-earlier-decree-in-same-case",
+   "srcName": "Bar & Bench",
+   "i18n": {
+    "hi": {
+     "body": "Calcutta High Court",
+     "headline": "उसी मामले में रद्द हो चुकी डिक्री की नक़ल करने वाले Port Blair के न्यायाधीश पर Calcutta High Court ने प्रशासनिक कार्रवाई की सिफ़ारिश की",
+     "text": "Justices Ravi Kishan Kapur और Uday Kumar की खंडपीठ ने पाया कि Port Blair के एक अपर ज़िला न्यायाधीश ने दिसंबर 2025 में लगभग ₹28 करोड़ की भूमि-मुआवज़ा डिक्री पारित की, जो उसी मामले में अदालत की 2022 की डिक्री की लगभग हूबहू नक़ल थी, यहाँ तक कि उसकी व्याकरण की गलतियाँ भी; वह डिक्री पहले ही रद्द हो चुकी थी। पीठ ने डिक्री रद्द कर दी, मामले को आठ सप्ताह में नई सुनवाई के लिए वापस भेजा और कहा कि न्यायिक अधिकारी के ख़िलाफ़ कार्रवाई के लिए यह मामला उच्च न्यायालय की प्रशासनिक समिति के सामने रखा जाए।"
+    },
+    "mr": {
+     "body": "Calcutta High Court",
+     "headline": "त्याच प्रकरणातील रद्द झालेल्या हुकूमनाम्याची नक्कल करणाऱ्या Port Blair च्या न्यायाधीशावर प्रशासकीय कारवाईची Calcutta High Court ची शिफारस",
+     "text": "Justices Ravi Kishan Kapur आणि Uday Kumar यांच्या खंडपीठाला असे आढळले की Port Blair येथील एका अतिरिक्त जिल्हा न्यायाधीशांनी डिसेंबर 2025 मध्ये सुमारे ₹28 कोटींचा जमीन-भरपाई हुकूमनामा दिला, जो त्याच प्रकरणातील न्यायालयाच्या 2022 च्या, आधीच रद्द झालेल्या हुकूमनाम्याची व्याकरणाच्या चुकांसह जवळपास नक्कल होता. खंडपीठाने हा हुकूमनामा रद्द केला, प्रकरण आठ आठवड्यांत नव्याने सुनावणीसाठी परत पाठवले आणि न्यायिक अधिकाऱ्यावर कारवाईसाठी हे प्रकरण उच्च न्यायालयाच्या प्रशासकीय समितीसमोर ठेवण्यास सांगितले."
+    }
+   }
+  },
+  {
+   "cat": "Judiciary",
+   "region": "All India",
+   "body": "Supreme Court of India",
+   "headline": "Police excesses have got worse in 2026, says Justice Ujjal Bhuyan; calls 'encounter philosophy' criminal",
+   "text": "Delivering the Justice KT Desai Memorial Lecture at the Bombay High Court, Supreme Court judge Justice Ujjal Bhuyan said custodial violence and encounter killings remain a grave concern nearly three decades after the D.K. Basu guidelines, and that matters have worsened this year. He said investigating agencies cannot act as judges by treating accused persons as guilty, as this undermines the presumption of innocence and the separation of powers. He also spoke about the Manipur violence and the Supreme Court's response to it.",
+   "date": "4 Dec 2026",
+   "src": "https://www.livelaw.in/top-stories/justice-ujjal-bhuyan-human-rights-justice-kt-desai-lecture-561266",
+   "srcName": "LiveLaw",
+   "i18n": {
+    "hi": {
+     "body": "Supreme Court of India",
+     "headline": "Justice Ujjal Bhuyan ने कहा, 2026 में पुलिस ज़्यादतियाँ और बढ़ीं; 'एनकाउंटर की सोच' को आपराधिक बताया",
+     "text": "Bombay High Court में Justice KT Desai Memorial Lecture देते हुए सर्वोच्च न्यायालय के न्यायाधीश Justice Ujjal Bhuyan ने कहा कि D.K. Basu दिशानिर्देशों के लगभग तीन दशक बाद भी हिरासत में हिंसा और एनकाउंटर हत्याएँ गंभीर चिंता बनी हुई हैं, और इस साल हालात और बिगड़े हैं। उन्होंने कहा कि जाँच एजेंसियाँ आरोपियों को दोषी मानकर ख़ुद न्यायाधीश नहीं बन सकतीं, क्योंकि इससे निर्दोषता की धारणा और शक्तियों के पृथक्करण को चोट पहुँचती है। उन्होंने मणिपुर हिंसा और उस पर सर्वोच्च न्यायालय की कार्रवाई का भी ज़िक्र किया।"
+    },
+    "mr": {
+     "body": "Supreme Court of India",
+     "headline": "2026 मध्ये पोलिसांचे अतिरेक आणखी वाढले, Justice Ujjal Bhuyan यांचे मत; 'एन्काउंटरची मानसिकता' गुन्हेगारी असल्याचे प्रतिपादन",
+     "text": "Bombay High Court येथे Justice KT Desai Memorial Lecture देताना सर्वोच्च न्यायालयाचे न्यायाधीश Justice Ujjal Bhuyan म्हणाले की D.K. Basu मार्गदर्शक तत्त्वांना जवळपास तीन दशके उलटूनही कोठडीतील हिंसा आणि एन्काउंटरमधील हत्या ही गंभीर चिंता कायम असून यंदा परिस्थिती आणखी बिघडली आहे. आरोपींना दोषी मानून तपास यंत्रणा स्वतःच न्यायाधीश बनू शकत नाहीत, कारण त्यामुळे निर्दोषत्वाचे गृहीतक आणि अधिकारांचे विभाजन यांना धक्का बसतो, असे त्यांनी सांगितले. त्यांनी मणिपूरमधील हिंसाचार आणि त्यावरील सर्वोच्च न्यायालयाच्या कारवाईचाही उल्लेख केला."
+    }
+   }
+  },
+  {
+   "cat": "Bar & Bar Councils",
+   "region": "Uttar Pradesh",
+   "body": "Allahabad High Court",
+   "headline": "Allahabad High Court: advocates must not post social media videos in band and gown or wear them at police stations and public offices",
+   "text": "Justice Arun Kumar Singh Deshwal has laid down six guidelines on advocates' conduct, saying lawyers should not wear the band or gown in public places, including police stations and government offices, and should not post or forward videos in robes for self-promotion, soliciting clients or scandalising judges. When appearing before a police or public officer who is not acting judicially, an advocate has no special right of audience, and a lawyer who assaults an official or damages public property loses the protection given to advocates. The order in Devendra Kumar v. State of UP relies on a Bar Council of India circular of 17 July on social media conduct; the same Bench also criticised the High Court Bar Association's President and Secretary for asking lawyers to disrupt its proceedings.",
+   "why": "Advocates in Uttar Pradesh face a clear court-laid code on robes, social media and dealings with police.",
+   "date": "4 Dec 2026",
+   "src": "https://www.barandbench.com/news/litigation/advocates-cannot-post-videos-on-social-media-wearing-band-and-gown-allahabad-high-court",
+   "srcName": "Bar & Bench",
+   "i18n": {
+    "hi": {
+     "body": "Allahabad High Court",
+     "headline": "Allahabad High Court: अधिवक्ता बैंड और गाउन पहनकर सोशल मीडिया वीडियो न डालें, न ही थानों और सरकारी दफ़्तरों में इन्हें पहनें",
+     "text": "Justice Arun Kumar Singh Deshwal ने अधिवक्ताओं के आचरण पर छह दिशानिर्देश तय किए हैं; इनके अनुसार वकील थानों और सरकारी दफ़्तरों समेत सार्वजनिक स्थानों पर बैंड या गाउन न पहनें, और ख़ुद के प्रचार, मुवक्किल जुटाने या न्यायाधीशों को बदनाम करने के लिए वकीली पोशाक में वीडियो न डालें, न आगे भेजें। न्यायिक काम न कर रहे पुलिस या सरकारी अधिकारी के सामने अधिवक्ता को सुनवाई का कोई विशेष अधिकार नहीं है, और किसी अधिकारी पर हमला करने या सार्वजनिक संपत्ति को नुक़सान पहुँचाने वाला वकील अधिवक्ता को मिलने वाला संरक्षण खो देता है। Devendra Kumar v. State of UP में दिया गया यह आदेश सोशल मीडिया आचरण पर Bar Council of India के 17 जुलाई के परिपत्र पर आधारित है; इसी पीठ ने अपनी कार्यवाही बाधित करने के लिए वकीलों से कहने पर हाईकोर्ट बार एसोसिएशन के अध्यक्ष और सचिव की आलोचना भी की।",
+     "why": "उत्तर प्रदेश के अधिवक्ताओं के लिए अब वकीली पोशाक, सोशल मीडिया और पुलिस से व्यवहार पर अदालत की स्पष्ट आचार-संहिता है।"
+    },
+    "mr": {
+     "body": "Allahabad High Court",
+     "headline": "Allahabad High Court: वकिलांनी बँड व गाऊन घालून सोशल मीडियावर व्हिडिओ टाकू नयेत, पोलीस ठाणी व सरकारी कार्यालयांतही ते घालू नयेत",
+     "text": "Justice Arun Kumar Singh Deshwal यांनी वकिलांच्या वर्तनाबाबत सहा मार्गदर्शक तत्त्वे घालून दिली आहेत; त्यानुसार वकिलांनी पोलीस ठाणी व सरकारी कार्यालयांसह सार्वजनिक ठिकाणी बँड किंवा गाऊन घालू नये, आणि स्वतःच्या प्रसिद्धीसाठी, पक्षकार मिळवण्यासाठी किंवा न्यायाधीशांची बदनामी करण्यासाठी वकिली पोशाखातील व्हिडिओ टाकू किंवा पुढे पाठवू नयेत. न्यायिक काम करत नसलेल्या पोलीस किंवा सरकारी अधिकाऱ्यासमोर वकिलाला म्हणणे मांडण्याचा कोणताही विशेष अधिकार नाही, आणि अधिकाऱ्यावर हल्ला करणारा किंवा सार्वजनिक मालमत्तेचे नुकसान करणारा वकील वकिलांना मिळणारे संरक्षण गमावतो. Devendra Kumar v. State of UP मधील हा आदेश सोशल मीडियावरील वर्तनाबाबतच्या Bar Council of India च्या 17 जुलैच्या परिपत्रकावर आधारित आहे; याच खंडपीठाने कामकाजात अडथळा आणण्यास वकिलांना सांगितल्याबद्दल हायकोर्ट बार असोसिएशनच्या अध्यक्ष व सचिवांवरही टीका केली.",
+     "why": "उत्तर प्रदेशातील वकिलांसाठी आता वकिली पोशाख, सोशल मीडिया आणि पोलिसांशी व्यवहार याबाबत न्यायालयाने ठरवलेली स्पष्ट आचारसंहिता आहे."
+    }
+   }
+  },
+  {
+   "cat": "Bar & Bar Councils",
+   "region": "Delhi",
+   "body": "Co-ordination Committee of All District Court Bar Associations of Delhi",
+   "headline": "Delhi district Bar Associations challenge traffic-challan rule that lets officials decide disputes and requires 50% pre-deposit",
+   "text": "The Delhi High Court has issued notice to the Centre and the Delhi government on a PIL by the Co-ordination Committee of All District Court Bar Associations of Delhi against Rule 167 of the Central Motor Vehicles Rules, 1989, as amended on 20 January 2026. The rule lets government-appointed officials decide disputed traffic challans and requires motorists to deposit 50 per cent of the challan amount before going to court, which the lawyers say ties access to justice to the ability to pay. A Bench of Acting Chief Justice Nitin Wasudeo Sambre and Justice Sanjay Sharma has listed the case on 27 January.",
+   "date": "4 Dec 2026",
+   "src": "https://www.barandbench.com/news/bar-associations-move-delhi-high-court-against-rules-allowing-government-officials-to-decide-traffic-challan-disputes",
+   "srcName": "Bar & Bench",
+   "i18n": {
+    "hi": {
+     "body": "Co-ordination Committee of All District Court Bar Associations of Delhi",
+     "headline": "दिल्ली के ज़िला बार एसोसिएशनों ने ट्रैफ़िक चालान नियम को चुनौती दी, जिसमें अधिकारी विवाद तय करते हैं और 50% पहले जमा करना होता है",
+     "text": "Delhi High Court ने Co-ordination Committee of All District Court Bar Associations of Delhi की जनहित याचिका पर केंद्र और दिल्ली सरकार को नोटिस जारी किया है; याचिका 20 जनवरी 2026 को संशोधित Central Motor Vehicles Rules, 1989 के नियम 167 के ख़िलाफ़ है। यह नियम सरकार द्वारा नियुक्त अधिकारियों को विवादित ट्रैफ़िक चालान तय करने का अधिकार देता है और अदालत जाने से पहले चालान की 50 प्रतिशत राशि जमा करना ज़रूरी करता है, जिसके बारे में वकीलों का कहना है कि इससे न्याय तक पहुँच भुगतान की क्षमता पर निर्भर हो जाती है। कार्यवाहक मुख्य न्यायाधीश Nitin Wasudeo Sambre और Justice Sanjay Sharma की पीठ ने मामले को 27 जनवरी को सूचीबद्ध किया है।"
+    },
+    "mr": {
+     "body": "Co-ordination Committee of All District Court Bar Associations of Delhi",
+     "headline": "अधिकाऱ्यांना वाद निकाली काढण्याचा अधिकार देणाऱ्या आणि 50% आगाऊ रक्कम भरायला लावणाऱ्या वाहतूक चलन नियमाला दिल्लीतील जिल्हा बार असोसिएशनचे आव्हान",
+     "text": "Delhi High Court ने Co-ordination Committee of All District Court Bar Associations of Delhi च्या जनहित याचिकेवर केंद्र आणि दिल्ली सरकारला नोटीस बजावली आहे; ही याचिका 20 जानेवारी 2026 रोजी सुधारित केलेल्या Central Motor Vehicles Rules, 1989 मधील नियम 167 विरोधात आहे. हा नियम सरकारने नेमलेल्या अधिकाऱ्यांना वादग्रस्त वाहतूक चलनांवर निर्णय घेण्याचा अधिकार देतो आणि न्यायालयात जाण्यापूर्वी चलनाच्या रकमेच्या 50 टक्के रक्कम जमा करणे बंधनकारक करतो; त्यामुळे न्याय मिळणे पैसे भरण्याच्या क्षमतेवर अवलंबून राहते, असे वकिलांचे म्हणणे आहे. कार्यवाहक मुख्य न्यायाधीश Nitin Wasudeo Sambre आणि Justice Sanjay Sharma यांच्या खंडपीठाने पुढील सुनावणी 27 जानेवारीला ठेवली आहे."
+    }
+   }
+  },
+  {
+   "cat": "Bar & Bar Councils",
+   "region": "Delhi",
+   "body": "Bar Council of Delhi",
+   "headline": "Bar Council of Delhi revises fees for enrolment-related services; transfer and notary NOCs now cost ₹10,000",
+   "text": "The Bar Council of Delhi has notified revised charges for 16 categories of services, including certificates, NOCs, voluntary suspension or cancellation of enrolment and filing of complaints. The notice is dated 2 December, follows approval at the Council's 20 November meeting, and the new charges apply from 3 December. The NOC for transferring enrolment to or from Delhi and the NOC for notary have each been fixed at ₹10,000.",
+   "date": "4 Dec 2026",
+   "src": "https://www.scconline.com/blog/post/2026/12/04/bar-council-of-delhi-revises-service-charges-for-enrolment-nocs-and-certificates/",
    "srcName": "SCC Online",
    "i18n": {
     "hi": {
-     "body": "Government of Maharashtra",
-     "headline": "महाराष्ट्र ने नए राज्य नियमों के ज़रिए सामाजिक सुरक्षा संहिता लागू की",
-     "text": "महाराष्ट्र सरकार ने Code on Social Security, 2020 के तहत Social Security (Maharashtra) Rules, 2026 की अधिसूचना जारी की है, जो 1 दिसंबर 2026 से लागू हैं। इनमें असंगठित और भवन निर्माण श्रमिकों के लिए बोर्ड बनाए गए हैं, उपकर 60 दिनों में भरना होगा और देरी पर हर महीने 1% ब्याज लगेगा, ग्रेच्युटी के दावे छह महीने में तय करने होंगे, और असंगठित श्रमिकों के लिए Maharashtra Social Security Fund बनाया गया है। ये नियम कर्मचारी बीमा अदालतों, मातृत्व लाभ, ग्रेच्युटी, असंगठित श्रमिकों और कामगार मुआवज़े से जुड़े पुराने राज्य नियमों की जगह लेते हैं।"
+     "body": "Bar Council of Delhi",
+     "headline": "Bar Council of Delhi ने नामांकन से जुड़ी सेवाओं की फ़ीस बदली; स्थानांतरण और नोटरी NOC अब ₹10,000 में",
+     "text": "Bar Council of Delhi ने 16 तरह की सेवाओं के लिए संशोधित शुल्क की अधिसूचना जारी की है, जिनमें प्रमाणपत्र, NOC, नामांकन का स्वैच्छिक निलंबन या रद्दीकरण और शिकायत दर्ज करना शामिल हैं। यह सूचना 2 दिसंबर की है, काउंसिल की 20 नवंबर की बैठक में मंज़ूरी के बाद जारी हुई है, और नए शुल्क 3 दिसंबर से लागू हैं। दिल्ली से या दिल्ली में नामांकन स्थानांतरण के NOC और नोटरी के NOC में से हर एक का शुल्क ₹10,000 तय किया गया है।"
     },
     "mr": {
-     "body": "Government of Maharashtra",
-     "headline": "महाराष्ट्रात नव्या राज्य नियमांद्वारे सामाजिक सुरक्षा संहिता लागू",
-     "text": "महाराष्ट्र सरकारने Code on Social Security, 2020 अंतर्गत Social Security (Maharashtra) Rules, 2026 ची अधिसूचना काढली असून हे नियम 1 डिसेंबर 2026 पासून लागू आहेत. यात असंघटित आणि बांधकाम कामगारांसाठी मंडळे स्थापन केली आहेत, उपकर 60 दिवसांत भरावा लागेल आणि उशीर झाल्यास दरमहा 1% व्याज लागेल, ग्रॅच्युइटीचे दावे सहा महिन्यांत निकाली काढावे लागतील, तसेच असंघटित कामगारांसाठी Maharashtra Social Security Fund तयार करण्यात आला आहे. हे नियम कर्मचारी विमा न्यायालये, मातृत्व लाभ, ग्रॅच्युइटी, असंघटित कामगार आणि कामगार भरपाईविषयीच्या जुन्या राज्य नियमांची जागा घेतात."
+     "body": "Bar Council of Delhi",
+     "headline": "Bar Council of Delhi कडून नोंदणीसंबंधित सेवांच्या शुल्कात बदल; हस्तांतरण व नोटरी NOC आता ₹10,000",
+     "text": "Bar Council of Delhi ने 16 प्रकारच्या सेवांसाठी सुधारित शुल्काची अधिसूचना काढली आहे; यात प्रमाणपत्रे, NOC, नोंदणीचे स्वेच्छेने निलंबन किंवा रद्द करणे आणि तक्रार दाखल करणे यांचा समावेश आहे. ही सूचना 2 डिसेंबरची असून कौन्सिलच्या 20 नोव्हेंबरच्या बैठकीतील मंजुरीनंतर काढण्यात आली आहे आणि नवे शुल्क 3 डिसेंबरपासून लागू आहे. दिल्लीतून किंवा दिल्लीत नोंदणी हस्तांतरणाच्या NOC साठी आणि नोटरीच्या NOC साठी प्रत्येकी ₹10,000 शुल्क ठरवण्यात आले आहे."
     }
    }
   }

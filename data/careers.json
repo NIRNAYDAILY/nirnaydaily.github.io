@@ -1,48 +1,48 @@
 {
  "edition": {
   "title": "Nirnay Daily",
-  "vol": "Vol. I · No. 5",
+  "vol": "Vol. I · No. 6",
   "badge": "",
-  "iso": "2026-11-28",
-  "dateLong": "Saturday, 28 November 2026",
-  "dateShort": "28 Nov 2026",
-  "window": "Openings and exams found between 21 November and 28 November 2026, plus anything with a last date in the next 30 days",
+  "iso": "2026-12-05",
+  "dateLong": "Saturday, 5 December 2026",
+  "dateShort": "5 Dec 2026",
+  "window": "Openings and exams found between 28 November and 5 December 2026, plus anything with a last date in the next 30 days",
   "next": "Next edition: Saturday at 10:00 AM IST",
   "audience": "Law jobs, exams and LLM admissions for final-year students and fresh graduates of 3-year LLB and 5-year integrated law programmes",
   "subtitle": "Careers Edition · Weekly",
   "script": "निर्णय"
  },
  "feature": {
-  "kicker": "Judiciary eligibility",
-  "headline": "Four months left in the Supreme Court's no-practice window for Civil Judge exams",
-  "text": "Under the Supreme Court's Bhumika Trust judgment of 21 August 2026, all law graduates may apply to Civil Judge (Junior Division) notifications issued up to 31 March 2027 and are deemed to have one year of practice. Notifications issued from 1 April 2027 will require one year of actual practice in the District Courts, so the transition window matters for this year's final-year students and new graduates. Some notifications set their own cut-off on the date of the law degree, so read each notification's eligibility clause before applying.",
+  "kicker": "Judicial services",
+  "headline": "Uttar Pradesh opens Civil Judge (Junior Division) applications to 21 December",
+  "text": "The Uttar Pradesh Public Service Commission has advertised the U.P. Judicial Service Civil Judge (Junior Division) Examination 2026 (Advt. No. A-6/E-1/2026, dated 20 November 2026). Online applications and fee payment are open until 21 December 2026. Because the advertisement was issued before 31 March 2027, the Supreme Court's Bhumika Trust judgment lets all law graduates apply without a practice certificate, which makes this one of the largest openings for this year's final-year students and new graduates. Read the detailed advertisement for the number of posts, the age limit and the fee.",
   "points": [
-   "Notifications up to 31 Mar 2027: all law graduates eligible, deemed one year of practice, no separate practice certificate (para 73(i)).",
-   "Selected candidates serve one year as Trainee Judicial Officers at the State Judicial Academy, then one year of structured law clerkship, before regular appointment (paras 73(ii)-(iv)).",
-   "Notifications on or after 1 Apr 2027: a certificate of one year of actual practice is required (para 74)."
+   "Apply online from 20 November to 21 December 2026; fee reconciliation and corrections are allowed until 28 December.",
+   "You need a UPPSC One Time Registration (OTR) number first; it is the only registration number UPPSC accepts for its posts.",
+   "Bhumika Trust (SC, 21 Aug 2026): notifications issued up to 31 March 2027 need no prior practice; from 1 April 2027 one year of actual practice is required."
   ],
-  "src": "https://api.sci.gov.in/supremecourt/2025/62949/62949_2025_1_1501_73791_Judgement_21-Aug-2026.pdf",
-  "srcName": "Supreme Court of India, Bhumika Trust v. Union of India, 2026 INSC 904 (21 Aug 2026)"
+  "src": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
+  "srcName": "Uttar Pradesh Public Service Commission: All Notifications (Advt. No. A-6/E-1/2026)"
  },
  "highlights": [
   {
-   "label": "Closing 30 Nov",
-   "text": "Last days for the Andhra Pradesh High Court's Civil Judge (Junior Division) exam (119 posts) and the Telangana High Court's Research Assistant (Law) posts.",
+   "label": "Closing soon",
+   "text": "EXIM Bank wants 10 Management Trainees (Legal), LLB with 60%, final-year students eligible, ₹65,000 stipend; apply by 11 December. NITI Aayog's December internship window closes on 10 December.",
+   "ref": "govt"
+  },
+  {
+   "label": "Judiciary",
+   "text": "UPPSC's Civil Judge (Junior Division) exam 2026 is open to all law graduates; apply online by 21 December.",
    "ref": "judiciary"
   },
   {
    "label": "New",
-   "text": "NLSIU Bengaluru wants a Research Associate (LLB/BA LLB, 55%) for its 'Freedom from Violence' project; apply by 3 December, 5 PM.",
-   "ref": "private"
-  },
-  {
-   "label": "LL.M.",
-   "text": "Symbiosis LL.M. applications close 4 December; MIT-WPU takes LL.M. applications until 14 December.",
-   "ref": "llm"
+   "text": "Orissa High Court is engaging Research Assistants (LLB, under 33): online applications 1–15 December, screening test and interview.",
+   "ref": "judiciary"
   },
   {
    "label": "Fellowship",
-   "text": "PRS LAMP Fellowship 2027–28 applications open on 29 November and close on 19 December.",
+   "text": "PRS LAMP Fellowship 2027–28 applications are open until 19 December; MIT-WPU takes LL.M. applications until 14 December.",
    "ref": "private"
   }
  ],
@@ -54,82 +54,86 @@
    "intro": "Judge-track openings and court research roles. Research and clerkship posts are the best first step for fresh graduates aiming at the bench.",
    "items": [
     {
-     "name": "Civil Judge (Junior Division), 2026",
-     "org": "High Court of Andhra Pradesh, Amaravati",
+     "name": "Civil Judge (Junior Division): U.P. Judicial Service Examination 2026",
+     "org": "Uttar Pradesh Public Service Commission, Prayagraj · Advt. No. A-6/E-1/2026",
      "sector": "Government",
-     "status": "Closing soon",
-     "eligibility": "<b>Law graduates</b>. Check the official notification for the practice requirement, age limit and fee before applying.",
+     "status": "Open",
+     "eligibility": "<b>Law graduates</b>. Under the Supreme Court's Bhumika Trust judgment (21 Aug 2026), <b>all law graduates may apply to Civil Judge notifications issued up to 31 March 2027</b>; check the UPPSC advertisement for the age limit, fee and other conditions.",
      "facts": [
       {
-       "k": "Posts",
-       "v": "119"
-      },
-      {
-       "k": "Notified",
-       "v": "25 Sep 2026 (Notification No. 118/2026)"
+       "k": "Advertised",
+       "v": "20 Nov 2026"
       },
       {
        "k": "Applications opened",
-       "v": "1 Oct 2026"
+       "v": "20 Nov 2026 (online, through the UPPSC OTR number)"
       },
       {
        "k": "Last date",
-       "v": "30 Nov 2026 (extended again)",
-       "iso": "2026-11-30"
+       "v": "21 Dec 2026 (application and fee)",
+       "iso": "2026-12-21"
+      },
+      {
+       "k": "Fee reconciliation / corrections",
+       "v": "Until 28 Dec 2026"
       }
      ],
-     "note": "The High Court extended the online application deadline a second time, to 30 November 2026, by a notice dated 6 November 2026; its recruitment page shows no further extension as of 28 November. Read the notification's eligibility clause, including the date by which your law degree must have been obtained, before applying.",
+     "note": "UPPSC's official notifications page lists this advertisement as live, with online applications from 20 November to 21 December 2026. Candidates must first have a One Time Registration (OTR) number, which UPPSC uses as the only registration number for all its posts. Read the detailed advertisement for the number of posts and the eligibility clause before applying.",
      "links": [
       {
-       "label": "Recruitment page",
-       "url": "https://aphc.gov.in/recruitments.php?year=2026",
+       "label": "UPPSC notifications (apply online)",
+       "url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
        "primary": true
       },
       {
-       "label": "Extension notice, 6 Nov 2026 (PDF)",
-       "url": "https://aphc.gov.in/docs/notification_1793977011_0.pdf"
+       "label": "Advertisement A-6/E-1/2026",
+       "url": "https://uppsc.up.nic.in/OuterPages/View_Advertisement.aspx?ID=406&flag=E"
       }
      ],
-     "added": "2026-09-28"
+     "added": "2026-12-05"
     },
     {
-     "name": "Research Assistant (Law), High Court and State Judicial Academy",
-     "org": "High Court for the State of Telangana, Hyderabad · Notification No. 29/S0/2026",
+     "name": "Research Assistant (short-term contract), High Court of Orissa",
+     "org": "High Court of Orissa, Cuttack · Advertisement No. 08/2026",
      "sector": "Government",
-     "status": "Closing soon",
-     "eligibility": "<b>3-year or 5-year law degree passed within the 2 years before 27 Oct 2026</b>; under 30 years of age as on 1 July; working knowledge of legal databases (Manupatra, SCC Online and similar).",
+     "status": "Open",
+     "eligibility": "<b>LLB or 5-year integrated law degree</b> (BCI / Bar Council of Odisha recognised) held <b>on or before the date of the written test</b>; under 33 years of age as on 1 Jan 2026; working knowledge of computers and online legal databases.",
      "facts": [
       {
-       "k": "Posts",
-       "v": "16 (14 with High Court Judges, 2 at the Telangana State Judicial Academy)"
+       "k": "Advertised",
+       "v": "26 Nov 2026"
       },
       {
-       "k": "Tenure",
-       "v": "1 year, contract"
-      },
-      {
-       "k": "Notified",
-       "v": "27 Oct 2026"
+       "k": "Applications open",
+       "v": "1 Dec 2026, 11:00 AM (online only)"
       },
       {
        "k": "Last date",
-       "v": "30 Nov 2026, 5 PM (application must reach the High Court)",
-       "iso": "2026-11-30"
+       "v": "15 Dec 2026, 11:59 PM",
+       "iso": "2026-12-15"
+      },
+      {
+       "k": "Selection",
+       "v": "100-mark objective screening test (45% to qualify, 0.25 negative marking) + 20-mark interview"
+      },
+      {
+       "k": "Posts / pay",
+       "v": "Not stated in the advertisement; a merit panel valid for one year is prepared"
       }
      ],
-     "note": "Offline only: download the form from the High Court website and send it by registered post with acknowledgement due to the Registrar General, with attested certificates and ID. The notice does not state the pay.",
+     "note": "Apply through the High Court website: Recruitment Corner, then Examination Portal, then 'Engagement of Research Assistants (Advertisement No. 08 of 2026)'. The test covers General English and aptitude plus the Constitution, CPC, BNS, BNSS, BSA, Contract Act, Arbitration Act, NI Act, POCSO, DV Act and JJ Act. Research Assistants may not practise in any court while engaged; test dates will be posted on the website.",
      "links": [
       {
-       "label": "Official notification (PDF)",
-       "url": "https://tg.tshc.gov.in/documents/splofficer_2026_10_28T17_09_48.pdf",
+       "label": "Official advertisement (PDF)",
+       "url": "https://orissahighcourt.nic.in/uploads/recruitment/recruitment-1795747532.pdf",
        "primary": true
       },
       {
-       "label": "High Court recruitment notices",
-       "url": "https://tshc.gov.in/showChildDocTypes?id=95"
+       "label": "Recruitment Corner",
+       "url": "https://www.orissahighcourt.nic.in/recruitment-corner/"
       }
      ],
-     "added": "2026-11-21"
+     "added": "2026-12-05"
     },
     {
      "name": "Civil Judge (Junior Division): Odisha Judicial Service",
@@ -206,7 +210,7 @@
     "title": "Also open, but they need practice experience",
     "list": [
      {
-      "text": "High Court of Jammu & Kashmir and Ladakh: District Judge (Entry Level), 16 posts by direct recruitment from the Bar (practice required); last date for online applications extended again by Notice No. 284 of 2026 dated 21 Nov 2026, check the notice for the current date",
+      "text": "High Court of Jammu & Kashmir and Ladakh: District Judge (Entry Level), 16 posts by direct recruitment from the Bar (practice required); last date for online applications extended again by a notice dated 27 Nov 2026, check the notice for the current date",
       "url": "https://jkhighcourt.nic.in/notice.php"
      }
     ]
@@ -222,7 +226,7 @@
      "name": "NITI Aayog Internship Scheme",
      "org": "NITI Aayog, Government of India, New Delhi",
      "sector": "Government",
-     "status": "Open",
+     "status": "Closing soon",
      "eligibility": "Students who have finished the <b>2nd year of a bachelor's course</b> (85% in Class XII), or <b>recent graduates with 70% cumulative marks</b> whose results came out no more than six months before the internship month.",
      "facts": [
       {
@@ -247,7 +251,7 @@
        "v": "None (unpaid)"
       }
      ],
-     "note": "The December window covers internships starting from February 2027. Apply only through the online link on NITI Aayog's internship page.",
+     "note": "The December window (1–10 December 2026) is for internships starting from February 2027. NITI Aayog's internship page still says the online link is open from the 1st to the 10th of every month; apply only through that link.",
      "links": [
       {
        "label": "Official internship page",
@@ -260,6 +264,53 @@
       }
      ],
      "added": "2026-11-21"
+    },
+    {
+     "name": "Management Trainee (Legal)",
+     "org": "Export-Import Bank of India (EXIM Bank), Mumbai · Advt. No. HRM/MT/M/2026-27/05",
+     "sector": "Government",
+     "status": "Closing soon",
+     "eligibility": "<b>LLB with at least 60%</b> (for a 3-year LLB, 60% in graduation and LLB); age 21–28 as on 1 Nov 2026 (SC/ST 33, OBC-NCL 31). <b>Final-year students may apply</b> if they finish their final exams by May 2027.",
+     "facts": [
+      {
+       "k": "Posts",
+       "v": "10 MT (Legal), out of 90 Management Trainee posts"
+      },
+      {
+       "k": "Applications opened",
+       "v": "27 Nov 2026"
+      },
+      {
+       "k": "Last date",
+       "v": "11 Dec 2026 (application and fee)",
+       "iso": "2026-12-11"
+      },
+      {
+       "k": "Stipend",
+       "v": "₹65,000 a month during 1-year training; then Deputy Manager (JM-I)"
+      },
+      {
+       "k": "Fee",
+       "v": "₹600 (General/OBC); ₹100 (SC/ST/PwBD/EWS/women)"
+      },
+      {
+       "k": "Written test",
+       "v": "December 2026 (tentative); date on the call letter"
+      }
+     ],
+     "note": "Selection is a 100-mark written test (a compulsory case study plus 6 of 8 subject questions) and an interview in Mumbai and/or New Delhi, weighted 70:30. Selected trainees sign a ₹3 lakh service bond covering the training year and five years as Deputy Manager. Final-year candidates must show the degree by the joining date, no later than 30 June 2027.",
+     "links": [
+      {
+       "label": "Official advertisement (PDF)",
+       "url": "https://www.eximbankindia.in/sites/default/files/2026-11/MT%20%20M%20Recruitment%20Advertisement%2012-11-2026%201.pdf",
+       "primary": true
+      },
+      {
+       "label": "EXIM Bank careers",
+       "url": "https://www.eximbankindia.in/careers"
+      }
+     ],
+     "added": "2026-12-05"
     }
    ]
   },
@@ -317,49 +368,6 @@
    "intro": "Where you can apply for an LLM starting in 2027. NLU seats open now through CLAT PG and AILET; Maharashtra's state and private colleges usually open later, so they are tracked here until their official notices appear.",
    "items": [
     {
-     "name": "LL.M. at Symbiosis Law School, Pune",
-     "org": "Symbiosis International (Deemed University) · private",
-     "sector": "Private",
-     "status": "Closing soon",
-     "eligibility": "3-year or 5-year LLB with 50% (SC/ST 45%); <b>final-year students may apply</b>. Selection: Symbiosis AIAT (70%) plus an online personal interaction (30%).",
-     "facts": [
-      {
-       "k": "Apply online",
-       "v": "1 Sep – 4 Dec 2026"
-      },
-      {
-       "k": "Last date",
-       "v": "4 Dec 2026 (application and fee)",
-       "iso": "2026-12-04"
-      },
-      {
-       "k": "AIAT (online test)",
-       "v": "19 Dec 2026, 9:00–10:45 AM"
-      },
-      {
-       "k": "Personal interaction",
-       "v": "4–5 Jan 2027 (online)"
-      },
-      {
-       "k": "Fee (2026–27)",
-       "v": "₹2,70,000 a year · AIAT registration ₹2,150 + ₹1,000 per institute"
-      }
-     ],
-     "note": "One-year LL.M. for 2027–28 with 12 specialisations; a specialisation runs only with at least 5 admissions. The official dates are marked tentative.",
-     "links": [
-      {
-       "label": "Official LLM admissions page",
-       "url": "https://www.symlaw.ac.in/llm-admissions-process.php",
-       "primary": true
-      },
-      {
-       "label": "Apply online",
-       "url": "https://siu27.ishinfo.com/SLSLLMY27/Register/Index.aspx"
-      }
-     ],
-     "added": "2026-09-25"
-    },
-    {
      "name": "LL.M. at MIT-WPU Faculty of Law, Pune",
      "org": "MIT World Peace University, Pune · private",
      "sector": "Private",
@@ -380,7 +388,7 @@
        "v": "₹2,00,000 a year + ₹25,000 refundable deposit"
       }
      ],
-     "note": "The official programme page lists 14 December 2026 as the last date to apply; apply through the page's Apply Now button.",
+     "note": "The official programme page still lists 14 December 2026 as the last date to apply (checked 5 December); apply through the page's Apply Now button.",
      "links": [
       {
        "label": "Official LLM page",
@@ -402,7 +410,7 @@
        "v": "Not yet published"
       }
      ],
-     "note": "The university usually runs its LL.M. CET in the first half of the year; no 2027–28 notice had appeared on its Department of Law announcements page by 28 November 2026. Watch the university's admissions notices.",
+     "note": "The university usually runs its LL.M. CET in the first half of the year; its Department announcements page still showed only older LL.M. CET notices and no 2027–28 notice on 5 December 2026. Watch the university's admissions notices.",
      "links": [
       {
        "label": "University of Mumbai",
@@ -452,7 +460,7 @@
        "v": "Not yet published"
       }
      ],
-     "note": "The official portal still showed the 2026 cycle on 28 November 2026.",
+     "note": "The official LL.M. page still showed 'Admission Closed' with 2026 documents on 5 December 2026; no 2027 dates yet.",
      "links": [
       {
        "label": "Official LLM portal",
@@ -507,47 +515,35 @@
    "intro": "Private jobs, fellowships and internships, taken only from the employer's own website. Big firms do not always post fresher roles publicly, so their official application portals are listed below.",
    "items": [
     {
-     "name": "Research Associate, 'Freedom from Violence' project",
-     "org": "National Law School of India University, Bengaluru",
+     "name": "LAMP Fellowship 2027–28",
+     "org": "PRS Legislative Research, New Delhi · private",
      "sector": "Fellowship",
-     "status": "Closing soon",
-     "eligibility": "<b>BA LLB, BBA LLB or LLB</b>, or a master's in social sciences, gender studies, public policy or an allied field, <b>with at least 55% marks</b>. An LL.M. gets added weightage; research experience is preferred, not required.",
+     "status": "Open",
+     "eligibility": "Indian citizens <b>born on or after 1 June 2001</b> with a <b>bachelor's degree in any discipline</b>, or who will have finished their final bachelor's exams before the fellowship begins; you work with a Member of Parliament for a year.",
      "facts": [
       {
-       "k": "Posts",
-       "v": "1, full-time contract"
+       "k": "Applications",
+       "v": "Open now (opened 29 Nov 2026)"
       },
       {
-       "k": "Tenure",
-       "v": "6 months, based in Bengaluru"
-      },
-      {
-       "k": "Funded by",
-       "v": "Ministry of Panchayati Raj, under the Nirbhaya Fund"
-      },
-      {
-       "k": "Pay",
-       "v": "As per qualifications and University norms (not stated)"
-      },
-      {
-       "k": "Last date",
-       "v": "3 Dec 2026, 5 PM IST",
-       "iso": "2026-12-03"
+       "k": "Deadline",
+       "v": "19 Dec 2026, 11:59 PM IST (online application)",
+       "iso": "2026-12-19"
       }
      ],
-     "note": "The project trains elected women representatives on legal protections for women and girls; work includes legal research, training modules and 15 Master Trainer workshops. Apply through the Google form linked on the official notice with a CV, writing sample, statement of purpose (up to 250 words) and two references.",
+     "note": "PRS's official pages say applications for the 2027–28 LAMP Fellowship are now open and must be submitted by 19 December 2026, 11:59 PM IST. Apply only through the application form linked on the PRS website; final-year students may apply if their exams finish before the fellowship begins.",
      "links": [
       {
-       "label": "Official call for applications",
-       "url": "https://www.nls.ac.in/news-events/call-for-applications-research-associate-freedom-from-violence-capacity-building-of-elected-women-representatives-project/",
+       "label": "Official how-to-apply page",
+       "url": "https://prsindia.org/lamp/how-to-apply",
        "primary": true
       },
       {
-       "label": "NLSIU: Work with us",
-       "url": "https://www.nls.ac.in/news-and-events/work-with-us/"
+       "label": "Eligibility",
+       "url": "https://prsindia.org/lamp/eligibility-and-selection-process"
       }
      ],
-     "added": "2026-11-28"
+     "added": "2026-09-26"
     },
     {
      "name": "Internships, Vidhi Bengal (Kolkata)",
@@ -578,37 +574,6 @@
       }
      ],
      "added": "2026-11-21"
-    },
-    {
-     "name": "LAMP Fellowship 2027–28",
-     "org": "PRS Legislative Research, New Delhi · private",
-     "sector": "Fellowship",
-     "status": "Awaited",
-     "eligibility": "Indian citizens <b>aged 25 or below with a bachelor's degree</b> in any field; you work with a Member of Parliament for a year.",
-     "facts": [
-      {
-       "k": "Applications open",
-       "v": "29 Nov 2026"
-      },
-      {
-       "k": "Deadline",
-       "v": "19 Dec 2026, 11:59 PM (online application)",
-       "iso": "2026-12-19"
-      }
-     ],
-     "note": "PRS says applications for the 2027–28 LAMP Fellowship open on 29 November and the online application must be submitted by 19 December 2026, 11:59 PM. Apply only through the PRS website.",
-     "links": [
-      {
-       "label": "Official how-to-apply page",
-       "url": "https://prsindia.org/lamp/how-to-apply",
-       "primary": true
-      },
-      {
-       "label": "Eligibility",
-       "url": "https://prsindia.org/lamp/eligibility-and-selection-process"
-      }
-     ],
-     "added": "2026-09-26"
     }
    ],
    "also": {
@@ -670,20 +635,36 @@
    "url": "https://api.sci.gov.in/supremecourt/2025/62949/62949_2025_1_1501_73791_Judgement_21-Aug-2026.pdf"
   },
   {
-   "title": "High Court of Andhra Pradesh: Recruitment notifications 2026",
-   "url": "https://aphc.gov.in/recruitments.php?year=2026"
+   "title": "Uttar Pradesh Public Service Commission: All Notifications",
+   "url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx"
   },
   {
-   "title": "Odisha Public Service Commission: home and What's New",
-   "url": "https://www.opsc.gov.in/"
+   "title": "High Court of Orissa: Advertisement No. 08/2026, Research Assistants",
+   "url": "https://orissahighcourt.nic.in/uploads/recruitment/recruitment-1795747532.pdf"
+  },
+  {
+   "title": "High Court of Andhra Pradesh: Recruitment notifications 2026",
+   "url": "https://aphc.gov.in/recruitments.php?year=2026"
   },
   {
    "title": "High Court of J&K and Ladakh: Notices",
    "url": "https://jkhighcourt.nic.in/notice.php"
   },
   {
+   "title": "EXIM Bank: Advertisement No. HRM/MT/M/2026-27/05, Management Trainees and Managers",
+   "url": "https://www.eximbankindia.in/sites/default/files/2026-11/MT%20%20M%20Recruitment%20Advertisement%2012-11-2026%201.pdf"
+  },
+  {
+   "title": "NITI Aayog: Internship",
+   "url": "https://www.niti.gov.in/internship"
+  },
+  {
    "title": "PRS Legislative Research: LAMP Fellowship, how to apply",
    "url": "https://prsindia.org/lamp/how-to-apply"
+  },
+  {
+   "title": "PRS Legislative Research: LAMP eligibility and selection process",
+   "url": "https://prsindia.org/lamp/eligibility-and-selection-process"
   },
   {
    "title": "Symbiosis Law School Pune: LL.M. admission process",
@@ -694,8 +675,8 @@
    "url": "https://mitwpu.edu.in/programme/llm"
   },
   {
-   "title": "NMIMS: LL.M. portal",
-   "url": "https://llm.nmims.edu/"
+   "title": "NMIMS Kirit P. Mehta School of Law: LL.M. programme",
+   "url": "https://law.nmims.edu/academics/programs/llm/"
   },
   {
    "title": "University of Mumbai: Department announcements",
@@ -704,14 +685,6 @@
   {
    "title": "Vidhi Centre for Legal Policy: Careers",
    "url": "https://vidhilegalpolicy.in/careers/"
-  },
-  {
-   "title": "NLSIU: Call for applications, Research Associate, Freedom from Violence project",
-   "url": "https://www.nls.ac.in/news-events/call-for-applications-research-associate-freedom-from-violence-capacity-building-of-elected-women-representatives-project/"
-  },
-  {
-   "title": "NLSIU: Work with us",
-   "url": "https://www.nls.ac.in/news-and-events/work-with-us/"
   }
  ]
 }
