@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-06T06:01+05:30",
+ "updated": "2026-12-06T10:28+05:30",
  "news": [
+  {
+   "edition": "2026-12-06-am",
+   "headline": "Rajasthan High Court says unauthorised live-streaming of court hearings is contempt, orders platforms to preserve and take down videos",
+   "src": "https://www.verdictum.in/rajasthan-high-court/mahendra-kumar-regar-and-others-v-rajasthan-staff-selection-board-and-another-2026rj-jp49236-1627133"
+  },
+  {
+   "edition": "2026-12-06-am",
+   "headline": "CLAT 2027 is being held today, 6 December, from 2 pm to 4 pm",
+   "src": "https://www.barandbench.com/Law-School/clat-2027-paper-format-what-to-carry-and-answer-key-objection-process"
+  },
+  {
+   "edition": "2026-12-06-am",
+   "headline": "MP State Legal Services Authority runs 21-day winter internship for about 90 law students in Jabalpur",
+   "src": "https://www.livelaw.in/news-updates/21-day-winter-internship-programme-for-law-students-commences-at-madhya-pradesh-state-legal-services-authority-561299"
+  },
+  {
+   "edition": "2026-12-06-am",
+   "headline": "RGNUL Punjab announces second national competition on corporate liquidation under the IBC",
+   "src": "https://www.livelaw.in/lawschool/competitions/rgnul-to-organise-2nd-national-corporate-liquidation-process-competition-561378"
+  },
+  {
+   "edition": "2026-12-06-am",
+   "headline": "Telangana High Court summons Jangaon Collector over revenue orders that appear to be written entirely by AI",
+   "src": "https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-summons-jangaon-district-collector-passing-quasi-judicial-orders-ai-561297"
+  },
   {
    "edition": "2026-12-05-am",
    "headline": "Supreme Court sets up five-judge Constitution Bench to decide validity of 2023 law on appointing Election Commissioners",
@@ -445,59 +470,79 @@
    "edition": "2026-11-23-am",
    "headline": "Consumer authority fines Delhi's Gumbad Cafe ₹10,000 for adding 10% service charge to every bill",
    "src": "https://livelaw.in/consumer-cases/ccpa-imposes-10000-penalty-on-delhis-gumbad-cafe-for-automatically-levying-10-service-charge-559523"
-  },
-  {
-   "edition": "2026-11-22-am",
-   "headline": "Justice Joymalya Bagchi suggests round-the-clock AI courts for mutual consent divorces",
-   "src": "https://www.barandbench.com/news/supreme-court-justice-joymalya-bagchi-bats-for-dedicated-ai-courts-to-decide-mutual-consent-divorce-cases"
-  },
-  {
-   "edition": "2026-11-22-am",
-   "headline": "MP High Court Chief Justice Alpesh Y Kogje lists where AI can help courts, warns of new digital divide",
-   "src": "https://www.barandbench.com/news/where-can-ai-tools-be-put-to-use-in-legal-field-mp-high-court-chief-justice-alpesh-y-kogje-answers"
-  },
-  {
-   "edition": "2026-11-22-am",
-   "headline": "Justice BV Nagarathna calls for one-third share for women lawyers on government panels",
-   "src": "https://www.livelaw.in/top-stories/women-lawyers-must-have-13rd-representation-in-government-panels-justice-bv-nagarathna-559410"
-  },
-  {
-   "edition": "2026-11-22-am",
-   "headline": "Judicial independence is non-negotiable, says Justice KV Viswanathan at book launch",
-   "src": "https://www.livelaw.in/top-stories/independence-of-judiciary-is-non-negotiable-justice-kv-viswanathan-559480"
-  },
-  {
-   "edition": "2026-11-22-am",
-   "headline": "Delhi HC's Justice Manmeet Arora urges law firms not to stop hiring fresh graduates because of AI",
-   "src": "https://www.barandbench.com/news/train-young-lawyers-justice-manmeet-arora-urges-law-firms-cutting-costs-with-ai"
-  },
-  {
-   "edition": "2026-11-22-am",
-   "headline": "CJI Surya Kant suggests compulsory legal aid work for law students to graduate",
-   "src": "https://www.livelaw.in/top-stories/legal-aid-work-be-made-compulsory-for-every-student-to-graduate-cji-surya-kant-559431"
-  },
-  {
-   "edition": "2026-11-22-am",
-   "headline": "No student should be punished on an AI-detector score alone, says CJI Surya Kant",
-   "src": "https://www.livelaw.in/top-stories/no-student-should-be-penalised-based-on-ai-detection-tool-alone-cji-surya-kant-559448"
-  },
-  {
-   "edition": "2026-11-22-am",
-   "headline": "Tripura High Court invites applications for 8 Law Clerk-cum-Legal Research Assistant posts; apply by 25 November",
-   "src": "https://www.livelaw.in/job-updates/law-clerks-cum-legal-research-assistant-vacancy-at-high-court-of-tripura-559409"
-  },
-  {
-   "edition": "2026-11-22-am",
-   "headline": "DGFT invites applications for 3 Young Professional (Legal) posts at Indore; ₹56,000 a month",
-   "src": "https://www.verdictum.in/job-updates/directorate-general-of-foreign-trade-1626191"
-  },
-  {
-   "edition": "2026-11-22-am",
-   "headline": "Retired judges' panel on voter-roll revision asks UP Chief Minister for data behind 1.27 crore exclusion claim",
-   "src": "https://www.livelaw.in/top-stories/independent-sir-commission-writes-to-uttar-pradesh-chief-minister-seeking-details-of-claim-on-exclusion-of-127-crore-electors-559405"
   }
  ],
  "tribunals": [
+  {
+   "edition": "6 Dec 2026",
+   "caseName": "Key Stone Developers Private Limited v. DMI Finance Private Limited",
+   "src": "https://www.livelawbiz.com/ibc/courts-can-dismiss-applications-at-threshold-without-notice-nclat-561360"
+  },
+  {
+   "edition": "6 Dec 2026",
+   "caseName": "African Banking Corporation Tanania Limited v. Progressive Constructions Limited",
+   "src": "https://www.livelawbiz.com/ibc/novation-of-settlement-bars-restoration-of-withdrawn-insolvency-proceedings-nclat-561351"
+  },
+  {
+   "edition": "6 Dec 2026",
+   "caseName": "Suresh Chander Mor & Ors v. SRS Real Estate Limited & Mounthill Builders Private Limited",
+   "src": "https://www.livelawbiz.com/ibc/nclt-chandigarh-admits-insolvency-plea-by-88-homebuyers-against-srs-real-estates-palwal-project-561358"
+  },
+  {
+   "edition": "6 Dec 2026",
+   "caseName": "Harish Kant Kaushik, Resolution Professional of Aaradhana Realties Limited v. Aaradhana Realties Limited",
+   "src": "https://www.livelawbiz.com/nclt/nclt-mumbai-orders-liquidation-of-aaradhana-realties-after-no-resolution-plan-received-561313"
+  },
+  {
+   "edition": "6 Dec 2026",
+   "caseName": "Aegis Resolution Services Private Limited (Resolution Professional of Future Corporate Resources Private Limited) v. Central Bank of India & Anr.",
+   "src": "https://www.livelawbiz.com/nclt/nclt-approves-rs-4659-crore-plan-for-future-corporate-resources-against-rs-265887-crore-claims-561301"
+  },
+  {
+   "edition": "6 Dec 2026",
+   "caseName": "M/s Pawar Milk Suppliers v. Pandhari Milk Pvt. Ltd.",
+   "src": "https://www.taxscan.in/corporate-laws/nclt-mumbai-dissolves-pandhari-milk-pvt-ltd-us-54-of-ibc-after-liquidator-sells-assets-in-multiple-auctions"
+  },
+  {
+   "edition": "6 Dec 2026",
+   "caseName": "In re Turnrest Resources Private Limited (CIRP on petition of HDFC Bank Limited)",
+   "src": "https://www.taxscan.in/corporate-laws/discrepancies-in-asset-valuation-financial-statements-nclt-remits-resolution-plan-to-coc-for-reconsideration-read-order"
+  },
+  {
+   "edition": "6 Dec 2026",
+   "caseName": "Sangham Jewellers v. The Commissioner of Keralam State GST, Thiruvananthapuram",
+   "src": "https://www.livelawbiz.com/amp/gst-vat-cst/goods-cannot-be-confiscated-merely-for-being-transported-without-gst-documents-gstat-thiruvanthapuram-561348"
+  },
+  {
+   "edition": "6 Dec 2026",
+   "caseName": "Shri Ram Plastics & Ors. v. Commissioner of CGST & Central Excise, Bhopal & Ors.",
+   "src": "https://www.livelawbiz.com/gst-vat-cst/gstat-bhopal-holds-agro-shade-nets-are-textile-products-restores-refunds-561329"
+  },
+  {
+   "edition": "6 Dec 2026",
+   "caseName": "JSW Ispat Special Products Limited",
+   "src": "https://www.taxscan.in/gst/jsw-ispat-eligible-for-compensation-cess-refund-on-zero-rated-exports-us-543-despite-higher-historical-figures-gstat-read-order"
+  },
+  {
+   "edition": "6 Dec 2026",
+   "caseName": "Goodday Agro Packs",
+   "src": "https://www.taxscan.in/gst/ca-certificate-not-required-for-inverted-duty-gst-refund-us-548b-covid-exclusion-saves-limitation-gstat-read-order"
+  },
+  {
+   "edition": "6 Dec 2026",
+   "caseName": "M/s. Vedanta Limited v. Commissioner of Central Excise, Customs and Service Tax, Rourkela Commissionerate",
+   "src": "https://www.livelawbiz.com/service-tax/cestat/cestat-sets-aside-extended-period-service-tax-demand-against-vedanta-orders-fresh-computation-for-normal-period-561327"
+  },
+  {
+   "edition": "6 Dec 2026",
+   "caseName": "Cosmos Beverages Pvt. Ltd.",
+   "src": "https://www.taxscan.in/excise-customs/reversal-of-cenvat-credit-with-interest-amounts-to-non-availment-cestat-quashes-demand-on-alcoholic-beverage-job-work-read-order"
+  },
+  {
+   "edition": "6 Dec 2026",
+   "caseName": "Sanjay Kumar Singhal",
+   "src": "https://www.taxscan.in/income-tax/enhanced-60-rate-on-business-income-us-115bbe-applies-only-from-ay-2018-19-onwards-30-applies-itat-read-order"
+  },
   {
    "edition": "5 Dec 2026",
    "caseName": "Toyota Financial Services India Ltd. v. NPV Insolvency Professionals Pvt. Ltd., through Atul Tandon, Resolution Professional of Blusmart Fleet Pvt. Ltd.",
@@ -782,17 +827,12 @@
    "edition": "1 Dec 2026",
    "caseName": "Mrs. Bhawna Kamrah & Anr. v. Go Warranty and Services LLP & Ors.",
    "src": "https://www.livelaw.in/consumer-cases/company-cancels-extended-ac-warranty-over-negative-google-review-consumer-commission-orders-14644-refund-560688"
-  },
-  {
-   "edition": "29 Nov 2026",
-   "caseName": "Chairman of Monitoring Committee, Builders v. Adavalli Rajendra Prasad and Anr.",
-   "src": "https://livelawbiz.com/nclt/resolution-professional-cannot-pursue-fresh-proceedings-after-resolution-plan-approval-without-authorisation-nclt-hyderabad-560430"
   }
  ],
  "latest": {
-  "digest": "5 Dec 2026",
-  "tribunals": "5 Dec 2026",
-  "news": "2026-12-05-am",
+  "digest": "6 Dec 2026",
+  "tribunals": "6 Dec 2026",
+  "news": "2026-12-06-am",
   "careersBooklet": "2026-12-05",
   "careersPool": "2026-12-05"
  }
