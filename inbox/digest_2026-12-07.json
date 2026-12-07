@@ -1,0 +1,195 @@
+{
+ "edition": {
+  "vol": "Vol. I · No. 42",
+  "badge": "",
+  "dateLong": "Monday, 7 December 2026",
+  "dateShort": "7 Dec 2026",
+  "window": "Judgments and orders passed between 10:00 AM IST on 6 December 2026 and 10:00 AM IST on 7 December 2026",
+  "next": "Next edition: tomorrow at 10:00 AM IST"
+ },
+ "highlights": [
+  {
+   "court": "High Court of Madras",
+   "caseName": "M/s T. Nagar Chennai Stays & Ors. v. P. Rajendran & Anr.",
+   "text": "A guest house is not \"premises\" under Tamil Nadu's tenancy law, so a Rent Court cannot order its repossession.",
+   "ref": "hc:Madras"
+  },
+  {
+   "court": "High Court of Karnataka",
+   "caseName": "Smt. Nilabai & Ors. v. Hussain & Ors.",
+   "text": "An insurer's branch office does not give a motor accident tribunal jurisdiction over a claim from another state.",
+   "ref": "hc:Karnataka"
+  },
+  {
+   "court": "High Court of Chhattisgarh",
+   "caseName": "Pallav Shukla v. State of Chhattisgarh",
+   "text": "Anticipatory bail refused to a man accused of luring a married woman into divorce on a false promise of marriage.",
+   "ref": "hc:Chhattisgarh"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "sc",
+   "num": "I",
+   "title": "Supreme Court of India",
+   "short": "Supreme Court",
+   "tab": "SC",
+   "seat": "New Delhi",
+   "pages": [
+    {
+     "title": "Judgments",
+     "note": "No Supreme Court judgment was reported in this window; the Court did not sit on Sunday."
+    },
+    {
+     "title": "Orders",
+     "note": "No Supreme Court order was reported in this window; the Court did not sit on Sunday."
+    }
+   ]
+  },
+  {
+   "id": "hc",
+   "num": "II",
+   "title": "High Courts",
+   "short": "High Courts",
+   "tab": "HC",
+   "roster": [
+    "Allahabad",
+    "Andhra Pradesh",
+    "Bombay",
+    "Calcutta",
+    "Chhattisgarh",
+    "Delhi",
+    "Gauhati",
+    "Gujarat",
+    "Himachal Pradesh",
+    "Jammu & Kashmir and Ladakh",
+    "Jharkhand",
+    "Karnataka",
+    "Kerala",
+    "Madhya Pradesh",
+    "Madras",
+    "Manipur",
+    "Meghalaya",
+    "Orissa",
+    "Patna",
+    "Punjab & Haryana",
+    "Rajasthan",
+    "Sikkim",
+    "Telangana",
+    "Tripura",
+    "Uttarakhand"
+   ],
+   "seats": {
+    "Allahabad": "Prayagraj",
+    "Andhra Pradesh": "Amaravati",
+    "Bombay": "Mumbai",
+    "Calcutta": "Kolkata",
+    "Chhattisgarh": "Bilaspur",
+    "Delhi": "New Delhi",
+    "Gauhati": "Guwahati",
+    "Gujarat": "Ahmedabad",
+    "Himachal Pradesh": "Shimla",
+    "Jammu & Kashmir and Ladakh": "Srinagar & Jammu",
+    "Jharkhand": "Ranchi",
+    "Karnataka": "Bengaluru",
+    "Kerala": "Kochi",
+    "Madhya Pradesh": "Jabalpur",
+    "Madras": "Chennai",
+    "Manipur": "Imphal",
+    "Meghalaya": "Shillong",
+    "Orissa": "Cuttack",
+    "Patna": "Patna",
+    "Punjab & Haryana": "Chandigarh",
+    "Rajasthan": "Jodhpur",
+    "Sikkim": "Gangtok",
+    "Telangana": "Hyderabad",
+    "Tripura": "Agartala",
+    "Uttarakhand": "Nainital"
+   },
+   "pages": [
+    {
+     "court": "Chhattisgarh",
+     "items": [
+      {
+       "caseName": "Pallav Shukla v. State of Chhattisgarh",
+       "citation": "2026:CGHC:49488",
+       "coram": "Justice Parth Prateem Sahu",
+       "date": "Reported 6 Dec 2026",
+       "headline": "Anticipatory bail refused to man accused of luring married woman into divorce on promise of marriage",
+       "kind": "Held",
+       "text": "The Chhattisgarh High Court rejected an anticipatory bail plea under Section 482 of the BNSS from a man booked under Section 69 of the BNS. He is accused of persuading a married woman to divorce her husband by promising to marry her, and then refusing to do so. The court found the case unfit for pre-arrest bail given the nature of the allegation and the way the offence was allegedly committed.",
+       "tag": "Criminal Law / Bail",
+       "src": "https://www.verdictum.in/chhattisgarh-high-court/pallav-shukla-v-state-of-chhattisgarh-2026cghc49488-alluring-married-lady-divorce-anticipatory-bail-1627147",
+       "srcName": "Verdictum"
+      }
+     ]
+    },
+    {
+     "court": "Karnataka",
+     "items": [
+      {
+       "caseName": "Smt. Nilabai & Ors. v. Hussain & Ors.",
+       "citation": "2026:KHC-K:13292",
+       "caseNo": "MFA No. 202246 of 2019",
+       "coram": "Justice Ashok S. Kinagi",
+       "date": "Reported 6 Dec 2026",
+       "headline": "Insurer's branch office does not give a motor accident tribunal territorial jurisdiction",
+       "kind": "Held",
+       "text": "The Karnataka High Court held that the Vijayapura Motor Accident Claims Tribunal had no territorial jurisdiction over a claim arising from an accident in Maharashtra, where the claimants and the other parties all lived in Maharashtra. Following the Supreme Court's K. Rashik ruling, it said an insurer's branch office does not create jurisdiction, because Section 166(2) of the Motor Vehicles Act does not include the place where a defendant carries on business. The appeal was dismissed, but the claimants were given liberty to file before a tribunal that has jurisdiction.",
+       "why": "Accident victims must file claims where the accident happened or where a party lives, not wherever the insurer has an office.",
+       "tag": "Motor Accident Claims",
+       "src": "https://www.verdictum.in/karnataka-high-court/nilabai-v-hussain-insurance-branch-office-motor-accident-jurisdiction-1627150",
+       "srcName": "Verdictum"
+      }
+     ]
+    },
+    {
+     "court": "Madras",
+     "items": [
+      {
+       "caseName": "M/s T. Nagar Chennai Stays & Ors. v. P. Rajendran & Anr.",
+       "citation": "2026:MHC:4850",
+       "caseNo": "CRP No. 7057 of 2026; CMP No. 30352 of 2026",
+       "coram": "Justice S. Sounthar",
+       "date": "Reported 6 Dec 2026",
+       "headline": "Rent Court cannot order repossession of a guest house, which falls outside Tamil Nadu tenancy law",
+       "kind": "Held",
+       "text": "The Madras High Court held that a guest house comes within the words \"or the like\" in Section 2(f) of the Tamil Nadu Regulation of Rights and Responsibilities of Landlords and Tenants Act, 2017, so it is not \"premises\" under the Act and a Rent Court cannot order its repossession. Registering the lease with the Rent Authority does not bring an excluded building under the Act, and parties cannot make the Act apply by their conduct. The tenants' revision was allowed and the repossession order and the Rent Tribunal's decision were set aside.",
+       "why": "Landlords of guest houses and similar buildings must go to the civil courts, not the Rent Court, to recover possession.",
+       "tag": "Rent Control / Property",
+       "src": "https://www.verdictum.in/madras-high-court/ms-t-nagar-chennai-stays-and-others-v-p-rajendran-and-another-2026mhc4850-1627140",
+       "srcName": "Verdictum"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dc",
+   "num": "III",
+   "title": "District & Sessions Courts",
+   "short": "District Courts",
+   "tab": "District",
+   "pages": [
+    {
+     "title": "Reported rulings",
+     "note": "No district or sessions court ruling was reported in this window."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Verdictum: Rent Court Cannot Order Repossession Of Guest Houses Excluded Under Tamil Nadu Landlords And Tenants Act: Madras High Court",
+   "url": "https://www.verdictum.in/madras-high-court/ms-t-nagar-chennai-stays-and-others-v-p-rajendran-and-another-2026mhc4850-1627140"
+  },
+  {
+   "title": "Verdictum: Insurer's Branch Office Doesn't Give MACT Territorial Jurisdiction: Karnataka High Court",
+   "url": "https://www.verdictum.in/karnataka-high-court/nilabai-v-hussain-insurance-branch-office-motor-accident-jurisdiction-1627150"
+  },
+  {
+   "title": "Verdictum: Chhattisgarh High Court Rejects Anticipatory Bail Plea (Pallav Shukla v. State of Chhattisgarh)",
+   "url": "https://www.verdictum.in/chhattisgarh-high-court/pallav-shukla-v-state-of-chhattisgarh-2026cghc49488-alluring-married-lady-divorce-anticipatory-bail-1627147"
+  }
+ ]
+}
