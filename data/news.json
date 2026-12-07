@@ -1,126 +1,79 @@
 {
  "edition": {
-  "edition_id": "2026-12-06-am",
-  "iso": "2026-12-06",
+  "edition_id": "2026-12-07-am",
+  "iso": "2026-12-07",
   "slot": "10 AM",
-  "dateShort": "6 Dec 2026",
-  "dateLong": "Sunday, 6 December 2026 · Morning edition",
-  "window": "News from 10:00 AM IST, 5 December to 10:00 AM IST, 6 December 2026"
+  "dateShort": "7 Dec 2026",
+  "dateLong": "Monday, 7 December 2026 · Morning edition",
+  "window": "News from 10:00 AM IST, 6 December to 10:00 AM IST, 7 December 2026"
  },
  "items": [
   {
-   "cat": "Judiciary",
-   "region": "Rajasthan",
-   "body": "Rajasthan High Court",
-   "headline": "Rajasthan High Court says unauthorised live-streaming of court hearings is contempt, orders platforms to preserve and take down videos",
-   "text": "Justice Anoop Kumar Dhand found that a person had repeatedly broadcast the court's hearings in a recruitment case on Facebook without permission, and issued a show-cause notice for criminal contempt and ordered a separate suo motu contempt case. Facebook, Meta, Telegram, YouTube and Instagram must preserve the material, remove it from public view and report compliance within a week. The court also asked the Registry to publish the 2020 video-conferencing rules and the Supreme Court's 2026 directions on its website and build a system to act against such uploads, and asked the State Legal Services Authority to issue public newspaper warnings.",
-   "why": "Joining a hearing by video link does not give anyone the right to record or broadcast it.",
-   "date": "5 Dec 2026",
-   "src": "https://www.verdictum.in/rajasthan-high-court/mahendra-kumar-regar-and-others-v-rajasthan-staff-selection-board-and-another-2026rj-jp49236-1627133",
-   "srcName": "Verdictum",
-   "i18n": {
-    "hi": {
-     "body": "Rajasthan High Court",
-     "headline": "Rajasthan उच्च न्यायालय: अदालती सुनवाई की बिना अनुमति लाइव-स्ट्रीमिंग अवमानना है, प्लेटफ़ॉर्मों को वीडियो सुरक्षित रखकर हटाने का आदेश",
-     "text": "Justice Anoop Kumar Dhand ने पाया कि एक व्यक्ति ने भर्ती से जुड़े एक मामले की अदालती सुनवाई को बिना अनुमति बार-बार Facebook पर प्रसारित किया; उन्होंने आपराधिक अवमानना के लिए कारण बताओ नोटिस जारी किया और अलग से स्वतः संज्ञान अवमानना मामला दर्ज करने का आदेश दिया। Facebook, Meta, Telegram, YouTube और Instagram को यह सामग्री सुरक्षित रखनी होगी, उसे सार्वजनिक रूप से हटाना होगा और एक सप्ताह में अनुपालन रिपोर्ट देनी होगी। अदालत ने Registry से 2020 के वीडियो-कॉन्फ़्रेंसिंग नियम और सर्वोच्च न्यायालय के 2026 के निर्देश अपनी वेबसाइट पर डालने और ऐसे अपलोड पर कार्रवाई की व्यवस्था बनाने को कहा, तथा राज्य विधिक सेवा प्राधिकरण से अख़बारों में सार्वजनिक चेतावनी जारी करने को कहा।",
-     "why": "वीडियो लिंक से सुनवाई में शामिल होने का मतलब यह नहीं कि कोई उसे रिकॉर्ड या प्रसारित कर सकता है।"
-    },
-    "mr": {
-     "body": "Rajasthan High Court",
-     "headline": "Rajasthan उच्च न्यायालय: न्यायालयीन सुनावणीचे परवानगीशिवाय लाइव्ह-स्ट्रीमिंग हा अवमान, प्लॅटफॉर्मना व्हिडिओ जतन करून हटवण्याचा आदेश",
-     "text": "Justice Anoop Kumar Dhand यांना आढळले की एका व्यक्तीने भरतीसंबंधित प्रकरणाची न्यायालयीन सुनावणी परवानगीशिवाय वारंवार Facebook वर प्रसारित केली; त्यांनी फौजदारी अवमानासाठी कारणे दाखवा नोटीस बजावली आणि स्वतंत्र स्वतःहून दखल अवमान प्रकरण नोंदवण्याचा आदेश दिला. Facebook, Meta, Telegram, YouTube आणि Instagram यांनी ही सामग्री जतन करावी, ती सार्वजनिकरित्या हटवावी आणि एका आठवड्यात अनुपालन अहवाल द्यावा. न्यायालयाने Registry ला 2020 चे व्हिडिओ-कॉन्फरन्सिंग नियम आणि सर्वोच्च न्यायालयाचे 2026 चे निर्देश संकेतस्थळावर प्रसिद्ध करण्यास व अशा अपलोडवर कारवाईची यंत्रणा उभारण्यास सांगितले, तसेच राज्य विधी सेवा प्राधिकरणाला वृत्तपत्रांत सार्वजनिक इशारा देण्यास सांगितले.",
-     "why": "व्हिडिओ लिंकद्वारे सुनावणीत सहभागी होणे म्हणजे ती रेकॉर्ड किंवा प्रसारित करण्याचा अधिकार नव्हे."
-    }
-   }
-  },
-  {
    "cat": "Legal Education & Careers",
-   "region": "All India",
-   "body": "Consortium of National Law Universities",
-   "headline": "CLAT 2027 is being held today, 6 December, from 2 pm to 4 pm",
-   "text": "Candidates will answer 120 multiple-choice questions in two hours, with one mark for each correct answer and 0.25 marks deducted for each wrong one, across English, current affairs, legal reasoning, logical reasoning and quantitative techniques. They must carry a printed admit card and a government photo ID; phones and calculators are not allowed, and admit cards can be downloaded until 1:30 pm on exam day. A provisional answer key with a short objection window is expected within a few days; last year objections cost ₹500 each.",
-   "date": "5 Dec 2026",
-   "src": "https://www.barandbench.com/Law-School/clat-2027-paper-format-what-to-carry-and-answer-key-objection-process",
-   "srcName": "Bar & Bench",
-   "i18n": {
-    "hi": {
-     "body": "Consortium of National Law Universities",
-     "headline": "CLAT 2027 आज, 6 दिसंबर को दोपहर 2 से 4 बजे तक हो रही है",
-     "text": "उम्मीदवारों को दो घंटे में 120 बहुविकल्पीय प्रश्न हल करने होंगे; हर सही उत्तर पर एक अंक मिलेगा और हर ग़लत उत्तर पर 0.25 अंक कटेंगे। प्रश्न अंग्रेज़ी, करंट अफ़ेयर्स, लीगल रीज़निंग, लॉजिकल रीज़निंग और क्वांटिटेटिव टेक्नीक्स से होंगे। छपा हुआ एडमिट कार्ड और सरकारी फ़ोटो पहचान-पत्र साथ लाना ज़रूरी है; फ़ोन और कैलकुलेटर की अनुमति नहीं है, और एडमिट कार्ड परीक्षा के दिन दोपहर 1:30 बजे तक डाउनलोड किए जा सकते हैं। कुछ दिनों में अस्थायी उत्तर कुंजी और आपत्ति दर्ज करने की छोटी अवधि आने की उम्मीद है; पिछले साल हर आपत्ति का शुल्क ₹500 था।"
-    },
-    "mr": {
-     "body": "Consortium of National Law Universities",
-     "headline": "CLAT 2027 आज, 6 डिसेंबरला दुपारी 2 ते 4 या वेळेत होत आहे",
-     "text": "उमेदवारांना दोन तासांत 120 बहुपर्यायी प्रश्न सोडवायचे आहेत; प्रत्येक बरोबर उत्तराला एक गुण मिळेल आणि प्रत्येक चुकीच्या उत्तराला 0.25 गुण वजा होतील. प्रश्न इंग्रजी, चालू घडामोडी, लीगल रीझनिंग, लॉजिकल रीझनिंग आणि क्वांटिटेटिव्ह टेक्निक्स या विभागांतून असतील. छापील प्रवेशपत्र आणि सरकारी फोटो ओळखपत्र सोबत आणणे आवश्यक आहे; फोन आणि कॅल्क्युलेटरला परवानगी नाही, आणि प्रवेशपत्र परीक्षेच्या दिवशी दुपारी 1:30 पर्यंत डाउनलोड करता येईल. काही दिवसांत तात्पुरती उत्तरतालिका आणि आक्षेप नोंदवण्यासाठी थोडा कालावधी अपेक्षित आहे; गेल्या वर्षी प्रत्येक आक्षेपाचे शुल्क ₹500 होते."
-    }
-   }
-  },
-  {
-   "cat": "Legal Education & Careers",
-   "region": "Madhya Pradesh",
-   "body": "Madhya Pradesh State Legal Services Authority",
-   "headline": "MP State Legal Services Authority runs 21-day winter internship for about 90 law students in Jabalpur",
-   "text": "The internship, opened by Chief Justice Alpesh Yeshwant Kogje, began on 2 December and runs until 22 December. Interns will visit the High Court and its arbitration and mediation centre, district courts, juvenile justice boards, children's homes, old age homes and a medical college's psychiatry department. The aim is to give students hands-on exposure to legal aid, child protection, mental health law, mediation and Lok Adalats.",
-   "date": "5 Dec 2026",
-   "src": "https://www.livelaw.in/news-updates/21-day-winter-internship-programme-for-law-students-commences-at-madhya-pradesh-state-legal-services-authority-561299",
-   "srcName": "LiveLaw",
-   "i18n": {
-    "hi": {
-     "body": "Madhya Pradesh State Legal Services Authority",
-     "headline": "MP राज्य विधिक सेवा प्राधिकरण ने Jabalpur में लगभग 90 विधि छात्रों के लिए 21 दिन की शीतकालीन इंटर्नशिप शुरू की",
-     "text": "मुख्य न्यायाधीश Alpesh Yeshwant Kogje द्वारा शुरू की गई यह इंटर्नशिप 2 दिसंबर से 22 दिसंबर तक चलेगी। इंटर्न उच्च न्यायालय और उसके मध्यस्थता केंद्र, ज़िला अदालतों, किशोर न्याय बोर्ड, बाल गृह, वृद्धाश्रम और एक मेडिकल कॉलेज के मनोरोग विभाग का दौरा करेंगे। इसका उद्देश्य छात्रों को विधिक सहायता, बाल संरक्षण, मानसिक स्वास्थ्य क़ानून, मध्यस्थता और लोक अदालतों का व्यावहारिक अनुभव देना है।"
-    },
-    "mr": {
-     "body": "Madhya Pradesh State Legal Services Authority",
-     "headline": "MP राज्य विधी सेवा प्राधिकरणाने Jabalpur येथे सुमारे 90 विधी विद्यार्थ्यांसाठी 21 दिवसांची हिवाळी इंटर्नशिप सुरू केली",
-     "text": "मुख्य न्यायमूर्ती Alpesh Yeshwant Kogje यांनी सुरू केलेली ही इंटर्नशिप 2 डिसेंबर ते 22 डिसेंबर या काळात चालेल. इंटर्न उच्च न्यायालय आणि त्याचे लवाद व मध्यस्थी केंद्र, जिल्हा न्यायालये, बाल न्याय मंडळे, बालगृहे, वृद्धाश्रम आणि एका वैद्यकीय महाविद्यालयाचा मानसोपचार विभाग यांना भेट देतील. विद्यार्थ्यांना विधी सहाय्य, बाल संरक्षण, मानसिक आरोग्य कायदा, मध्यस्थी आणि लोक अदालत यांचा प्रत्यक्ष अनुभव देणे हा याचा उद्देश आहे."
-    }
-   }
-  },
-  {
-   "cat": "Legal Education & Careers",
-   "region": "Punjab",
-   "body": "Rajiv Gandhi National University of Law, Punjab",
-   "headline": "RGNUL Punjab announces second national competition on corporate liquidation under the IBC",
-   "text": "RGNUL's Insolvency and Bankruptcy Law Division will hold the competition in three rounds: written submissions, an online mock meeting of the Stakeholders' Consultation Committee, and an in-person mock NCLT hearing. Teams of two law students from BCI-recognised universities can register until the last week of December 2026 for ₹2,500 per team. Written submissions are due on 25 January 2027.",
+   "region": "Odisha",
+   "body": "Odisha Human Rights Commission",
+   "headline": "Odisha Human Rights Commission invites law students for winter internship, 28 December to 15 January; apply by 11 December",
+   "text": "The Odisha Human Rights Commission is taking law students from recognised institutions or universities for a winter internship running from 28 December 2026 to 15 January 2027. Applications in the prescribed format must reach the Registrar of the Commission at Toshali Bhawan, Satyanagar, Bhubaneswar by 11 December, with \"FOR INTERNSHIP\" written on the envelope. The full notice and form are on the Commission's website.",
    "date": "6 Dec 2026",
-   "src": "https://www.livelaw.in/lawschool/competitions/rgnul-to-organise-2nd-national-corporate-liquidation-process-competition-561378",
+   "src": "https://www.livelaw.in/job-updates/winter-internship-programme-at-odisha-human-rights-commission-561383",
    "srcName": "LiveLaw",
    "i18n": {
     "hi": {
-     "body": "Rajiv Gandhi National University of Law, Punjab",
-     "headline": "RGNUL Punjab ने IBC के तहत कॉर्पोरेट परिसमापन पर दूसरी राष्ट्रीय प्रतियोगिता की घोषणा की",
-     "text": "RGNUL का Insolvency and Bankruptcy Law Division यह प्रतियोगिता तीन चरणों में करेगा: लिखित प्रस्तुतियाँ, Stakeholders' Consultation Committee की ऑनलाइन नकली बैठक, और NCLT की आमने-सामने नकली सुनवाई। BCI-मान्यता प्राप्त विश्वविद्यालयों के दो विधि छात्रों की टीमें दिसंबर 2026 के अंतिम सप्ताह तक ₹2,500 प्रति टीम शुल्क देकर पंजीकरण करा सकती हैं। लिखित प्रस्तुतियाँ 25 जनवरी 2027 तक जमा करनी हैं।"
+     "body": "Odisha Human Rights Commission",
+     "headline": "Odisha Human Rights Commission ने विधि छात्रों से शीतकालीन इंटर्नशिप के लिए आवेदन मांगे, 28 दिसंबर से 15 जनवरी; 11 दिसंबर तक आवेदन करें",
+     "text": "Odisha Human Rights Commission मान्यता प्राप्त संस्थानों या विश्वविद्यालयों के विधि छात्रों को 28 दिसंबर 2026 से 15 जनवरी 2027 तक चलने वाली शीतकालीन इंटर्नशिप के लिए ले रहा है। निर्धारित प्रारूप में आवेदन 11 दिसंबर तक आयोग के Registrar के पास Toshali Bhawan, Satyanagar, Bhubaneswar पहुँच जाने चाहिए, और लिफ़ाफ़े पर \"FOR INTERNSHIP\" लिखा होना चाहिए। पूरी सूचना और फ़ॉर्म आयोग की वेबसाइट पर उपलब्ध हैं।"
     },
     "mr": {
-     "body": "Rajiv Gandhi National University of Law, Punjab",
-     "headline": "RGNUL Punjab ने IBC अंतर्गत कॉर्पोरेट अवसायनावर दुसऱ्या राष्ट्रीय स्पर्धेची घोषणा केली",
-     "text": "RGNUL चा Insolvency and Bankruptcy Law Division ही स्पर्धा तीन फेऱ्यांत घेणार आहे: लेखी सादरीकरण, Stakeholders' Consultation Committee ची ऑनलाइन अभिरूप बैठक, आणि NCLT समोरील प्रत्यक्ष अभिरूप सुनावणी. BCI मान्यताप्राप्त विद्यापीठांतील दोन विधी विद्यार्थ्यांचे संघ डिसेंबर 2026 च्या शेवटच्या आठवड्यापर्यंत प्रति संघ ₹2,500 शुल्क भरून नोंदणी करू शकतात. लेखी सादरीकरण 25 जानेवारी 2027 पर्यंत द्यायचे आहे."
+     "body": "Odisha Human Rights Commission",
+     "headline": "Odisha Human Rights Commission ने विधी विद्यार्थ्यांकडून हिवाळी इंटर्नशिपसाठी अर्ज मागवले, 28 डिसेंबर ते 15 जानेवारी; 11 डिसेंबरपर्यंत अर्ज करा",
+     "text": "Odisha Human Rights Commission मान्यताप्राप्त संस्था किंवा विद्यापीठांतील विधी विद्यार्थ्यांना 28 डिसेंबर 2026 ते 15 जानेवारी 2027 या काळातील हिवाळी इंटर्नशिपसाठी घेत आहे. विहित नमुन्यातील अर्ज 11 डिसेंबरपर्यंत आयोगाच्या Registrar कडे Toshali Bhawan, Satyanagar, Bhubaneswar येथे पोहोचले पाहिजेत, आणि पाकिटावर \"FOR INTERNSHIP\" असे लिहिलेले असावे. संपूर्ण सूचना आणि अर्ज आयोगाच्या संकेतस्थळावर उपलब्ध आहेत."
     }
    }
   },
   {
    "cat": "Other Legal News",
-   "region": "Telangana",
-   "body": "Telangana High Court",
-   "headline": "Telangana High Court summons Jangaon Collector over revenue orders that appear to be written entirely by AI",
-   "text": "Justice N.V. Shravan Kumar observed that several orders passed by the Jangaon District Collector in different cases seemed to have been generated wholly with artificial intelligence, and said a Collector acting as a quasi-judicial authority must apply his own mind, check revenue records and hear the parties. The court suspended a Collector's order of 23 August 2026 in a farm land dispute, calling it vague and incomprehensible. The Collector must appear in person on 15 December.",
-   "why": "It is an early warning that officials deciding citizens' rights cannot hand that job over to AI tools.",
-   "date": "5 Dec 2026",
-   "src": "https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-summons-jangaon-district-collector-passing-quasi-judicial-orders-ai-561297",
+   "region": "Bihar",
+   "body": "National Legal Services Authority",
+   "headline": "NALSA launches 8,053 legal services clinics in Bihar's gram panchayats, plus a mobile app and internship portal",
+   "text": "At its two-day East Zone Regional Conference in Patna on 5–6 December, organised with the Bihar State Legal Services Authority, NALSA launched legal services clinics in 8,053 gram panchayats across Bihar. Supreme Court judge Justice Vikram Nath, NALSA's Executive Chairman, also unveiled Legal Services Management System 2.0, a NALSA mobile app for Android and iOS and a NALSA Internship Portal, saying legal aid is a constitutional duty, not charity. Union Law Minister of State Arjun Ram Meghwal, Bihar Chief Minister Samrat Choudhary and Patna High Court Chief Justice V. Kameswar Rao were among the speakers.",
+   "why": "Village-level clinics are meant to give people their first point of contact for free legal help close to home.",
+   "date": "7 Dec 2026",
+   "src": "https://www.livelaw.in/news-updates/nalsa-launches-8053-legal-services-clinics-in-bihar-gram-panchayats-unveils-digital-initiatives-at-patna-conference-561389",
    "srcName": "LiveLaw",
    "i18n": {
     "hi": {
-     "body": "Telangana High Court",
-     "headline": "पूरी तरह AI से लिखे लगते राजस्व आदेशों को लेकर Telangana उच्च न्यायालय ने Jangaon के कलेक्टर को तलब किया",
-     "text": "Justice N.V. Shravan Kumar ने कहा कि Jangaon के ज़िला कलेक्टर द्वारा अलग-अलग मामलों में पारित कई आदेश पूरी तरह आर्टिफ़िशियल इंटेलिजेंस से तैयार किए गए लगते हैं, और अर्ध-न्यायिक प्राधिकारी के रूप में काम करने वाले कलेक्टर को ख़ुद सोच-विचार करना, राजस्व रिकॉर्ड जाँचना और पक्षों की सुनवाई करनी चाहिए। अदालत ने खेती की ज़मीन के एक विवाद में कलेक्टर के 23 अगस्त 2026 के आदेश पर रोक लगा दी और उसे अस्पष्ट व समझ से बाहर बताया। कलेक्टर को 15 दिसंबर को व्यक्तिगत रूप से पेश होना होगा।",
-     "why": "यह शुरुआती चेतावनी है कि नागरिकों के अधिकार तय करने वाले अधिकारी यह काम AI टूल्स को नहीं सौंप सकते।"
+     "body": "National Legal Services Authority",
+     "headline": "NALSA ने Bihar की ग्राम पंचायतों में 8,053 विधिक सेवा क्लिनिक शुरू किए, साथ में मोबाइल ऐप और इंटर्नशिप पोर्टल भी",
+     "text": "Bihar State Legal Services Authority के साथ 5–6 दिसंबर को Patna में हुए दो दिवसीय East Zone Regional Conference में NALSA ने पूरे Bihar की 8,053 ग्राम पंचायतों में विधिक सेवा क्लिनिक शुरू किए। सर्वोच्च न्यायालय के न्यायाधीश और NALSA के Executive Chairman Justice Vikram Nath ने Legal Services Management System 2.0, Android और iOS के लिए NALSA मोबाइल ऐप तथा NALSA Internship Portal भी जारी किया और कहा कि विधिक सहायता दान नहीं, संवैधानिक दायित्व है। वक्ताओं में केंद्रीय विधि राज्य मंत्री Arjun Ram Meghwal, Bihar के मुख्यमंत्री Samrat Choudhary और Patna उच्च न्यायालय के मुख्य न्यायाधीश V. Kameswar Rao शामिल थे।",
+     "why": "गाँव स्तर के ये क्लिनिक लोगों को घर के पास ही मुफ़्त कानूनी मदद का पहला ठिकाना देने के लिए हैं।"
     },
     "mr": {
-     "body": "Telangana High Court",
-     "headline": "पूर्णपणे AI ने लिहिलेले वाटणाऱ्या महसूल आदेशांवरून Telangana उच्च न्यायालयाने Jangaon च्या जिल्हाधिकाऱ्यांना हजर राहण्याचे आदेश दिले",
-     "text": "Justice N.V. Shravan Kumar यांनी नमूद केले की Jangaon च्या जिल्हाधिकाऱ्यांनी वेगवेगळ्या प्रकरणांत दिलेले अनेक आदेश पूर्णपणे आर्टिफिशियल इंटेलिजन्सने तयार केलेले दिसतात, आणि अर्ध-न्यायिक प्राधिकारी म्हणून काम करणाऱ्या जिल्हाधिकाऱ्यांनी स्वतः विचार करणे, महसूल नोंदी तपासणे आणि पक्षकारांची सुनावणी घेणे आवश्यक आहे. न्यायालयाने शेतजमिनीच्या एका वादातील जिल्हाधिकाऱ्यांच्या 23 ऑगस्ट 2026 च्या आदेशाला स्थगिती दिली आणि तो अस्पष्ट व न समजणारा असल्याचे म्हटले. जिल्हाधिकाऱ्यांना 15 डिसेंबरला प्रत्यक्ष हजर राहावे लागेल.",
-     "why": "नागरिकांच्या हक्कांवर निर्णय देणारे अधिकारी हे काम AI साधनांवर सोपवू शकत नाहीत, असा हा सुरुवातीचा इशारा आहे."
+     "body": "National Legal Services Authority",
+     "headline": "NALSA ने Bihar मधील ग्रामपंचायतींमध्ये 8,053 विधी सेवा क्लिनिक सुरू केले, सोबत मोबाइल ॲप आणि इंटर्नशिप पोर्टलही",
+     "text": "Bihar State Legal Services Authority सोबत 5–6 डिसेंबर रोजी Patna येथे झालेल्या दोन दिवसांच्या East Zone Regional Conference मध्ये NALSA ने संपूर्ण Bihar मधील 8,053 ग्रामपंचायतींमध्ये विधी सेवा क्लिनिक सुरू केले. सर्वोच्च न्यायालयाचे न्यायाधीश आणि NALSA चे Executive Chairman Justice Vikram Nath यांनी Legal Services Management System 2.0, Android व iOS साठी NALSA मोबाइल ॲप आणि NALSA Internship Portal यांचेही अनावरण केले आणि विधी सहाय्य हे दान नसून घटनात्मक कर्तव्य आहे, असे सांगितले. वक्त्यांमध्ये केंद्रीय विधी राज्यमंत्री Arjun Ram Meghwal, Bihar चे मुख्यमंत्री Samrat Choudhary आणि Patna उच्च न्यायालयाचे मुख्य न्यायमूर्ती V. Kameswar Rao यांचा समावेश होता.",
+     "why": "गावपातळीवरील हे क्लिनिक लोकांना घराजवळच मोफत कायदेशीर मदतीचे पहिले ठिकाण देण्यासाठी आहेत."
+    }
+   }
+  },
+  {
+   "cat": "Other Legal News",
+   "region": "All India",
+   "body": "Supreme Court of India",
+   "headline": "Mamata Banerjee seeks to join Supreme Court challenge to 2023 law on appointing Election Commissioners, cites coming delimitation",
+   "text": "Former West Bengal Chief Minister and Trinamool Congress leader Mamata Banerjee has filed an intervention application in the pending petitions challenging the Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023. She argues that the selection committee under the Act gives the executive a decisive say and weakens the Election Commission's independence, which matters even more ahead of the proposed delimitation exercise. A five-judge Constitution Bench headed by Justice MM Sundresh is set to take up the Act's validity on 8 December.",
+   "date": "6 Dec 2026",
+   "src": "https://www.livelaw.in/top-stories/mamata-banerjee-moves-supreme-court-to-intervene-in-challenge-to-election-commissioners-appointment-act-561385",
+   "srcName": "LiveLaw",
+   "i18n": {
+    "hi": {
+     "body": "Supreme Court of India",
+     "headline": "Mamata Banerjee ने चुनाव आयुक्तों की नियुक्ति वाले 2023 के कानून को चुनौती में सर्वोच्च न्यायालय में पक्षकार बनने की अर्ज़ी दी, आने वाले परिसीमन का हवाला",
+     "text": "West Bengal की पूर्व मुख्यमंत्री और Trinamool Congress नेता Mamata Banerjee ने Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023 को चुनौती देने वाली लंबित याचिकाओं में हस्तक्षेप आवेदन दायर किया है। उनका तर्क है कि इस कानून के तहत बनी चयन समिति में कार्यपालिका का निर्णायक दबदबा है, जिससे चुनाव आयोग की स्वतंत्रता कमज़ोर होती है, और प्रस्तावित परिसीमन से पहले यह और भी अहम है। Justice MM Sundresh की अध्यक्षता वाली पाँच न्यायाधीशों की संविधान पीठ 8 दिसंबर को इस कानून की वैधता पर सुनवाई करने वाली है।"
+    },
+    "mr": {
+     "body": "Supreme Court of India",
+     "headline": "निवडणूक आयुक्तांच्या नियुक्तीच्या 2023 च्या कायद्याला दिलेल्या आव्हानात पक्षकार होण्यासाठी Mamata Banerjee यांचा सर्वोच्च न्यायालयात अर्ज, आगामी परिसीमनाचा उल्लेख",
+     "text": "West Bengal च्या माजी मुख्यमंत्री आणि Trinamool Congress नेत्या Mamata Banerjee यांनी Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023 ला आव्हान देणाऱ्या प्रलंबित याचिकांमध्ये हस्तक्षेप अर्ज दाखल केला आहे. या कायद्यानुसार स्थापन निवड समितीत कार्यकारी मंडळाचा निर्णायक प्रभाव असल्याने निवडणूक आयोगाचे स्वातंत्र्य कमकुवत होते, आणि प्रस्तावित परिसीमनापूर्वी हे अधिकच महत्त्वाचे आहे, असा त्यांचा युक्तिवाद आहे. Justice MM Sundresh यांच्या अध्यक्षतेखालील पाच न्यायाधीशांचे घटनापीठ 8 डिसेंबर रोजी या कायद्याच्या वैधतेवर सुनावणी घेणार आहे."
     }
    }
   }
