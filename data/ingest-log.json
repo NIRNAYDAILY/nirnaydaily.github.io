@@ -1,25 +1,24 @@
 {
- "ran": "2026-12-07T10:27+05:30",
+ "ran": "2026-12-08T02:29+05:30",
  "processed": [
-  "digest_2026-12-07.json: judgments & orders 7 Dec 2026: 3 items",
-  "news_2026-12-07-am.json: legal news 2026-12-07-am: 3 items",
-  "sc_2026-11-26-auto.json: supreme court full texts: 0 added, 3 could not be verified",
-  "sc_2026-11-27-auto.json: supreme court full texts: 0 added, 7 could not be verified",
+  "sc_2026-11-27-auto.json: supreme court full texts: 0 added, 5 could not be verified",
   "sc_2026-11-28-auto.json: supreme court full texts: 0 added, 3 could not be verified",
   "sc_2026-11-30-auto.json: supreme court full texts: 0 added, 3 could not be verified",
   "sc_2026-12-01-auto.json: supreme court full texts: 0 added, 4 could not be verified",
   "sc_2026-12-02-auto.json: supreme court full texts: 0 added, 2 could not be verified",
+  "sc_2026-12-03-auto.json: supreme court full texts: 0 added, 1 could not be verified",
   "sc_2026-12-04-auto.json: supreme court full texts: 0 added, 3 could not be verified",
-  "tribunals_2026-12-07.json: tribunals 7 Dec 2026: 0 items"
+  "sc_2026-12-07-auto.json: supreme court full texts: 0 added, 4 could not be verified"
  ],
  "errors": [],
  "notes": [
-  "Supreme Court judgments not hosted: Ashok Ram v. State of Uttrakhand: download is not a PDF (the site may have refused it) | Telugu Umadevi Krishnaiah v. The State of Bihar: download is not a PDF (the site may have refused it) | P. Kathirvel v. State: download is not a PDF (the site may have refused it)",
-  "Supreme Court judgments not hosted: Delhi Development Authority v. Krishan Kant Sharma: download is not a PDF (the site may have refused it) | Darshan Singh Handa v. State of Punjab: download is not a PDF (the site may have refused it) | Transmission Corporation of Andhra Pradesh Limited Represented by Its Director, v. Jaladi Sita Rama Koteswara Rao: download is not a PDF (the site may have refused it) | Asst. General Manager v. S. Loganathan: download is not a PDF (the site may have refused it) | The State of Uttar Pradesh v. Noida Power Company Limited: download is not a PDF (the site may have refused it) | State of Punjab v. Neeraj Rana @ Sonu: download is not a PDF (the site may have refused it) | Sucheta Dalal v. Union of India: download is not a PDF (the site may have refused it)",
+  "Supreme Court judgments not hosted: Delhi Development Authority v. Krishan Kant Sharma: download is not a PDF (the site may have refused it) | Darshan Singh Handa v. State of Punjab: download is not a PDF (the site may have refused it) | Transmission Corporation of Andhra Pradesh Limited Represented by Its Director, v. Jaladi Sita Rama Koteswara Rao: download is not a PDF (the site may have refused it) | Asst. General Manager v. S. Loganathan: download is not a PDF (the site may have refused it) | The State of Uttar Pradesh v. Noida Power Company Limited: download is not a PDF (the site may have refused it)",
   "Supreme Court judgments not hosted: Cgst and Central Excise v. M/s Indore Treasure Market City Pvt Ltd: download is not a PDF (the site may have refused it) | The Executive Engineer and Administrative Officer v. Kottaisamy: download is not a PDF (the site may have refused it) | Sheopujan Singh @ S.P. Singh v. Union of India: download is not a PDF (the site may have refused it)",
   "Supreme Court judgments not hosted: V Sukumar v. State Rep. by Its the Inspector of Police: download is not a PDF (the site may have refused it) | Union Territory of Jammu and Kashmir v. Syed Ishfaq Hussain Shah: download is not a PDF (the site may have refused it) | Shrimant Vikramsingh/lakshmansingh Raje Jadhav Rao v. Gulab Didalisha Fakir: download is not a PDF (the site may have refused it)",
   "Supreme Court judgments not hosted: Dilip Kumar v. State of Bihar: download is not a PDF (the site may have refused it) | V. P. Muhammed Ayoob v. M/s Bharat Petroleum Corporation Limited: download is not a PDF (the site may have refused it) | The State of Tripura v. Sajal Deb: download is not a PDF (the site may have refused it) | Prakash Singh v. Union of India: download is not a PDF (the site may have refused it)",
   "Supreme Court judgments not hosted: M/s Indian Oil Corporation Limited v. The State of Karnataka: download is not a PDF (the site may have refused it) | Shivmurat Saket v. State of Madhya Pradesh: download is not a PDF (the site may have refused it)",
-  "Supreme Court judgments not hosted: Seclink Technologies Corporation v. The State of Maharashtra: download is not a PDF (the site may have refused it) | Union of India v. Kanhaiya Lal: download is not a PDF (the site may have refused it) | Dhanalakshmi Srinivasan Charitable and Educational Trust v. M/s Consolidated Construction Consortium Ltd: download is not a PDF (the site may have refused it)"
+  "Supreme Court judgments not hosted: Kooda Rajan @koodakkal Rajan v. State of Kerala: download is not a PDF (the site may have refused it)",
+  "Supreme Court judgments not hosted: Dhanalakshmi Srinivasan Charitable and Educational Trust v. M/s Consolidated Construction Consortium Ltd: download is not a PDF (the site may have refused it) | Seclink Technologies Corporation v. The State of Maharashtra: download is not a PDF (the site may have refused it) | Union of India v. Kanhaiya Lal: download is not a PDF (the site may have refused it)",
+  "Supreme Court judgments not hosted: M/s Rmh Control System v. Ms Indo Swiss Electricals and Enterprises Manager: download is not a PDF (the site may have refused it) | Major Singh (d) v. Ajmer Singh (d) thr Lrs: download is not a PDF (the site may have refused it) | Barasha Borah Bordoloi v. Diganta Borah: download is not a PDF (the site may have refused it) | Central Bureau of Investigation v. S. Kannan: download is not a PDF (the site may have refused it)"
  ]
 }
