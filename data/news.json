@@ -1,79 +1,170 @@
 {
  "edition": {
-  "edition_id": "2026-12-07-am",
-  "iso": "2026-12-07",
+  "edition_id": "2026-12-08-am",
+  "iso": "2026-12-08",
   "slot": "10 AM",
-  "dateShort": "7 Dec 2026",
-  "dateLong": "Monday, 7 December 2026 · Morning edition",
-  "window": "News from 10:00 AM IST, 6 December to 10:00 AM IST, 7 December 2026"
+  "dateShort": "8 Dec 2026",
+  "dateLong": "Tuesday, 8 December 2026 · Morning edition",
+  "window": "News from 10:00 AM IST, 7 December to 10:00 AM IST, 8 December 2026"
  },
  "items": [
   {
-   "cat": "Legal Education & Careers",
-   "region": "Odisha",
-   "body": "Odisha Human Rights Commission",
-   "headline": "Odisha Human Rights Commission invites law students for winter internship, 28 December to 15 January; apply by 11 December",
-   "text": "The Odisha Human Rights Commission is taking law students from recognised institutions or universities for a winter internship running from 28 December 2026 to 15 January 2027. Applications in the prescribed format must reach the Registrar of the Commission at Toshali Bhawan, Satyanagar, Bhubaneswar by 11 December, with \"FOR INTERNSHIP\" written on the envelope. The full notice and form are on the Commission's website.",
-   "date": "6 Dec 2026",
-   "src": "https://www.livelaw.in/job-updates/winter-internship-programme-at-odisha-human-rights-commission-561383",
-   "srcName": "LiveLaw",
-   "i18n": {
-    "hi": {
-     "body": "Odisha Human Rights Commission",
-     "headline": "Odisha Human Rights Commission ने विधि छात्रों से शीतकालीन इंटर्नशिप के लिए आवेदन मांगे, 28 दिसंबर से 15 जनवरी; 11 दिसंबर तक आवेदन करें",
-     "text": "Odisha Human Rights Commission मान्यता प्राप्त संस्थानों या विश्वविद्यालयों के विधि छात्रों को 28 दिसंबर 2026 से 15 जनवरी 2027 तक चलने वाली शीतकालीन इंटर्नशिप के लिए ले रहा है। निर्धारित प्रारूप में आवेदन 11 दिसंबर तक आयोग के Registrar के पास Toshali Bhawan, Satyanagar, Bhubaneswar पहुँच जाने चाहिए, और लिफ़ाफ़े पर \"FOR INTERNSHIP\" लिखा होना चाहिए। पूरी सूचना और फ़ॉर्म आयोग की वेबसाइट पर उपलब्ध हैं।"
-    },
-    "mr": {
-     "body": "Odisha Human Rights Commission",
-     "headline": "Odisha Human Rights Commission ने विधी विद्यार्थ्यांकडून हिवाळी इंटर्नशिपसाठी अर्ज मागवले, 28 डिसेंबर ते 15 जानेवारी; 11 डिसेंबरपर्यंत अर्ज करा",
-     "text": "Odisha Human Rights Commission मान्यताप्राप्त संस्था किंवा विद्यापीठांतील विधी विद्यार्थ्यांना 28 डिसेंबर 2026 ते 15 जानेवारी 2027 या काळातील हिवाळी इंटर्नशिपसाठी घेत आहे. विहित नमुन्यातील अर्ज 11 डिसेंबरपर्यंत आयोगाच्या Registrar कडे Toshali Bhawan, Satyanagar, Bhubaneswar येथे पोहोचले पाहिजेत, आणि पाकिटावर \"FOR INTERNSHIP\" असे लिहिलेले असावे. संपूर्ण सूचना आणि अर्ज आयोगाच्या संकेतस्थळावर उपलब्ध आहेत."
-    }
-   }
-  },
-  {
-   "cat": "Other Legal News",
-   "region": "Bihar",
-   "body": "National Legal Services Authority",
-   "headline": "NALSA launches 8,053 legal services clinics in Bihar's gram panchayats, plus a mobile app and internship portal",
-   "text": "At its two-day East Zone Regional Conference in Patna on 5–6 December, organised with the Bihar State Legal Services Authority, NALSA launched legal services clinics in 8,053 gram panchayats across Bihar. Supreme Court judge Justice Vikram Nath, NALSA's Executive Chairman, also unveiled Legal Services Management System 2.0, a NALSA mobile app for Android and iOS and a NALSA Internship Portal, saying legal aid is a constitutional duty, not charity. Union Law Minister of State Arjun Ram Meghwal, Bihar Chief Minister Samrat Choudhary and Patna High Court Chief Justice V. Kameswar Rao were among the speakers.",
-   "why": "Village-level clinics are meant to give people their first point of contact for free legal help close to home.",
+   "cat": "Judiciary",
+   "region": "Tamil Nadu",
+   "body": "Madras High Court",
+   "headline": "Madras HC's Justice GR Swaminathan says he will stop attending public meetings after 8 January 2027",
+   "text": "In a letter to members of the Bar, Justice GR Swaminathan of the Madras High Court said he will not attend or preside over public meetings after 8 January 2027, apart from five events already accepted. He also asked lawyers to stop informal visits to his chambers and to avoid morning mentions while he clears orders in 8 reserved cases and about 100 orders waiting to be uploaded.",
+   "why": "A sitting judge publicly limiting his off-bench engagements is unusual and touches on debates about judges' public conduct.",
    "date": "7 Dec 2026",
-   "src": "https://www.livelaw.in/news-updates/nalsa-launches-8053-legal-services-clinics-in-bihar-gram-panchayats-unveils-digital-initiatives-at-patna-conference-561389",
+   "src": "https://www.livelaw.in/news-updates/madras-high-court-justice-gr-swaminathan-no-public-meetings-after-january-8-561486",
    "srcName": "LiveLaw",
    "i18n": {
     "hi": {
-     "body": "National Legal Services Authority",
-     "headline": "NALSA ने Bihar की ग्राम पंचायतों में 8,053 विधिक सेवा क्लिनिक शुरू किए, साथ में मोबाइल ऐप और इंटर्नशिप पोर्टल भी",
-     "text": "Bihar State Legal Services Authority के साथ 5–6 दिसंबर को Patna में हुए दो दिवसीय East Zone Regional Conference में NALSA ने पूरे Bihar की 8,053 ग्राम पंचायतों में विधिक सेवा क्लिनिक शुरू किए। सर्वोच्च न्यायालय के न्यायाधीश और NALSA के Executive Chairman Justice Vikram Nath ने Legal Services Management System 2.0, Android और iOS के लिए NALSA मोबाइल ऐप तथा NALSA Internship Portal भी जारी किया और कहा कि विधिक सहायता दान नहीं, संवैधानिक दायित्व है। वक्ताओं में केंद्रीय विधि राज्य मंत्री Arjun Ram Meghwal, Bihar के मुख्यमंत्री Samrat Choudhary और Patna उच्च न्यायालय के मुख्य न्यायाधीश V. Kameswar Rao शामिल थे।",
-     "why": "गाँव स्तर के ये क्लिनिक लोगों को घर के पास ही मुफ़्त कानूनी मदद का पहला ठिकाना देने के लिए हैं।"
+     "body": "Madras High Court",
+     "headline": "Madras उच्च न्यायालय के Justice GR Swaminathan 8 जनवरी 2027 के बाद सार्वजनिक सभाओं में नहीं जाएंगे",
+     "text": "बार के सदस्यों को लिखे पत्र में Madras उच्च न्यायालय के Justice GR Swaminathan ने कहा कि पहले से स्वीकार किए गए पाँच कार्यक्रमों को छोड़कर वे 8 जनवरी 2027 के बाद किसी सार्वजनिक सभा में न जाएंगे और न उसकी अध्यक्षता करेंगे। उन्होंने वकीलों से अपने चैंबर में अनौपचारिक मुलाकातें बंद करने और सुबह मामलों का उल्लेख (mentioning) न करने को भी कहा, ताकि वे 8 सुरक्षित रखे गए मामलों के आदेश और अपलोड के लिए बचे लगभग 100 आदेश पूरे कर सकें।",
+     "why": "किसी कार्यरत न्यायाधीश का अदालत के बाहर अपनी सार्वजनिक भागीदारी को खुद सीमित करना असामान्य है और न्यायाधीशों के सार्वजनिक आचरण पर चल रही बहस से जुड़ा है।"
     },
     "mr": {
-     "body": "National Legal Services Authority",
-     "headline": "NALSA ने Bihar मधील ग्रामपंचायतींमध्ये 8,053 विधी सेवा क्लिनिक सुरू केले, सोबत मोबाइल ॲप आणि इंटर्नशिप पोर्टलही",
-     "text": "Bihar State Legal Services Authority सोबत 5–6 डिसेंबर रोजी Patna येथे झालेल्या दोन दिवसांच्या East Zone Regional Conference मध्ये NALSA ने संपूर्ण Bihar मधील 8,053 ग्रामपंचायतींमध्ये विधी सेवा क्लिनिक सुरू केले. सर्वोच्च न्यायालयाचे न्यायाधीश आणि NALSA चे Executive Chairman Justice Vikram Nath यांनी Legal Services Management System 2.0, Android व iOS साठी NALSA मोबाइल ॲप आणि NALSA Internship Portal यांचेही अनावरण केले आणि विधी सहाय्य हे दान नसून घटनात्मक कर्तव्य आहे, असे सांगितले. वक्त्यांमध्ये केंद्रीय विधी राज्यमंत्री Arjun Ram Meghwal, Bihar चे मुख्यमंत्री Samrat Choudhary आणि Patna उच्च न्यायालयाचे मुख्य न्यायमूर्ती V. Kameswar Rao यांचा समावेश होता.",
-     "why": "गावपातळीवरील हे क्लिनिक लोकांना घराजवळच मोफत कायदेशीर मदतीचे पहिले ठिकाण देण्यासाठी आहेत."
+     "body": "Madras High Court",
+     "headline": "Madras उच्च न्यायालयाचे Justice GR Swaminathan 8 जानेवारी 2027 नंतर सार्वजनिक सभांना जाणार नाहीत",
+     "text": "बारच्या सदस्यांना लिहिलेल्या पत्रात Madras उच्च न्यायालयाचे Justice GR Swaminathan यांनी सांगितले की आधीच स्वीकारलेले पाच कार्यक्रम वगळता ते 8 जानेवारी 2027 नंतर कोणत्याही सार्वजनिक सभेला उपस्थित राहणार नाहीत किंवा अध्यक्षपद भूषवणार नाहीत. राखून ठेवलेल्या 8 प्रकरणांतील आदेश आणि अपलोड करायचे सुमारे 100 आदेश पूर्ण करण्यासाठी त्यांनी वकिलांना चेंबरमधील अनौपचारिक भेटी थांबवण्यास आणि सकाळी प्रकरणांचा उल्लेख (mentioning) टाळण्यास सांगितले.",
+     "why": "कार्यरत न्यायाधीशाने न्यायालयाबाहेरील आपला सार्वजनिक सहभाग स्वतःहून मर्यादित करणे असामान्य असून न्यायाधीशांच्या सार्वजनिक वर्तनावरील चर्चेशी ते संबंधित आहे."
     }
    }
   },
   {
-   "cat": "Other Legal News",
+   "cat": "Judiciary",
+   "region": "Delhi",
+   "body": "Delhi High Court",
+   "headline": "Arbitrators must disclose possible conflicts even if they feel impartial, says Delhi HC's Justice Tejas Karia",
+   "text": "Speaking at the launch of a book on ethics and disclosures in arbitration, Justice Tejas Karia of the Delhi High Court said an arbitrator's duty to disclose a possible conflict of interest does not depend on the arbitrator's own belief that they are unbiased. He said disclosure should be judged from the parties' point of view and continues throughout the arbitration, not only at the time of appointment.",
+   "date": "7 Dec 2026",
+   "src": "https://www.barandbench.com/news/arbitrators-must-disclose-potential-conflict-of-interest-even-if-they-believe-they-are-impartial-justice-tejas-karia",
+   "srcName": "Bar & Bench",
+   "i18n": {
+    "hi": {
+     "body": "Delhi High Court",
+     "headline": "निष्पक्ष महसूस करें तब भी मध्यस्थ (arbitrator) संभावित हितों का टकराव बताएँ: Delhi उच्च न्यायालय के Justice Tejas Karia",
+     "text": "मध्यस्थता (arbitration) में नैतिकता और खुलासे पर एक पुस्तक के विमोचन पर Delhi उच्च न्यायालय के Justice Tejas Karia ने कहा कि संभावित हितों के टकराव को बताने का मध्यस्थ का कर्तव्य इस बात पर निर्भर नहीं करता कि वह खुद को निष्पक्ष मानता है। उन्होंने कहा कि खुलासे को पक्षकारों की नज़र से देखा जाना चाहिए और यह कर्तव्य केवल नियुक्ति के समय नहीं, बल्कि पूरी मध्यस्थता के दौरान बना रहता है।"
+    },
+    "mr": {
+     "body": "Delhi High Court",
+     "headline": "निःपक्ष वाटत असले तरी लवादाने (arbitrator) संभाव्य हितसंबंधांचा संघर्ष उघड करावा: Delhi उच्च न्यायालयाचे Justice Tejas Karia",
+     "text": "लवाद (arbitration) प्रक्रियेतील नैतिकता आणि प्रकटीकरण यावरील पुस्तकाच्या प्रकाशनप्रसंगी Delhi उच्च न्यायालयाचे Justice Tejas Karia म्हणाले की संभाव्य हितसंबंधांचा संघर्ष उघड करण्याचे लवादाचे कर्तव्य तो स्वतःला निःपक्ष मानतो की नाही यावर अवलंबून नसते. हे प्रकटीकरण पक्षकारांच्या दृष्टिकोनातून पाहिले पाहिजे आणि हे कर्तव्य केवळ नियुक्तीच्या वेळी नव्हे तर संपूर्ण लवाद प्रक्रियेत कायम राहते, असे त्यांनी सांगितले."
+    }
+   }
+  },
+  {
+   "cat": "Executive & Government",
    "region": "All India",
-   "body": "Supreme Court of India",
-   "headline": "Mamata Banerjee seeks to join Supreme Court challenge to 2023 law on appointing Election Commissioners, cites coming delimitation",
-   "text": "Former West Bengal Chief Minister and Trinamool Congress leader Mamata Banerjee has filed an intervention application in the pending petitions challenging the Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023. She argues that the selection committee under the Act gives the executive a decisive say and weakens the Election Commission's independence, which matters even more ahead of the proposed delimitation exercise. A five-judge Constitution Bench headed by Justice MM Sundresh is set to take up the Act's validity on 8 December.",
-   "date": "6 Dec 2026",
-   "src": "https://www.livelaw.in/top-stories/mamata-banerjee-moves-supreme-court-to-intervene-in-challenge-to-election-commissioners-appointment-act-561385",
+   "body": "University Grants Commission",
+   "headline": "UGC sets up expert committee to revisit its 2026 equity regulations on caste discrimination, Centre tells Supreme Court",
+   "text": "The Solicitor General told the Supreme Court that the University Grants Commission has formed a committee of neutral subject experts to review its 2026 equity regulations against caste discrimination in higher education, which petitioners say leave general-category students out of the grievance system. The Court asked for the committee's report within eight weeks, said a portal will be set up on the UGC website for suggestions, and noted that the 2012 UGC regulations stay in force for now.",
+   "why": "The rules on handling caste-discrimination complaints in every college and university may be redrawn.",
+   "date": "7 Dec 2026",
+   "src": "https://www.barandbench.com/news/litigation/panel-set-up-to-revisit-ugc-2026-equity-regulations-on-caste-discrimination-centre-tells-supreme-court",
+   "srcName": "Bar & Bench",
+   "i18n": {
+    "hi": {
+     "body": "University Grants Commission",
+     "headline": "जातिगत भेदभाव पर 2026 के समानता विनियमों की समीक्षा के लिए UGC ने विशेषज्ञ समिति बनाई, केंद्र ने सर्वोच्च न्यायालय को बताया",
+     "text": "सॉलिसिटर जनरल ने सर्वोच्च न्यायालय को बताया कि University Grants Commission ने उच्च शिक्षा में जातिगत भेदभाव के विरुद्ध अपने 2026 के समानता विनियमों की समीक्षा के लिए तटस्थ विषय-विशेषज्ञों की समिति बनाई है; याचिकाकर्ताओं का कहना है कि ये विनियम सामान्य वर्ग के छात्रों को शिकायत व्यवस्था से बाहर रखते हैं। न्यायालय ने आठ सप्ताह में समिति की रिपोर्ट माँगी, कहा कि सुझावों के लिए UGC की वेबसाइट पर एक पोर्टल बनेगा, और बताया कि फिलहाल UGC के 2012 के विनियम लागू रहेंगे।",
+     "why": "हर कॉलेज और विश्वविद्यालय में जातिगत भेदभाव की शिकायतें निपटाने के नियम बदल सकते हैं।"
+    },
+    "mr": {
+     "body": "University Grants Commission",
+     "headline": "जातीय भेदभावावरील 2026 च्या समानता विनियमांचा फेरविचार करण्यासाठी UGC ने तज्ज्ञ समिती नेमली, केंद्राची सर्वोच्च न्यायालयात माहिती",
+     "text": "सॉलिसिटर जनरल यांनी सर्वोच्च न्यायालयाला सांगितले की University Grants Commission ने उच्च शिक्षणातील जातीय भेदभावाविरुद्धच्या 2026 च्या समानता विनियमांचा आढावा घेण्यासाठी तटस्थ विषयतज्ज्ञांची समिती नेमली आहे; याचिकाकर्त्यांच्या मते हे विनियम खुल्या प्रवर्गातील विद्यार्थ्यांना तक्रार यंत्रणेबाहेर ठेवतात. न्यायालयाने आठ आठवड्यांत समितीचा अहवाल मागवला, सूचनांसाठी UGC च्या संकेतस्थळावर पोर्टल सुरू होईल असे सांगितले, आणि तोपर्यंत UGC चे 2012 चे विनियम लागू राहतील असे नमूद केले.",
+     "why": "प्रत्येक महाविद्यालय आणि विद्यापीठातील जातीय भेदभावाच्या तक्रारी हाताळण्याचे नियम बदलू शकतात."
+    }
+   }
+  },
+  {
+   "cat": "Executive & Government",
+   "region": "All India",
+   "body": "Central Board of Indirect Taxes and Customs (CBIC)",
+   "headline": "CBIC notifies new Special Warehouse Regulations, 2026 under the Customs Act; digital records mandatory from 1 January 2027",
+   "text": "The Central Board of Indirect Taxes and Customs has notified the Special Warehouse (Custody, Handling and Removal of Goods) Regulations, 2026, replacing the 2016 regulations framed under the Customs Act, 1962. From 1 January 2027, warehouse licensees must keep electronic records, file returns and requests on the customs electronic portal, track goods moving between warehouses electronically, file a monthly return by the 10th and keep records for at least five years.",
+   "date": "7 Dec 2026",
+   "src": "https://www.scconline.com/blog/post/2026/12/07/special-warehouse-regulations-2026-cbic/",
+   "srcName": "SCC Online Blog",
+   "i18n": {
+    "hi": {
+     "body": "Central Board of Indirect Taxes and Customs (CBIC)",
+     "headline": "CBIC ने Customs Act के तहत नए Special Warehouse Regulations, 2026 अधिसूचित किए; 1 जनवरी 2027 से डिजिटल रिकॉर्ड अनिवार्य",
+     "text": "Central Board of Indirect Taxes and Customs ने Customs Act, 1962 के तहत बने 2016 के विनियमों की जगह Special Warehouse (Custody, Handling and Removal of Goods) Regulations, 2026 अधिसूचित किए हैं। 1 जनवरी 2027 से वेयरहाउस लाइसेंसधारियों को इलेक्ट्रॉनिक रिकॉर्ड रखने होंगे, रिटर्न और अनुरोध कस्टम्स के इलेक्ट्रॉनिक पोर्टल पर भरने होंगे, एक वेयरहाउस से दूसरे में जाने वाले माल को इलेक्ट्रॉनिक रूप से ट्रैक करना होगा, हर महीने की 10 तारीख तक मासिक रिटर्न देना होगा और रिकॉर्ड कम से कम पाँच साल रखने होंगे।"
+    },
+    "mr": {
+     "body": "Central Board of Indirect Taxes and Customs (CBIC)",
+     "headline": "CBIC ने Customs Act अंतर्गत नवे Special Warehouse Regulations, 2026 अधिसूचित केले; 1 जानेवारी 2027 पासून डिजिटल नोंदी बंधनकारक",
+     "text": "Central Board of Indirect Taxes and Customs ने Customs Act, 1962 अंतर्गत असलेल्या 2016 च्या विनियमांच्या जागी Special Warehouse (Custody, Handling and Removal of Goods) Regulations, 2026 अधिसूचित केले आहेत. 1 जानेवारी 2027 पासून गोदाम परवानाधारकांना इलेक्ट्रॉनिक नोंदी ठेवाव्या लागतील, विवरणपत्रे व विनंत्या सीमाशुल्काच्या इलेक्ट्रॉनिक पोर्टलवर भराव्या लागतील, एका गोदामातून दुसऱ्या गोदामात जाणाऱ्या मालाचा इलेक्ट्रॉनिक मागोवा ठेवावा लागेल, दरमहा 10 तारखेपर्यंत मासिक विवरणपत्र द्यावे लागेल आणि नोंदी किमान पाच वर्षे जपाव्या लागतील."
+    }
+   }
+  },
+  {
+   "cat": "Legal Education & Careers",
+   "region": "All India",
+   "body": "Consortium of National Law Universities",
+   "headline": "CLAT 2027 provisional answer keys out on 9 December at 10 AM; objections open for 48 hours till 11 December",
+   "text": "The Consortium of National Law Universities will publish the provisional answer keys for CLAT 2027 (UG and PG) on its website at 10 AM on 9 December 2026. Candidates can file objections through the portal from then until 10 AM on 11 December 2026.",
+   "date": "7 Dec 2026",
+   "src": "https://www.barandbench.com/Law-School/clat-2027-provisional-answer-key-to-be-released-on-december-9-objections-open-till-december-11",
+   "srcName": "Bar & Bench",
+   "i18n": {
+    "hi": {
+     "body": "Consortium of National Law Universities",
+     "headline": "CLAT 2027 की अनंतिम उत्तर कुंजी 9 दिसंबर सुबह 10 बजे; आपत्तियाँ 11 दिसंबर तक 48 घंटे के लिए",
+     "text": "Consortium of National Law Universities CLAT 2027 (UG और PG) की अनंतिम उत्तर कुंजी 9 दिसंबर 2026 को सुबह 10 बजे अपनी वेबसाइट पर जारी करेगा। उम्मीदवार तब से 11 दिसंबर 2026 सुबह 10 बजे तक पोर्टल के ज़रिए आपत्तियाँ दर्ज कर सकेंगे।"
+    },
+    "mr": {
+     "body": "Consortium of National Law Universities",
+     "headline": "CLAT 2027 ची तात्पुरती उत्तरतालिका 9 डिसेंबरला सकाळी 10 वाजता; हरकती 11 डिसेंबरपर्यंत 48 तास",
+     "text": "Consortium of National Law Universities CLAT 2027 (UG आणि PG) ची तात्पुरती उत्तरतालिका 9 डिसेंबर 2026 रोजी सकाळी 10 वाजता आपल्या संकेतस्थळावर प्रसिद्ध करेल. उमेदवारांना तेव्हापासून 11 डिसेंबर 2026 सकाळी 10 वाजेपर्यंत पोर्टलद्वारे हरकती नोंदवता येतील."
+    }
+   }
+  },
+  {
+   "cat": "Legal Education & Careers",
+   "region": "All India",
+   "body": "National Small Industries Corporation (NSIC)",
+   "headline": "NSIC invites applications for Chief Manager and Deputy Manager (Law & Recovery); apply by 14 December",
+   "text": "The National Small Industries Corporation has invited online applications for Chief Manager and Deputy Manager posts in Law & Recovery. Candidates need a first-class LL.B. or five-year integrated law degree with at least 60% marks (5% relaxation for SC/ST/PwBD), and must apply on NSIC's career portal by 14 December 2026.",
+   "date": "8 Dec 2026",
+   "src": "https://www.livelaw.in/job-updates/chief-manager-and-deputy-manager-vacancy-at-national-small-industries-corporation-limited-561571",
    "srcName": "LiveLaw",
    "i18n": {
     "hi": {
-     "body": "Supreme Court of India",
-     "headline": "Mamata Banerjee ने चुनाव आयुक्तों की नियुक्ति वाले 2023 के कानून को चुनौती में सर्वोच्च न्यायालय में पक्षकार बनने की अर्ज़ी दी, आने वाले परिसीमन का हवाला",
-     "text": "West Bengal की पूर्व मुख्यमंत्री और Trinamool Congress नेता Mamata Banerjee ने Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023 को चुनौती देने वाली लंबित याचिकाओं में हस्तक्षेप आवेदन दायर किया है। उनका तर्क है कि इस कानून के तहत बनी चयन समिति में कार्यपालिका का निर्णायक दबदबा है, जिससे चुनाव आयोग की स्वतंत्रता कमज़ोर होती है, और प्रस्तावित परिसीमन से पहले यह और भी अहम है। Justice MM Sundresh की अध्यक्षता वाली पाँच न्यायाधीशों की संविधान पीठ 8 दिसंबर को इस कानून की वैधता पर सुनवाई करने वाली है।"
+     "body": "National Small Industries Corporation (NSIC)",
+     "headline": "NSIC में Chief Manager और Deputy Manager (Law & Recovery) पदों के लिए आवेदन आमंत्रित; 14 दिसंबर तक आवेदन करें",
+     "text": "National Small Industries Corporation ने Law & Recovery में Chief Manager और Deputy Manager पदों के लिए ऑनलाइन आवेदन माँगे हैं। उम्मीदवारों के पास कम से कम 60% अंकों के साथ प्रथम श्रेणी LL.B. या पाँच वर्षीय एकीकृत विधि डिग्री होनी चाहिए (SC/ST/PwBD को 5% छूट), और 14 दिसंबर 2026 तक NSIC के करियर पोर्टल पर आवेदन करना होगा।"
     },
     "mr": {
-     "body": "Supreme Court of India",
-     "headline": "निवडणूक आयुक्तांच्या नियुक्तीच्या 2023 च्या कायद्याला दिलेल्या आव्हानात पक्षकार होण्यासाठी Mamata Banerjee यांचा सर्वोच्च न्यायालयात अर्ज, आगामी परिसीमनाचा उल्लेख",
-     "text": "West Bengal च्या माजी मुख्यमंत्री आणि Trinamool Congress नेत्या Mamata Banerjee यांनी Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023 ला आव्हान देणाऱ्या प्रलंबित याचिकांमध्ये हस्तक्षेप अर्ज दाखल केला आहे. या कायद्यानुसार स्थापन निवड समितीत कार्यकारी मंडळाचा निर्णायक प्रभाव असल्याने निवडणूक आयोगाचे स्वातंत्र्य कमकुवत होते, आणि प्रस्तावित परिसीमनापूर्वी हे अधिकच महत्त्वाचे आहे, असा त्यांचा युक्तिवाद आहे. Justice MM Sundresh यांच्या अध्यक्षतेखालील पाच न्यायाधीशांचे घटनापीठ 8 डिसेंबर रोजी या कायद्याच्या वैधतेवर सुनावणी घेणार आहे."
+     "body": "National Small Industries Corporation (NSIC)",
+     "headline": "NSIC मध्ये Chief Manager आणि Deputy Manager (Law & Recovery) पदांसाठी अर्ज मागवले; 14 डिसेंबरपर्यंत अर्ज करा",
+     "text": "National Small Industries Corporation ने Law & Recovery विभागातील Chief Manager आणि Deputy Manager पदांसाठी ऑनलाइन अर्ज मागवले आहेत. उमेदवारांकडे किमान 60% गुणांसह प्रथम श्रेणी LL.B. किंवा पाच वर्षांची एकात्मिक विधी पदवी असावी (SC/ST/PwBD साठी 5% सवलत), आणि 14 डिसेंबर 2026 पर्यंत NSIC च्या करिअर पोर्टलवर अर्ज करावा."
+    }
+   }
+  },
+  {
+   "cat": "Legal Education & Careers",
+   "region": "Manipur",
+   "body": "One Stop Centre (Sakhi), Imphal East",
+   "headline": "One Stop Centre in Imphal East seeks a Case Worker and a Para Legal Personnel/Lawyer; last date 11 December",
+   "text": "The One Stop Centre (Sakhi) in Imphal East district has one post each of Case Worker and Para Legal Personnel/Lawyer. The lawyer post needs a law degree with 3 years of district-level work on women's issues, or 2 years of litigation practice; applications are accepted at the Deputy Commissioner's office, Porompat, on working days until 11 December 2026.",
+   "date": "8 Dec 2026",
+   "src": "https://www.livelaw.in/job-updates/case-worker-and-para-legal-personnel-lawyer-vacancy-at-one-stop-centre-osc-sakhi-imphal-east-district-561570",
+   "srcName": "LiveLaw",
+   "i18n": {
+    "hi": {
+     "body": "One Stop Centre (Sakhi), Imphal East",
+     "headline": "Imphal East के One Stop Centre में Case Worker और Para Legal Personnel/Lawyer की भर्ती; अंतिम तिथि 11 दिसंबर",
+     "text": "Imphal East ज़िले के One Stop Centre (Sakhi) में Case Worker और Para Legal Personnel/Lawyer का एक-एक पद है। वकील पद के लिए विधि डिग्री के साथ महिलाओं से जुड़े ज़िला-स्तरीय काम का 3 साल का अनुभव, या 2 साल की वकालत ज़रूरी है; आवेदन 11 दिसंबर 2026 तक कार्यदिवसों में Porompat स्थित Deputy Commissioner कार्यालय में लिए जाएंगे।"
+    },
+    "mr": {
+     "body": "One Stop Centre (Sakhi), Imphal East",
+     "headline": "Imphal East मधील One Stop Centre मध्ये Case Worker आणि Para Legal Personnel/Lawyer पदभरती; अंतिम तारीख 11 डिसेंबर",
+     "text": "Imphal East जिल्ह्यातील One Stop Centre (Sakhi) मध्ये Case Worker आणि Para Legal Personnel/Lawyer यांचे प्रत्येकी एक पद आहे. वकील पदासाठी विधी पदवीसह महिलांशी संबंधित जिल्हास्तरीय कामाचा 3 वर्षांचा अनुभव किंवा 2 वर्षांची वकिली आवश्यक आहे; अर्ज 11 डिसेंबर 2026 पर्यंत कामकाजाच्या दिवशी Porompat येथील Deputy Commissioner कार्यालयात स्वीकारले जातील."
     }
    }
   }

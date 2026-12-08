@@ -1,6 +1,87 @@
 [
  {
   "edition": {
+   "edition_id": "2026-12-07-am",
+   "iso": "2026-12-07",
+   "slot": "10 AM",
+   "dateShort": "7 Dec 2026",
+   "dateLong": "Monday, 7 December 2026 · Morning edition",
+   "window": "News from 10:00 AM IST, 6 December to 10:00 AM IST, 7 December 2026"
+  },
+  "items": [
+   {
+    "cat": "Legal Education & Careers",
+    "region": "Odisha",
+    "body": "Odisha Human Rights Commission",
+    "headline": "Odisha Human Rights Commission invites law students for winter internship, 28 December to 15 January; apply by 11 December",
+    "text": "The Odisha Human Rights Commission is taking law students from recognised institutions or universities for a winter internship running from 28 December 2026 to 15 January 2027. Applications in the prescribed format must reach the Registrar of the Commission at Toshali Bhawan, Satyanagar, Bhubaneswar by 11 December, with \"FOR INTERNSHIP\" written on the envelope. The full notice and form are on the Commission's website.",
+    "date": "6 Dec 2026",
+    "src": "https://www.livelaw.in/job-updates/winter-internship-programme-at-odisha-human-rights-commission-561383",
+    "srcName": "LiveLaw",
+    "i18n": {
+     "hi": {
+      "body": "Odisha Human Rights Commission",
+      "headline": "Odisha Human Rights Commission ने विधि छात्रों से शीतकालीन इंटर्नशिप के लिए आवेदन मांगे, 28 दिसंबर से 15 जनवरी; 11 दिसंबर तक आवेदन करें",
+      "text": "Odisha Human Rights Commission मान्यता प्राप्त संस्थानों या विश्वविद्यालयों के विधि छात्रों को 28 दिसंबर 2026 से 15 जनवरी 2027 तक चलने वाली शीतकालीन इंटर्नशिप के लिए ले रहा है। निर्धारित प्रारूप में आवेदन 11 दिसंबर तक आयोग के Registrar के पास Toshali Bhawan, Satyanagar, Bhubaneswar पहुँच जाने चाहिए, और लिफ़ाफ़े पर \"FOR INTERNSHIP\" लिखा होना चाहिए। पूरी सूचना और फ़ॉर्म आयोग की वेबसाइट पर उपलब्ध हैं।"
+     },
+     "mr": {
+      "body": "Odisha Human Rights Commission",
+      "headline": "Odisha Human Rights Commission ने विधी विद्यार्थ्यांकडून हिवाळी इंटर्नशिपसाठी अर्ज मागवले, 28 डिसेंबर ते 15 जानेवारी; 11 डिसेंबरपर्यंत अर्ज करा",
+      "text": "Odisha Human Rights Commission मान्यताप्राप्त संस्था किंवा विद्यापीठांतील विधी विद्यार्थ्यांना 28 डिसेंबर 2026 ते 15 जानेवारी 2027 या काळातील हिवाळी इंटर्नशिपसाठी घेत आहे. विहित नमुन्यातील अर्ज 11 डिसेंबरपर्यंत आयोगाच्या Registrar कडे Toshali Bhawan, Satyanagar, Bhubaneswar येथे पोहोचले पाहिजेत, आणि पाकिटावर \"FOR INTERNSHIP\" असे लिहिलेले असावे. संपूर्ण सूचना आणि अर्ज आयोगाच्या संकेतस्थळावर उपलब्ध आहेत."
+     }
+    }
+   },
+   {
+    "cat": "Other Legal News",
+    "region": "Bihar",
+    "body": "National Legal Services Authority",
+    "headline": "NALSA launches 8,053 legal services clinics in Bihar's gram panchayats, plus a mobile app and internship portal",
+    "text": "At its two-day East Zone Regional Conference in Patna on 5–6 December, organised with the Bihar State Legal Services Authority, NALSA launched legal services clinics in 8,053 gram panchayats across Bihar. Supreme Court judge Justice Vikram Nath, NALSA's Executive Chairman, also unveiled Legal Services Management System 2.0, a NALSA mobile app for Android and iOS and a NALSA Internship Portal, saying legal aid is a constitutional duty, not charity. Union Law Minister of State Arjun Ram Meghwal, Bihar Chief Minister Samrat Choudhary and Patna High Court Chief Justice V. Kameswar Rao were among the speakers.",
+    "why": "Village-level clinics are meant to give people their first point of contact for free legal help close to home.",
+    "date": "7 Dec 2026",
+    "src": "https://www.livelaw.in/news-updates/nalsa-launches-8053-legal-services-clinics-in-bihar-gram-panchayats-unveils-digital-initiatives-at-patna-conference-561389",
+    "srcName": "LiveLaw",
+    "i18n": {
+     "hi": {
+      "body": "National Legal Services Authority",
+      "headline": "NALSA ने Bihar की ग्राम पंचायतों में 8,053 विधिक सेवा क्लिनिक शुरू किए, साथ में मोबाइल ऐप और इंटर्नशिप पोर्टल भी",
+      "text": "Bihar State Legal Services Authority के साथ 5–6 दिसंबर को Patna में हुए दो दिवसीय East Zone Regional Conference में NALSA ने पूरे Bihar की 8,053 ग्राम पंचायतों में विधिक सेवा क्लिनिक शुरू किए। सर्वोच्च न्यायालय के न्यायाधीश और NALSA के Executive Chairman Justice Vikram Nath ने Legal Services Management System 2.0, Android और iOS के लिए NALSA मोबाइल ऐप तथा NALSA Internship Portal भी जारी किया और कहा कि विधिक सहायता दान नहीं, संवैधानिक दायित्व है। वक्ताओं में केंद्रीय विधि राज्य मंत्री Arjun Ram Meghwal, Bihar के मुख्यमंत्री Samrat Choudhary और Patna उच्च न्यायालय के मुख्य न्यायाधीश V. Kameswar Rao शामिल थे।",
+      "why": "गाँव स्तर के ये क्लिनिक लोगों को घर के पास ही मुफ़्त कानूनी मदद का पहला ठिकाना देने के लिए हैं।"
+     },
+     "mr": {
+      "body": "National Legal Services Authority",
+      "headline": "NALSA ने Bihar मधील ग्रामपंचायतींमध्ये 8,053 विधी सेवा क्लिनिक सुरू केले, सोबत मोबाइल ॲप आणि इंटर्नशिप पोर्टलही",
+      "text": "Bihar State Legal Services Authority सोबत 5–6 डिसेंबर रोजी Patna येथे झालेल्या दोन दिवसांच्या East Zone Regional Conference मध्ये NALSA ने संपूर्ण Bihar मधील 8,053 ग्रामपंचायतींमध्ये विधी सेवा क्लिनिक सुरू केले. सर्वोच्च न्यायालयाचे न्यायाधीश आणि NALSA चे Executive Chairman Justice Vikram Nath यांनी Legal Services Management System 2.0, Android व iOS साठी NALSA मोबाइल ॲप आणि NALSA Internship Portal यांचेही अनावरण केले आणि विधी सहाय्य हे दान नसून घटनात्मक कर्तव्य आहे, असे सांगितले. वक्त्यांमध्ये केंद्रीय विधी राज्यमंत्री Arjun Ram Meghwal, Bihar चे मुख्यमंत्री Samrat Choudhary आणि Patna उच्च न्यायालयाचे मुख्य न्यायमूर्ती V. Kameswar Rao यांचा समावेश होता.",
+      "why": "गावपातळीवरील हे क्लिनिक लोकांना घराजवळच मोफत कायदेशीर मदतीचे पहिले ठिकाण देण्यासाठी आहेत."
+     }
+    }
+   },
+   {
+    "cat": "Other Legal News",
+    "region": "All India",
+    "body": "Supreme Court of India",
+    "headline": "Mamata Banerjee seeks to join Supreme Court challenge to 2023 law on appointing Election Commissioners, cites coming delimitation",
+    "text": "Former West Bengal Chief Minister and Trinamool Congress leader Mamata Banerjee has filed an intervention application in the pending petitions challenging the Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023. She argues that the selection committee under the Act gives the executive a decisive say and weakens the Election Commission's independence, which matters even more ahead of the proposed delimitation exercise. A five-judge Constitution Bench headed by Justice MM Sundresh is set to take up the Act's validity on 8 December.",
+    "date": "6 Dec 2026",
+    "src": "https://www.livelaw.in/top-stories/mamata-banerjee-moves-supreme-court-to-intervene-in-challenge-to-election-commissioners-appointment-act-561385",
+    "srcName": "LiveLaw",
+    "i18n": {
+     "hi": {
+      "body": "Supreme Court of India",
+      "headline": "Mamata Banerjee ने चुनाव आयुक्तों की नियुक्ति वाले 2023 के कानून को चुनौती में सर्वोच्च न्यायालय में पक्षकार बनने की अर्ज़ी दी, आने वाले परिसीमन का हवाला",
+      "text": "West Bengal की पूर्व मुख्यमंत्री और Trinamool Congress नेता Mamata Banerjee ने Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023 को चुनौती देने वाली लंबित याचिकाओं में हस्तक्षेप आवेदन दायर किया है। उनका तर्क है कि इस कानून के तहत बनी चयन समिति में कार्यपालिका का निर्णायक दबदबा है, जिससे चुनाव आयोग की स्वतंत्रता कमज़ोर होती है, और प्रस्तावित परिसीमन से पहले यह और भी अहम है। Justice MM Sundresh की अध्यक्षता वाली पाँच न्यायाधीशों की संविधान पीठ 8 दिसंबर को इस कानून की वैधता पर सुनवाई करने वाली है।"
+     },
+     "mr": {
+      "body": "Supreme Court of India",
+      "headline": "निवडणूक आयुक्तांच्या नियुक्तीच्या 2023 च्या कायद्याला दिलेल्या आव्हानात पक्षकार होण्यासाठी Mamata Banerjee यांचा सर्वोच्च न्यायालयात अर्ज, आगामी परिसीमनाचा उल्लेख",
+      "text": "West Bengal च्या माजी मुख्यमंत्री आणि Trinamool Congress नेत्या Mamata Banerjee यांनी Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023 ला आव्हान देणाऱ्या प्रलंबित याचिकांमध्ये हस्तक्षेप अर्ज दाखल केला आहे. या कायद्यानुसार स्थापन निवड समितीत कार्यकारी मंडळाचा निर्णायक प्रभाव असल्याने निवडणूक आयोगाचे स्वातंत्र्य कमकुवत होते, आणि प्रस्तावित परिसीमनापूर्वी हे अधिकच महत्त्वाचे आहे, असा त्यांचा युक्तिवाद आहे. Justice MM Sundresh यांच्या अध्यक्षतेखालील पाच न्यायाधीशांचे घटनापीठ 8 डिसेंबर रोजी या कायद्याच्या वैधतेवर सुनावणी घेणार आहे."
+     }
+    }
+   }
+  ]
+ },
+ {
+  "edition": {
    "edition_id": "2026-12-06-am",
    "iso": "2026-12-06",
    "slot": "10 AM",
