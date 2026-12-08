@@ -1,0 +1,667 @@
+{
+ "edition": {
+  "vol": "Vol. I · No. 43",
+  "badge": "",
+  "dateLong": "Tuesday, 8 December 2026",
+  "dateShort": "8 Dec 2026",
+  "window": "Judgments and orders passed between 10:00 AM IST on 7 December 2026 and 10:00 AM IST on 8 December 2026",
+  "next": "Next edition: tomorrow at 10:00 AM IST"
+ },
+ "highlights": [
+  {
+   "court": "Supreme Court of India",
+   "caseName": "Barasha Borah Bordoloi v. Diganta Borah",
+   "text": "Section 197 CrPC sanction protects only acts tied to official duty; prosecution of Assam police officers for assaulting a woman revived.",
+   "ref": "sc:0"
+  },
+  {
+   "court": "Supreme Court of India",
+   "caseName": "M/s RMH Control System v. M/s Indo Swiss Electricals and Enterprises",
+   "text": "A cheque holder cannot change the date on an expired cheque to revive a Section 138 NI Act case.",
+   "ref": "sc:0"
+  },
+  {
+   "court": "Supreme Court of India",
+   "caseName": "OBC Advocates Welfare Association v. State of MP & Ors.",
+   "text": "Notice issued on Madhya Pradesh's appeal against the ruling striking down the 27% OBC quota, without an interim stay.",
+   "ref": "sc:1"
+  },
+  {
+   "court": "High Court of Allahabad",
+   "caseName": "Case title not yet reported",
+   "text": "Division Bench stays rulings that quashed UPPSC PCS-2024 final and PCS/APO-2025 prelims results.",
+   "ref": "hc:Allahabad"
+  },
+  {
+   "court": "High Court of Delhi",
+   "caseName": "Poonam Chahar v. Union of India and Others",
+   "text": "Women selected for the Armed Forces must be considered against unfilled male vacancies.",
+   "ref": "hc:Delhi"
+  },
+  {
+   "court": "High Court of Allahabad",
+   "caseName": "Punit Gupta and 3 Others v. State of U.P. and 3 Others",
+   "text": "₹25,000 per day compensation ordered for three men illegally arrested under the Gangsters Act.",
+   "ref": "hc:Allahabad"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "sc",
+   "num": "I",
+   "title": "Supreme Court of India",
+   "short": "Supreme Court",
+   "tab": "SC",
+   "seat": "New Delhi",
+   "pages": [
+    {
+     "title": "Judgments",
+     "items": [
+      {
+       "caseName": "M/s RMH Control System v. M/s Indo Swiss Electricals and Enterprises",
+       "citation": "2026 LiveLaw (SC) 1255",
+       "coram": "Justice Sandeep Mehta and Justice Devendra Kumar Upadhyaya",
+       "date": "Decided 7 Dec 2026",
+       "headline": "Holder cannot alter the date on an expired cheque to revive a Section 138 NI Act prosecution",
+       "kind": "Held",
+       "text": "The Supreme Court held that a cheque holder cannot change the date on an expired cheque without the drawer's consent to make it valid again. It found the complainant had changed the date from 2013 to 2015, set aside the Madras High Court's order reinstating the conviction, and restored the acquittal.",
+       "why": "Material unilateral alteration of a cheque defeats a cheque-bounce prosecution.",
+       "tag": "Criminal Law / Negotiable Instruments",
+       "src": "https://www.livelaw.in/supreme-court/s-138-ni-act-expired-cheque-cant-be-revalidated-by-altering-date-unilaterally-supreme-court-561541",
+       "srcName": "LiveLaw"
+      },
+      {
+       "caseName": "Barasha Borah Bordoloi v. Diganta Borah",
+       "citation": "2026 LiveLaw (SC) 1253",
+       "caseNo": "SLP (Crl) No. 15367/2023",
+       "coram": "Justice B.V. Nagarathna and Justice R. Mahadevan",
+       "date": "Reported 7 Dec 2026",
+       "headline": "Section 197 CrPC sanction protects only acts linked to official duty; prosecution of Assam police officers revived",
+       "kind": "Held",
+       "text": "The Supreme Court restored a woman's complaint alleging assault, threats and illegal detention at Dhubri police station in 2015 against a former SP and an ASP. It held that Section 197 CrPC protects acts reasonably connected to official duties, not every act of a person who holds public office, and set aside the Gauhati High Court orders quashing the case.",
+       "why": "Clarifies that prior sanction cannot shield police misconduct with no nexus to official duty.",
+       "tag": "Criminal Law / Sanction for Prosecution",
+       "src": "https://www.livelaw.in/top-stories/s-197-crpc-sanction-only-for-official-duties-supreme-court-allows-prosecution-of-cops-in-women-assault-case-561438",
+       "srcName": "LiveLaw"
+      },
+      {
+       "caseName": "Central Bureau of Investigation v. S. Kannan",
+       "citation": "2026 INSC 1319; 2026 LiveLaw (SC) 1252",
+       "caseNo": "Diary No. 41362/2026",
+       "coram": "Justice K.V. Viswanathan and Justice Arun Palli",
+       "date": "Decided 7 Dec 2026",
+       "headline": "Dayanidhi Maran cannot summon BSNL and CBI officers as court witnesses in telephone exchange case",
+       "kind": "Held",
+       "text": "Allowing the CBI's appeals, the Supreme Court set aside a Madras High Court order that let the accused summon a BSNL official and a CBI officer as court witnesses. It held the prosecution need not examine every witness it is permitted to, but said the accused may still call them as defence witnesses.",
+       "tag": "Criminal Law / Evidence",
+       "src": "https://www.livelaw.in/top-stories/telephone-exchange-case-supreme-court-sets-aside-hc-order-allowing-dayanidhi-maran-to-summon-bsnl-cbi-officers-as-court-witnesses-561409",
+       "srcName": "LiveLaw"
+      }
+     ]
+    },
+    {
+     "title": "Orders",
+     "items": [
+      {
+       "caseName": "OBC Advocates Welfare Association v. State of MP & Ors.",
+       "caseNo": "SLP (C) No. 41986/2026",
+       "coram": "Justice P.S. Narasimha and Justice Alok Aradhe",
+       "date": "Decided 7 Dec 2026",
+       "headline": "Notice on Madhya Pradesh's challenge to High Court verdict striking down 27% OBC quota; no interim stay",
+       "kind": "Notice",
+       "text": "The Supreme Court issued notice on the State's appeal and connected petitions against the Madhya Pradesh High Court ruling that struck down the 2019 law raising OBC reservation from 14% to 27%. Notice was also issued on the plea for interim stay, but no stay was granted.",
+       "tag": "Constitutional Law / Reservation",
+       "src": "https://www.livelaw.in/top-stories/supreme-court-issues-notice-on-mp-govts-plea-against-hc-verdict-striking-down-obc-quota-hike-from-14-to-27-561499",
+       "srcName": "LiveLaw"
+      },
+      {
+       "caseName": "Renjith R & Anr. v. State of Kerala & Ors.",
+       "caseNo": "SLP (C) No. 42399/2026",
+       "coram": "Justice Vikram Nath and Justice Aparesh Kumar Singh",
+       "date": "Reported 8 Dec 2026",
+       "headline": "Kerala barred from issuing fresh appointment letters to district government pleaders",
+       "kind": "Notice",
+       "text": "The Supreme Court issued notice on petitions challenging Kerala's fresh selection of government counsel and ordered status quo, so no new appointment letters can be issued. The State may continue the selection process begun in July 2026.",
+       "tag": "Service Law / Government Counsel",
+       "src": "https://www.livelaw.in/top-stories/supreme-court-stays-fresh-appointments-of-district-government-pleaders-in-kerala-561573",
+       "srcName": "LiveLaw"
+      },
+      {
+       "caseName": "Salman Khan Ventures Private Ltd v. Punditrao Dharenavar",
+       "caseNo": "SLP (C) No. 43430/2026",
+       "coram": "Justice Prashant Kumar Mishra and Justice Sree Chandrashekhar",
+       "date": "Decided 7 Dec 2026",
+       "headline": "Supreme Court declines to interfere with ban on 'Madirapan' song in film Maatrubhumi",
+       "kind": "Held",
+       "text": "The Supreme Court refused to stay the Punjab & Haryana High Court's interim order barring the song 'Madirapan' from the film, orally remarking that it shows the Army in a bad light. The producers withdrew the petition with liberty to go back to the High Court, where the PIL is listed on 11 December.",
+       "tag": "Constitutional Law / Free Speech & Films",
+       "src": "https://www.livelaw.in/top-stories/supreme-court-rejects-salman-khan-films-plea-against-direction-to-remove-maatrubhumi-film-song-561437",
+       "srcName": "LiveLaw"
+      },
+      {
+       "caseName": "Bipinchand Kanaiyalal Joshi @ Lala Doctor v. State of Gujarat",
+       "caseNo": "SLP (Crl) Nos. 5265-5266/2026",
+       "coram": "Justice M.M. Sundresh and Justice N. Kotiswar Singh",
+       "date": "Decided 7 Dec 2026",
+       "headline": "Bilkis Bano allowed to join convicts' appeals in which they were granted bail",
+       "kind": "Held",
+       "text": "The Supreme Court allowed Bilkis Bano to be impleaded in the appeals of two convicts in the 2002 Gujarat riots case who were granted bail in October. She had argued that their sentences were suspended without hearing her and that she was denied the appeal papers.",
+       "why": "Recognises the victim's right to be heard in convicts' appeals.",
+       "tag": "Criminal Law / Victim Rights",
+       "src": "https://www.livelaw.in/top-stories/supreme-court-allows-bilkis-bano-to-join-as-party-in-convicts-appeal-561424",
+       "srcName": "LiveLaw"
+      },
+      {
+       "caseName": "Pandit Shivaji Kumbharkar & Ors. v. The State of Maharashtra & Ors.",
+       "coram": "CJI Surya Kant, Justice Joymalya Bagchi and Justice V. Mohana",
+       "date": "Reported 7 Dec 2026",
+       "headline": "Supreme Court declines to interfere with land acquisition for Pune's Purandar airport",
+       "kind": "Held",
+       "text": "The Supreme Court dismissed landowners' challenge to the Bombay High Court judgment upholding land acquisition for the proposed Purandar airport. It said courts should not second-guess the technical site choice approved by the Ministry of Defence, and that stopping the project at an advanced stage would harm the national interest.",
+       "tag": "Land Acquisition",
+       "src": "https://www.barandbench.com/news/litigation/supreme-court-declines-to-interfere-with-land-acquisition-for-punes-purandar-airport",
+       "srcName": "Bar & Bench"
+      },
+      {
+       "caseName": "Abhishek Upadhyaya v. State of Uttar Pradesh and Ors.",
+       "coram": "CJI Surya Kant, Justice Joymalya Bagchi and Justice V. Mohana",
+       "date": "Decided 7 Dec 2026",
+       "headline": "Supreme Court declines journalist's plea for guidelines on police collection of digital personal data",
+       "kind": "Held",
+       "text": "The Supreme Court declined to entertain journalist Abhishek Upadhyay's plea for safeguards on how investigating agencies collect personal digital data. It said the issue could be examined in an appropriate case and allowed him to send suggestions to the competent authority.",
+       "tag": "Constitutional Law / Privacy",
+       "src": "https://lawbeat.in/top-stories/supreme-court-declines-to-entertain-abhishek-upadhyays-plea-for-guidelines-on-police-collection-of-digital-personal-data-1658632",
+       "srcName": "LawBeat"
+      },
+      {
+       "caseName": "Central Bureau of Investigation v. Arun Khundongbam @ Nanao",
+       "caseNo": "Diary Nos. 7602/2026 and 7619/2026",
+       "coram": "CJI Surya Kant, Justice Joymalya Bagchi and Justice V. Mohana",
+       "date": "Reported 7 Dec 2026",
+       "headline": "Manipur sexual violence case: CBI told to arrange Delhi-based interpreter for third survivor's testimony",
+       "kind": "Pending",
+       "text": "In the CBI's pleas to cancel the bail of accused in the 2023 Thoubal case, the Supreme Court directed the CBI to arrange a Delhi-based interpreter at once. The third survivor's statement is to be recorded online on 16 December 2026.",
+       "tag": "Criminal Law / Bail Cancellation",
+       "src": "https://www.verdictum.in/supreme-court/directs-cbi-arrange-delhiinterpreter-third-survivor-testimony-1627242",
+       "srcName": "Verdictum"
+      },
+      {
+       "caseName": "In Re: The Suspicious Death of Judicial Officer (Ex-Judge) Aman Sharma",
+       "coram": "CJI Surya Kant, Justice Joymalya Bagchi and Justice V. Mohana",
+       "date": "Reported 7 Dec 2026",
+       "headline": "Probe into Delhi judicial officer's death must be fair and impartial, says Supreme Court",
+       "kind": "Pending",
+       "text": "Hearing the suo motu case, the Supreme Court asked Delhi Police to answer gaps the amicus pointed out in the investigation, including the late questioning of the officer's wife. It said later hearings will be held in chambers.",
+       "tag": "Criminal Law / Investigation",
+       "src": "https://www.verdictum.in/supreme-court/supreme-court-says-probe-into-delhi-judicial-officers-death-must-be-fair-impartial-1627245",
+       "srcName": "Verdictum"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hc",
+   "num": "II",
+   "title": "High Courts",
+   "short": "High Courts",
+   "tab": "HC",
+   "roster": [
+    "Allahabad",
+    "Andhra Pradesh",
+    "Bombay",
+    "Calcutta",
+    "Chhattisgarh",
+    "Delhi",
+    "Gauhati",
+    "Gujarat",
+    "Himachal Pradesh",
+    "Jammu & Kashmir and Ladakh",
+    "Jharkhand",
+    "Karnataka",
+    "Kerala",
+    "Madhya Pradesh",
+    "Madras",
+    "Manipur",
+    "Meghalaya",
+    "Orissa",
+    "Patna",
+    "Punjab & Haryana",
+    "Rajasthan",
+    "Sikkim",
+    "Telangana",
+    "Tripura",
+    "Uttarakhand"
+   ],
+   "seats": {
+    "Allahabad": "Prayagraj",
+    "Andhra Pradesh": "Amaravati",
+    "Bombay": "Mumbai",
+    "Calcutta": "Kolkata",
+    "Chhattisgarh": "Bilaspur",
+    "Delhi": "New Delhi",
+    "Gauhati": "Guwahati",
+    "Gujarat": "Ahmedabad",
+    "Himachal Pradesh": "Shimla",
+    "Jammu & Kashmir and Ladakh": "Srinagar & Jammu",
+    "Jharkhand": "Ranchi",
+    "Karnataka": "Bengaluru",
+    "Kerala": "Kochi",
+    "Madhya Pradesh": "Jabalpur",
+    "Madras": "Chennai",
+    "Manipur": "Imphal",
+    "Meghalaya": "Shillong",
+    "Orissa": "Cuttack",
+    "Patna": "Patna",
+    "Punjab & Haryana": "Chandigarh",
+    "Rajasthan": "Jodhpur",
+    "Sikkim": "Gangtok",
+    "Telangana": "Hyderabad",
+    "Tripura": "Agartala",
+    "Uttarakhand": "Nainital"
+   },
+   "pages": [
+    {
+     "court": "Allahabad",
+     "items": [
+      {
+       "caseName": "Case title not yet reported",
+       "coram": "Justice Saumitra Dayal Singh and Justice Swarupama Chaturvedi",
+       "date": "Decided 7 Dec 2026",
+       "headline": "Division Bench stays rulings that quashed UPPSC PCS-2024 final and PCS/APO-2025 prelims results",
+       "kind": "Held",
+       "text": "A Division Bench stayed three single-judge judgments that had set aside UPPSC results over alleged reservation errors. It also barred the Commission from declaring further results for now and will hear the appeals day-to-day from 15 December.",
+       "tag": "Service Law / Recruitment",
+       "src": "https://www.livelaw.in/top-stories/allahabad-hc-stays-uppsc-exam-results-orders-561468",
+       "srcName": "LiveLaw"
+      },
+      {
+       "caseName": "Punit Gupta and 3 Others v. State of U.P. and 3 Others",
+       "citation": "2026 LiveLaw (AB) 1010",
+       "coram": "Justice Atul Sreedharan and Justice Achal Sachdev",
+       "date": "Reported 7 Dec 2026",
+       "headline": "₹25,000 per day compensation for three men illegally arrested under Gangsters Act",
+       "kind": "Held",
+       "text": "The High Court found the men's grounds of arrest were supplied a day late and without attestation by an independent witness, breaching Section 36 BNSS. It ordered compensation of ₹25,000 per day for each of them from arrest until bail, about ₹23.5 lakh in all.",
+       "why": "Puts a daily price on illegal arrest in breach of BNSS safeguards.",
+       "tag": "Criminal Law / Illegal Arrest",
+       "src": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-25000-per-day-compensation-illegal-arrest-detention-gangsters-act-561436",
+       "srcName": "LiveLaw"
+      }
+     ]
+    },
+    {
+     "court": "Andhra Pradesh",
+     "items": [
+      {
+       "caseName": "Boya Lakshmi v. The State of Andhra Pradesh and 3 Others",
+       "caseNo": "W.P. No. 18990 of 2026",
+       "coram": "Justice Ravi Nath Tilhari and Justice Alapati Giridhar",
+       "date": "Reported 7 Dec 2026",
+       "headline": "Detention quashed as detenu's representation was never placed before Advisory Board",
+       "kind": "Held",
+       "text": "The High Court quashed a preventive detention order because the detenu's representation, sent a week before the Advisory Board met, was never placed before it. Internal file-handling delays could not justify breaching Article 22(5), and release was ordered.",
+       "tag": "Constitutional Law / Preventive Detention",
+       "src": "https://www.verdictum.in/andhra-pradesh-high-court/boya-lakshmi-v-the-state-of-andhra-pradesh-advisory-board-preventive-detention-1627233",
+       "srcName": "Verdictum"
+      },
+      {
+       "caseName": "B. Lokanadha Reddy v. State of Andhra Pradesh and Others",
+       "caseNo": "W.P. No. 14839 of 2023",
+       "coram": "Justice Balaji Medamalli",
+       "date": "Reported 7 Dec 2026",
+       "headline": "Raised qualification cannot be applied retrospectively to deny Village Revenue Officer post",
+       "kind": "Held",
+       "text": "The High Court held that a candidate who met the SSC qualification and age limit when he applied under the 2008 rules could not be rejected because the qualification was later raised to Intermediate. It directed his appointment within four months.",
+       "tag": "Service Law / Recruitment",
+       "src": "https://www.livelaw.in/high-court/andhra-pradesh-high-court/ap-high-court-sets-aside-rejection-claim-village-revenue-officer-appointment-561430",
+       "srcName": "LiveLaw"
+      }
+     ]
+    },
+    {
+     "court": "Bombay",
+     "items": [
+      {
+       "caseName": "Jayant Vitthalrao Dipte v. State of Maharashtra and Others",
+       "citation": "2026:BHC-OS:25539-DB",
+       "coram": "Justice M.S. Karnik and Justice Sandesh D. Patil",
+       "date": "Reported 7 Dec 2026",
+       "headline": "Central tribunal-reform tenure and age limits do not apply to Maharashtra Sales Tax Tribunal members",
+       "kind": "Held",
+       "text": "The High Court held that the five-year tenure or higher retirement age under the Central tribunal reforms law does not become a service condition for State tribunal members. Fixing these is for the State, and the Technical Members' petitions were dismissed.",
+       "tag": "Service Law / Tribunals",
+       "src": "https://www.verdictum.in/bombay-high-court/jayant-vitthalrao-dipte-v-state-of-maharashtra-retirement-age-tribunal-members-1627252",
+       "srcName": "Verdictum"
+      }
+     ]
+    },
+    {
+     "court": "Calcutta",
+     "items": [
+      {
+       "caseName": "Yousuf Parwez v. Sri Amitendra Sen",
+       "caseNo": "C.O. 2972 of 2026",
+       "coram": "Justice Hiranmay Bhattacharyya",
+       "date": "Reported 7 Dec 2026",
+       "headline": "Tenant's psychiatric illness cannot excuse late rent deposit under WB Premises Tenancy Act",
+       "kind": "Held",
+       "text": "The High Court held that the time limit for depositing rent under Section 7(1)(c) of the West Bengal Premises Tenancy Act, 1997 is mandatory and cannot be extended using inherent powers under Section 151 CPC. It upheld the striking out of the tenant's defence against eviction.",
+       "tag": "Tenancy / Rent Control",
+       "src": "https://www.livelaw.in/high-court/calcutta-high-court/tenants-psychiatric-illness-cannot-excuse-delay-in-rent-deposit-calcutta-high-court-561414",
+       "srcName": "LiveLaw"
+      }
+     ]
+    },
+    {
+     "court": "Chhattisgarh",
+     "items": [
+      {
+       "caseName": "Jitendra Banjara v. Union of India & Others",
+       "coram": "Chief Justice Krushna Ram Mohapatra and Justice Santosh Sharma",
+       "date": "Reported 7 Dec 2026",
+       "headline": "PIL seeking proof that viruses cause disease and a ban on vaccines dismissed",
+       "kind": "Held",
+       "text": "The High Court dismissed a party-in-person PIL that sought lab proof that microorganisms cause disease and a ban on vaccines based on germ theory. It said such claims need expert scientific analysis and the petitioner had shown no legal right to the reliefs.",
+       "tag": "Public Interest Litigation / Health",
+       "src": "https://www.livelaw.in/high-court/chhattisgarh-high-court/chhattisgarh-high-court-dismisses-pil-challenging-germ-theory-disease-561406",
+       "srcName": "LiveLaw"
+      },
+      {
+       "caseName": "Laxmi Prasad Yadav and Others v. Kavita Yadav",
+       "coram": "Justice Parth Prateem Sahu and Justice Sushma Sawant",
+       "date": "Reported 7 Dec 2026",
+       "headline": "Grandfather keeps custody of minor granddaughters; Family Court order for mother set aside",
+       "kind": "Held",
+       "text": "The High Court set aside a Family Court order giving custody of two minor girls to their mother. Citing the children's emotional bond and sense of security with their grandfather, it left them in his care and allowed the mother to meet them on birthdays and during long vacations.",
+       "tag": "Family Law / Child Custody",
+       "src": "https://livelaw.in/amp/high-court/chhattisgarh-high-court/chhattisgarh-high-court-allow-grandfather-retain-custody-minor-granddaughters-561513",
+       "srcName": "LiveLaw"
+      },
+      {
+       "caseName": "Chief Engineer, Chhattisgarh State Power Distribution Company Limited and Another v. Kumaram Benjam and Others",
+       "coram": "Justice Parth Prateem Sahu and Justice Sushma Sawant",
+       "date": "Reported 7 Dec 2026",
+       "headline": "Undertaking signed while taking ex gratia does not bar genuine electrocution compensation claim",
+       "kind": "Held",
+       "text": "The High Court upheld an award of ₹11,49,600 with interest to the family of a pregnant woman electrocuted at a village hand pump. It held that a full-and-final undertaking signed without legal awareness does not defeat the claim, and applied strict liability to the power company.",
+       "tag": "Tort / Electrocution Compensation",
+       "src": "https://www.livelaw.in/amp/high-court/chhattisgarh-high-court/chhattisgarh-high-court-upholds-rs-1149-lakh-compensation-pregnant-womans-electrocution-death-561532",
+       "srcName": "LiveLaw"
+      }
+     ]
+    },
+    {
+     "court": "Delhi",
+     "items": [
+      {
+       "caseName": "Poonam Chahar v. Union of India and Others",
+       "citation": "2026:DHC:10753-DB",
+       "coram": "Acting Chief Justice Nitin Wasudeo Sambre and Justice Sanjay Sharma",
+       "date": "Reported 7 Dec 2026",
+       "headline": "Women selected for Armed Forces to be considered against unfilled male vacancies",
+       "kind": "Held",
+       "text": "The High Court held that the right to equality in Armed Forces recruitment cannot be waived and found gender-wise reservation of vacancies discriminatory. It directed that women who cleared selection but were not inducted be considered against unfilled male vacancies, subject to merit and eligibility.",
+       "why": "Extends Arshnoor Kaur to open unfilled vacancies to eligible women.",
+       "tag": "Constitutional Law / Gender Equality",
+       "src": "https://www.verdictum.in/delhi-high-court/poonam-chahar-v-union-of-india-and-others-2026dhc10753-db-army-recruitment-1627254",
+       "srcName": "Verdictum"
+      },
+      {
+       "caseName": "Democratic Medical Association v. Union of India & Ors.",
+       "coram": "Justice Jasmeet Singh",
+       "date": "Decided 7 Dec 2026",
+       "headline": "Centre told to synchronise central and state NEET-PG counselling so no seat goes waste",
+       "kind": "Held",
+       "text": "The High Court directed the Union Government to ensure the Medical Counselling Committee and State counselling authorities synchronise NEET-PG 2026 counselling so candidates cannot block multiple seats. Candidates must get enough time to surrender Round 2 seats before Round 3.",
+       "tag": "Education / Medical Admissions",
+       "src": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-directs-centre-to-synchronise-neet-pg-counselling-ensure-no-medical-seat-goes-unutilised-561442",
+       "srcName": "LiveLaw"
+      },
+      {
+       "caseName": "Mercedes Benz India Private Limited v. Universal Consortium of Engineers Private Limited",
+       "citation": "2026:DHC:10894",
+       "caseNo": "W.P.(C) No. 14307 of 2023",
+       "coram": "Justice Amit Mahajan",
+       "date": "Reported 7 Dec 2026",
+       "headline": "NCDRC can finally decide a consumer dispute only through a Bench of at least two members",
+       "kind": "Held",
+       "text": "The High Court set aside a single-member NCDRC order that dismissed Mercedes-Benz India's appeal over appointment of an engineer to inspect a car. It held final adjudication needs a Bench of at least two members and sent the matter back.",
+       "tag": "Consumer Law",
+       "src": "https://www.verdictum.in/delhi-high-court/mercedes-benz-india-private-limited-v-universal-consortium-of-engineers-private-limited-2026dhc10894-1627241",
+       "srcName": "Verdictum"
+      },
+      {
+       "caseName": "Union of India & Anr. v. National Commission for Scheduled Castes & Anr.",
+       "citation": "2026:DHC:10899",
+       "coram": "Justice Amit Mahajan",
+       "date": "Reported 7 Dec 2026",
+       "headline": "NCSC cannot threaten SC/ST Act prosecution to enforce its directions in service disputes",
+       "kind": "Held",
+       "text": "The High Court held that the National Commission for Scheduled Castes has an advisory, not adjudicatory, role and cannot threaten SC/ST Act prosecution to secure compliance. It quashed the Commission's 2023 proceedings in a Forest Survey of India employee's service grievance.",
+       "tag": "Constitutional Law / Statutory Commissions",
+       "src": "https://www.verdictum.in/delhi-high-court/union-of-india-v-national-commission-for-scheduled-castes-ncsc-scst-act-atrocity-1627251",
+       "srcName": "Verdictum"
+      },
+      {
+       "caseName": "Parmanand and Sons Food Products Pvt. Ltd. v. Union of India and Others",
+       "citation": "2026:DHC:10892-DB",
+       "coram": "Justice Prateek Jalan and Justice Bharat Parashar",
+       "date": "Reported 7 Dec 2026",
+       "headline": "No GST interest on amounts already in electronic cash ledger; Rule 88B proviso is retrospective",
+       "kind": "Held",
+       "text": "The High Court held that the 2024 proviso to Rule 88B(1) of the CGST Rules, which bars interest on amounts already in the electronic cash ledger by the due date, is clarificatory and applies retrospectively. It remanded the matters for recomputation of interest.",
+       "tag": "Tax / GST",
+       "src": "https://www.verdictum.in/delhi-high-court/parmanand-and-sons-food-products-pvt-ltd-v-union-of-india-rule-88b1-cgst-1627260",
+       "srcName": "Verdictum"
+      }
+     ]
+    },
+    {
+     "court": "Gujarat",
+     "items": [
+      {
+       "caseName": "Mallikaben Khimjibhai Parmar v. State of Gujarat",
+       "coram": "Justice Hasmukh D. Suthar",
+       "date": "Reported 7 Dec 2026",
+       "headline": "Bail refused to woman police officer accused of seeking bribe; police corruption intolerable in a democracy",
+       "kind": "Held",
+       "text": "The High Court dismissed a successive bail plea by a police officer accused of demanding a bribe to close a cross-case, citing a recorded phone call and alleged threats. It said investigation was ongoing, she could influence witnesses, and nothing had changed since her earlier plea.",
+       "tag": "Criminal Law / Bail / Corruption",
+       "src": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-police-policing-misuse-power-democracy-561481",
+       "srcName": "LiveLaw"
+      }
+     ]
+    },
+    {
+     "court": "Karnataka",
+     "items": [
+      {
+       "caseName": "Pavitra Gowda v. State of Karnataka",
+       "caseNo": "CRL.P 17494/2026",
+       "coram": "Justice S. Vishwajith Shetty",
+       "date": "Decided 7 Dec 2026",
+       "headline": "Renukaswamy murder accused Pavitra Gowda gets five-day interim bail for brother's wedding",
+       "kind": "Held",
+       "text": "The High Court granted interim bail for five days from 10 December on a ₹2 lakh personal bond so she can attend her brother's wedding. She must not tamper with evidence or influence witnesses.",
+       "tag": "Criminal Law / Interim Bail",
+       "src": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-grants-temporary-bail-actress-pavitra-gowda-renukaswamy-murder-case-561551",
+       "srcName": "LiveLaw"
+      },
+      {
+       "caseName": "Manu C. v. State of Karnataka",
+       "caseNo": "CRL.P No. 1863/2021",
+       "coram": "Justice H.P. Sandesh",
+       "date": "Reported 7 Dec 2026",
+       "headline": "Caste word used as 'slip of tongue' in TV skit does not attract SC/ST Act; FIR against comedian, Zee Kannada officials quashed",
+       "kind": "Held",
+       "text": "The High Court quashed an SC/ST Act FIR over a word used in a television comedy skit. It held the Act's penal provisions need an intent to humiliate, which was absent here.",
+       "tag": "Criminal Law / SC-ST Act",
+       "src": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-quashes-fir-sc-st-act-comedian-zee-kannada-officials-561482",
+       "srcName": "LiveLaw"
+      },
+      {
+       "caseName": "S & Another v. State of Karnataka & Others",
+       "caseNo": "Criminal Petition No. 200566 of 2026",
+       "coram": "Justice Tyagaraja N. Inavally",
+       "date": "Reported 7 Dec 2026",
+       "headline": "POCSO case cannot be quashed on settlement even after accused marries the victim",
+       "kind": "Held",
+       "text": "The High Court refused to quash POCSO and kidnapping cases against a man who married the victim after she turned 18. It held POCSO offences are crimes against society and the victim's consent is irrelevant as she was a child on the date of the offence.",
+       "tag": "Criminal Law / POCSO",
+       "src": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-refuses-quash-pocso-case-married-victim-561444",
+       "srcName": "LiveLaw"
+      }
+     ]
+    },
+    {
+     "court": "Kerala",
+     "items": [
+      {
+       "caseName": "Case title not yet reported",
+       "citation": "2026 LiveLaw (Ker) 666",
+       "caseNo": "SSCR 49/2026",
+       "coram": "Justice Raja Vijayaraghavan V and Justice K.V. Jayakumar",
+       "date": "Reported 7 Dec 2026",
+       "headline": "Action ordered against travel agencies misusing Sabarimala online room booking",
+       "kind": "Held",
+       "text": "In suo motu proceedings, the High Court directed the Travancore Devaswom Board, police and Vigilance to act against travel agencies misusing the Sabarimala room-booking system. It capped stays at 24 hours and asked the Cyber Wing to speed up its probe.",
+       "tag": "Temple Administration / Public Order",
+       "src": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-travel-agency-misusing-online-room-booking-facility-sabarimala-561507",
+       "srcName": "LiveLaw"
+      },
+      {
+       "caseName": "Suresh v. Union of India",
+       "caseNo": "WP(C) 42701/2026",
+       "coram": "Justice P.V. Kunhikrishnan",
+       "date": "Decided 7 Dec 2026",
+       "headline": "Centre asked to respond to plea for safe return of Kollam man stranded in Ukraine",
+       "kind": "Notice",
+       "text": "The High Court sought the Central Government's response to a father's plea for the safe return of his son stranded in Kyiv. The case is listed on 18 December.",
+       "tag": "Constitutional Law / Citizens Abroad",
+       "src": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-indian-stranded-ukranian-war-zone-561574",
+       "srcName": "LiveLaw"
+      }
+     ]
+    },
+    {
+     "court": "Madhya Pradesh",
+     "items": [
+      {
+       "caseName": "Uma Sharma v. Directorate of Enforcement",
+       "citation": "2026 LiveLaw (MP) 482",
+       "caseNo": "MCRC-28917-2026",
+       "coram": "Justice Pradeep Mittal",
+       "date": "Reported 7 Dec 2026",
+       "headline": "Hearing at charge stage cannot cure denial of pre-cognizance hearing under Section 223 BNSS",
+       "kind": "Held",
+       "text": "The High Court held that the pre-cognizance hearing under the proviso to Section 223(1) BNSS applies to PMLA complaints and cannot be made up for at the charge stage. It set aside the Special Court's cognizance order and remanded the matter.",
+       "tag": "Criminal Procedure / PMLA",
+       "src": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/hearing-accused-at-framing-charge-stage-cant-cure-denial-of-pre-cognizance-hearing-223-bnss-561510",
+       "srcName": "LiveLaw"
+      },
+      {
+       "caseName": "G Ranganathan v. State of MP",
+       "citation": "2026 LiveLaw (MP) 481",
+       "caseNo": "MCRC-53169-2026",
+       "coram": "Justice Ajay Kumar Nirankari",
+       "date": "Reported 7 Dec 2026",
+       "headline": "Bail denied to Coldrif cough syrup manufacturer in child deaths case",
+       "kind": "Held",
+       "text": "The High Court refused medical bail to the proprietor of the firm that made Coldrif syrup linked to child deaths. It found him prima facie responsible, noted lab findings of a toxic substance, and found no lack of medical care in custody.",
+       "tag": "Criminal Law / Bail",
+       "src": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-denies-bail-to-manufacturer-in-coldrif-cough-syrup-deaths-561501",
+       "srcName": "LiveLaw"
+      }
+     ]
+    },
+    {
+     "court": "Madras",
+     "items": [
+      {
+       "caseName": "Kartick Kumar v. State",
+       "coram": "Justice V. Lakshminarayanan",
+       "date": "Decided 7 Dec 2026",
+       "headline": "High Court slams delay in FIR against Deputy Speaker M Ravishankar; State told to produce records",
+       "kind": "Pending",
+       "text": "The High Court questioned why police held a preliminary enquiry instead of registering an FIR on an assault complaint against the Thuraiyur MLA and Deputy Speaker. It directed the State to produce all records and listed the case on 17 December.",
+       "tag": "Criminal Law / FIR Registration",
+       "src": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-deputy-speaker-delay-registering-fir-criticise-561528",
+       "srcName": "LiveLaw"
+      }
+     ]
+    },
+    {
+     "court": "Orissa",
+     "items": [
+      {
+       "caseName": "BCT v. ST",
+       "citation": "2026 LiveLaw (Ori) 131",
+       "caseNo": "W.P.(C) No. 20098 of 2025",
+       "coram": "Justice Sanjay Kumar Mishra",
+       "date": "Reported 7 Dec 2026",
+       "headline": "Domestic Violence Act Section 12 proceedings governed by CrPC, not CPC; no CPC review",
+       "kind": "Held",
+       "text": "The High Court held that proceedings under Section 12 of the Domestic Violence Act follow the CrPC, so a CPC review of an interim maintenance order is not available. The husband should have appealed under Section 29.",
+       "tag": "Family Law / Domestic Violence",
+       "src": "https://www.livelaw.in/high-court/orissa-high-court/orissa-high-court-proceedings-domestic-violence-act-crpc-instead-cpc-561495",
+       "srcName": "LiveLaw"
+      }
+     ]
+    },
+    {
+     "court": "Telangana",
+     "items": [
+      {
+       "caseName": "XXXX v. XXXX (names withheld)",
+       "caseNo": "Family Court Appeal Nos. 253 & 254 of 2017",
+       "coram": "Justice K. Lakshman and Justice K. Sujana",
+       "date": "Reported 7 Dec 2026",
+       "headline": "Inability to conceive or studying without husband's permission is not a ground for divorce",
+       "kind": "Held",
+       "text": "The High Court dismissed a husband's appeals against refusal of divorce, holding that inability to have children is not cruelty and a wife pursuing higher studies without his permission is not desertion or cruelty. It upheld restitution of conjugal rights for the wife.",
+       "tag": "Family Law / Divorce",
+       "src": "https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-taking-up-higher-studies-husband-permission-divorce-ground-561558",
+       "srcName": "LiveLaw"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dc",
+   "num": "III",
+   "title": "District & Sessions Courts",
+   "short": "District Courts",
+   "tab": "District",
+   "pages": [
+    {
+     "title": "Reported rulings",
+     "note": "No new district or sessions court ruling was reported in this window."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "LiveLaw High Courts Daily Highlights: December 07, 2026",
+   "url": "https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-07-2026-561568"
+  },
+  {
+   "title": "Verdictum – Latest News",
+   "url": "https://www.verdictum.in/latest-news"
+  },
+  {
+   "title": "LiveLaw – Home",
+   "url": "https://www.livelaw.in/"
+  },
+  {
+   "title": "Bar & Bench – Supreme Court declines to interfere with Purandar airport land acquisition",
+   "url": "https://www.barandbench.com/news/litigation/supreme-court-declines-to-interfere-with-land-acquisition-for-punes-purandar-airport"
+  },
+  {
+   "title": "LawBeat – Abhishek Upadhyay plea",
+   "url": "https://lawbeat.in/top-stories/supreme-court-declines-to-entertain-abhishek-upadhyays-plea-for-guidelines-on-police-collection-of-digital-personal-data-1658632"
+  }
+ ]
+}
