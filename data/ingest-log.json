@@ -1,24 +1,24 @@
 {
- "ran": "2026-12-09T09:25+05:30",
+ "ran": "2026-12-10T04:14+05:30",
  "processed": [
-  "sc_2026-11-28-auto.json: supreme court full texts: 0 added, 2 could not be verified",
-  "sc_2026-11-30-auto.json: supreme court full texts: 0 added, 3 could not be verified",
+  "sc_2026-11-30-auto.json: supreme court full texts: 0 added, 1 could not be verified",
   "sc_2026-12-01-auto.json: supreme court full texts: 0 added, 4 could not be verified",
   "sc_2026-12-02-auto.json: supreme court full texts: 0 added, 2 could not be verified",
   "sc_2026-12-03-auto.json: supreme court full texts: 0 added, 2 could not be verified",
   "sc_2026-12-04-auto.json: supreme court full texts: 0 added, 4 could not be verified",
   "sc_2026-12-07-auto.json: supreme court full texts: 0 added, 4 could not be verified",
-  "sc_2026-12-08-auto.json: supreme court full texts: 0 added, 4 could not be verified"
+  "sc_2026-12-08-auto.json: supreme court full texts: 0 added, 5 could not be verified",
+  "sc_2026-12-09-auto.json: supreme court full texts: 0 added, 2 could not be verified"
  ],
  "errors": [],
  "notes": [
-  "Supreme Court judgments not hosted: Raj Kumar v. State of Punjab: download is not a PDF (the site may have refused it) | Cgst and Central Excise v. M/s Indore Treasure Market City Pvt Ltd: download is not a PDF (the site may have refused it)",
-  "Supreme Court judgments not hosted: V Sukumar v. State Rep. by Its the Inspector of Police: download is not a PDF (the site may have refused it) | Union Territory of Jammu and Kashmir v. Syed Ishfaq Hussain Shah: download is not a PDF (the site may have refused it) | Shrimant Vikramsingh/lakshmansingh Raje Jadhav Rao v. Gulab Didalisha Fakir: download is not a PDF (the site may have refused it)",
+  "Supreme Court judgments not hosted: V Sukumar v. State Rep. by Its the Inspector of Police: download is not a PDF (the site may have refused it)",
   "Supreme Court judgments not hosted: Dilip Kumar v. State of Bihar: download is not a PDF (the site may have refused it) | V. P. Muhammed Ayoob v. M/s Bharat Petroleum Corporation Limited: download is not a PDF (the site may have refused it) | The State of Tripura v. Sajal Deb: download is not a PDF (the site may have refused it) | Prakash Singh v. Union of India: download is not a PDF (the site may have refused it)",
   "Supreme Court judgments not hosted: M/s Indian Oil Corporation Limited v. The State of Karnataka: download is not a PDF (the site may have refused it) | Shivmurat Saket v. State of Madhya Pradesh: download is not a PDF (the site may have refused it)",
   "Supreme Court judgments not hosted: Chandraprakash Kailas Chavan v. The State of Maharashtra: download is not a PDF (the site may have refused it) | Kooda Rajan @koodakkal Rajan v. State of Kerala: download is not a PDF (the site may have refused it)",
   "Supreme Court judgments not hosted: George Subh v. State of Punjab: download is not a PDF (the site may have refused it) | Dhanalakshmi Srinivasan Charitable and Educational Trust v. M/s Consolidated Construction Consortium Ltd: download is not a PDF (the site may have refused it) | Seclink Technologies Corporation v. The State of Maharashtra: download is not a PDF (the site may have refused it) | Union of India v. Kanhaiya Lal: download is not a PDF (the site may have refused it)",
   "Supreme Court judgments not hosted: M/s Rmh Control System v. Ms Indo Swiss Electricals and Enterprises Manager: download is not a PDF (the site may have refused it) | Major Singh (d) v. Ajmer Singh (d) thr Lrs: download is not a PDF (the site may have refused it) | Barasha Borah Bordoloi v. Diganta Borah: download is not a PDF (the site may have refused it) | Central Bureau of Investigation v. S. Kannan: download is not a PDF (the site may have refused it)",
-  "Supreme Court judgments not hosted: M/s Accelarated Freeze Drying Co. Ltd v. Commissioner of Income Tax: download is not a PDF (the site may have refused it) | Javed Rehman Shaikh v. The State of Maharashtra: download is not a PDF (the site may have refused it) | Shri Bidhan Bhowmik v. The State of Tripura: download is not a PDF (the site may have refused it) | B.N._singh v. M/s Hindustan Antibiotic Ltd: download is not a PDF (the site may have refused it)"
+  "Supreme Court judgments not hosted: Sugunan V v. The State of Kerala: download is not a PDF (the site may have refused it) | M/s Accelarated Freeze Drying Co. Ltd v. Commissioner of Income Tax: download is not a PDF (the site may have refused it) | Javed Rehman Shaikh v. The State of Maharashtra: download is not a PDF (the site may have refused it) | Shri Bidhan Bhowmik v. The State of Tripura: download is not a PDF (the site may have refused it) | B.N._singh v. M/s Hindustan Antibiotic Ltd: download is not a PDF (the site may have refused it)",
+  "Supreme Court judgments not hosted: Padmaraju S.L v. Managing Director B.M.T.C: download is not a PDF (the site may have refused it) | Mukesh Malhotra v. Ramniwas Rawat: download is not a PDF (the site may have refused it)"
  ]
 }
