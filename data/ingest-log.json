@@ -1,5 +1,5 @@
 {
- "ran": "2026-12-11T13:41+05:30",
+ "ran": "2026-12-11T14:55+05:30",
  "processed": [
   "sc_2026-12-02-auto.json: supreme court full texts: 0 added, 2 could not be verified",
   "sc_2026-12-03-auto.json: supreme court full texts: 0 added, 2 could not be verified",
@@ -12,7 +12,7 @@
  "errors": [],
  "notes": [
   "Supreme Court judgments not hosted: M/s Indian Oil Corporation Limited v. The State of Karnataka: download is not a PDF (the site may have refused it) | Shivmurat Saket v. State of Madhya Pradesh: download is not a PDF (the site may have refused it)",
-  "Supreme Court judgments not hosted: Chandraprakash Kailas Chavan v. The State of Maharashtra: download is not a PDF (the site may have refused it) | Kooda Rajan @koodakkal Rajan v. State of Kerala: download is not a PDF (the site may have refused it)",
+  "Supreme Court judgments not hosted: Kooda Rajan @koodakkal Rajan v. State of Kerala: download is not a PDF (the site may have refused it) | Chandraprakash Kailas Chavan v. The State of Maharashtra: download is not a PDF (the site may have refused it)",
   "Supreme Court judgments not hosted: George Subh v. State of Punjab: download is not a PDF (the site may have refused it) | Dhanalakshmi Srinivasan Charitable and Educational Trust v. M/s Consolidated Construction Consortium Ltd: download is not a PDF (the site may have refused it) | Seclink Technologies Corporation v. The State of Maharashtra: download is not a PDF (the site may have refused it) | Union of India v. Kanhaiya Lal: download is not a PDF (the site may have refused it)",
   "Supreme Court judgments not hosted: M/s Rmh Control System v. Ms Indo Swiss Electricals and Enterprises Manager: download is not a PDF (the site may have refused it) | Major Singh (d) v. Ajmer Singh (d) thr Lrs: download is not a PDF (the site may have refused it) | Barasha Borah Bordoloi v. Diganta Borah: download is not a PDF (the site may have refused it) | Central Bureau of Investigation v. S. Kannan: download is not a PDF (the site may have refused it)",
   "Supreme Court judgments not hosted: Abhishek Mundhra v. Commissioner of Customs (preventive): download is not a PDF (the site may have refused it) | Sarita Devi Jain v. Dyotikana Medhi: download is not a PDF (the site may have refused it) | Sugunan V v. The State of Kerala: download is not a PDF (the site may have refused it) | M/s Accelarated Freeze Drying Co. Ltd v. Commissioner of Income Tax: download is not a PDF (the site may have refused it) | Javed Rehman Shaikh v. The State of Maharashtra: download is not a PDF (the site may have refused it) | Shri Bidhan Bhowmik v. The State of Tripura: download is not a PDF (the site may have refused it) | B.N._singh v. M/s Hindustan Antibiotic Ltd: download is not a PDF (the site may have refused it)",
