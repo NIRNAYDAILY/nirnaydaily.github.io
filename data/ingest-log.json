@@ -1,22 +1,22 @@
 {
- "ran": "2026-12-15T18:28+05:30",
+ "ran": "2026-12-15T19:53+05:30",
  "processed": [
-  "sc_2026-12-07-auto.json: supreme court full texts: 0 added, 4 could not be verified",
+  "sc_2026-12-07-auto.json: supreme court full texts: 0 added, 1 could not be verified",
   "sc_2026-12-08-auto.json: supreme court full texts: 0 added, 7 could not be verified",
   "sc_2026-12-09-auto.json: supreme court full texts: 0 added, 3 could not be verified",
   "sc_2026-12-10-auto.json: supreme court full texts: 0 added, 2 could not be verified",
   "sc_2026-12-11-auto.json: supreme court full texts: 0 added, 4 could not be verified",
-  "sc_2026-12-14-auto.json: supreme court full texts: 0 added, 2 could not be verified",
-  "sc_2026-12-15-auto.json: supreme court full texts: 0 added, 2 could not be verified"
+  "sc_2026-12-14-auto.json: supreme court full texts: 0 added, 3 could not be verified",
+  "sc_2026-12-15-auto.json: supreme court full texts: 0 added, 4 could not be verified"
  ],
  "errors": [],
  "notes": [
-  "Supreme Court judgments not hosted: M/s Rmh Control System v. Ms Indo Swiss Electricals and Enterprises Manager: download is not a PDF (the site may have refused it) | Major Singh (d) v. Ajmer Singh (d) thr Lrs: download is not a PDF (the site may have refused it) | Barasha Borah Bordoloi v. Diganta Borah: download is not a PDF (the site may have refused it) | Central Bureau of Investigation v. S. Kannan: download is not a PDF (the site may have refused it)",
+  "Supreme Court judgments not hosted: Totu v. State of Himachal Pradesh: download is not a PDF (the site may have refused it)",
   "Supreme Court judgments not hosted: Abhishek Mundhra v. Commissioner of Customs (preventive): download is not a PDF (the site may have refused it) | Sarita Devi Jain v. Dyotikana Medhi: download is not a PDF (the site may have refused it) | Sugunan V v. The State of Kerala: download is not a PDF (the site may have refused it) | M/s Accelarated Freeze Drying Co. Ltd v. Commissioner of Income Tax: download is not a PDF (the site may have refused it) | Javed Rehman Shaikh v. The State of Maharashtra: download is not a PDF (the site may have refused it) | Shri Bidhan Bhowmik v. The State of Tripura: download is not a PDF (the site may have refused it) | B.N._singh v. M/s Hindustan Antibiotic Ltd: download is not a PDF (the site may have refused it)",
   "Supreme Court judgments not hosted: Premwati v. The State of Uttar Pradesh: download is not a PDF (the site may have refused it) | Padmaraju S.L v. Managing Director B.M.T.C: download is not a PDF (the site may have refused it) | Mukesh Malhotra v. Ramniwas Rawat: download is not a PDF (the site may have refused it)",
   "Supreme Court judgments not hosted: Popatbhai Kanabhai Makwana v. The Secretary Education Departmnt the State of Gujarat: download is not a PDF (the site may have refused it) | M/s Grand Tower Private Ltd v. The State of Haryana: download is not a PDF (the site may have refused it)",
   "Supreme Court judgments not hosted: Reliance Industries Limited v. Union of India: download is not a PDF (the site may have refused it) | Govind v. The State of Madhya Pradesh: download is not a PDF (the site may have refused it) | M/s Guru Ramdas Constructions v. Govt. of Nct of Delhi: download is not a PDF (the site may have refused it) | M.C. Singla (dead) Thr. Lr v. Union of India: download is not a PDF (the site may have refused it)",
-  "Supreme Court judgments not hosted: Sonia v. Gaytri Devi: Command '['curl', '-sSL', '--max-time', '120', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36', '-e', 'https://www.sci.gov.in/', '-o', '/tmp/tmpxu8_apl1/j.pdf', 'https://www.sci.gov.in/sci-get-pdf/?diary_no=198702026&type=j&order_date=2026-12-14&from=latest_judgements_order']' returned non-zero exit status 28. | The State of Karnataka v. M. G. Gopal: download is not a PDF (the site may have refused it)",
-  "Supreme Court judgments not hosted: Pratap Singh v. Ramratan: download is not a PDF (the site may have refused it) | M/s Bhagya Nagar Plot Owners Welfare Association v. Pilli Mallaiah: download is not a PDF (the site may have refused it)"
+  "Supreme Court judgments not hosted: Ravindra Banthia v. Ms Sree Minerals: download is not a PDF (the site may have refused it) | Sonia v. Gaytri Devi: download is not a PDF (the site may have refused it) | The State of Karnataka v. M. G. Gopal: download is not a PDF (the site may have refused it)",
+  "Supreme Court judgments not hosted: Nem Chand Ghiya v. Dy. Commissioner of Income Tax/ Assn. Commissioner of Income Tax 4 (1): download is not a PDF (the site may have refused it) | Pramod Yadav v. State of U.P: download is not a PDF (the site may have refused it) | Pratap Singh v. Ramratan: download is not a PDF (the site may have refused it) | M/s Bhagya Nagar Plot Owners Welfare Association v. Pilli Mallaiah: download is not a PDF (the site may have refused it)"
  ]
 }
