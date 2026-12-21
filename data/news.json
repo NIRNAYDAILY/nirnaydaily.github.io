@@ -1,170 +1,179 @@
 {
  "edition": {
-  "edition_id": "2026-12-08-am",
-  "iso": "2026-12-08",
+  "edition_id": "2026-12-21-am",
+  "iso": "2026-12-21",
   "slot": "10 AM",
-  "dateShort": "8 Dec 2026",
-  "dateLong": "Tuesday, 8 December 2026 · Morning edition",
-  "window": "News from 10:00 AM IST, 7 December to 10:00 AM IST, 8 December 2026"
+  "dateShort": "21 Dec 2026",
+  "dateLong": "Monday, 21 December 2026 · Morning edition",
+  "window": "News from 10:00 AM IST, 20 December to 10:00 AM IST, 21 December 2026"
  },
  "items": [
   {
-   "cat": "Judiciary",
-   "region": "Tamil Nadu",
-   "body": "Madras High Court",
-   "headline": "Madras HC's Justice GR Swaminathan says he will stop attending public meetings after 8 January 2027",
-   "text": "In a letter to members of the Bar, Justice GR Swaminathan of the Madras High Court said he will not attend or preside over public meetings after 8 January 2027, apart from five events already accepted. He also asked lawyers to stop informal visits to his chambers and to avoid morning mentions while he clears orders in 8 reserved cases and about 100 orders waiting to be uploaded.",
-   "why": "A sitting judge publicly limiting his off-bench engagements is unusual and touches on debates about judges' public conduct.",
-   "date": "7 Dec 2026",
-   "src": "https://www.livelaw.in/news-updates/madras-high-court-justice-gr-swaminathan-no-public-meetings-after-january-8-561486",
-   "srcName": "LiveLaw",
-   "i18n": {
-    "hi": {
-     "body": "Madras High Court",
-     "headline": "Madras उच्च न्यायालय के Justice GR Swaminathan 8 जनवरी 2027 के बाद सार्वजनिक सभाओं में नहीं जाएंगे",
-     "text": "बार के सदस्यों को लिखे पत्र में Madras उच्च न्यायालय के Justice GR Swaminathan ने कहा कि पहले से स्वीकार किए गए पाँच कार्यक्रमों को छोड़कर वे 8 जनवरी 2027 के बाद किसी सार्वजनिक सभा में न जाएंगे और न उसकी अध्यक्षता करेंगे। उन्होंने वकीलों से अपने चैंबर में अनौपचारिक मुलाकातें बंद करने और सुबह मामलों का उल्लेख (mentioning) न करने को भी कहा, ताकि वे 8 सुरक्षित रखे गए मामलों के आदेश और अपलोड के लिए बचे लगभग 100 आदेश पूरे कर सकें।",
-     "why": "किसी कार्यरत न्यायाधीश का अदालत के बाहर अपनी सार्वजनिक भागीदारी को खुद सीमित करना असामान्य है और न्यायाधीशों के सार्वजनिक आचरण पर चल रही बहस से जुड़ा है।"
-    },
-    "mr": {
-     "body": "Madras High Court",
-     "headline": "Madras उच्च न्यायालयाचे Justice GR Swaminathan 8 जानेवारी 2027 नंतर सार्वजनिक सभांना जाणार नाहीत",
-     "text": "बारच्या सदस्यांना लिहिलेल्या पत्रात Madras उच्च न्यायालयाचे Justice GR Swaminathan यांनी सांगितले की आधीच स्वीकारलेले पाच कार्यक्रम वगळता ते 8 जानेवारी 2027 नंतर कोणत्याही सार्वजनिक सभेला उपस्थित राहणार नाहीत किंवा अध्यक्षपद भूषवणार नाहीत. राखून ठेवलेल्या 8 प्रकरणांतील आदेश आणि अपलोड करायचे सुमारे 100 आदेश पूर्ण करण्यासाठी त्यांनी वकिलांना चेंबरमधील अनौपचारिक भेटी थांबवण्यास आणि सकाळी प्रकरणांचा उल्लेख (mentioning) टाळण्यास सांगितले.",
-     "why": "कार्यरत न्यायाधीशाने न्यायालयाबाहेरील आपला सार्वजनिक सहभाग स्वतःहून मर्यादित करणे असामान्य असून न्यायाधीशांच्या सार्वजनिक वर्तनावरील चर्चेशी ते संबंधित आहे."
-    }
-   }
-  },
-  {
-   "cat": "Judiciary",
+   "cat": "Legal Education & Careers",
    "region": "Delhi",
    "body": "Delhi High Court",
-   "headline": "Arbitrators must disclose possible conflicts even if they feel impartial, says Delhi HC's Justice Tejas Karia",
-   "text": "Speaking at the launch of a book on ethics and disclosures in arbitration, Justice Tejas Karia of the Delhi High Court said an arbitrator's duty to disclose a possible conflict of interest does not depend on the arbitrator's own belief that they are unbiased. He said disclosure should be judged from the parties' point of view and continues throughout the arbitration, not only at the time of appointment.",
-   "date": "7 Dec 2026",
-   "src": "https://www.barandbench.com/news/arbitrators-must-disclose-potential-conflict-of-interest-even-if-they-believe-they-are-impartial-justice-tejas-karia",
-   "srcName": "Bar & Bench",
-   "i18n": {
-    "hi": {
-     "body": "Delhi High Court",
-     "headline": "निष्पक्ष महसूस करें तब भी मध्यस्थ (arbitrator) संभावित हितों का टकराव बताएँ: Delhi उच्च न्यायालय के Justice Tejas Karia",
-     "text": "मध्यस्थता (arbitration) में नैतिकता और खुलासे पर एक पुस्तक के विमोचन पर Delhi उच्च न्यायालय के Justice Tejas Karia ने कहा कि संभावित हितों के टकराव को बताने का मध्यस्थ का कर्तव्य इस बात पर निर्भर नहीं करता कि वह खुद को निष्पक्ष मानता है। उन्होंने कहा कि खुलासे को पक्षकारों की नज़र से देखा जाना चाहिए और यह कर्तव्य केवल नियुक्ति के समय नहीं, बल्कि पूरी मध्यस्थता के दौरान बना रहता है।"
-    },
-    "mr": {
-     "body": "Delhi High Court",
-     "headline": "निःपक्ष वाटत असले तरी लवादाने (arbitrator) संभाव्य हितसंबंधांचा संघर्ष उघड करावा: Delhi उच्च न्यायालयाचे Justice Tejas Karia",
-     "text": "लवाद (arbitration) प्रक्रियेतील नैतिकता आणि प्रकटीकरण यावरील पुस्तकाच्या प्रकाशनप्रसंगी Delhi उच्च न्यायालयाचे Justice Tejas Karia म्हणाले की संभाव्य हितसंबंधांचा संघर्ष उघड करण्याचे लवादाचे कर्तव्य तो स्वतःला निःपक्ष मानतो की नाही यावर अवलंबून नसते. हे प्रकटीकरण पक्षकारांच्या दृष्टिकोनातून पाहिले पाहिजे आणि हे कर्तव्य केवळ नियुक्तीच्या वेळी नव्हे तर संपूर्ण लवाद प्रक्रियेत कायम राहते, असे त्यांनी सांगितले."
-    }
-   }
-  },
-  {
-   "cat": "Executive & Government",
-   "region": "All India",
-   "body": "University Grants Commission",
-   "headline": "UGC sets up expert committee to revisit its 2026 equity regulations on caste discrimination, Centre tells Supreme Court",
-   "text": "The Solicitor General told the Supreme Court that the University Grants Commission has formed a committee of neutral subject experts to review its 2026 equity regulations against caste discrimination in higher education, which petitioners say leave general-category students out of the grievance system. The Court asked for the committee's report within eight weeks, said a portal will be set up on the UGC website for suggestions, and noted that the 2012 UGC regulations stay in force for now.",
-   "why": "The rules on handling caste-discrimination complaints in every college and university may be redrawn.",
-   "date": "7 Dec 2026",
-   "src": "https://www.barandbench.com/news/litigation/panel-set-up-to-revisit-ugc-2026-equity-regulations-on-caste-discrimination-centre-tells-supreme-court",
-   "srcName": "Bar & Bench",
-   "i18n": {
-    "hi": {
-     "body": "University Grants Commission",
-     "headline": "जातिगत भेदभाव पर 2026 के समानता विनियमों की समीक्षा के लिए UGC ने विशेषज्ञ समिति बनाई, केंद्र ने सर्वोच्च न्यायालय को बताया",
-     "text": "सॉलिसिटर जनरल ने सर्वोच्च न्यायालय को बताया कि University Grants Commission ने उच्च शिक्षा में जातिगत भेदभाव के विरुद्ध अपने 2026 के समानता विनियमों की समीक्षा के लिए तटस्थ विषय-विशेषज्ञों की समिति बनाई है; याचिकाकर्ताओं का कहना है कि ये विनियम सामान्य वर्ग के छात्रों को शिकायत व्यवस्था से बाहर रखते हैं। न्यायालय ने आठ सप्ताह में समिति की रिपोर्ट माँगी, कहा कि सुझावों के लिए UGC की वेबसाइट पर एक पोर्टल बनेगा, और बताया कि फिलहाल UGC के 2012 के विनियम लागू रहेंगे।",
-     "why": "हर कॉलेज और विश्वविद्यालय में जातिगत भेदभाव की शिकायतें निपटाने के नियम बदल सकते हैं।"
-    },
-    "mr": {
-     "body": "University Grants Commission",
-     "headline": "जातीय भेदभावावरील 2026 च्या समानता विनियमांचा फेरविचार करण्यासाठी UGC ने तज्ज्ञ समिती नेमली, केंद्राची सर्वोच्च न्यायालयात माहिती",
-     "text": "सॉलिसिटर जनरल यांनी सर्वोच्च न्यायालयाला सांगितले की University Grants Commission ने उच्च शिक्षणातील जातीय भेदभावाविरुद्धच्या 2026 च्या समानता विनियमांचा आढावा घेण्यासाठी तटस्थ विषयतज्ज्ञांची समिती नेमली आहे; याचिकाकर्त्यांच्या मते हे विनियम खुल्या प्रवर्गातील विद्यार्थ्यांना तक्रार यंत्रणेबाहेर ठेवतात. न्यायालयाने आठ आठवड्यांत समितीचा अहवाल मागवला, सूचनांसाठी UGC च्या संकेतस्थळावर पोर्टल सुरू होईल असे सांगितले, आणि तोपर्यंत UGC चे 2012 चे विनियम लागू राहतील असे नमूद केले.",
-     "why": "प्रत्येक महाविद्यालय आणि विद्यापीठातील जातीय भेदभावाच्या तक्रारी हाताळण्याचे नियम बदलू शकतात."
-    }
-   }
-  },
-  {
-   "cat": "Executive & Government",
-   "region": "All India",
-   "body": "Central Board of Indirect Taxes and Customs (CBIC)",
-   "headline": "CBIC notifies new Special Warehouse Regulations, 2026 under the Customs Act; digital records mandatory from 1 January 2027",
-   "text": "The Central Board of Indirect Taxes and Customs has notified the Special Warehouse (Custody, Handling and Removal of Goods) Regulations, 2026, replacing the 2016 regulations framed under the Customs Act, 1962. From 1 January 2027, warehouse licensees must keep electronic records, file returns and requests on the customs electronic portal, track goods moving between warehouses electronically, file a monthly return by the 10th and keep records for at least five years.",
-   "date": "7 Dec 2026",
-   "src": "https://www.scconline.com/blog/post/2026/12/07/special-warehouse-regulations-2026-cbic/",
-   "srcName": "SCC Online Blog",
-   "i18n": {
-    "hi": {
-     "body": "Central Board of Indirect Taxes and Customs (CBIC)",
-     "headline": "CBIC ने Customs Act के तहत नए Special Warehouse Regulations, 2026 अधिसूचित किए; 1 जनवरी 2027 से डिजिटल रिकॉर्ड अनिवार्य",
-     "text": "Central Board of Indirect Taxes and Customs ने Customs Act, 1962 के तहत बने 2016 के विनियमों की जगह Special Warehouse (Custody, Handling and Removal of Goods) Regulations, 2026 अधिसूचित किए हैं। 1 जनवरी 2027 से वेयरहाउस लाइसेंसधारियों को इलेक्ट्रॉनिक रिकॉर्ड रखने होंगे, रिटर्न और अनुरोध कस्टम्स के इलेक्ट्रॉनिक पोर्टल पर भरने होंगे, एक वेयरहाउस से दूसरे में जाने वाले माल को इलेक्ट्रॉनिक रूप से ट्रैक करना होगा, हर महीने की 10 तारीख तक मासिक रिटर्न देना होगा और रिकॉर्ड कम से कम पाँच साल रखने होंगे।"
-    },
-    "mr": {
-     "body": "Central Board of Indirect Taxes and Customs (CBIC)",
-     "headline": "CBIC ने Customs Act अंतर्गत नवे Special Warehouse Regulations, 2026 अधिसूचित केले; 1 जानेवारी 2027 पासून डिजिटल नोंदी बंधनकारक",
-     "text": "Central Board of Indirect Taxes and Customs ने Customs Act, 1962 अंतर्गत असलेल्या 2016 च्या विनियमांच्या जागी Special Warehouse (Custody, Handling and Removal of Goods) Regulations, 2026 अधिसूचित केले आहेत. 1 जानेवारी 2027 पासून गोदाम परवानाधारकांना इलेक्ट्रॉनिक नोंदी ठेवाव्या लागतील, विवरणपत्रे व विनंत्या सीमाशुल्काच्या इलेक्ट्रॉनिक पोर्टलवर भराव्या लागतील, एका गोदामातून दुसऱ्या गोदामात जाणाऱ्या मालाचा इलेक्ट्रॉनिक मागोवा ठेवावा लागेल, दरमहा 10 तारखेपर्यंत मासिक विवरणपत्र द्यावे लागेल आणि नोंदी किमान पाच वर्षे जपाव्या लागतील."
-    }
-   }
-  },
-  {
-   "cat": "Legal Education & Careers",
-   "region": "All India",
-   "body": "Consortium of National Law Universities",
-   "headline": "CLAT 2027 provisional answer keys out on 9 December at 10 AM; objections open for 48 hours till 11 December",
-   "text": "The Consortium of National Law Universities will publish the provisional answer keys for CLAT 2027 (UG and PG) on its website at 10 AM on 9 December 2026. Candidates can file objections through the portal from then until 10 AM on 11 December 2026.",
-   "date": "7 Dec 2026",
-   "src": "https://www.barandbench.com/Law-School/clat-2027-provisional-answer-key-to-be-released-on-december-9-objections-open-till-december-11",
-   "srcName": "Bar & Bench",
-   "i18n": {
-    "hi": {
-     "body": "Consortium of National Law Universities",
-     "headline": "CLAT 2027 की अनंतिम उत्तर कुंजी 9 दिसंबर सुबह 10 बजे; आपत्तियाँ 11 दिसंबर तक 48 घंटे के लिए",
-     "text": "Consortium of National Law Universities CLAT 2027 (UG और PG) की अनंतिम उत्तर कुंजी 9 दिसंबर 2026 को सुबह 10 बजे अपनी वेबसाइट पर जारी करेगा। उम्मीदवार तब से 11 दिसंबर 2026 सुबह 10 बजे तक पोर्टल के ज़रिए आपत्तियाँ दर्ज कर सकेंगे।"
-    },
-    "mr": {
-     "body": "Consortium of National Law Universities",
-     "headline": "CLAT 2027 ची तात्पुरती उत्तरतालिका 9 डिसेंबरला सकाळी 10 वाजता; हरकती 11 डिसेंबरपर्यंत 48 तास",
-     "text": "Consortium of National Law Universities CLAT 2027 (UG आणि PG) ची तात्पुरती उत्तरतालिका 9 डिसेंबर 2026 रोजी सकाळी 10 वाजता आपल्या संकेतस्थळावर प्रसिद्ध करेल. उमेदवारांना तेव्हापासून 11 डिसेंबर 2026 सकाळी 10 वाजेपर्यंत पोर्टलद्वारे हरकती नोंदवता येतील."
-    }
-   }
-  },
-  {
-   "cat": "Legal Education & Careers",
-   "region": "All India",
-   "body": "National Small Industries Corporation (NSIC)",
-   "headline": "NSIC invites applications for Chief Manager and Deputy Manager (Law & Recovery); apply by 14 December",
-   "text": "The National Small Industries Corporation has invited online applications for Chief Manager and Deputy Manager posts in Law & Recovery. Candidates need a first-class LL.B. or five-year integrated law degree with at least 60% marks (5% relaxation for SC/ST/PwBD), and must apply on NSIC's career portal by 14 December 2026.",
-   "date": "8 Dec 2026",
-   "src": "https://www.livelaw.in/job-updates/chief-manager-and-deputy-manager-vacancy-at-national-small-industries-corporation-limited-561571",
+   "headline": "CLAT UG 2027 final answer key and results challenged in Delhi High Court; petitioners seek stay on counselling",
+   "text": "Priyanshu Raj, founder of a CLAT coaching platform, and four candidates have petitioned the Delhi High Court against the final answer key and results of CLAT UG 2027. They say at least six questions were answered wrongly, the evaluation process was opaque, and parts of the paper may have been AI-generated without expert checking. They also attack the tie-break rule that favours older candidates, and they want a fresh key with reasons for each objection, revised results and an interim stay on counselling.",
+   "why": "Counselling registration closes on 28 December and the first allotment list is due on 7 January 2027, and the Consortium's grievance committee will not hear challenges to whether the answer key is correct.",
+   "date": "20 Dec 2026",
+   "src": "https://www.livelaw.in/high-court/delhi-high-court/clat-ug-2027-plea-in-delhi-high-court-challenges-final-answer-key-seeks-stay-on-counselling-563423",
    "srcName": "LiveLaw",
    "i18n": {
     "hi": {
-     "body": "National Small Industries Corporation (NSIC)",
-     "headline": "NSIC में Chief Manager और Deputy Manager (Law & Recovery) पदों के लिए आवेदन आमंत्रित; 14 दिसंबर तक आवेदन करें",
-     "text": "National Small Industries Corporation ने Law & Recovery में Chief Manager और Deputy Manager पदों के लिए ऑनलाइन आवेदन माँगे हैं। उम्मीदवारों के पास कम से कम 60% अंकों के साथ प्रथम श्रेणी LL.B. या पाँच वर्षीय एकीकृत विधि डिग्री होनी चाहिए (SC/ST/PwBD को 5% छूट), और 14 दिसंबर 2026 तक NSIC के करियर पोर्टल पर आवेदन करना होगा।"
+     "body": "Delhi High Court",
+     "headline": "CLAT UG 2027 की अंतिम उत्तर कुंजी और परिणाम को Delhi उच्च न्यायालय में चुनौती; याचिकाकर्ताओं ने काउंसलिंग पर रोक मांगी",
+     "text": "CLAT कोचिंग प्लेटफॉर्म के संस्थापक Priyanshu Raj और चार उम्मीदवारों ने CLAT UG 2027 की अंतिम उत्तर कुंजी और परिणाम के खिलाफ Delhi उच्च न्यायालय में याचिका दायर की है। उनका कहना है कि कम से कम छह प्रश्नों के उत्तर गलत हैं, मूल्यांकन प्रक्रिया पारदर्शी नहीं थी और प्रश्नपत्र के कुछ हिस्से बिना विशेषज्ञ जांच के AI से बनाए गए हो सकते हैं। वे अधिक उम्र के उम्मीदवारों को प्राथमिकता देने वाले टाई-ब्रेक नियम को भी चुनौती दे रहे हैं और कारणों सहित नई उत्तर कुंजी, संशोधित परिणाम तथा काउंसलिंग पर अंतरिम रोक चाहते हैं।",
+     "why": "काउंसलिंग पंजीकरण 28 दिसंबर को बंद होगा और पहली आवंटन सूची 7 जनवरी 2027 को आनी है, जबकि Consortium की शिकायत समिति उत्तर कुंजी की शुद्धता पर आपत्तियाँ नहीं सुनेगी।"
     },
     "mr": {
-     "body": "National Small Industries Corporation (NSIC)",
-     "headline": "NSIC मध्ये Chief Manager आणि Deputy Manager (Law & Recovery) पदांसाठी अर्ज मागवले; 14 डिसेंबरपर्यंत अर्ज करा",
-     "text": "National Small Industries Corporation ने Law & Recovery विभागातील Chief Manager आणि Deputy Manager पदांसाठी ऑनलाइन अर्ज मागवले आहेत. उमेदवारांकडे किमान 60% गुणांसह प्रथम श्रेणी LL.B. किंवा पाच वर्षांची एकात्मिक विधी पदवी असावी (SC/ST/PwBD साठी 5% सवलत), आणि 14 डिसेंबर 2026 पर्यंत NSIC च्या करिअर पोर्टलवर अर्ज करावा."
+     "body": "Delhi High Court",
+     "headline": "CLAT UG 2027 ची अंतिम उत्तरतालिका आणि निकालाला Delhi उच्च न्यायालयात आव्हान; याचिकाकर्त्यांनी काउन्सेलिंगला स्थगिती मागितली",
+     "text": "CLAT कोचिंग प्लॅटफॉर्मचे संस्थापक Priyanshu Raj आणि चार उमेदवारांनी CLAT UG 2027 ची अंतिम उत्तरतालिका आणि निकालाविरुद्ध Delhi उच्च न्यायालयात याचिका दाखल केली आहे. किमान सहा प्रश्नांची उत्तरे चुकीची आहेत, मूल्यमापन प्रक्रिया पारदर्शक नव्हती आणि प्रश्नपत्रिकेचे काही भाग तज्ज्ञ तपासणीशिवाय AI ने तयार केले असावेत, असे त्यांचे म्हणणे आहे. वयाने मोठ्या उमेदवारांना प्राधान्य देणाऱ्या टाय-ब्रेक नियमालाही त्यांनी आव्हान दिले असून कारणांसह नवी उत्तरतालिका, सुधारित निकाल आणि काउन्सेलिंगला अंतरिम स्थगिती मागितली आहे.",
+     "why": "काउन्सेलिंग नोंदणी 28 डिसेंबरला बंद होते आणि पहिली वाटप यादी 7 जानेवारी 2027 रोजी येणार आहे, तर Consortium ची तक्रार समिती उत्तरतालिकेच्या अचूकतेवरील आक्षेप ऐकणार नाही."
     }
    }
   },
   {
    "cat": "Legal Education & Careers",
-   "region": "Manipur",
-   "body": "One Stop Centre (Sakhi), Imphal East",
-   "headline": "One Stop Centre in Imphal East seeks a Case Worker and a Para Legal Personnel/Lawyer; last date 11 December",
-   "text": "The One Stop Centre (Sakhi) in Imphal East district has one post each of Case Worker and Para Legal Personnel/Lawyer. The lawyer post needs a law degree with 3 years of district-level work on women's issues, or 2 years of litigation practice; applications are accepted at the Deputy Commissioner's office, Porompat, on working days until 11 December 2026.",
-   "date": "8 Dec 2026",
-   "src": "https://www.livelaw.in/job-updates/case-worker-and-para-legal-personnel-lawyer-vacancy-at-one-stop-centre-osc-sakhi-imphal-east-district-561570",
+   "region": "Jharkhand",
+   "body": "Jharkhand High Court",
+   "headline": "Second CLAT UG 2027 challenge reaches Jharkhand High Court, asking for independent expert review of answer key",
+   "text": "A candidate has filed a writ petition in the Jharkhand High Court, through his mother, against the CLAT UG 2027 final answer key. The petition says the key contains wrong answers, ambiguities and arithmetic inconsistencies across four question sets, and that the Consortium of NLUs has not given question-wise reasons for its decisions on objections. It seeks an expert review, disclosure of score data, re-evaluation and revised merit lists, interim protection from counselling, or as a last resort a re-test.",
+   "why": "It is a second court challenge to this year's CLAT results, in a different State, and it could affect admissions to the National Law Universities.",
+   "date": "20 Dec 2026",
+   "src": "https://www.livelaw.in/high-court/jharkhand-high-court/clat-ug-2027-plea-in-jharkhand-high-court-challenges-final-answer-key-seeks-fresh-evaluation-563424",
    "srcName": "LiveLaw",
    "i18n": {
     "hi": {
-     "body": "One Stop Centre (Sakhi), Imphal East",
-     "headline": "Imphal East के One Stop Centre में Case Worker और Para Legal Personnel/Lawyer की भर्ती; अंतिम तिथि 11 दिसंबर",
-     "text": "Imphal East ज़िले के One Stop Centre (Sakhi) में Case Worker और Para Legal Personnel/Lawyer का एक-एक पद है। वकील पद के लिए विधि डिग्री के साथ महिलाओं से जुड़े ज़िला-स्तरीय काम का 3 साल का अनुभव, या 2 साल की वकालत ज़रूरी है; आवेदन 11 दिसंबर 2026 तक कार्यदिवसों में Porompat स्थित Deputy Commissioner कार्यालय में लिए जाएंगे।"
+     "body": "Jharkhand High Court",
+     "headline": "CLAT UG 2027 की दूसरी चुनौती Jharkhand उच्च न्यायालय पहुँची, उत्तर कुंजी की स्वतंत्र विशेषज्ञ समीक्षा की मांग",
+     "text": "एक उम्मीदवार ने अपनी माँ के माध्यम से CLAT UG 2027 की अंतिम उत्तर कुंजी के खिलाफ Jharkhand उच्च न्यायालय में रिट याचिका दायर की है। याचिका में कहा गया है कि चारों प्रश्न-सेटों की कुंजी में गलत उत्तर, अस्पष्टताएँ और गणना की असंगतियाँ हैं, और Consortium of NLUs ने आपत्तियों पर अपने निर्णयों के प्रश्नवार कारण नहीं बताए। इसमें विशेषज्ञ समीक्षा, अंकों के आंकड़ों का खुलासा, पुनर्मूल्यांकन और संशोधित मेरिट सूची, काउंसलिंग से अंतरिम संरक्षण, या अंतिम उपाय के रूप में दोबारा परीक्षा की मांग की गई है।",
+     "why": "यह इस वर्ष के CLAT परिणामों को किसी दूसरे राज्य में दी गई दूसरी अदालती चुनौती है और इससे राष्ट्रीय विधि विश्वविद्यालयों में प्रवेश प्रभावित हो सकते हैं।"
     },
     "mr": {
-     "body": "One Stop Centre (Sakhi), Imphal East",
-     "headline": "Imphal East मधील One Stop Centre मध्ये Case Worker आणि Para Legal Personnel/Lawyer पदभरती; अंतिम तारीख 11 डिसेंबर",
-     "text": "Imphal East जिल्ह्यातील One Stop Centre (Sakhi) मध्ये Case Worker आणि Para Legal Personnel/Lawyer यांचे प्रत्येकी एक पद आहे. वकील पदासाठी विधी पदवीसह महिलांशी संबंधित जिल्हास्तरीय कामाचा 3 वर्षांचा अनुभव किंवा 2 वर्षांची वकिली आवश्यक आहे; अर्ज 11 डिसेंबर 2026 पर्यंत कामकाजाच्या दिवशी Porompat येथील Deputy Commissioner कार्यालयात स्वीकारले जातील."
+     "body": "Jharkhand High Court",
+     "headline": "CLAT UG 2027 चे दुसरे आव्हान Jharkhand उच्च न्यायालयात; उत्तरतालिकेच्या स्वतंत्र तज्ज्ञ पुनरावलोकनाची मागणी",
+     "text": "एका उमेदवाराने आपल्या आईमार्फत CLAT UG 2027 च्या अंतिम उत्तरतालिकेविरुद्ध Jharkhand उच्च न्यायालयात रिट याचिका दाखल केली आहे. चारही प्रश्नसंचांच्या उत्तरतालिकेत चुकीची उत्तरे, संदिग्धता आणि गणितातील विसंगती आहेत आणि Consortium of NLUs ने आक्षेपांवरील निर्णयांची प्रश्नवार कारणे दिलेली नाहीत, असे याचिकेत म्हटले आहे. तज्ज्ञ पुनरावलोकन, गुणांच्या आकडेवारीचा खुलासा, पुनर्मूल्यमापन आणि सुधारित गुणवत्ता यादी, काउन्सेलिंगपासून अंतरिम संरक्षण किंवा शेवटचा पर्याय म्हणून पुन्हा परीक्षा अशी मागणी करण्यात आली आहे.",
+     "why": "यंदाच्या CLAT निकालांना दुसऱ्या राज्यात दिलेले हे दुसरे न्यायालयीन आव्हान असून त्याचा राष्ट्रीय विधी विद्यापीठांतील प्रवेशांवर परिणाम होऊ शकतो."
+    }
+   }
+  },
+  {
+   "cat": "Legal Education & Careers",
+   "region": "Karnataka",
+   "body": "Karnataka High Court",
+   "headline": "Karnataka State Law University must refund LL.B. fee hike to all students after High Court dismisses its appeals",
+   "text": "A Karnataka High Court Division Bench led by Chief Justice Vibhu Bakhru dismissed Karnataka State Law University's appeals and upheld the quashing of its July 2025 circular that raised fees for the three-year and five-year LL.B. courses for 2025-26. The Bench held that the university's financial needs did not give it a power to charge fees that the statute does not allow. It upheld the order to refund the excess to every affected student, not only to those who went to court.",
+   "why": "Thousands of law students at colleges affiliated to KSLU across Karnataka stand to get money back.",
+   "date": "21 Dec 2026",
+   "src": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-upholds-order-directing-kslu-refund-excess-fees-collected-students-563436",
+   "srcName": "LiveLaw",
+   "i18n": {
+    "hi": {
+     "body": "Karnataka High Court",
+     "headline": "Karnataka उच्च न्यायालय द्वारा अपीलें खारिज होने के बाद Karnataka State Law University को सभी छात्रों को LL.B. की बढ़ी फीस लौटानी होगी",
+     "text": "मुख्य न्यायाधीश Vibhu Bakhru की अध्यक्षता वाली Karnataka उच्च न्यायालय की खंडपीठ ने Karnataka State Law University की अपीलें खारिज कर दीं और 2025-26 के लिए तीन वर्षीय और पाँच वर्षीय LL.B. पाठ्यक्रमों की फीस बढ़ाने वाले जुलाई 2025 के परिपत्र को रद्द करने का आदेश बरकरार रखा। पीठ ने कहा कि विश्वविद्यालय की वित्तीय ज़रूरतें उसे कानून में अनुमत न होने वाली फीस वसूलने का अधिकार नहीं देतीं। उसने अतिरिक्त राशि केवल अदालत आए छात्रों को नहीं, बल्कि हर प्रभावित छात्र को लौटाने का आदेश भी बरकरार रखा।",
+     "why": "Karnataka में KSLU से संबद्ध कॉलेजों के हज़ारों विधि छात्रों को पैसा वापस मिल सकता है।"
+    },
+    "mr": {
+     "body": "Karnataka High Court",
+     "headline": "Karnataka उच्च न्यायालयाने अपील फेटाळल्यानंतर Karnataka State Law University ला सर्व विद्यार्थ्यांना LL.B. ची वाढीव फी परत करावी लागणार",
+     "text": "मुख्य न्यायमूर्ती Vibhu Bakhru यांच्या अध्यक्षतेखालील Karnataka उच्च न्यायालयाच्या खंडपीठाने Karnataka State Law University च्या अपील फेटाळल्या आणि 2025-26 साठी तीन वर्षांच्या व पाच वर्षांच्या LL.B. अभ्यासक्रमांची फी वाढवणारे जुलै 2025 चे परिपत्रक रद्द करण्याचा आदेश कायम ठेवला. विद्यापीठाच्या आर्थिक गरजांमुळे कायद्याने परवानगी नसलेली फी आकारण्याचा अधिकार मिळत नाही, असे खंडपीठाने म्हटले. जास्तीची रक्कम केवळ न्यायालयात आलेल्या नव्हे तर प्रत्येक बाधित विद्यार्थ्याला परत करण्याचा आदेशही कायम ठेवला.",
+     "why": "Karnataka मधील KSLU शी संलग्न महाविद्यालयांतील हजारो विधी विद्यार्थ्यांना पैसे परत मिळू शकतात."
+    }
+   }
+  },
+  {
+   "cat": "Legislature",
+   "region": "All India",
+   "body": "Parliament of India",
+   "headline": "Winter Session of Parliament opens today, 21 December; seven bills and one financial item lined up",
+   "text": "At an all-party meeting on 20 December chaired by Defence Minister Rajnath Singh, Parliamentary Affairs Minister Kiren Rijiju said the Winter Session will run from Monday 21 December to about Wednesday 30 December, with 7 sittings over 10 days. The Government has tentatively identified eight items of business: seven bills and one financial item. According to the release, 45 leaders from 31 parties attended.",
+   "why": "This short session is the next opportunity to pass pending central legislation before the year ends.",
+   "date": "20 Dec 2026",
+   "src": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2352096&reg=48&lang=2",
+   "srcName": "PIB",
+   "i18n": {
+    "hi": {
+     "body": "Parliament of India",
+     "headline": "संसद का शीतकालीन सत्र आज, 21 दिसंबर से शुरू; सात विधेयक और एक वित्तीय कार्य सूचीबद्ध",
+     "text": "20 दिसंबर को रक्षा मंत्री Rajnath Singh की अध्यक्षता में हुई सर्वदलीय बैठक में संसदीय कार्य मंत्री Kiren Rijiju ने बताया कि शीतकालीन सत्र सोमवार 21 दिसंबर से लगभग बुधवार 30 दिसंबर तक चलेगा, जिसमें 10 दिनों में 7 बैठकें होंगी। सरकार ने अस्थायी रूप से आठ कार्य तय किए हैं: सात विधेयक और एक वित्तीय कार्य। विज्ञप्ति के अनुसार बैठक में 31 दलों के 45 नेता शामिल हुए।",
+     "why": "यह छोटा सत्र वर्ष समाप्त होने से पहले लंबित केंद्रीय कानून पारित करने का अगला अवसर है।"
+    },
+    "mr": {
+     "body": "Parliament of India",
+     "headline": "संसदेचे हिवाळी अधिवेशन आज, 21 डिसेंबरपासून; सात विधेयके आणि एक आर्थिक कामकाज सूचीबद्ध",
+     "text": "20 डिसेंबर रोजी संरक्षण मंत्री Rajnath Singh यांच्या अध्यक्षतेखाली झालेल्या सर्वपक्षीय बैठकीत संसदीय कामकाज मंत्री Kiren Rijiju यांनी सांगितले की हिवाळी अधिवेशन सोमवार 21 डिसेंबरपासून साधारण बुधवार 30 डिसेंबरपर्यंत चालेल आणि 10 दिवसांत 7 बैठका होतील. सरकारने तात्पुरते आठ कामकाज निश्चित केले आहेत: सात विधेयके आणि एक आर्थिक कामकाज. निवेदनानुसार बैठकीला 31 पक्षांचे 45 नेते उपस्थित होते.",
+     "why": "वर्ष संपण्यापूर्वी प्रलंबित केंद्रीय कायदे मंजूर करण्याची ही छोटी अधिवेशन पुढची संधी आहे."
+    }
+   }
+  },
+  {
+   "cat": "Legislature",
+   "region": "All India",
+   "body": "Lok Sabha and Rajya Sabha",
+   "headline": "First day of Winter Session: GST amendment bills to be introduced; Corporate Laws (Amendment) Bill listed for passing",
+   "text": "PRS Legislative Research's 'Parliament Today' listing for 21 December shows three GST bills for introduction in the Lok Sabha: the Central GST, Integrated GST and Union Territory GST (Amendment) Bills, 2026. The Corporate Laws (Amendment) Bill, 2026 is listed there for consideration and passing. In the Rajya Sabha, the NCT of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026 is listed for introduction and passing, and the National Anti-Doping (Amendment) Bill, 2026 for introduction.",
+   "date": "21 Dec 2026",
+   "src": "https://prsindia.org/",
+   "srcName": "PRS Legislative Research",
+   "i18n": {
+    "hi": {
+     "body": "Lok Sabha and Rajya Sabha",
+     "headline": "शीतकालीन सत्र का पहला दिन: GST संशोधन विधेयक पेश होंगे; Corporate Laws (Amendment) Bill पारित करने के लिए सूचीबद्ध",
+     "text": "PRS Legislative Research की 21 दिसंबर की 'Parliament Today' सूची के अनुसार लोकसभा में तीन GST विधेयक पेश होने हैं: Central GST, Integrated GST और Union Territory GST (Amendment) Bills, 2026। Corporate Laws (Amendment) Bill, 2026 वहाँ विचार और पारित करने के लिए सूचीबद्ध है। राज्यसभा में NCT of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026 पेश करने और पारित करने के लिए, और National Anti-Doping (Amendment) Bill, 2026 पेश करने के लिए सूचीबद्ध है।"
+    },
+    "mr": {
+     "body": "Lok Sabha and Rajya Sabha",
+     "headline": "हिवाळी अधिवेशनाचा पहिला दिवस: GST सुधारणा विधेयके मांडली जाणार; Corporate Laws (Amendment) Bill मंजुरीसाठी सूचीबद्ध",
+     "text": "PRS Legislative Research च्या 21 डिसेंबरच्या 'Parliament Today' यादीनुसार लोकसभेत तीन GST विधेयके मांडली जाणार आहेत: Central GST, Integrated GST आणि Union Territory GST (Amendment) Bills, 2026. Corporate Laws (Amendment) Bill, 2026 तेथे विचार आणि मंजुरीसाठी सूचीबद्ध आहे. राज्यसभेत NCT of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026 मांडणे आणि मंजुरीसाठी, तर National Anti-Doping (Amendment) Bill, 2026 मांडण्यासाठी सूचीबद्ध आहे."
+    }
+   }
+  },
+  {
+   "cat": "Judiciary",
+   "region": "Uttar Pradesh",
+   "body": "National Company Law Appellate Tribunal",
+   "headline": "Many Gen Z youth are misdirected and focused on destruction, says NCLAT Chairperson Justice Rajesh Bindal",
+   "text": "Former Supreme Court judge Justice Rajesh Bindal, now Chairperson of the NCLAT, opened a national convention of tax practitioners in Prayagraj. He said many young Indians are being drawn towards destruction by unrest in neighbouring countries, and that damage to public property ends up as a cost to honest taxpayers. He urged young people to put their energy into nation-building and to remember that rights come with duties.",
+   "date": "20 Dec 2026",
+   "src": "https://www.livelaw.in/top-stories/many-gen-z-are-misdirected-focused-on-destruction-justice-rajesh-bindal-563422",
+   "srcName": "LiveLaw",
+   "i18n": {
+    "hi": {
+     "body": "National Company Law Appellate Tribunal",
+     "headline": "NCLAT अध्यक्ष Justice Rajesh Bindal ने कहा, कई Gen Z युवा भटके हुए हैं और विनाश पर केंद्रित हैं",
+     "text": "Supreme Court के पूर्व न्यायाधीश और अब NCLAT के अध्यक्ष Justice Rajesh Bindal ने Prayagraj में कर व्यवसायियों के राष्ट्रीय सम्मेलन का उद्घाटन किया। उन्होंने कहा कि पड़ोसी देशों की अशांति से कई भारतीय युवा विनाश की ओर आकर्षित हो रहे हैं और सार्वजनिक संपत्ति को हुआ नुकसान अंततः ईमानदार करदाताओं पर बोझ बनता है। उन्होंने युवाओं से अपनी ऊर्जा राष्ट्र निर्माण में लगाने और यह याद रखने का आग्रह किया कि अधिकारों के साथ कर्तव्य भी जुड़े हैं।"
+    },
+    "mr": {
+     "body": "National Company Law Appellate Tribunal",
+     "headline": "अनेक Gen Z तरुण भरकटलेले असून विनाशावर केंद्रित आहेत, असे NCLAT अध्यक्ष Justice Rajesh Bindal यांचे मत",
+     "text": "Supreme Court चे माजी न्यायमूर्ती आणि आता NCLAT चे अध्यक्ष Justice Rajesh Bindal यांनी Prayagraj येथे कर व्यावसायिकांच्या राष्ट्रीय परिषदेचे उद्घाटन केले. शेजारी देशांतील अशांततेमुळे अनेक भारतीय तरुण विनाशाकडे ओढले जात आहेत आणि सार्वजनिक मालमत्तेचे नुकसान शेवटी प्रामाणिक करदात्यांवर भार ठरते, असे ते म्हणाले. तरुणांनी आपली ऊर्जा राष्ट्रउभारणीत लावावी आणि हक्कांसोबत कर्तव्येही येतात हे लक्षात ठेवावे, असे आवाहन त्यांनी केले."
+    }
+   }
+  },
+  {
+   "cat": "Other Legal News",
+   "region": "Madhya Pradesh",
+   "body": "Madhya Pradesh State Legal Services Authority",
+   "headline": "152 advocates in Jabalpur and Indore complete 40-hour mediation training run by MP Legal Services Authority",
+   "text": "The Madhya Pradesh State Legal Services Authority held a five-day, 40-hour mediation course for 152 advocates, 76 each in Jabalpur and Indore, from 13 to 17 December. It ran under the Supreme Court's Mediation and Conciliation Project Committee, whose trainers covered mediation procedure, negotiation, communication and mediators' ethics. Judges at the sessions said mediation can reduce pending cases and help preserve relationships between the parties.",
+   "why": "It adds trained mediators to two of the State's busiest court centres.",
+   "date": "20 Dec 2026",
+   "src": "https://www.livelaw.in/news-updates/mpslsa-conducts-40-hour-mediation-training-programme-advocates-jabalpur-indore-563428",
+   "srcName": "LiveLaw",
+   "i18n": {
+    "hi": {
+     "body": "Madhya Pradesh State Legal Services Authority",
+     "headline": "MP Legal Services Authority द्वारा Jabalpur और Indore में 152 अधिवक्ताओं ने 40 घंटे का मध्यस्थता प्रशिक्षण पूरा किया",
+     "text": "Madhya Pradesh State Legal Services Authority ने 13 से 17 दिसंबर तक 152 अधिवक्ताओं के लिए पाँच दिन का, 40 घंटे का मध्यस्थता पाठ्यक्रम आयोजित किया, जिसमें Jabalpur और Indore से 76-76 अधिवक्ता थे। यह Supreme Court की Mediation and Conciliation Project Committee के तहत चला, जिसके प्रशिक्षकों ने मध्यस्थता प्रक्रिया, बातचीत, संवाद और मध्यस्थों की नैतिकता पर प्रशिक्षण दिया। सत्रों में उपस्थित न्यायाधीशों ने कहा कि मध्यस्थता से लंबित मामले घट सकते हैं और पक्षकारों के आपसी संबंध बचे रह सकते हैं।",
+     "why": "इससे राज्य के दो सबसे व्यस्त न्यायालय केंद्रों में प्रशिक्षित मध्यस्थ बढ़ेंगे।"
+    },
+    "mr": {
+     "body": "Madhya Pradesh State Legal Services Authority",
+     "headline": "MP Legal Services Authority तर्फे Jabalpur आणि Indore मधील 152 वकिलांनी 40 तासांचे मध्यस्थी प्रशिक्षण पूर्ण केले",
+     "text": "Madhya Pradesh State Legal Services Authority ने 13 ते 17 डिसेंबर या काळात 152 वकिलांसाठी पाच दिवसांचा, 40 तासांचा मध्यस्थी अभ्यासक्रम घेतला, ज्यात Jabalpur आणि Indore येथून प्रत्येकी 76 वकील होते. हा Supreme Court च्या Mediation and Conciliation Project Committee अंतर्गत झाला आणि तिच्या प्रशिक्षकांनी मध्यस्थी प्रक्रिया, वाटाघाटी, संवाद आणि मध्यस्थांची नैतिकता यावर मार्गदर्शन केले. मध्यस्थीमुळे प्रलंबित प्रकरणे कमी होऊ शकतात आणि पक्षकारांमधील संबंध टिकू शकतात, असे सत्रांना उपस्थित न्यायाधीशांनी सांगितले.",
+     "why": "यामुळे राज्यातील दोन सर्वात व्यस्त न्यायालयीन केंद्रांमध्ये प्रशिक्षित मध्यस्थ वाढतील."
     }
    }
   }
