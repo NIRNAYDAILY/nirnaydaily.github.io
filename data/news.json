@@ -1,179 +1,220 @@
 {
  "edition": {
-  "edition_id": "2026-12-21-am",
-  "iso": "2026-12-21",
+  "edition_id": "2026-12-22-am",
+  "iso": "2026-12-22",
   "slot": "10 AM",
-  "dateShort": "21 Dec 2026",
-  "dateLong": "Monday, 21 December 2026 · Morning edition",
-  "window": "News from 10:00 AM IST, 20 December to 10:00 AM IST, 21 December 2026"
+  "dateShort": "22 Dec 2026",
+  "dateLong": "Tuesday, 22 December 2026 · Morning edition",
+  "window": "News from 10:00 AM IST, 21 December to 10:00 AM IST, 22 December 2026"
  },
  "items": [
   {
-   "cat": "Legal Education & Careers",
-   "region": "Delhi",
-   "body": "Delhi High Court",
-   "headline": "CLAT UG 2027 final answer key and results challenged in Delhi High Court; petitioners seek stay on counselling",
-   "text": "Priyanshu Raj, founder of a CLAT coaching platform, and four candidates have petitioned the Delhi High Court against the final answer key and results of CLAT UG 2027. They say at least six questions were answered wrongly, the evaluation process was opaque, and parts of the paper may have been AI-generated without expert checking. They also attack the tie-break rule that favours older candidates, and they want a fresh key with reasons for each objection, revised results and an interim stay on counselling.",
-   "why": "Counselling registration closes on 28 December and the first allotment list is due on 7 January 2027, and the Consortium's grievance committee will not hear challenges to whether the answer key is correct.",
-   "date": "20 Dec 2026",
-   "src": "https://www.livelaw.in/high-court/delhi-high-court/clat-ug-2027-plea-in-delhi-high-court-challenges-final-answer-key-seeks-stay-on-counselling-563423",
-   "srcName": "LiveLaw",
-   "i18n": {
-    "hi": {
-     "body": "Delhi High Court",
-     "headline": "CLAT UG 2027 की अंतिम उत्तर कुंजी और परिणाम को Delhi उच्च न्यायालय में चुनौती; याचिकाकर्ताओं ने काउंसलिंग पर रोक मांगी",
-     "text": "CLAT कोचिंग प्लेटफॉर्म के संस्थापक Priyanshu Raj और चार उम्मीदवारों ने CLAT UG 2027 की अंतिम उत्तर कुंजी और परिणाम के खिलाफ Delhi उच्च न्यायालय में याचिका दायर की है। उनका कहना है कि कम से कम छह प्रश्नों के उत्तर गलत हैं, मूल्यांकन प्रक्रिया पारदर्शी नहीं थी और प्रश्नपत्र के कुछ हिस्से बिना विशेषज्ञ जांच के AI से बनाए गए हो सकते हैं। वे अधिक उम्र के उम्मीदवारों को प्राथमिकता देने वाले टाई-ब्रेक नियम को भी चुनौती दे रहे हैं और कारणों सहित नई उत्तर कुंजी, संशोधित परिणाम तथा काउंसलिंग पर अंतरिम रोक चाहते हैं।",
-     "why": "काउंसलिंग पंजीकरण 28 दिसंबर को बंद होगा और पहली आवंटन सूची 7 जनवरी 2027 को आनी है, जबकि Consortium की शिकायत समिति उत्तर कुंजी की शुद्धता पर आपत्तियाँ नहीं सुनेगी।"
-    },
-    "mr": {
-     "body": "Delhi High Court",
-     "headline": "CLAT UG 2027 ची अंतिम उत्तरतालिका आणि निकालाला Delhi उच्च न्यायालयात आव्हान; याचिकाकर्त्यांनी काउन्सेलिंगला स्थगिती मागितली",
-     "text": "CLAT कोचिंग प्लॅटफॉर्मचे संस्थापक Priyanshu Raj आणि चार उमेदवारांनी CLAT UG 2027 ची अंतिम उत्तरतालिका आणि निकालाविरुद्ध Delhi उच्च न्यायालयात याचिका दाखल केली आहे. किमान सहा प्रश्नांची उत्तरे चुकीची आहेत, मूल्यमापन प्रक्रिया पारदर्शक नव्हती आणि प्रश्नपत्रिकेचे काही भाग तज्ज्ञ तपासणीशिवाय AI ने तयार केले असावेत, असे त्यांचे म्हणणे आहे. वयाने मोठ्या उमेदवारांना प्राधान्य देणाऱ्या टाय-ब्रेक नियमालाही त्यांनी आव्हान दिले असून कारणांसह नवी उत्तरतालिका, सुधारित निकाल आणि काउन्सेलिंगला अंतरिम स्थगिती मागितली आहे.",
-     "why": "काउन्सेलिंग नोंदणी 28 डिसेंबरला बंद होते आणि पहिली वाटप यादी 7 जानेवारी 2027 रोजी येणार आहे, तर Consortium ची तक्रार समिती उत्तरतालिकेच्या अचूकतेवरील आक्षेप ऐकणार नाही."
-    }
-   }
-  },
-  {
-   "cat": "Legal Education & Careers",
-   "region": "Jharkhand",
-   "body": "Jharkhand High Court",
-   "headline": "Second CLAT UG 2027 challenge reaches Jharkhand High Court, asking for independent expert review of answer key",
-   "text": "A candidate has filed a writ petition in the Jharkhand High Court, through his mother, against the CLAT UG 2027 final answer key. The petition says the key contains wrong answers, ambiguities and arithmetic inconsistencies across four question sets, and that the Consortium of NLUs has not given question-wise reasons for its decisions on objections. It seeks an expert review, disclosure of score data, re-evaluation and revised merit lists, interim protection from counselling, or as a last resort a re-test.",
-   "why": "It is a second court challenge to this year's CLAT results, in a different State, and it could affect admissions to the National Law Universities.",
-   "date": "20 Dec 2026",
-   "src": "https://www.livelaw.in/high-court/jharkhand-high-court/clat-ug-2027-plea-in-jharkhand-high-court-challenges-final-answer-key-seeks-fresh-evaluation-563424",
-   "srcName": "LiveLaw",
-   "i18n": {
-    "hi": {
-     "body": "Jharkhand High Court",
-     "headline": "CLAT UG 2027 की दूसरी चुनौती Jharkhand उच्च न्यायालय पहुँची, उत्तर कुंजी की स्वतंत्र विशेषज्ञ समीक्षा की मांग",
-     "text": "एक उम्मीदवार ने अपनी माँ के माध्यम से CLAT UG 2027 की अंतिम उत्तर कुंजी के खिलाफ Jharkhand उच्च न्यायालय में रिट याचिका दायर की है। याचिका में कहा गया है कि चारों प्रश्न-सेटों की कुंजी में गलत उत्तर, अस्पष्टताएँ और गणना की असंगतियाँ हैं, और Consortium of NLUs ने आपत्तियों पर अपने निर्णयों के प्रश्नवार कारण नहीं बताए। इसमें विशेषज्ञ समीक्षा, अंकों के आंकड़ों का खुलासा, पुनर्मूल्यांकन और संशोधित मेरिट सूची, काउंसलिंग से अंतरिम संरक्षण, या अंतिम उपाय के रूप में दोबारा परीक्षा की मांग की गई है।",
-     "why": "यह इस वर्ष के CLAT परिणामों को किसी दूसरे राज्य में दी गई दूसरी अदालती चुनौती है और इससे राष्ट्रीय विधि विश्वविद्यालयों में प्रवेश प्रभावित हो सकते हैं।"
-    },
-    "mr": {
-     "body": "Jharkhand High Court",
-     "headline": "CLAT UG 2027 चे दुसरे आव्हान Jharkhand उच्च न्यायालयात; उत्तरतालिकेच्या स्वतंत्र तज्ज्ञ पुनरावलोकनाची मागणी",
-     "text": "एका उमेदवाराने आपल्या आईमार्फत CLAT UG 2027 च्या अंतिम उत्तरतालिकेविरुद्ध Jharkhand उच्च न्यायालयात रिट याचिका दाखल केली आहे. चारही प्रश्नसंचांच्या उत्तरतालिकेत चुकीची उत्तरे, संदिग्धता आणि गणितातील विसंगती आहेत आणि Consortium of NLUs ने आक्षेपांवरील निर्णयांची प्रश्नवार कारणे दिलेली नाहीत, असे याचिकेत म्हटले आहे. तज्ज्ञ पुनरावलोकन, गुणांच्या आकडेवारीचा खुलासा, पुनर्मूल्यमापन आणि सुधारित गुणवत्ता यादी, काउन्सेलिंगपासून अंतरिम संरक्षण किंवा शेवटचा पर्याय म्हणून पुन्हा परीक्षा अशी मागणी करण्यात आली आहे.",
-     "why": "यंदाच्या CLAT निकालांना दुसऱ्या राज्यात दिलेले हे दुसरे न्यायालयीन आव्हान असून त्याचा राष्ट्रीय विधी विद्यापीठांतील प्रवेशांवर परिणाम होऊ शकतो."
-    }
-   }
-  },
-  {
-   "cat": "Legal Education & Careers",
-   "region": "Karnataka",
-   "body": "Karnataka High Court",
-   "headline": "Karnataka State Law University must refund LL.B. fee hike to all students after High Court dismisses its appeals",
-   "text": "A Karnataka High Court Division Bench led by Chief Justice Vibhu Bakhru dismissed Karnataka State Law University's appeals and upheld the quashing of its July 2025 circular that raised fees for the three-year and five-year LL.B. courses for 2025-26. The Bench held that the university's financial needs did not give it a power to charge fees that the statute does not allow. It upheld the order to refund the excess to every affected student, not only to those who went to court.",
-   "why": "Thousands of law students at colleges affiliated to KSLU across Karnataka stand to get money back.",
-   "date": "21 Dec 2026",
-   "src": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-upholds-order-directing-kslu-refund-excess-fees-collected-students-563436",
-   "srcName": "LiveLaw",
-   "i18n": {
-    "hi": {
-     "body": "Karnataka High Court",
-     "headline": "Karnataka उच्च न्यायालय द्वारा अपीलें खारिज होने के बाद Karnataka State Law University को सभी छात्रों को LL.B. की बढ़ी फीस लौटानी होगी",
-     "text": "मुख्य न्यायाधीश Vibhu Bakhru की अध्यक्षता वाली Karnataka उच्च न्यायालय की खंडपीठ ने Karnataka State Law University की अपीलें खारिज कर दीं और 2025-26 के लिए तीन वर्षीय और पाँच वर्षीय LL.B. पाठ्यक्रमों की फीस बढ़ाने वाले जुलाई 2025 के परिपत्र को रद्द करने का आदेश बरकरार रखा। पीठ ने कहा कि विश्वविद्यालय की वित्तीय ज़रूरतें उसे कानून में अनुमत न होने वाली फीस वसूलने का अधिकार नहीं देतीं। उसने अतिरिक्त राशि केवल अदालत आए छात्रों को नहीं, बल्कि हर प्रभावित छात्र को लौटाने का आदेश भी बरकरार रखा।",
-     "why": "Karnataka में KSLU से संबद्ध कॉलेजों के हज़ारों विधि छात्रों को पैसा वापस मिल सकता है।"
-    },
-    "mr": {
-     "body": "Karnataka High Court",
-     "headline": "Karnataka उच्च न्यायालयाने अपील फेटाळल्यानंतर Karnataka State Law University ला सर्व विद्यार्थ्यांना LL.B. ची वाढीव फी परत करावी लागणार",
-     "text": "मुख्य न्यायमूर्ती Vibhu Bakhru यांच्या अध्यक्षतेखालील Karnataka उच्च न्यायालयाच्या खंडपीठाने Karnataka State Law University च्या अपील फेटाळल्या आणि 2025-26 साठी तीन वर्षांच्या व पाच वर्षांच्या LL.B. अभ्यासक्रमांची फी वाढवणारे जुलै 2025 चे परिपत्रक रद्द करण्याचा आदेश कायम ठेवला. विद्यापीठाच्या आर्थिक गरजांमुळे कायद्याने परवानगी नसलेली फी आकारण्याचा अधिकार मिळत नाही, असे खंडपीठाने म्हटले. जास्तीची रक्कम केवळ न्यायालयात आलेल्या नव्हे तर प्रत्येक बाधित विद्यार्थ्याला परत करण्याचा आदेशही कायम ठेवला.",
-     "why": "Karnataka मधील KSLU शी संलग्न महाविद्यालयांतील हजारो विधी विद्यार्थ्यांना पैसे परत मिळू शकतात."
-    }
-   }
-  },
-  {
-   "cat": "Legislature",
+   "cat": "Judiciary",
    "region": "All India",
-   "body": "Parliament of India",
-   "headline": "Winter Session of Parliament opens today, 21 December; seven bills and one financial item lined up",
-   "text": "At an all-party meeting on 20 December chaired by Defence Minister Rajnath Singh, Parliamentary Affairs Minister Kiren Rijiju said the Winter Session will run from Monday 21 December to about Wednesday 30 December, with 7 sittings over 10 days. The Government has tentatively identified eight items of business: seven bills and one financial item. According to the release, 45 leaders from 31 parties attended.",
-   "why": "This short session is the next opportunity to pass pending central legislation before the year ends.",
-   "date": "20 Dec 2026",
-   "src": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2352096&reg=48&lang=2",
-   "srcName": "PIB",
-   "i18n": {
-    "hi": {
-     "body": "Parliament of India",
-     "headline": "संसद का शीतकालीन सत्र आज, 21 दिसंबर से शुरू; सात विधेयक और एक वित्तीय कार्य सूचीबद्ध",
-     "text": "20 दिसंबर को रक्षा मंत्री Rajnath Singh की अध्यक्षता में हुई सर्वदलीय बैठक में संसदीय कार्य मंत्री Kiren Rijiju ने बताया कि शीतकालीन सत्र सोमवार 21 दिसंबर से लगभग बुधवार 30 दिसंबर तक चलेगा, जिसमें 10 दिनों में 7 बैठकें होंगी। सरकार ने अस्थायी रूप से आठ कार्य तय किए हैं: सात विधेयक और एक वित्तीय कार्य। विज्ञप्ति के अनुसार बैठक में 31 दलों के 45 नेता शामिल हुए।",
-     "why": "यह छोटा सत्र वर्ष समाप्त होने से पहले लंबित केंद्रीय कानून पारित करने का अगला अवसर है।"
-    },
-    "mr": {
-     "body": "Parliament of India",
-     "headline": "संसदेचे हिवाळी अधिवेशन आज, 21 डिसेंबरपासून; सात विधेयके आणि एक आर्थिक कामकाज सूचीबद्ध",
-     "text": "20 डिसेंबर रोजी संरक्षण मंत्री Rajnath Singh यांच्या अध्यक्षतेखाली झालेल्या सर्वपक्षीय बैठकीत संसदीय कामकाज मंत्री Kiren Rijiju यांनी सांगितले की हिवाळी अधिवेशन सोमवार 21 डिसेंबरपासून साधारण बुधवार 30 डिसेंबरपर्यंत चालेल आणि 10 दिवसांत 7 बैठका होतील. सरकारने तात्पुरते आठ कामकाज निश्चित केले आहेत: सात विधेयके आणि एक आर्थिक कामकाज. निवेदनानुसार बैठकीला 31 पक्षांचे 45 नेते उपस्थित होते.",
-     "why": "वर्ष संपण्यापूर्वी प्रलंबित केंद्रीय कायदे मंजूर करण्याची ही छोटी अधिवेशन पुढची संधी आहे."
-    }
-   }
-  },
-  {
-   "cat": "Legislature",
-   "region": "All India",
-   "body": "Lok Sabha and Rajya Sabha",
-   "headline": "First day of Winter Session: GST amendment bills to be introduced; Corporate Laws (Amendment) Bill listed for passing",
-   "text": "PRS Legislative Research's 'Parliament Today' listing for 21 December shows three GST bills for introduction in the Lok Sabha: the Central GST, Integrated GST and Union Territory GST (Amendment) Bills, 2026. The Corporate Laws (Amendment) Bill, 2026 is listed there for consideration and passing. In the Rajya Sabha, the NCT of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026 is listed for introduction and passing, and the National Anti-Doping (Amendment) Bill, 2026 for introduction.",
+   "body": "Supreme Court",
+   "headline": "Centre notifies Justice Ashwani Kumar Mishra and ASG KM Nataraj as Supreme Court judges; Court to reach full strength of 38",
+   "text": "The Central Government on 21 December notified the appointment of Punjab and Haryana High Court Chief Justice Ashwani Kumar Mishra and Additional Solicitor General KM Nataraj as Supreme Court judges, which Law Minister Arjun Ram Meghwal announced on X. The Collegium led by CJI Surya Kant had recommended them on 16 and 18 December. Nataraj is elevated directly from the Bar, and the swearing-in was scheduled for 11 AM on 22 December.",
+   "why": "With these two appointments the Supreme Court will work at its full sanctioned strength of 38 judges, and Justice Mishra is in line to become CJI in May 2033.",
    "date": "21 Dec 2026",
-   "src": "https://prsindia.org/",
-   "srcName": "PRS Legislative Research",
+   "src": "https://lawbeat.in/top-stories/centre-notifies-justice-ashwani-kumar-mishra-asg-km-nataraj-as-supreme-court-judges-court-to-reach-full-strength-of-38-1663021",
+   "srcName": "LawBeat",
    "i18n": {
     "hi": {
-     "body": "Lok Sabha and Rajya Sabha",
-     "headline": "शीतकालीन सत्र का पहला दिन: GST संशोधन विधेयक पेश होंगे; Corporate Laws (Amendment) Bill पारित करने के लिए सूचीबद्ध",
-     "text": "PRS Legislative Research की 21 दिसंबर की 'Parliament Today' सूची के अनुसार लोकसभा में तीन GST विधेयक पेश होने हैं: Central GST, Integrated GST और Union Territory GST (Amendment) Bills, 2026। Corporate Laws (Amendment) Bill, 2026 वहाँ विचार और पारित करने के लिए सूचीबद्ध है। राज्यसभा में NCT of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026 पेश करने और पारित करने के लिए, और National Anti-Doping (Amendment) Bill, 2026 पेश करने के लिए सूचीबद्ध है।"
+     "body": "Supreme Court",
+     "headline": "केंद्र ने Justice Ashwani Kumar Mishra और ASG KM Nataraj की Supreme Court न्यायाधीश के रूप में नियुक्ति अधिसूचित की; न्यायालय 38 की पूर्ण संख्या पर पहुँचेगा",
+     "text": "केंद्र सरकार ने 21 दिसंबर को Punjab and Haryana उच्च न्यायालय के मुख्य न्यायाधीश Ashwani Kumar Mishra और अतिरिक्त सॉलिसिटर जनरल KM Nataraj की Supreme Court न्यायाधीश के रूप में नियुक्ति की अधिसूचना जारी की, जिसकी घोषणा कानून मंत्री Arjun Ram Meghwal ने X पर की। CJI Surya Kant की अध्यक्षता वाले Collegium ने 16 और 18 दिसंबर को इनकी सिफारिश की थी। Nataraj सीधे बार से नियुक्त हुए हैं और शपथ ग्रहण 22 दिसंबर को सुबह 11 बजे तय था।",
+     "why": "इन दो नियुक्तियों से Supreme Court अपनी 38 न्यायाधीशों की पूर्ण स्वीकृत संख्या के साथ काम करेगा, और Justice Mishra मई 2033 में CJI बनने की कतार में हैं।"
     },
     "mr": {
-     "body": "Lok Sabha and Rajya Sabha",
-     "headline": "हिवाळी अधिवेशनाचा पहिला दिवस: GST सुधारणा विधेयके मांडली जाणार; Corporate Laws (Amendment) Bill मंजुरीसाठी सूचीबद्ध",
-     "text": "PRS Legislative Research च्या 21 डिसेंबरच्या 'Parliament Today' यादीनुसार लोकसभेत तीन GST विधेयके मांडली जाणार आहेत: Central GST, Integrated GST आणि Union Territory GST (Amendment) Bills, 2026. Corporate Laws (Amendment) Bill, 2026 तेथे विचार आणि मंजुरीसाठी सूचीबद्ध आहे. राज्यसभेत NCT of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026 मांडणे आणि मंजुरीसाठी, तर National Anti-Doping (Amendment) Bill, 2026 मांडण्यासाठी सूचीबद्ध आहे."
+     "body": "Supreme Court",
+     "headline": "केंद्राने Justice Ashwani Kumar Mishra आणि ASG KM Nataraj यांची Supreme Court न्यायाधीश म्हणून नियुक्ती अधिसूचित केली; न्यायालय 38 च्या पूर्ण संख्येवर",
+     "text": "केंद्र सरकारने 21 डिसेंबर रोजी Punjab and Haryana उच्च न्यायालयाचे मुख्य न्यायाधीश Ashwani Kumar Mishra आणि अतिरिक्त सॉलिसिटर जनरल KM Nataraj यांची Supreme Court न्यायाधीश म्हणून नियुक्ती अधिसूचित केली; कायदा मंत्री Arjun Ram Meghwal यांनी X वर ही घोषणा केली. CJI Surya Kant यांच्या अध्यक्षतेखालील Collegium ने 16 आणि 18 डिसेंबर रोजी त्यांची शिफारस केली होती. Nataraj यांची थेट वकिलांमधून नियुक्ती झाली असून शपथविधी 22 डिसेंबर रोजी सकाळी 11 वाजता ठरला होता.",
+     "why": "या दोन नियुक्त्यांमुळे Supreme Court आपल्या 38 न्यायाधीशांच्या पूर्ण मंजूर संख्येने काम करेल, आणि Justice Mishra मे 2033 मध्ये CJI होण्याच्या रांगेत आहेत."
     }
    }
   },
   {
    "cat": "Judiciary",
-   "region": "Uttar Pradesh",
-   "body": "National Company Law Appellate Tribunal",
-   "headline": "Many Gen Z youth are misdirected and focused on destruction, says NCLAT Chairperson Justice Rajesh Bindal",
-   "text": "Former Supreme Court judge Justice Rajesh Bindal, now Chairperson of the NCLAT, opened a national convention of tax practitioners in Prayagraj. He said many young Indians are being drawn towards destruction by unrest in neighbouring countries, and that damage to public property ends up as a cost to honest taxpayers. He urged young people to put their energy into nation-building and to remember that rights come with duties.",
-   "date": "20 Dec 2026",
-   "src": "https://www.livelaw.in/top-stories/many-gen-z-are-misdirected-focused-on-destruction-justice-rajesh-bindal-563422",
+   "region": "Punjab & Haryana",
+   "body": "Punjab and Haryana High Court",
+   "headline": "Justice Deepak Sibal to be Acting Chief Justice of Punjab and Haryana High Court after CJ Mishra's elevation",
+   "text": "Justice Deepak Sibal will take charge as Acting Chief Justice of the Punjab and Haryana High Court once Chief Justice Ashwani Kumar Mishra is elevated to the Supreme Court. The Chief Justice's post falls vacant because of that elevation, which the Centre cleared on 21 December.",
+   "date": "21 Dec 2026",
+   "src": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/justice-deepak-sibal-becomes-acting-chief-of-punjab-haryana-high-court-563552",
    "srcName": "LiveLaw",
    "i18n": {
     "hi": {
-     "body": "National Company Law Appellate Tribunal",
-     "headline": "NCLAT अध्यक्ष Justice Rajesh Bindal ने कहा, कई Gen Z युवा भटके हुए हैं और विनाश पर केंद्रित हैं",
-     "text": "Supreme Court के पूर्व न्यायाधीश और अब NCLAT के अध्यक्ष Justice Rajesh Bindal ने Prayagraj में कर व्यवसायियों के राष्ट्रीय सम्मेलन का उद्घाटन किया। उन्होंने कहा कि पड़ोसी देशों की अशांति से कई भारतीय युवा विनाश की ओर आकर्षित हो रहे हैं और सार्वजनिक संपत्ति को हुआ नुकसान अंततः ईमानदार करदाताओं पर बोझ बनता है। उन्होंने युवाओं से अपनी ऊर्जा राष्ट्र निर्माण में लगाने और यह याद रखने का आग्रह किया कि अधिकारों के साथ कर्तव्य भी जुड़े हैं।"
+     "body": "Punjab and Haryana High Court",
+     "headline": "CJ Mishra की पदोन्नति के बाद Justice Deepak Sibal होंगे Punjab and Haryana उच्च न्यायालय के कार्यवाहक मुख्य न्यायाधीश",
+     "text": "मुख्य न्यायाधीश Ashwani Kumar Mishra के Supreme Court में पदोन्नत होते ही Justice Deepak Sibal Punjab and Haryana उच्च न्यायालय के कार्यवाहक मुख्य न्यायाधीश का कार्यभार संभालेंगे। केंद्र ने 21 दिसंबर को यह पदोन्नति मंज़ूर की, जिससे मुख्य न्यायाधीश का पद खाली हो रहा है।"
     },
     "mr": {
-     "body": "National Company Law Appellate Tribunal",
-     "headline": "अनेक Gen Z तरुण भरकटलेले असून विनाशावर केंद्रित आहेत, असे NCLAT अध्यक्ष Justice Rajesh Bindal यांचे मत",
-     "text": "Supreme Court चे माजी न्यायमूर्ती आणि आता NCLAT चे अध्यक्ष Justice Rajesh Bindal यांनी Prayagraj येथे कर व्यावसायिकांच्या राष्ट्रीय परिषदेचे उद्घाटन केले. शेजारी देशांतील अशांततेमुळे अनेक भारतीय तरुण विनाशाकडे ओढले जात आहेत आणि सार्वजनिक मालमत्तेचे नुकसान शेवटी प्रामाणिक करदात्यांवर भार ठरते, असे ते म्हणाले. तरुणांनी आपली ऊर्जा राष्ट्रउभारणीत लावावी आणि हक्कांसोबत कर्तव्येही येतात हे लक्षात ठेवावे, असे आवाहन त्यांनी केले."
+     "body": "Punjab and Haryana High Court",
+     "headline": "CJ Mishra यांच्या पदोन्नतीनंतर Justice Deepak Sibal Punjab and Haryana उच्च न्यायालयाचे कार्यवाहक मुख्य न्यायाधीश",
+     "text": "मुख्य न्यायाधीश Ashwani Kumar Mishra यांची Supreme Court मध्ये पदोन्नती होताच Justice Deepak Sibal Punjab and Haryana उच्च न्यायालयाचे कार्यवाहक मुख्य न्यायाधीश म्हणून पदभार स्वीकारतील. केंद्राने 21 डिसेंबर रोजी ही पदोन्नती मंजूर केल्याने मुख्य न्यायाधीशांचे पद रिक्त होत आहे."
+    }
+   }
+  },
+  {
+   "cat": "Legislature",
+   "region": "All India",
+   "body": "Lok Sabha",
+   "headline": "CGST (Amendment) Bill, 2026 introduced in Lok Sabha: arrest power to go, prosecution threshold raised to ₹5 crore",
+   "text": "Finance Minister Nirmala Sitharaman introduced the Central Goods and Services Tax (Amendment) Bill, 2026 in the Lok Sabha on 21 December. It omits Section 69, removing GST officers' statutory power of arrest, and raises the minimum amount for prosecution under Section 132 from ₹1 crore to ₹5 crore, while dropping the minimum six-month jail term. It also caps pre-deposit for appeals at ₹20 crore, provides 90% provisional refunds in specified cases, says no notice will issue for tax shortfalls below ₹10,000, and cuts the general penalty under Section 125 from ₹25,000 to ₹10,000.",
+   "why": "Most changes are to come into force from 1 April 2027, and they significantly reduce criminal exposure for GST taxpayers.",
+   "date": "21 Dec 2026",
+   "src": "https://www.livelawbiz.com/compliance/cgst/cgst-amendment-bill-2026-govt-proposes-removing-gst-officials-arrest-powers-raising-prosecution-thresholds-563521",
+   "srcName": "LiveLaw",
+   "i18n": {
+    "hi": {
+     "body": "Lok Sabha",
+     "headline": "CGST (संशोधन) विधेयक, 2026 Lok Sabha में पेश: गिरफ्तारी का अधिकार हटेगा, अभियोजन की सीमा ₹5 करोड़",
+     "text": "वित्त मंत्री Nirmala Sitharaman ने 21 दिसंबर को Lok Sabha में केंद्रीय माल और सेवा कर (संशोधन) विधेयक, 2026 पेश किया। इसमें धारा 69 हटाई गई है, जिससे GST अधिकारियों का गिरफ्तारी का कानूनी अधिकार खत्म होगा, और धारा 132 के तहत अभियोजन की न्यूनतम राशि ₹1 करोड़ से बढ़ाकर ₹5 करोड़ की गई है तथा न्यूनतम छह महीने की कैद की शर्त हटाई गई है। विधेयक में अपील के लिए पूर्व-जमा की अधिकतम सीमा ₹20 करोड़, कुछ मामलों में 90% अस्थायी रिफंड, ₹10,000 से कम कर कमी पर नोटिस नहीं, और धारा 125 का सामान्य दंड ₹25,000 से घटाकर ₹10,000 करने का प्रावधान है।",
+     "why": "ज़्यादातर बदलाव 1 अप्रैल 2027 से लागू होने हैं और इनसे GST करदाताओं पर आपराधिक कार्रवाई का जोखिम काफी घटेगा।"
+    },
+    "mr": {
+     "body": "Lok Sabha",
+     "headline": "CGST (सुधारणा) विधेयक, 2026 Lok Sabha मध्ये सादर: अटकेचा अधिकार रद्द, खटल्याची मर्यादा ₹5 कोटी",
+     "text": "अर्थमंत्री Nirmala Sitharaman यांनी 21 डिसेंबर रोजी Lok Sabha मध्ये केंद्रीय वस्तू व सेवा कर (सुधारणा) विधेयक, 2026 सादर केले. त्यात कलम 69 वगळले असून GST अधिकाऱ्यांचा अटकेचा कायदेशीर अधिकार रद्द होतो, आणि कलम 132 अंतर्गत खटला चालवण्याची किमान रक्कम ₹1 कोटीवरून ₹5 कोटी केली असून किमान सहा महिन्यांच्या कैदेची अट काढली आहे. अपिलासाठी पूर्व-ठेव कमाल ₹20 कोटी, ठरावीक प्रकरणांत 90% तात्पुरता परतावा, ₹10,000 पेक्षा कमी कर तुटीवर नोटीस नाही, आणि कलम 125 चा सर्वसाधारण दंड ₹25,000 वरून ₹10,000 अशा तरतुदीही आहेत.",
+     "why": "बहुतेक बदल 1 एप्रिल 2027 पासून लागू होणार असून GST करदात्यांवरील फौजदारी कारवाईचा धोका लक्षणीय कमी होईल."
+    }
+   }
+  },
+  {
+   "cat": "Legal Education & Careers",
+   "region": "Delhi",
+   "body": "Delhi High Court",
+   "headline": "CLAT UG 2027 counselling on hold: Consortium of NLUs tells Delhi High Court it will not proceed",
+   "text": "The Consortium of National Law Universities told Justice Jasmeet Singh of the Delhi High Court on 21 December that it will not go ahead with the CLAT UG 2027 counselling process, while petitions challenging the final answer key published on 18 December are pending. The Consortium's counsel said it is preparing to ask the Supreme Court to transfer all CLAT cases to a single High Court. Petitioners want the key quashed for five Set C questions, re-evaluation and revised results.",
+   "why": "Counselling registration was due to close on 28 December and the first allotment list was due on 7 January 2027, so the admission timeline for NLUs is now uncertain.",
+   "date": "21 Dec 2026",
+   "src": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-clat-ug-counselling-question-paper-563490",
+   "srcName": "LiveLaw",
+   "i18n": {
+    "hi": {
+     "body": "Delhi High Court",
+     "headline": "CLAT UG 2027 काउंसलिंग रुकी: Consortium of NLUs ने Delhi उच्च न्यायालय से कहा, आगे नहीं बढ़ेंगे",
+     "text": "Consortium of National Law Universities ने 21 दिसंबर को Delhi उच्च न्यायालय के Justice Jasmeet Singh को बताया कि 18 दिसंबर को जारी अंतिम उत्तर कुंजी के खिलाफ याचिकाएँ लंबित रहते वह CLAT UG 2027 की काउंसलिंग प्रक्रिया आगे नहीं बढ़ाएगा। Consortium के वकील ने कहा कि वह सभी CLAT मामलों को एक ही उच्च न्यायालय में स्थानांतरित कराने के लिए Supreme Court में आवेदन की तैयारी कर रहा है। याचिकाकर्ता Set C के पाँच प्रश्नों की उत्तर कुंजी रद्द करने, पुनर्मूल्यांकन और संशोधित परिणाम की मांग कर रहे हैं।",
+     "why": "काउंसलिंग पंजीकरण 28 दिसंबर को बंद होना था और पहली आवंटन सूची 7 जनवरी 2027 को आनी थी, इसलिए NLU प्रवेश की समय-सारणी अब अनिश्चित है।"
+    },
+    "mr": {
+     "body": "Delhi High Court",
+     "headline": "CLAT UG 2027 काउन्सेलिंग थांबले: Consortium of NLUs ने Delhi उच्च न्यायालयाला सांगितले, पुढे जाणार नाही",
+     "text": "Consortium of National Law Universities ने 21 डिसेंबर रोजी Delhi उच्च न्यायालयाचे Justice Jasmeet Singh यांना सांगितले की 18 डिसेंबरला जाहीर झालेल्या अंतिम उत्तरतालिकेविरुद्धच्या याचिका प्रलंबित असताना ते CLAT UG 2027 ची काउन्सेलिंग प्रक्रिया पुढे नेणार नाहीत. सर्व CLAT प्रकरणे एकाच उच्च न्यायालयात वर्ग करण्यासाठी Supreme Court मध्ये अर्ज करण्याची तयारी सुरू असल्याचे Consortium च्या वकिलांनी सांगितले. याचिकाकर्त्यांना Set C मधील पाच प्रश्नांची उत्तरतालिका रद्द करणे, फेरमूल्यांकन आणि सुधारित निकाल हवा आहे.",
+     "why": "काउन्सेलिंग नोंदणी 28 डिसेंबरला बंद होणार होती आणि पहिली वाटप यादी 7 जानेवारी 2027 ला येणार होती, त्यामुळे NLU प्रवेशाचे वेळापत्रक आता अनिश्चित आहे."
+    }
+   }
+  },
+  {
+   "cat": "Legal Education & Careers",
+   "region": "Bihar",
+   "body": "Patna High Court",
+   "headline": "CLAT UG 2027 answer key challenge now in Patna High Court; plea seeks halt to first allotment list",
+   "text": "A plea filed in the Patna High Court asks the Consortium of NLUs to correct the CLAT UG 2027 final answer key of 18 December and revise the results and merit list. It says four answers were changed in the final key without reasons and that the Consortium's grievance window, open until 5 PM on 24 December, does not cover disputes over questions or answers. The petitioners want the first allotment list stopped, or the admission process stayed, until the disputed questions are re-examined; the matter was mentioned on 21 December.",
+   "date": "21 Dec 2026",
+   "src": "https://www.livelaw.in/high-court/patna-high-court/plea-moved-in-patna-high-court-challenging-2027-clat-ug-final-answer-key-563557",
+   "srcName": "LiveLaw",
+   "i18n": {
+    "hi": {
+     "body": "Patna High Court",
+     "headline": "CLAT UG 2027 उत्तर कुंजी की चुनौती अब Patna उच्च न्यायालय में; पहली आवंटन सूची रोकने की मांग",
+     "text": "Patna उच्च न्यायालय में दायर याचिका में Consortium of NLUs से 18 दिसंबर की CLAT UG 2027 अंतिम उत्तर कुंजी सुधारने और परिणाम व मेरिट सूची संशोधित करने को कहा गया है। याचिका के अनुसार अंतिम कुंजी में चार उत्तर बिना कारण बदले गए, और 24 दिसंबर शाम 5 बजे तक खुली शिकायत व्यवस्था में प्रश्नों या उत्तरों से जुड़ी आपत्तियाँ शामिल नहीं हैं। याचिकाकर्ता चाहते हैं कि विवादित प्रश्नों की दोबारा जाँच होने तक पहली आवंटन सूची रोकी जाए या प्रवेश प्रक्रिया पर रोक लगे; मामले का उल्लेख 21 दिसंबर को किया गया।"
+    },
+    "mr": {
+     "body": "Patna High Court",
+     "headline": "CLAT UG 2027 उत्तरतालिकेचे आव्हान आता Patna उच्च न्यायालयात; पहिली वाटप यादी थांबवण्याची मागणी",
+     "text": "Patna उच्च न्यायालयात दाखल याचिकेत Consortium of NLUs ला 18 डिसेंबरची CLAT UG 2027 अंतिम उत्तरतालिका दुरुस्त करून निकाल व गुणवत्ता यादी सुधारण्यास सांगितले आहे. याचिकेनुसार अंतिम तालिकेत चार उत्तरे कारण न देता बदलली गेली, आणि 24 डिसेंबर संध्याकाळी 5 पर्यंत खुल्या तक्रार व्यवस्थेत प्रश्न किंवा उत्तरांबाबतच्या तक्रारींचा समावेश नाही. वादग्रस्त प्रश्नांची फेरतपासणी होईपर्यंत पहिली वाटप यादी थांबवावी किंवा प्रवेश प्रक्रियेला स्थगिती द्यावी, अशी याचिकाकर्त्यांची मागणी आहे; 21 डिसेंबरला प्रकरणाचा उल्लेख करण्यात आला."
+    }
+   }
+  },
+  {
+   "cat": "Legal Education & Careers",
+   "region": "All India",
+   "body": "Income Tax Appellate Tribunal",
+   "headline": "ITAT invites applications for 10 Judicial Member posts; apply by 27 December",
+   "text": "The Income Tax Appellate Tribunal has advertised 10 posts of Member (Judicial). Eligible candidates include those with ten years as District Judge or Additional District Judge, advocates with ten years' practice and substantial income-tax litigation experience, and Indian Legal Service officers of Grade I or above. Applications are to be made online on the limbs.gov.in ITAT portal by 27 December 2026.",
+   "date": "22 Dec 2026",
+   "src": "https://www.livelaw.in/job-updates/member-judicial-vacancy-at-income-tax-appellate-tribunal-itat-563582",
+   "srcName": "LiveLaw",
+   "i18n": {
+    "hi": {
+     "body": "Income Tax Appellate Tribunal",
+     "headline": "ITAT में 10 न्यायिक सदस्य पदों के लिए आवेदन आमंत्रित; 27 दिसंबर तक आवेदन करें",
+     "text": "Income Tax Appellate Tribunal ने सदस्य (न्यायिक) के 10 पदों का विज्ञापन दिया है। पात्रों में दस वर्ष तक जिला न्यायाधीश या अतिरिक्त जिला न्यायाधीश रहे व्यक्ति, आयकर मुकदमों में पर्याप्त अनुभव वाले दस वर्ष के अधिवक्ता, और ग्रेड I या उससे ऊपर के Indian Legal Service अधिकारी शामिल हैं। आवेदन 27 दिसंबर 2026 तक limbs.gov.in के ITAT पोर्टल पर ऑनलाइन करना है।"
+    },
+    "mr": {
+     "body": "Income Tax Appellate Tribunal",
+     "headline": "ITAT मध्ये 10 न्यायिक सदस्य पदांसाठी अर्ज मागवले; 27 डिसेंबरपर्यंत अर्ज करा",
+     "text": "Income Tax Appellate Tribunal ने सदस्य (न्यायिक) पदाच्या 10 जागांची जाहिरात दिली आहे. दहा वर्षे जिल्हा न्यायाधीश किंवा अतिरिक्त जिल्हा न्यायाधीश म्हणून काम केलेले, आयकर खटल्यांचा भरपूर अनुभव असलेले दहा वर्षांचे वकील, आणि ग्रेड I किंवा त्यावरील Indian Legal Service अधिकारी पात्र आहेत. अर्ज 27 डिसेंबर 2026 पर्यंत limbs.gov.in वरील ITAT पोर्टलवर ऑनलाइन करायचा आहे."
+    }
+   }
+  },
+  {
+   "cat": "Legal Education & Careers",
+   "region": "All India",
+   "body": "NHPC Limited",
+   "headline": "NHPC invites applications for Trainee Officer (Law); last date 26 December",
+   "text": "NHPC Limited is recruiting Trainee Officers (Law). Candidates need a full-time regular three-year LL.B. or five-year integrated law degree with at least 60% marks from a university or institute recognised by the Bar Council of India. The last date to apply is 26 December 2026.",
+   "date": "21 Dec 2026",
+   "src": "https://www.livelaw.in/job-updates/trainee-officer-law-vacancy-at-nhpc-limited-563458",
+   "srcName": "LiveLaw",
+   "i18n": {
+    "hi": {
+     "body": "NHPC Limited",
+     "headline": "NHPC में ट्रेनी ऑफिसर (लॉ) पदों के लिए आवेदन आमंत्रित; अंतिम तिथि 26 दिसंबर",
+     "text": "NHPC Limited ट्रेनी ऑफिसर (लॉ) की भर्ती कर रहा है। उम्मीदवारों के पास Bar Council of India से मान्यता प्राप्त विश्वविद्यालय या संस्थान से कम से कम 60% अंकों के साथ पूर्णकालिक नियमित तीन-वर्षीय LL.B. या पाँच-वर्षीय एकीकृत विधि डिग्री होनी चाहिए। आवेदन की अंतिम तिथि 26 दिसंबर 2026 है।"
+    },
+    "mr": {
+     "body": "NHPC Limited",
+     "headline": "NHPC मध्ये ट्रेनी ऑफिसर (लॉ) पदांसाठी अर्ज मागवले; शेवटची तारीख 26 डिसेंबर",
+     "text": "NHPC Limited ट्रेनी ऑफिसर (लॉ) पदांची भरती करत आहे. उमेदवारांकडे Bar Council of India मान्यताप्राप्त विद्यापीठ किंवा संस्थेची किमान 60% गुणांसह पूर्णवेळ नियमित तीन वर्षांची LL.B. किंवा पाच वर्षांची एकात्मिक विधी पदवी असावी. अर्जाची शेवटची तारीख 26 डिसेंबर 2026 आहे."
+    }
+   }
+  },
+  {
+   "cat": "Legal Education & Careers",
+   "region": "Maharashtra",
+   "body": "MNLU Mumbai",
+   "headline": "MNLU Mumbai calls for papers for national conference on IP and environmental sustainability; abstracts by 15 January",
+   "text": "Maharashtra National Law University Mumbai will hold a national conference on 'Intellectual Property and Environmental Sustainability: Reconciling Innovation, Equity, and Ecology' at its Powai campus on 16 and 17 March 2027. Abstracts are due by 15 January 2027, selected authors will be told by 18 January, and final papers are due by 20 February 2027.",
+   "date": "21 Dec 2026",
+   "src": "https://www.barandbench.com/Law-School/call-for-papers-national-conference-on-ip-and-environmental-sustainability-by-mnlu-mumbai",
+   "srcName": "Bar & Bench",
+   "i18n": {
+    "hi": {
+     "body": "MNLU Mumbai",
+     "headline": "MNLU Mumbai ने IP और पर्यावरणीय स्थिरता पर राष्ट्रीय सम्मेलन के लिए शोध-पत्र मांगे; सारांश 15 जनवरी तक",
+     "text": "Maharashtra National Law University Mumbai 16 और 17 मार्च 2027 को अपने Powai परिसर में 'Intellectual Property and Environmental Sustainability: Reconciling Innovation, Equity, and Ecology' विषय पर राष्ट्रीय सम्मेलन आयोजित करेगा। सारांश 15 जनवरी 2027 तक जमा करने हैं, चयनित लेखकों को 18 जनवरी तक सूचना मिलेगी और अंतिम शोध-पत्र 20 फरवरी 2027 तक देने हैं।"
+    },
+    "mr": {
+     "body": "MNLU Mumbai",
+     "headline": "MNLU Mumbai ने IP आणि पर्यावरणीय शाश्वततेवरील राष्ट्रीय परिषदेसाठी शोधनिबंध मागवले; सारांश 15 जानेवारीपर्यंत",
+     "text": "Maharashtra National Law University Mumbai 16 आणि 17 मार्च 2027 रोजी आपल्या Powai परिसरात 'Intellectual Property and Environmental Sustainability: Reconciling Innovation, Equity, and Ecology' या विषयावर राष्ट्रीय परिषद घेणार आहे. सारांश 15 जानेवारी 2027 पर्यंत पाठवायचे असून निवडलेल्या लेखकांना 18 जानेवारीपर्यंत कळवले जाईल आणि अंतिम शोधनिबंध 20 फेब्रुवारी 2027 पर्यंत द्यायचे आहेत."
     }
    }
   },
   {
    "cat": "Other Legal News",
-   "region": "Madhya Pradesh",
-   "body": "Madhya Pradesh State Legal Services Authority",
-   "headline": "152 advocates in Jabalpur and Indore complete 40-hour mediation training run by MP Legal Services Authority",
-   "text": "The Madhya Pradesh State Legal Services Authority held a five-day, 40-hour mediation course for 152 advocates, 76 each in Jabalpur and Indore, from 13 to 17 December. It ran under the Supreme Court's Mediation and Conciliation Project Committee, whose trainers covered mediation procedure, negotiation, communication and mediators' ethics. Judges at the sessions said mediation can reduce pending cases and help preserve relationships between the parties.",
-   "why": "It adds trained mediators to two of the State's busiest court centres.",
-   "date": "20 Dec 2026",
-   "src": "https://www.livelaw.in/news-updates/mpslsa-conducts-40-hour-mediation-training-programme-advocates-jabalpur-indore-563428",
-   "srcName": "LiveLaw",
+   "region": "Maharashtra",
+   "body": "Bombay High Court",
+   "headline": "Bombay High Court strikes down Maharashtra law letting homoeopaths practise allopathy after one-year course; effect stayed till 31 January",
+   "text": "A Bench of Justices RI Chagla and Farhan P Dubash struck down the 2014 Maharashtra amendment that allowed homoeopaths to practise modern medicine after a one-year Certificate Course in Modern Pharmacology, holding that the State legislature lacked competence because standards of medical education fall under Entry 66 of the Union List. Registrations made under the special Entry 28 register will give no right to practise modern medicine, though ordinary homoeopathic registrations are unaffected. The court has kept its ruling in abeyance until 31 January 2027 so that the State can appeal to the Supreme Court.",
+   "why": "Homoeopaths across Maharashtra who registered under the 2014 scheme stand to lose the right to prescribe allopathic medicine unless the Supreme Court intervenes.",
+   "date": "21 Dec 2026",
+   "src": "https://www.barandbench.com/news/bombay-high-court-strikes-down-state-law-allowing-homeopaths-to-practice-allopathy-after-certificate-course",
+   "srcName": "Bar & Bench",
    "i18n": {
     "hi": {
-     "body": "Madhya Pradesh State Legal Services Authority",
-     "headline": "MP Legal Services Authority द्वारा Jabalpur और Indore में 152 अधिवक्ताओं ने 40 घंटे का मध्यस्थता प्रशिक्षण पूरा किया",
-     "text": "Madhya Pradesh State Legal Services Authority ने 13 से 17 दिसंबर तक 152 अधिवक्ताओं के लिए पाँच दिन का, 40 घंटे का मध्यस्थता पाठ्यक्रम आयोजित किया, जिसमें Jabalpur और Indore से 76-76 अधिवक्ता थे। यह Supreme Court की Mediation and Conciliation Project Committee के तहत चला, जिसके प्रशिक्षकों ने मध्यस्थता प्रक्रिया, बातचीत, संवाद और मध्यस्थों की नैतिकता पर प्रशिक्षण दिया। सत्रों में उपस्थित न्यायाधीशों ने कहा कि मध्यस्थता से लंबित मामले घट सकते हैं और पक्षकारों के आपसी संबंध बचे रह सकते हैं।",
-     "why": "इससे राज्य के दो सबसे व्यस्त न्यायालय केंद्रों में प्रशिक्षित मध्यस्थ बढ़ेंगे।"
+     "body": "Bombay High Court",
+     "headline": "Bombay उच्च न्यायालय ने एक साल के कोर्स के बाद होम्योपैथों को एलोपैथी की अनुमति देने वाला Maharashtra कानून रद्द किया; असर 31 जनवरी तक स्थगित",
+     "text": "Justices RI Chagla और Farhan P Dubash की पीठ ने 2014 के उस Maharashtra संशोधन को रद्द कर दिया जो एक वर्ष के Certificate Course in Modern Pharmacology के बाद होम्योपैथों को आधुनिक चिकित्सा करने देता था। अदालत ने कहा कि चिकित्सा शिक्षा के मानक संघ सूची की प्रविष्टि 66 में आते हैं, इसलिए राज्य विधानमंडल को यह कानून बनाने का अधिकार नहीं था। विशेष Entry 28 रजिस्टर में हुए पंजीकरण से आधुनिक चिकित्सा का अधिकार नहीं मिलेगा, पर सामान्य होम्योपैथिक पंजीकरण पर असर नहीं है; राज्य Supreme Court में अपील कर सके, इसलिए फैसले का असर 31 जनवरी 2027 तक रोका गया है।",
+     "why": "2014 की योजना के तहत पंजीकृत Maharashtra के होम्योपैथ, Supreme Court के हस्तक्षेप के बिना, एलोपैथिक दवा लिखने का अधिकार खो देंगे।"
     },
     "mr": {
-     "body": "Madhya Pradesh State Legal Services Authority",
-     "headline": "MP Legal Services Authority तर्फे Jabalpur आणि Indore मधील 152 वकिलांनी 40 तासांचे मध्यस्थी प्रशिक्षण पूर्ण केले",
-     "text": "Madhya Pradesh State Legal Services Authority ने 13 ते 17 डिसेंबर या काळात 152 वकिलांसाठी पाच दिवसांचा, 40 तासांचा मध्यस्थी अभ्यासक्रम घेतला, ज्यात Jabalpur आणि Indore येथून प्रत्येकी 76 वकील होते. हा Supreme Court च्या Mediation and Conciliation Project Committee अंतर्गत झाला आणि तिच्या प्रशिक्षकांनी मध्यस्थी प्रक्रिया, वाटाघाटी, संवाद आणि मध्यस्थांची नैतिकता यावर मार्गदर्शन केले. मध्यस्थीमुळे प्रलंबित प्रकरणे कमी होऊ शकतात आणि पक्षकारांमधील संबंध टिकू शकतात, असे सत्रांना उपस्थित न्यायाधीशांनी सांगितले.",
-     "why": "यामुळे राज्यातील दोन सर्वात व्यस्त न्यायालयीन केंद्रांमध्ये प्रशिक्षित मध्यस्थ वाढतील."
+     "body": "Bombay High Court",
+     "headline": "एक वर्षाच्या कोर्सनंतर होमिओपॅथना ॲलोपॅथीची परवानगी देणारा Maharashtra कायदा Bombay उच्च न्यायालयाने रद्द केला; परिणाम 31 जानेवारीपर्यंत स्थगित",
+     "text": "Justices RI Chagla आणि Farhan P Dubash यांच्या खंडपीठाने एक वर्षाच्या Certificate Course in Modern Pharmacology नंतर होमिओपॅथना आधुनिक वैद्यक व्यवसाय करू देणारी 2014 ची Maharashtra सुधारणा रद्द केली. वैद्यकीय शिक्षणाचे मानक केंद्र सूचीतील नोंद 66 मध्ये येतात, त्यामुळे राज्य विधिमंडळाला हा कायदा करण्याचा अधिकार नव्हता, असे न्यायालयाने म्हटले. विशेष Entry 28 नोंदवहीतील नोंदणीमुळे आधुनिक वैद्यकाचा अधिकार मिळणार नाही, मात्र सामान्य होमिओपॅथिक नोंदणीवर परिणाम नाही; राज्याला Supreme Court मध्ये अपील करता यावे म्हणून निकालाचा परिणाम 31 जानेवारी 2027 पर्यंत स्थगित ठेवला आहे.",
+     "why": "2014 च्या योजनेखाली नोंदणी झालेले Maharashtra मधील होमिओपॅथ, Supreme Court ने हस्तक्षेप न केल्यास, ॲलोपॅथिक औषधे लिहून देण्याचा अधिकार गमावतील."
     }
    }
   }

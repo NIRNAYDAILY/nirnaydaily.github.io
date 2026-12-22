@@ -1,8 +1,11 @@
 {
- "ran": "2026-12-22T06:28+05:30",
+ "ran": "2026-12-22T10:27+05:30",
  "processed": [
+  "digest_2026-12-22.json: judgments & orders 22 Dec 2026: 24 items",
+  "news_2026-12-22-am.json: legal news 2026-12-22-am: 9 items",
   "sc_2026-12-17-auto.json: supreme court full texts: 0 added, 12 could not be verified",
-  "sc_2026-12-18-auto.json: supreme court full texts: 0 added, 13 could not be verified"
+  "sc_2026-12-18-auto.json: supreme court full texts: 0 added, 13 could not be verified",
+  "tribunals_2026-12-22.json: tribunals 22 Dec 2026: 2 items"
  ],
  "errors": [],
  "notes": [
