@@ -1,6 +1,515 @@
 [
  {
   "edition": {
+   "vol": "Vol. I · No. 45",
+   "badge": "",
+   "dateLong": "Tuesday, 22 December 2026",
+   "dateShort": "22 Dec 2026",
+   "window": "Judgments and orders passed between 10:00 AM IST on 21 December 2026 and 10:00 AM IST on 22 December 2026",
+   "next": "Next edition: tomorrow at 10:00 AM IST"
+  },
+  "highlights": [
+   {
+    "court": "Supreme Court of India",
+    "caseName": "XXXX v. State of Karnataka",
+    "text": "Vacation bench refuses to permit termination of 32-week pregnancy, citing 99% chance of live birth",
+    "ref": "sc:1"
+   },
+   {
+    "court": "High Court of Bombay",
+    "caseName": "Case title not yet reported",
+    "text": "Bombay HC strikes down Maharashtra law letting homoeopaths practise allopathy after one-year course",
+    "ref": "hc:Bombay"
+   },
+   {
+    "court": "High Court of Madras",
+    "caseName": "PR Jeyakumar v. The Commissioner, HR & CE",
+    "text": "Temple funds cannot pay salaries, pensions of HR&CE employees: Madras HC Full Bench",
+    "ref": "hc:Madras"
+   },
+   {
+    "court": "High Court of Kerala",
+    "caseName": "Suo Motu v. State of Kerala & Ors.",
+    "text": "Kerala HC halts Sabarimala spot bookings from 25 December over crowd safety",
+    "ref": "hc:Kerala"
+   },
+   {
+    "court": "High Court of Karnataka",
+    "caseName": "ABC v. State of Karnataka & Others",
+    "text": "Guardianship plea in India doesn't change child's ordinary residence: Karnataka HC orders return to US",
+    "ref": "hc:Karnataka"
+   },
+   {
+    "court": "High Court of Delhi",
+    "caseName": "Case title not yet reported",
+    "text": "Excise policy: Delhi HC to hear CBI's challenge to Kejriwal discharge on merits, maintainability with final verdict",
+    "ref": "hc:Delhi"
+   }
+  ],
+  "chapters": [
+   {
+    "id": "sc",
+    "num": "I",
+    "title": "Supreme Court of India",
+    "short": "Supreme Court",
+    "tab": "SC",
+    "seat": "New Delhi",
+    "pages": [
+     {
+      "title": "Judgments",
+      "note": "No Supreme Court judgment delivered in this window was reported; the Court is on winter vacation, and judgments reported on 21 December had been delivered earlier."
+     },
+     {
+      "title": "Orders",
+      "items": [
+       {
+        "caseName": "XXXX v. State of Karnataka",
+        "coram": "CJI Surya Kant and Justice Joymalya Bagchi (vacation bench)",
+        "date": "Decided 21 Dec 2026",
+        "headline": "Vacation bench refuses to permit termination of 32-week pregnancy, citing 99% chance of live birth",
+        "kind": "Held",
+        "text": "Sitting during the winter break, the bench declined to interfere with the Karnataka High Court Division Bench's refusal to allow an unmarried woman to medically terminate her roughly 32-week pregnancy, noting medical opinion that the foetus had a 99% chance of being born alive. The SLP was disposed of, with the High Court asked to consider sympathetically any further prayers she makes in light of changed circumstances; the High Court matter is listed on 6 Jan 2027.",
+        "why": "Shows the limits on late-term termination even where mental-health grounds and the woman's reproductive autonomy are argued.",
+        "tag": "Medical Termination of Pregnancy / Reproductive Rights",
+        "src": "https://www.livelaw.in/top-stories/supreme-court-refuses-to-allow-termination-of-32-week-pregnancy-cites-99-chance-of-foetus-being-born-alive-563564",
+        "srcName": "LiveLaw"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "hc",
+    "num": "II",
+    "title": "High Courts",
+    "short": "High Courts",
+    "tab": "HC",
+    "roster": [
+     "Allahabad",
+     "Andhra Pradesh",
+     "Bombay",
+     "Calcutta",
+     "Chhattisgarh",
+     "Delhi",
+     "Gauhati",
+     "Gujarat",
+     "Himachal Pradesh",
+     "Jammu & Kashmir and Ladakh",
+     "Jharkhand",
+     "Karnataka",
+     "Kerala",
+     "Madhya Pradesh",
+     "Madras",
+     "Manipur",
+     "Meghalaya",
+     "Orissa",
+     "Patna",
+     "Punjab & Haryana",
+     "Rajasthan",
+     "Sikkim",
+     "Telangana",
+     "Tripura",
+     "Uttarakhand"
+    ],
+    "seats": {
+     "Allahabad": "Prayagraj",
+     "Andhra Pradesh": "Amaravati",
+     "Bombay": "Mumbai",
+     "Calcutta": "Kolkata",
+     "Chhattisgarh": "Bilaspur",
+     "Delhi": "New Delhi",
+     "Gauhati": "Guwahati",
+     "Gujarat": "Ahmedabad",
+     "Himachal Pradesh": "Shimla",
+     "Jammu & Kashmir and Ladakh": "Srinagar & Jammu",
+     "Jharkhand": "Ranchi",
+     "Karnataka": "Bengaluru",
+     "Kerala": "Kochi",
+     "Madhya Pradesh": "Jabalpur",
+     "Madras": "Chennai",
+     "Manipur": "Imphal",
+     "Meghalaya": "Shillong",
+     "Orissa": "Cuttack",
+     "Patna": "Patna",
+     "Punjab & Haryana": "Chandigarh",
+     "Rajasthan": "Jodhpur",
+     "Sikkim": "Gangtok",
+     "Telangana": "Hyderabad",
+     "Tripura": "Agartala",
+     "Uttarakhand": "Nainital"
+    },
+    "pages": [
+     {
+      "court": "Bombay",
+      "items": [
+       {
+        "caseName": "Case title not yet reported",
+        "coram": "Justice Riyaz Chagla and Justice Farhan Dubash",
+        "date": "Decided 21 Dec 2026",
+        "headline": "Bombay HC strikes down Maharashtra law letting homoeopaths practise allopathy after one-year course",
+        "kind": "Held",
+        "text": "The Division Bench held Maharashtra had no legislative competence to allow registered homoeopaths to practise modern medicine after a one-year Certificate Course in Modern Pharmacology. Setting such educational standards falls in Parliament's domain under Entry 66 of List I. The relevant provisions of the Maharashtra Amendment Act, 2014 were struck down and the State and Maharashtra Medical Council told to stop implementing the scheme.",
+        "why": "Ends a decade-long 'mixopathy' dispute affecting thousands of homoeopaths and patients in Maharashtra.",
+        "tag": "Constitutional Law / Medical Regulation",
+        "src": "https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-strikes-down-maharashtra-law-allowing-homoeopaths-to-practise-allopathy-after-one-year-certificate-course-563563",
+        "srcName": "LiveLaw"
+       },
+       {
+        "caseName": "Nilesh Janardhan Bhosale v. State of Maharashtra",
+        "caseNo": "ABA 3515 of 2026",
+        "coram": "Justice Madhav Jamdar",
+        "date": "Reported 21 Dec 2026",
+        "headline": "'Can't trust police now': Bombay HC flags political interference, denies pre-arrest bail in murder case",
+        "kind": "Held",
+        "text": "The court refused anticipatory bail to a murder accused who had been absconding for about nine months. It noted a letter from an RPI (A) worker vouching for him and suggested political pressure may have influenced the police probe. The judge also doubted his alibi evidence.",
+        "tag": "Criminal Law / Anticipatory Bail",
+        "src": "https://www.livelaw.in/high-court/bombay-high-court/cant-trust-police-now-every-ruling-party-being-favoured-bombay-high-court-flags-political-interference-in-murder-probe-563558",
+        "srcName": "LiveLaw"
+       },
+       {
+        "caseName": "Prakash Kisan Chattise & Ors. v. Union of India & Ors.",
+        "caseNo": "Writ Petition No. 16190 of 2026",
+        "coram": "Justice GS Kulkarni and Justice Neela Gokhale",
+        "date": "Reported 21 Dec 2026",
+        "headline": "Census Act doesn't cover professors: Bombay HC gives interim relief against census duty",
+        "kind": "Pending",
+        "text": "The Bench granted ad-interim protection to professors of private colleges affiliated with Savitribai Phule Pune University who were told to do census enumeration from January to March 2027 on pain of prosecution. Prima facie, the Census Act does not define 'teachers' to include professors and the Rules cannot go beyond the Act. The matter is next on 13 January 2027.",
+        "tag": "Service Law / Census",
+        "src": "https://www.verdictum.in/bombay-high-court/prakash-kisan-chattise-vs-union-of-india-census-act-professors-teachers-census-duty-1628211",
+        "srcName": "Verdictum"
+       }
+      ]
+     },
+     {
+      "court": "Delhi",
+      "items": [
+       {
+        "caseName": "Case title not yet reported",
+        "coram": "Justice Sachin Datta",
+        "date": "Decided 21 Dec 2026",
+        "headline": "Excise policy: Delhi HC to hear CBI's challenge to Kejriwal discharge on merits, maintainability with final verdict",
+        "kind": "Held",
+        "text": "The court said objections to the maintainability of CBI's revision petition against the discharge of Arvind Kejriwal and others are tied up with the merits and will be decided in the final judgment. The order decides neither maintainability nor merits. Respondents will begin merits arguments on 4 January 2027, with day-to-day hearings.",
+        "tag": "Criminal Law / Revision",
+        "src": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-decide-cbi-plea-discharge-arvind-kejriwal-maintainability-563556",
+        "srcName": "LiveLaw"
+       },
+       {
+        "caseName": "JioStar India Private Limited v. HTTPS//CRICHDBEST.COM & Ors.",
+        "caseNo": "CS(COMM) 81/2026",
+        "coram": "Justice Purushaindra Kumar Kaurav",
+        "date": "Reported 21 Dec 2026",
+        "headline": "Delhi HC grants JioStar permanent injunction against 400+ rogue sites streaming ICC events",
+        "kind": "Held",
+        "text": "The court decreed a permanent injunction against over 400 websites that streamed ICC Men's T20 and Under-19 World Cup 2026 content, confirming earlier real-time blocking orders. As the sites never contested the suit, it was decided without ex parte evidence. The streaming was held to infringe JioStar's broadcast reproduction rights under Section 37 of the Copyright Act.",
+        "tag": "Intellectual Property / Copyright",
+        "src": "https://www.verdictum.in/delhi-high-court/permanent-injunction-jiostar-400-rogue-websites-streaming-icc-1628202",
+        "srcName": "Verdictum"
+       }
+      ]
+     },
+     {
+      "court": "Gauhati",
+      "items": [
+       {
+        "caseName": "Case title not yet reported",
+        "coram": "Justice Robin Phukan and Justice Mridul Kumar Kalita",
+        "date": "Reported 21 Dec 2026",
+        "headline": "Assam told to pay Rs 2 lakh to mother and son wrongly detained as foreigners",
+        "kind": "Held",
+        "text": "The Division Bench found that a woman and her son were held for 33 days after being mistaken for two persons declared foreigners by the Jorhat Foreigners' Tribunal. It held the detention illegal under Articles 21 and 22, noting no arrest memo, no production before a magistrate and breach of D.K. Basu safeguards. Rs 1 lakh each is payable, recoverable from erring officials after an inquiry.",
+        "why": "Rejects the 'bona fide mistake' defence in foreigner detentions.",
+        "tag": "Constitutional Law / Illegal Detention",
+        "src": "https://www.livelaw.in/high-court/gauhati-high-court/gauhati-high-court-orders-assam-govt-to-pay-2-lakh-compensation-to-mother-son-wrongfully-detained-as-foreigners-563439",
+        "srcName": "LiveLaw"
+       },
+       {
+        "caseName": "Case title not yet reported",
+        "coram": "Justice Kalyan Rai Surana and Justice Shamima Jahan",
+        "date": "Reported 22 Dec 2026",
+        "headline": "Gauhati HC sets aside Foreigners Tribunal opinion, says tribunal 'manufactured' evidence",
+        "kind": "Held",
+        "text": "The court set aside a Foreigners Tribunal opinion declaring an Assam woman an illegal migrant, finding the tribunal recorded false statements and relied on evidence not on record. The matter was remanded for fresh consideration. The woman must appear before the tribunal by 21 January 2027.",
+        "tag": "Citizenship / Foreigners Act",
+        "src": "https://www.livelaw.in/high-court/gauhati-high-court/gauhati-high-court-pulls-up-foreigners-tribunal-for-manufacturing-evidence-to-declare-woman-foreigner-563573",
+        "srcName": "LiveLaw"
+       }
+      ]
+     },
+     {
+      "court": "Karnataka",
+      "items": [
+       {
+        "caseName": "ABC v. State of Karnataka & Others",
+        "caseNo": "WP (Habeas Corpus) No. 55 of 2026",
+        "coram": "Justice Anu Sivaraman and Justice KS Bharath Kumar",
+        "date": "Reported 21 Dec 2026",
+        "headline": "Guardianship plea in India doesn't change child's ordinary residence: Karnataka HC orders return to US",
+        "kind": "Held",
+        "text": "Allowing a father's habeas corpus plea, the Bench directed the mother to return to the US with their two-year-old US-citizen son. Filing a guardianship case in Bengaluru did not shift the child's ordinary residence, and the Family Court had already dismissed it for want of jurisdiction. The father must bear travel, visa and settling-in costs; the mother may seek relief before the Massachusetts court.",
+        "tag": "Family Law / Child Custody",
+        "src": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-directs-wife-return-usa-seek-custody-minor-child-us-citizen-563525",
+        "srcName": "LiveLaw"
+       },
+       {
+        "caseName": "Paroksh Chawla & Another v. State of Karnataka & Another",
+        "coram": "Justice M Nagaprasanna",
+        "date": "Reported 21 Dec 2026",
+        "headline": "'Data has no jurisdiction': Karnataka HC lets Bengaluru police probe data theft done in Gurgaon",
+        "kind": "Held",
+        "text": "Two former executives of ITW Catalyst sought quashing of an FIR alleging they wiped company laptops and sent proprietary data to private email. The court held Bengaluru police had jurisdiction since the data was electronically accessible and the company is registered in Bengaluru. It also rejected the plea that IT Act Section 66D and BNS Section 316 cannot apply together, and dismissed the petition as premature.",
+        "tag": "Cyber Law / Criminal Jurisdiction",
+        "src": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-upholds-bengaluru-police-jurisdiction-probe-data-theft-563488",
+        "srcName": "LiveLaw"
+       },
+       {
+        "caseName": "Sri Ashok Hegde v. State of Karnataka & Others",
+        "coram": "Chief Justice Vibhu Bakhru and Justice KS Hemalekha",
+        "date": "Reported 21 Dec 2026",
+        "headline": "Drone surveys can assess past illegal mining without retrospective liability: Karnataka HC",
+        "kind": "Held",
+        "text": "The Bench held that DGPS and drone surveys measuring past illegal extraction do not impose liability retrospectively, and upheld amended Rule 40. It read down Rule 44A so the One Time Settlement penalty scheme is optional, meaning a quarry lease cannot be cancelled merely for not opting in. The scheme itself was upheld as not arbitrary.",
+        "tag": "Mining Law",
+        "src": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-one-time-settlement-scheme-optional-quarry-lease-terminated-nonpayment-penalty-563453",
+        "srcName": "LiveLaw"
+       },
+       {
+        "caseName": "Shiva Kumar v. Venkatesh T R & Anr.",
+        "citation": "2026:KHC:68546",
+        "coram": "Justice Rajesh Rai K",
+        "date": "Reported 21 Dec 2026",
+        "headline": "BJP sticker on house door is no election offence: Karnataka HC quashes case",
+        "kind": "Held",
+        "text": "The court quashed proceedings under Section 171F IPC and the Karnataka Open Places (Prevention of Disfigurement) Act over a BJP 'office' sticker on a man's door. Without proof of undue influence or personation linked to an election, Section 171F was not attracted. A private home is not a 'public place' under the Disfigurement Act.",
+        "tag": "Criminal Law / Election Offences",
+        "src": "https://www.verdictum.in/karnataka-high-court/shiva-kumar-v-venkatesh-t-r-2026khc68546-bjp-sticker-residential-house-sec171f-ipc-1628213",
+        "srcName": "Verdictum"
+       }
+      ]
+     },
+     {
+      "court": "Kerala",
+      "items": [
+       {
+        "caseName": "Suo Motu v. State of Kerala & Ors.",
+        "coram": "Justice Raja Vijayaraghavan V and Justice KV Jayakumar",
+        "date": "Decided 21 Dec 2026",
+        "headline": "Kerala HC halts Sabarimala spot bookings from 25 December over crowd safety",
+        "kind": "Held",
+        "text": "The Bench directed the Travancore Devaswom Board to stop spot bookings from 25 December, cut them progressively from 21 December and keep them suspended after the temple reopens on 30 December. Police must deploy experienced personnel at Sannidhanam and the 18 steps. The Board may shift freed slots to the virtual queue within the 90,000 daily cap; listed 23 December.",
+        "tag": "Public Safety / Temple Administration",
+        "src": "https://www.barandbench.com/news/kerala-high-court-orders-halt-on-sabarimala-spot-bookings-from-december-25",
+        "srcName": "Bar & Bench"
+       },
+       {
+        "caseName": "V. Sanath Reddy Polamreddy v. State of Kerala",
+        "caseNo": "WP(Crl.) 1980/2026",
+        "coram": "Justice C Jayachandran",
+        "date": "Decided 21 Dec 2026",
+        "headline": "Attack on ED officers: Kerala HC seeks status report, issues notice on CBI probe plea",
+        "kind": "Notice",
+        "text": "The court issued notice to the State, State Police Chief, CBI, Museum Police SHO and the Centre on an ED officer's plea to transfer the probe into the attack on ED officials to the CBI. As interim relief, it called for a status report from the SHO. The case will be heard after the Christmas vacation.",
+        "tag": "Criminal Law / Transfer of Investigation",
+        "src": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-ed-officials-attack-cbi-probe-563462",
+        "srcName": "LiveLaw"
+       },
+       {
+        "caseName": "V Abdurahiman v. State of Keralam",
+        "coram": "Justice C Jayachandran",
+        "date": "Decided 21 Dec 2026",
+        "headline": "Messi visit fraud case: Kerala HC shields ex-sports minister V Abdurahiman from arrest",
+        "kind": "Pending",
+        "text": "The court told the SIT not to arrest former sports minister V Abdurahiman unless there is extreme necessity, and even then only after a notice under Section 35(3) BNSS. This followed the prosecution saying there was no pressing need to arrest him. His anticipatory bail plea is listed on 5 January 2027.",
+        "tag": "Criminal Law / Anticipatory Bail",
+        "src": "https://www.barandbench.com/news/kerala-high-court-grants-ex-sports-minister-protection-from-arrest-in-lionel-messi-case",
+        "srcName": "Bar & Bench"
+       },
+       {
+        "caseName": "Pravasi Legal Cell v. State of Kerala & Others",
+        "citation": "2026 LiveLaw (Ker) 695",
+        "caseNo": "WP(C) 36106/2024",
+        "coram": "Chief Justice Soumen Sen and Justice Syam Kumar V.M.",
+        "date": "Reported 21 Dec 2026",
+        "headline": "Kerala HC closes PIL after State extends online RTI to district and village offices",
+        "kind": "Held",
+        "text": "The State said its online RTI portal now accepts applications for regional, district and village-level offices, with first appeals available since March 2026. Finding the grievance redressed, the Division Bench disposed of the PIL.",
+        "tag": "Right to Information",
+        "src": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-pil-integrate-departments-online-rti-portal-implementation-563560",
+        "srcName": "LiveLaw"
+       }
+      ]
+     },
+     {
+      "court": "Madhya Pradesh",
+      "items": [
+       {
+        "caseName": "Rajendra Singh v. State of MP",
+        "citation": "2026 LiveLaw (MP) 502",
+        "caseNo": "CRA-43-2020",
+        "coram": "Justice Anuradha Shukla",
+        "date": "Reported 21 Dec 2026",
+        "headline": "Appeals under Food Safety Act are civil in nature: MP HC",
+        "kind": "Held",
+        "text": "The court held that appeals under the Food Safety and Standards Act, whether before the Tribunal or the High Court, are civil proceedings. A criminal appeal filed by the petitioner was therefore directed to be converted into a miscellaneous appeal. It was disposed of on that basis.",
+        "tag": "Food Safety / Procedure",
+        "src": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-appeals-from-food-safety-and-standard-act-is-civil-563501",
+        "srcName": "LiveLaw"
+       }
+      ]
+     },
+     {
+      "court": "Madras",
+      "items": [
+       {
+        "caseName": "PR Jeyakumar v. The Commissioner, HR & CE",
+        "citation": "2026 LiveLaw (Mad) 595",
+        "caseNo": "WP No. 129 of 2024",
+        "coram": "Justice G Jayachandran, Justice PT Asha and Justice S Sounthar (Full Bench)",
+        "date": "Reported 21 Dec 2026",
+        "headline": "Temple funds cannot pay salaries, pensions of HR&CE employees: Madras HC Full Bench",
+        "kind": "Held",
+        "text": "The Full Bench held that temple funds cannot be used for salaries, pensions or allowances of HR&CE department officials, since the enabling provision was removed by the 1968 amendment. Charging denominational temples a contribution fee was found to lack legal basis. Denominational temples with public character must keep audited accounts, and the department may recover only actual audit costs.",
+        "why": "Affects how Tamil Nadu funds its temple administration department.",
+        "tag": "Religious Endowments / HR&CE Act",
+        "src": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-temple-fund-cannot-use-salary-pension-allowance-hrce-employees-563509",
+        "srcName": "LiveLaw"
+       },
+       {
+        "caseName": "Habeeb Ahmed Farooki v. Tamilnadu Wakf Board and Another",
+        "citation": "2026 LiveLaw (Mad) 594",
+        "caseNo": "CRP No. 2972 of 2023",
+        "coram": "Justice N Anand Venkatesh",
+        "date": "Reported 21 Dec 2026",
+        "headline": "Citing burial space shortage, Madras HC opens family waqf burial ground to all Muslims",
+        "kind": "Held",
+        "text": "The court upheld the Waqf Tribunal's refusal to alter a waqf register entry, confirming the land was dedicated for burials. Given the shortage of burial space in Chennai and the land lying unused, it directed that the ground be opened to the entire Muslim community. Authorities were told to clear encroachments.",
+        "tag": "Waqf Law",
+        "src": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-wakf-property-use-as-burial-ground-all-muslims-563467",
+        "srcName": "LiveLaw"
+       },
+       {
+        "caseName": "R Mohan v. The State",
+        "citation": "2026 LiveLaw (Mad) 597",
+        "caseNo": "Crl OP 37175 of 2026",
+        "coram": "Justice N Ramesh",
+        "date": "Reported 21 Dec 2026",
+        "headline": "TN libraries scam: Madras HC denies bail to publishing house owner",
+        "kind": "Held",
+        "text": "The court refused bail to R Mohan, owner of Agal Vilakku Publishers and prime accused in the library book procurement scam, noting the probe is being monitored by a Division Bench and a single judge. The prosecution alleged he supplied fake, AI-generated books to public libraries for years. He was arrested on 16 November and DVAC is investigating.",
+        "tag": "Criminal Law / Bail",
+        "src": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-tn-library-scam-bail-plea-publishing-house-owner-dismissed-563546",
+        "srcName": "LiveLaw"
+       },
+       {
+        "caseName": "Tamil Nadu Federation of Universities Faculty Association v. Union of India",
+        "citation": "2026 LiveLaw (Mad) 598",
+        "caseNo": "WP No. 44533 of 2026",
+        "coram": "Justice K Surender",
+        "date": "Reported 21 Dec 2026",
+        "headline": "Madras HC upholds negative marking for retracted papers in NIRF rankings",
+        "kind": "Held",
+        "text": "The court dismissed a faculty association's challenge to negative marks for retracted publications and citations in NIRF rankings. It said courts cannot sit in appeal over an expert body's parameters absent a legal violation. The method was found not arbitrary under Articles 14 and 21.",
+        "tag": "Education / Judicial Review",
+        "src": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-nirf-negative-marking-method-challenge-plea-dismissed-563554",
+        "srcName": "LiveLaw"
+       },
+       {
+        "caseName": "B v. The Director of Children Welfare and Special Services",
+        "citation": "2026 LiveLaw (Mad) 596",
+        "caseNo": "WP No. 47758 of 2026",
+        "coram": "Justice PT Asha",
+        "date": "Reported 21 Dec 2026",
+        "headline": "Madras HC paves way for couple to adopt girl they raised for nine years",
+        "kind": "Held",
+        "text": "The court allowed a couple to legally adopt a girl they had raised for nine years without following Juvenile Justice Act procedure, finding it in her best interest. Her biological father is serving a sentence and her mother did not want her. The Principal District Court was told to declare the couple adoptive parents, with legal aid provided.",
+        "tag": "Family Law / Adoption",
+        "src": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-couple-adopt-9-year-old-girl-raising-without-adoption-563526",
+        "srcName": "LiveLaw"
+       }
+      ]
+     },
+     {
+      "court": "Punjab & Haryana",
+      "items": [
+       {
+        "caseName": "Jagdev Singh v. State of Haryana and Another",
+        "coram": "Chief Justice Ashwani Kumar Mishra and Justice Rohit Kapoor",
+        "date": "Reported 21 Dec 2026",
+        "headline": "P&H HC upholds judge's compulsory retirement but orders retiral benefits after 23 years",
+        "kind": "Held",
+        "text": "The court upheld the 2003 compulsory retirement of a Haryana Civil Judge whose integrity was recorded as doubtful. It quashed a 2003 charge-sheet issued after retirement without the required State sanction. Suspension is to be treated as duty, and withheld benefits released within three months with 6% interest.",
+        "tag": "Service Law / Judicial Officers",
+        "src": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-upholds-compulsory-retirement-quashes-charge-sheet-563547",
+        "srcName": "LiveLaw"
+       }
+      ]
+     },
+     {
+      "court": "Telangana",
+      "items": [
+       {
+        "caseName": "Pabhathi Vijaya Reddy v. Danam Nagender and Others",
+        "caseNo": "IA No. 3 of 2026 in EP No. 8 of 2024",
+        "coram": "Justice BV Reddy",
+        "date": "Reported 21 Dec 2026",
+        "headline": "Telangana HC rejects Congress leader's plea to be declared Khairatabad MLA",
+        "kind": "Held",
+        "text": "The court struck off the prayer in an election petition seeking a declaration that P Vijaya Reddy be seated as Khairatabad MLA after Danam Nagender's disqualification. Such relief is available only in a two-candidate contest, not one with 25 candidates. It also impleaded defeated BJP candidate Chintala Ramachandra Reddy as a necessary party; next hearing 22 January 2027.",
+        "tag": "Election Law",
+        "src": "https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-congress-leader-vijaya-reddy-prayer-declared-elected-563530",
+        "srcName": "LiveLaw"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "dc",
+    "num": "III",
+    "title": "District & Sessions Courts",
+    "short": "District Courts",
+    "tab": "District",
+    "pages": [
+     {
+      "title": "Reported rulings",
+      "note": "No district or sessions court ruling passed in this window was reported."
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "LiveLaw High Courts Daily Highlights: December 21, 2026",
+    "url": "https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-21-2026-563574"
+   },
+   {
+    "title": "LiveLaw: Supreme Court Refuses To Allow Termination Of 32-Week Pregnancy, Cites 99% Chance Of Foetus Being Born Alive",
+    "url": "https://www.livelaw.in/top-stories/supreme-court-refuses-to-allow-termination-of-32-week-pregnancy-cites-99-chance-of-foetus-being-born-alive-563564"
+   },
+   {
+    "title": "LawBeat: Supreme Court Refuses Unmarried Woman's Plea To Terminate 32-Week Pregnancy",
+    "url": "https://lawbeat.in/top-stories/breaking-supreme-court-refuses-unmarried-womans-plea-to-terminate-32-week-pregnancy-1662695"
+   },
+   {
+    "title": "Verdictum Latest News",
+    "url": "https://www.verdictum.in/latest-news"
+   },
+   {
+    "title": "LiveLaw High Courts listing",
+    "url": "https://www.livelaw.in/high-court"
+   },
+   {
+    "title": "Bar & Bench: Kerala HC halts Sabarimala spot bookings",
+    "url": "https://www.barandbench.com/news/kerala-high-court-orders-halt-on-sabarimala-spot-bookings-from-december-25"
+   },
+   {
+    "title": "Bar & Bench: Kerala HC protects ex-minister in Messi case",
+    "url": "https://www.barandbench.com/news/kerala-high-court-grants-ex-sports-minister-protection-from-arrest-in-lionel-messi-case"
+   }
+  ]
+ },
+ {
+  "edition": {
    "vol": "Vol. I · No. 44",
    "badge": "",
    "dateLong": "Monday, 21 December 2026",

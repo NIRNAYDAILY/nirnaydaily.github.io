@@ -1,6 +1,45 @@
 [
  {
   "edition": {
+   "dateLong": "Tuesday, 22 December 2026",
+   "dateShort": "22 Dec 2026",
+   "window": "Orders and decisions passed or reported between 10:00 AM IST on 21 December 2026 and 10:00 AM IST on 22 December 2026"
+  },
+  "items": [
+   {
+    "tribunal": "NCLT",
+    "bench": "Chandigarh",
+    "caseName": "Kalpana Sharma & Others v. SRS Real Estate Ltd",
+    "citation": "2026 LLBiz NCLT (CHA) 1322",
+    "caseNo": "CP (IB) No.5/Chd/Hry/2024",
+    "coram": "Khetrabasi Biswal (Judicial Member) and Shishir Agarwal (Technical Member)",
+    "date": "Order 16 Dec; reported 21 Dec 2026",
+    "headline": "NCLT Chandigarh admits 105 homebuyers' insolvency plea against SRS Palm Homes project",
+    "kind": "Held",
+    "text": "105 allottees of the Palm Homes affordable-housing project in Faridabad sought CIRP over roughly Rs 6.01 crore paid, alleging only foundation work was done though possession was due by November 2019. The Tribunal held that the Section 7 threshold is counted project-wise, so buyers of other projects could not be aggregated, and found debt and default proved from allotment letters and the absence of possession or refund. It admitted the plea, confined the CIRP to the Palm Homes project and appointed an IRP.",
+    "tag": "Insolvency (IBC)",
+    "src": "https://www.livelawbiz.com/ibc/nclt-chandigarh-admits-insolvency-plea-by-105-homebuyers-against-srs-real-estates-palm-homes-project-563517",
+    "srcName": "LiveLaw Biz"
+   },
+   {
+    "tribunal": "NCLAT",
+    "bench": "New Delhi",
+    "caseName": "Mujjakar Khan v. Chhaya Gupta",
+    "citation": "2026 LLBiz NCLAT 488",
+    "caseNo": "Company Appeal (AT) (Insolvency) 839/2026",
+    "coram": "Justice Rajesh Bindal (Chairperson) and Barun Mitra (Technical Member)",
+    "date": "Order 14 Dec; reported 21 Dec 2026",
+    "headline": "Homebuyer must file claim in time for RP verification, even with allotment letter: NCLAT",
+    "kind": "Held",
+    "text": "The appellant lodged a homebuyer claim against JSM Devcons in March 2025, well after the resolution plan was approved in April 2024, relying on an allotment letter and cash receipts. The NCLAT noted the amount was not in the company's books and that the late filing denied the RP a fair chance to verify it, with the cash receipts adding to the doubt. It dismissed the appeal and upheld NCLT Indore's rejection of the claim.",
+    "tag": "Insolvency (IBC)",
+    "src": "https://www.livelawbiz.com/ibc/homebuyer-claim-based-on-allotment-letter-and-receipts-must-be-filed-within-prescribed-time-for-verification-by-rp-nclat-563527",
+    "srcName": "LiveLaw Biz"
+   }
+  ]
+ },
+ {
+  "edition": {
    "dateLong": "Monday, 21 December 2026",
    "dateShort": "21 Dec 2026",
    "window": "Orders and decisions passed or reported between 10:00 AM IST on 20 December 2026 and 10:00 AM IST on 21 December 2026"

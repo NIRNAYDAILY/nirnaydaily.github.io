@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-23T05:00+05:30",
+ "updated": "2026-12-23T10:30+05:30",
  "news": [
+  {
+   "edition": "2026-12-23-am",
+   "headline": "Justices Ashwani Kumar Mishra and KM Nataraj sworn in; Supreme Court at full strength of 38",
+   "src": "https://www.barandbench.com/news/litigation/justices-ashwani-kumar-mishra-km-nataraj-take-oath-as-supreme-court-judges-apex-court-at-full-strength"
+  },
+  {
+   "edition": "2026-12-23-am",
+   "headline": "Madras High Court launches e-services on the Arattai messaging app",
+   "src": "https://www.livelaw.in/news-updates/madras-high-court-launches-eservices-through-arattai-mobile-app-563624"
+  },
+  {
+   "edition": "2026-12-23-am",
+   "headline": "MP lawyers' body asks High Court to designate more Senior Advocates after only four chosen",
+   "src": "https://www.barandbench.com/news/madhya-pradesh-high-court-bar-body-seeks-designation-of-more-senior-advocates-after-full-court-designates-only-4"
+  },
+  {
+   "edition": "2026-12-23-am",
+   "headline": "MP bar associations oppose proposed State Administrative Tribunal in Bhopal, call work abstention on 23 December",
+   "src": "https://www.livelaw.in/news-updates/madhya-pradesh-high-court-bar-association-and-others-oppose-proposed-state-administrative-tribunal-in-bhopal-563749"
+  },
+  {
+   "edition": "2026-12-23-am",
+   "headline": "Department of Justice meets Delhi-NCR law firms to expand pro bono work under Nyaya Bandhu",
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353148&reg=3&lang=1"
+  },
+  {
+   "edition": "2026-12-23-am",
+   "headline": "CLAT UG 2027: NLU Consortium to ask Supreme Court to club answer-key challenges; counselling stays on hold",
+   "src": "https://www.livelaw.in/top-stories/nlu-consortium-to-move-supreme-court-for-consolidated-hearing-of-challenge-to-final-answer-key-counselling-to-remain-on-hold-563724"
+  },
+  {
+   "edition": "2026-12-23-am",
+   "headline": "NHRC Full Bench sets aside member's order on non-Christian students and school Christmas events",
+   "src": "https://www.livelaw.in/top-stories/nhrc-withdraws-direction-ensuring-sikh-non-christian-students-are-not-forced-to-participate-in-school-christmas-celebrations-563658"
+  },
+  {
+   "edition": "2026-12-23-am",
+   "headline": "Gujarat Legal Services Authority runs 'Surakshit Bachpan' child-protection programme for 12 lakh students",
+   "src": "https://www.livelaw.in/news-updates/gujarat-legal-services-authority-conducts-surakshit-bachpan-with-nirbhaya-brigade-event-aimed-at-strengthening-protection-of-children-563669"
+  },
   {
    "edition": "2026-12-22-am",
    "headline": "Centre notifies Justice Ashwani Kumar Mishra and ASG KM Nataraj as Supreme Court judges; Court to reach full strength of 38",
@@ -405,44 +445,29 @@
    "edition": "2026-11-28-am",
    "headline": "GAIL invites applications for Chief General Manager (Law); apply by 2 December",
    "src": "https://www.livelaw.in/job-updates/chief-general-manager-law-vacancy-at-gail-india-limited-560227"
-  },
-  {
-   "edition": "2026-11-27-am",
-   "headline": "Constitution Day: CJI Surya Kant says Supreme Court must not stay a court for the privileged few, lists access measures",
-   "src": "https://www.livelaw.in/top-stories/supreme-court-must-not-remain-a-court-of-privileged-few-cji-surya-kant-on-constitution-day-560176"
-  },
-  {
-   "edition": "2026-11-27-am",
-   "headline": "Criticism of courts driven by political agendas is wrong, CJI says at SCBA's Constitution Day event",
-   "src": "https://lawbeat.in/top-stories/cji-surya-kant-at-scba-constitution-day-celebrations-judicial-criticism-should-not-be-motivated-by-political-agendas-1655248"
-  },
-  {
-   "edition": "2026-11-27-am",
-   "headline": "Two judges resigned after CJI intervened during my tenure, says Justice SK Kaul; backs a modified NJAC",
-   "src": "https://www.barandbench.com/news/two-judges-resigned-after-intervention-by-chief-justice-of-india-during-my-tenure-justice-sk-kaul"
-  },
-  {
-   "edition": "2026-11-27-am",
-   "headline": "Parliament to sit again from 30 November to 3 December for 'essential government business'",
-   "src": "https://www.livelaw.in/top-stories/parliament-to-have-special-session-from-november-30-to-december-3-for-essential-govt-business-560188"
-  },
-  {
-   "edition": "2026-11-27-am",
-   "headline": "Delhi amends prison rules: up to eight weeks' emergency parole and two-week deadline for police verification",
-   "src": "https://www.scconline.com/blog/post/2026/11/26/delhi-prisons-amendment-rules-2026-emergency-parole-updates/"
-  },
-  {
-   "edition": "2026-11-27-am",
-   "headline": "NLU Odisha opens short course on the three new criminal laws; register by 1 December",
-   "src": "https://www.barandbench.com/Law-School/ccjhr-at-nluo-announces-single-credit-course-on-new-criminal-laws-in-india-register-by-december-1"
-  },
-  {
-   "edition": "2026-11-27-am",
-   "headline": "Attorney General says judges are under strain from 'mindless' attacks on courts, urges Centre to invest more in justice",
-   "src": "https://lawbeat.in/top-stories/judges-minds-under-stress-courts-being-denigrated-due-to-mindless-freedom-of-expression-ag-venkataramani-1655503"
   }
  ],
  "tribunals": [
+  {
+   "edition": "23 Dec 2026",
+   "caseName": "Oil India Limited v. Vijay Pitamber Lulla & Ors.",
+   "src": "https://www.livelawbiz.com/ibc/nclat-dismisses-oil-indias-appeal-seeking-rs-8694-crore-in-project-cost-overruns-from-fabtech-projects-563693"
+  },
+  {
+   "edition": "23 Dec 2026",
+   "caseName": "Nitin Kumar Jain v. Sunshine Strips Pvt. Ltd. & Ors.",
+   "src": "https://www.livelawbiz.com/company-law/nclat-allows-shareholder-intervention-in-sunshine-strips-company-restoration-proceedings-563708"
+  },
+  {
+   "edition": "23 Dec 2026",
+   "caseName": "LEEL Electricals Limited v. Mahavir Ship Breakers & Ors.",
+   "src": "https://www.livelawbiz.com/company-law/nclat/nclat-holds-leels-going-concern-sale-did-not-include-all-assets-dismisses-appeals-563589"
+  },
+  {
+   "edition": "23 Dec 2026",
+   "caseName": "Navio Shipping Private Limited v. Green Ocean Shipping Private Limited",
+   "src": "https://www.livelawbiz.com/nclt/cheque-bounce-proceedings-initiated-after-demand-notice-not-pre-existing-dispute-nclt-chennai-563603"
+  },
   {
    "edition": "22 Dec 2026",
    "caseName": "Kalpana Sharma & Others v. SRS Real Estate Ltd",
@@ -697,97 +722,12 @@
    "edition": "5 Dec 2026",
    "caseName": "Divina Julia Ramesh and Engal Ramesh v. M/s. Emerald Haven Realty Limited",
    "src": "https://www.livelawbiz.com/rera/homebuyers-need-no-engineers-report-once-builder-admits-defects-tamil-nadu-rera-561240"
-  },
-  {
-   "edition": "4 Dec 2026",
-   "caseName": "Sunstar Home Appliances Pvt. Ltd. v. Ritu Rastogi",
-   "src": "https://www.livelawbiz.com/ibc/syska-led-cirp-nclat-sets-aside-780-crore-refund-order-against-sunstar-561120"
-  },
-  {
-   "edition": "4 Dec 2026",
-   "caseName": "Chandrashekhar B. Panchal v. CA Vineeta Maheshwari & Ors.",
-   "src": "https://www.livelawbiz.com/ibc/creditors-abstention-from-voting-on-personal-guarantors-repayment-plan-cannot-mean-approval-nclat-561112"
-  },
-  {
-   "edition": "4 Dec 2026",
-   "caseName": "KNAV Corporate Finance v. Brooks Laboratories Limited",
-   "src": "https://www.livelawbiz.com/ibc/nclt-chandigarh-rejects-insolvency-plea-against-brooks-laboratories-561098"
-  },
-  {
-   "edition": "4 Dec 2026",
-   "caseName": "Enertech Distribution Management Pvt. Ltd & IRM Energy Limited",
-   "src": "https://www.livelawbiz.com/company-law/nclt-ahmedabad-approves-enertech-irm-energy-amalgamation-scheme-561107"
-  },
-  {
-   "edition": "4 Dec 2026",
-   "caseName": "Central Coalfields Limited v. Commissioner of CGST & Central Excise, Ranchi",
-   "src": "https://www.livelawbiz.com/custom-excise-service-tax/coal-rejects-used-for-captive-power-generation-must-be-valued-at-cost-plus-10-cestat-kolkata-561106"
-  },
-  {
-   "edition": "4 Dec 2026",
-   "caseName": "Gangotri Metals & Alloys India Pvt. Ltd. v. Commissioner, Customs, Central Excise & Service Tax, Raipur",
-   "src": "https://www.livelawbiz.com/custom-excise-service-tax/shortage-of-raw-material-alone-cannot-establish-its-use-in-manufacture-and-removal-of-finished-goods-561105"
-  },
-  {
-   "edition": "4 Dec 2026",
-   "caseName": "Century Plyboards (India) Ltd.",
-   "src": "https://www.taxscan.in/excise-customs/cenvat-credit-on-special-additional-duty-cannot-be-denied-on-imported-timber-sold-after-sawing-where-vat-is-paid-cestat"
-  },
-  {
-   "edition": "4 Dec 2026",
-   "caseName": "Madan Mohan & Vijay Sharma",
-   "src": "https://www.taxscan.in/excise-customs/burden-of-proof-us-123-customs-act-does-not-shift-without-proof-of-foreign-origin-cestat-sets-aside-confiscation-of-1162g-unmarked-gold-read-order"
-  },
-  {
-   "edition": "4 Dec 2026",
-   "caseName": "Mukesh Hyundai",
-   "src": "https://www.taxscan.in/excise-customs/sales-target-based-incentives-received-by-hyundai-dealer-not-liable-to-service-tax-cestat"
-  },
-  {
-   "edition": "4 Dec 2026",
-   "caseName": "Emmsons International Limited",
-   "src": "https://www.taxscan.in/income-tax/revenue-cannot-sit-in-businessmen-armchair-to-disallow-genuine-retainership-fees-during-financial-distress-us-371-itat-read-order"
-  },
-  {
-   "edition": "4 Dec 2026",
-   "caseName": "Neeraj Rathore",
-   "src": "https://www.taxscan.in/income-tax/no-proof-for-cash-return-of-donation-to-political-parties-notes-donations-paid-via-banking-channels-itat-allows-80ggc-matter-deduction-read-order"
-  },
-  {
-   "edition": "4 Dec 2026",
-   "caseName": "Cane Development Council",
-   "src": "https://www.taxscan.in/income-tax/cane-development-councils-qualify-as-local-authority-us-1020-itat-deletes-addition-on-surplus-and-santage-charges-read-order"
-  },
-  {
-   "edition": "4 Dec 2026",
-   "caseName": "Stackflow Technologies LLP v. Commissioner, CGST, Chandigarh",
-   "src": "https://www.livelawbiz.com/gst-vat-cst/firc-cannot-be-rejected-merely-because-it-carries-registered-office-address-instead-of-principal-place-of-business-561084"
-  },
-  {
-   "edition": "4 Dec 2026",
-   "caseName": "Poonam Rice Industries v. Commissioner of Central Tax",
-   "src": "https://www.livelawbiz.com/gstat/custom-milling-transportation-and-packing-materials-may-form-composite-supply-but-evidence-must-establish-link-561075"
-  },
-  {
-   "edition": "4 Dec 2026",
-   "caseName": "Jai Bhawani Enterprises",
-   "src": "https://www.taxscan.in/gst/suppliers-payment-of-gst-to-government-mandatory-for-itc-eligibility-for-purchasers-us-162c-gstat"
-  },
-  {
-   "edition": "4 Dec 2026",
-   "caseName": "Kappa Traders",
-   "src": "https://www.taxscan.in/gst/authorisation-issued-after-filing-cannot-retrospectively-validate-departmental-gst-appeal-gstat"
-  },
-  {
-   "edition": "4 Dec 2026",
-   "caseName": "Nimish B. Desai v. Rare Townships Private Limited",
-   "src": "https://www.livelawbiz.com/rera/commercial-and-regulatory-risks-are-the-promoters-responsibility-maharashtra-reat-561122"
   }
  ],
  "latest": {
-  "digest": "22 Dec 2026",
-  "tribunals": "22 Dec 2026",
-  "news": "2026-12-22-am",
+  "digest": "23 Dec 2026",
+  "tribunals": "23 Dec 2026",
+  "news": "2026-12-23-am",
   "careersBooklet": "2026-12-05",
   "careersPool": "2026-12-05"
  }
