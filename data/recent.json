@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-24T04:58+05:30",
+ "updated": "2026-12-24T10:30+05:30",
  "news": [
+  {
+   "edition": "2026-12-24-am",
+   "headline": "Bombay High Court tells officers to issue practice note discouraging requests for short 'pass-overs'",
+   "src": "https://www.livelaw.in/high-court/bombay-high-court/unfair-to-those-waiting-for-their-turn-bombay-high-court-asks-lawyers-to-refrain-from-seeking-short-pass-overs-563880"
+  },
+  {
+   "edition": "2026-12-24-am",
+   "headline": "Ernakulam lawyer files police complaint alleging misuse of bar association funds by former office-bearers",
+   "src": "https://barandbench.com/news/lawyer-files-police-complaint-against-former-ernakulam-bar-body-president-alleging-misappropriation-of-funds"
+  },
+  {
+   "edition": "2026-12-24-am",
+   "headline": "PIL in Supreme Court seeks court-monitored probe into Chinakuri coal mine explosion and nationwide mine safety audit",
+   "src": "https://lawbeat.in/top-stories/chinakuri-mine-explosion-pil-in-supreme-court-seeks-judicial-inquiry-sit-or-cbi-probe-and-nationwide-safety-audit-of-coal-mines-1663498"
+  },
   {
    "edition": "2026-12-23-am",
    "headline": "Justices Ashwani Kumar Mishra and KM Nataraj sworn in; Supreme Court at full strength of 38",
@@ -415,39 +430,54 @@
    "edition": "2026-11-29-am",
    "headline": "Justice Satish Chandra Sharma retires from the Supreme Court; ceremonial Bench marks his last working day",
    "src": "https://www.barandbench.com/news/bar-gave-me-a-place-bench-gave-me-a-purpose-supreme-court-justice-satish-chandra-sharma-on-retirement-eve"
-  },
-  {
-   "edition": "2026-11-28-am",
-   "headline": "Former CJI BR Gavai writes to the President, says recent collegium picks favour one community and ignore diversity",
-   "src": "https://www.livelaw.in/top-stories/one-community-being-appeased-ex-cji-gavai-writes-to-president-complaining-of-lack-of-diversity-in-judges-appointments-560264"
-  },
-  {
-   "edition": "2026-11-28-am",
-   "headline": "Justice Sujit Narayan Prasad to act as Chief Justice of Jharkhand High Court from 28 November",
-   "src": "https://www.scconline.com/blog/post/2026/11/27/jharkhand-high-court-chief-justice-appointment-sujit-narayan-prasad/"
-  },
-  {
-   "edition": "2026-11-28-am",
-   "headline": "Jammu and Kashmir gets an Advocate General after two years: Senior Advocate Syed Faisal Qadri appointed",
-   "src": "https://www.barandbench.com/news/jammu-and-kashmir-finally-gets-advocate-general-after-two-year-wait"
-  },
-  {
-   "edition": "2026-11-28-am",
-   "headline": "A society that treats women unequally cannot be healthy, says Justice Manmohan at Sunanda Bhandare lecture",
-   "src": "https://www.barandbench.com/news/lady-in-the-house-is-last-person-to-eat-rest-go-to-doctor-it-has-to-change-justice-manmohan"
-  },
-  {
-   "edition": "2026-11-28-am",
-   "headline": "Former Calcutta High Court judge Justice Ranjit Kumar Bag passes away at 71",
-   "src": "https://www.barandbench.com/news/former-calcutta-high-court-justice-ranjit-kumar-bag-passes-away"
-  },
-  {
-   "edition": "2026-11-28-am",
-   "headline": "GAIL invites applications for Chief General Manager (Law); apply by 2 December",
-   "src": "https://www.livelaw.in/job-updates/chief-general-manager-law-vacancy-at-gail-india-limited-560227"
   }
  ],
  "tribunals": [
+  {
+   "edition": "24 Dec 2026",
+   "caseName": "SREI Equipment Finance Limited v. JBJ Technologies Limited",
+   "src": "https://www.livelawbiz.com/ibc/nclat-stays-direction-to-deposit-1-crore-penalty-against-srei-in-jbj-technologies-case-563805"
+  },
+  {
+   "edition": "24 Dec 2026",
+   "caseName": "Jeneferson Dkhar v. Avishek Gupta",
+   "src": "https://www.livelawbiz.com/ibc/interim-injunction-cannot-be-granted-routinely-without-examining-evidence-nclat-563836"
+  },
+  {
+   "edition": "24 Dec 2026",
+   "caseName": "G K Ispat Private Limited v. Shivadutt Bannanje & Ors.",
+   "src": "https://www.livelawbiz.com/ibc/liquidation-auction-purchaser-cant-be-penalised-for-delayed-payment-over-genuine-title-dispute-nclat-563852"
+  },
+  {
+   "edition": "24 Dec 2026",
+   "caseName": "SCIL Capital India Private Limited v. Waycool Foods and Products Private Limited",
+   "src": "https://www.livelawbiz.com/nclt/corporate-guarantee-cannot-convert-underlying-trade-receivables-into-financial-debt-under-ibc-nclt-chennai-563844"
+  },
+  {
+   "edition": "24 Dec 2026",
+   "caseName": "Rajinder Singh Hooda v. Indian Overseas Bank",
+   "src": "https://www.livelawbiz.com/nclt/personal-guarantor-cannot-be-denied-insolvency-remedy-over-pending-sarfaesi-proceedings-nclt-chandigarh-563833"
+  },
+  {
+   "edition": "24 Dec 2026",
+   "caseName": "Cengres Tiles Limited v. Uttar Gujarat Vij Company Limited & Anr.",
+   "src": "https://www.livelawbiz.com/nclt/nclt-issues-contempt-notice-to-ugvcl-engineer-over-electricity-dues-charge-on-insolvency-sold-property-563860"
+  },
+  {
+   "edition": "24 Dec 2026",
+   "caseName": "NGR Consultants Private Limited v. Income Tax Officer, Ward-18(3), Delhi",
+   "src": "https://www.livelawbiz.com/income-tax/assessing-officer-cannot-subject-scrutiny-assessment-to-unauthorised-prior-approval-of-senior-tax-authority-563828"
+  },
+  {
+   "edition": "24 Dec 2026",
+   "caseName": "Ram Kumar Satish Kumar v. Commissioner SGST, Commissioner, Lucknow & Ors.",
+   "src": "https://www.livelawbiz.com/gst-vat-cst/refund-of-accumulated-itc-cannot-be-denied-to-edible-oil-repacker-for-not-undertaking-manufacture-gstat-lucknow-563857"
+  },
+  {
+   "edition": "24 Dec 2026",
+   "caseName": "JMS Mining Private Limited v. Commissioner of Customs (Preventive)",
+   "src": "https://www.livelawbiz.com/custom-excise-service-tax/coal-mining-qualifies-as-other-operations-under-moowr-scheme-563847"
+  },
   {
    "edition": "23 Dec 2026",
    "caseName": "Oil India Limited v. Vijay Pitamber Lulla & Ors.",
@@ -652,82 +682,12 @@
    "edition": "6 Dec 2026",
    "caseName": "Sanjay Kumar Singhal",
    "src": "https://www.taxscan.in/income-tax/enhanced-60-rate-on-business-income-us-115bbe-applies-only-from-ay-2018-19-onwards-30-applies-itat-read-order"
-  },
-  {
-   "edition": "5 Dec 2026",
-   "caseName": "Toyota Financial Services India Ltd. v. NPV Insolvency Professionals Pvt. Ltd., through Atul Tandon, Resolution Professional of Blusmart Fleet Pvt. Ltd.",
-   "src": "https://www.livelawbiz.com/ibc/nclat-issues-notice-to-rp-in-appeal-against-rejection-of-toyota-financials-2320-crore-claim-in-cirp-of-blu-smart-561161"
-  },
-  {
-   "edition": "5 Dec 2026",
-   "caseName": "ADM Joinflex India Private Limited v. Syska Miterr Private Limited",
-   "src": "https://www.livelawbiz.com/ibc/ibc-treats-cirp-as-a-single-process-bars-multiple-cirps-against-same-corporate-debtor-nclt-chandigarh-561243"
-  },
-  {
-   "edition": "5 Dec 2026",
-   "caseName": "Glance Finance Limited v. Manish Kumar Bhagat",
-   "src": "https://www.livelawbiz.com/ibc/ibc-does-not-require-rp-to-be-based-in-corporate-debtors-state-for-being-appointed-nclt-ahmedabad-561236"
-  },
-  {
-   "edition": "5 Dec 2026",
-   "caseName": "BTL Group v. Manish Jain, Liquidator of Sasa Musa Sugar Works Private Limited",
-   "src": "https://www.livelawbiz.com/nclt/nclt-dismisses-australian-btl-groups-bid-to-acquire-sasa-musa-sugar-mill-as-going-concern-561196"
-  },
-  {
-   "edition": "5 Dec 2026",
-   "caseName": "Pravin Shankar Borse & Anr. v. Manish Dawda, Resolution Professional of Wadhwa Buildcon LLP",
-   "src": "https://www.livelawbiz.com/nclt/homebuyers-post-cirp-payments-cant-be-treated-as-debt-on-insolvency-commencement-date-nclt-mumbai-561160"
-  },
-  {
-   "edition": "5 Dec 2026",
-   "caseName": "Renahan Vamakesan (Liquidator of Rubberwood India Pvt. Ltd.)",
-   "src": "https://www.livelawbiz.com/nclt/nclt-allows-liquidator-of-rubberwood-private-limited-to-transfer-disputed-epfo-linked-entitlement-to-central-bank-561175"
-  },
-  {
-   "edition": "5 Dec 2026",
-   "caseName": "Sky Gate Hospitality Private Limited & Ors with Devyani International Limited",
-   "src": "https://www.livelawbiz.com/company-law/nclt-chandigarh-approves-amalgamation-of-three-subsidiaries-with-devyani-international-561223"
-  },
-  {
-   "edition": "5 Dec 2026",
-   "caseName": "Atul Lall v. Commissioner of Customs ACC Exports",
-   "src": "https://www.livelawbiz.com/custom-excise-service-tax/anti-dumping-duty-on-identical-goods-cannot-be-based-on-another-importers-lower-value-cestat-delhi-561245"
-  },
-  {
-   "edition": "5 Dec 2026",
-   "caseName": "Ashutosh Nath & Manoj Chandrawanshi",
-   "src": "https://www.taxscan.in/excise-customs/penalty-under-rule-26-of-central-excise-cannot-be-imposed-without-confiscation-of-goods-under-rule-25-cestat-sets-aside-penalty-on-excise-inspectors-read-order"
-  },
-  {
-   "edition": "5 Dec 2026",
-   "caseName": "Sujoy Bhowal v. Bengal Wire Enterprises",
-   "src": "https://www.livelawbiz.com/gst-vat-cst/gst-appellate-authority-cannot-review-or-rewrite-its-own-order-561254"
-  },
-  {
-   "edition": "5 Dec 2026",
-   "caseName": "Ultratech Cement Limited",
-   "src": "https://www.taxscan.in/gst/availing-itc-on-principal-ocean-freight-tax-does-not-bar-ultratech-cement-from-interest-refund-us-50-on-cif-imports-gstat-read-order"
-  },
-  {
-   "edition": "5 Dec 2026",
-   "caseName": "Niranjan Kumar Singh",
-   "src": "https://www.taxscan.in/income-tax/land-purchased-with-partnership-funds-cannot-be-taxed-in-individual-partners-hands-us-562-itat-orders-separate-assessment-read-order"
-  },
-  {
-   "edition": "5 Dec 2026",
-   "caseName": "Bharatkumar Hiralal Shah & BH Shah HUF",
-   "src": "https://www.taxscan.in/income-tax/itat-upholds-tax-reopening-us-147-sends-cheque-discounting-profit-dispute-and-unreported-bank-credits-back-to-cita-for-proper-hearing-read-order"
-  },
-  {
-   "edition": "5 Dec 2026",
-   "caseName": "Divina Julia Ramesh and Engal Ramesh v. M/s. Emerald Haven Realty Limited",
-   "src": "https://www.livelawbiz.com/rera/homebuyers-need-no-engineers-report-once-builder-admits-defects-tamil-nadu-rera-561240"
   }
  ],
  "latest": {
-  "digest": "23 Dec 2026",
-  "tribunals": "23 Dec 2026",
-  "news": "2026-12-23-am",
+  "digest": "24 Dec 2026",
+  "tribunals": "24 Dec 2026",
+  "news": "2026-12-24-am",
   "careersBooklet": "2026-12-05",
   "careersPool": "2026-12-05"
  }

@@ -1,183 +1,82 @@
 {
  "edition": {
-  "edition_id": "2026-12-23-am",
-  "iso": "2026-12-23",
+  "edition_id": "2026-12-24-am",
+  "iso": "2026-12-24",
   "slot": "10 AM",
-  "dateShort": "23 Dec 2026",
-  "dateLong": "Wednesday, 23 December 2026 · Morning edition",
-  "window": "News from 10:00 AM IST, 22 December to 10:00 AM IST, 23 December 2026"
+  "dateShort": "24 Dec 2026",
+  "dateLong": "Thursday, 24 December 2026 · Morning edition",
+  "window": "News from 10:00 AM IST, 23 December to 10:00 AM IST, 24 December 2026"
  },
  "items": [
   {
    "cat": "Judiciary",
-   "region": "All India",
-   "headline": "Justices Ashwani Kumar Mishra and KM Nataraj sworn in; Supreme Court at full strength of 38",
-   "text": "CJI Surya Kant administered the oath to the two new judges on 22 December on the Supreme Court premises. Justice Mishra was Chief Justice of the Punjab and Haryana High Court, while KM Nataraj, an Additional Solicitor General, is the first serving Union law officer in nearly 28 years to be elevated directly from the Bar.",
-   "why": "With these two, the Court reaches its full sanctioned strength of 38 judges, raised from 34 earlier this year.",
-   "date": "22 Dec 2026",
-   "src": "https://www.barandbench.com/news/litigation/justices-ashwani-kumar-mishra-km-nataraj-take-oath-as-supreme-court-judges-apex-court-at-full-strength",
-   "srcName": "Bar & Bench",
-   "i18n": {
-    "hi": {
-     "headline": "Justice Ashwani Kumar Mishra और KM Nataraj ने शपथ ली; सुप्रीम कोर्ट में 38 न्यायाधीशों की पूरी संख्या",
-     "text": "CJI Surya Kant ने 22 दिसंबर को सुप्रीम कोर्ट परिसर में दोनों नए न्यायाधीशों को शपथ दिलाई। Justice Mishra पंजाब और हरियाणा उच्च न्यायालय के मुख्य न्यायाधीश थे, जबकि अतिरिक्त सॉलिसिटर जनरल KM Nataraj लगभग 28 वर्षों में पहले ऐसे कार्यरत केंद्रीय विधि अधिकारी हैं जिन्हें सीधे बार से न्यायाधीश बनाया गया है।",
-     "why": "इन दोनों के साथ न्यायालय अपनी पूरी स्वीकृत संख्या 38 तक पहुँच गया है, जो इस वर्ष 34 से बढ़ाई गई थी।"
-    },
-    "mr": {
-     "headline": "Justice Ashwani Kumar Mishra व KM Nataraj यांचा शपथविधी; सर्वोच्च न्यायालयात 38 न्यायाधीशांची पूर्ण संख्या",
-     "text": "CJI Surya Kant यांनी 22 डिसेंबर रोजी सर्वोच्च न्यायालयाच्या आवारात दोन्ही नव्या न्यायाधीशांना शपथ दिली. Justice Mishra हे पंजाब व हरियाणा उच्च न्यायालयाचे मुख्य न्यायाधीश होते, तर अतिरिक्त सॉलिसिटर जनरल KM Nataraj हे सुमारे 28 वर्षांत थेट बारमधून न्यायाधीश झालेले पहिले कार्यरत केंद्रीय विधी अधिकारी आहेत.",
-     "why": "या दोघांमुळे न्यायालय आपल्या 38 या पूर्ण मंजूर संख्येपर्यंत पोहोचले आहे; ही संख्या यावर्षी 34 वरून वाढवण्यात आली होती."
-    }
-   }
-  },
-  {
-   "cat": "Judiciary",
-   "region": "Tamil Nadu",
-   "body": "Madras High Court",
-   "headline": "Madras High Court launches e-services on the Arattai messaging app",
-   "text": "Built by the court's technical team with Zoho, a chatbot on Arattai now gives cause lists, case status, orders and judgments, the live display board and video-conference links for the Principal Seat and the Madurai Bench. Advocates can track their own cases through a 'My Cases' feature linked to the mobile number registered on the AIMS portal; the service is free and needs no separate registration.",
-   "date": "22 Dec 2026",
-   "src": "https://www.livelaw.in/news-updates/madras-high-court-launches-eservices-through-arattai-mobile-app-563624",
+   "region": "Maharashtra",
+   "body": "Bombay High Court",
+   "headline": "Bombay High Court tells officers to issue practice note discouraging requests for short 'pass-overs'",
+   "text": "Justice Abhay Ahuja said neither the CPC nor the Bombay High Court Rules support requests to hold back a matter briefly, for example until senior counsel arrives. He directed the Prothonotary and Senior Master to issue a practice note asking lawyers and litigants to stop such requests, and asked Bar bodies to publicise it.",
+   "why": "The Court says such requests break serial listing and are unfair to those waiting for their turn.",
+   "date": "24 Dec 2026",
+   "src": "https://www.livelaw.in/high-court/bombay-high-court/unfair-to-those-waiting-for-their-turn-bombay-high-court-asks-lawyers-to-refrain-from-seeking-short-pass-overs-563880",
    "srcName": "LiveLaw",
    "i18n": {
     "hi": {
-     "body": "Madras High Court",
-     "headline": "मद्रास उच्च न्यायालय ने Arattai मैसेजिंग ऐप पर ई-सेवाएँ शुरू कीं",
-     "text": "न्यायालय की तकनीकी टीम द्वारा Zoho के साथ बनाया गया Arattai चैटबॉट अब प्रधान पीठ और मदुरै पीठ की वाद-सूची, केस की स्थिति, आदेश और निर्णय, लाइव डिस्प्ले बोर्ड और वीडियो-कॉन्फ्रेंस लिंक देता है। अधिवक्ता AIMS पोर्टल पर दर्ज मोबाइल नंबर से जुड़े 'My Cases' फीचर से अपने मामले देख सकते हैं; यह सेवा मुफ्त है और अलग पंजीकरण की ज़रूरत नहीं है।"
+     "body": "बॉम्बे उच्च न्यायालय",
+     "headline": "बॉम्बे उच्च न्यायालय ने अधिकारियों से थोड़ी देर के 'पास-ओवर' के अनुरोध रोकने के लिए प्रैक्टिस नोट जारी करने को कहा",
+     "text": "Justice Abhay Ahuja ने कहा कि किसी मामले को थोड़ी देर रोकने के अनुरोध, जैसे वरिष्ठ वकील के आने तक, CPC या बॉम्बे उच्च न्यायालय नियमों में समर्थित नहीं हैं। उन्होंने Prothonotary और Senior Master को प्रैक्टिस नोट जारी करने का निर्देश दिया, ताकि वकील और पक्षकार ऐसे अनुरोध बंद करें, और बार संस्थाओं से इसे प्रचारित करने को कहा।",
+     "why": "न्यायालय के अनुसार ऐसे अनुरोध क्रमवार सूची बिगाड़ते हैं और अपनी बारी का इंतज़ार कर रहे लोगों के साथ अन्याय हैं।"
     },
     "mr": {
-     "body": "Madras High Court",
-     "headline": "मद्रास उच्च न्यायालयाने Arattai मेसेजिंग ॲपवर ई-सेवा सुरू केल्या",
-     "text": "न्यायालयाच्या तांत्रिक पथकाने Zoho सोबत तयार केलेला Arattai चॅटबॉट आता प्रधान खंडपीठ व मदुराई खंडपीठाची कामकाज यादी, प्रकरणाची स्थिती, आदेश व निकाल, थेट डिस्प्ले बोर्ड आणि व्हिडिओ-कॉन्फरन्स लिंक देतो. वकील AIMS पोर्टलवर नोंदवलेल्या मोबाइल क्रमांकाशी जोडलेल्या 'My Cases' सुविधेतून आपली प्रकरणे पाहू शकतात; ही सेवा मोफत असून स्वतंत्र नोंदणीची गरज नाही."
+     "body": "मुंबई उच्च न्यायालय",
+     "headline": "थोड्या वेळाच्या 'पास-ओव्हर' विनंत्या थांबवण्यासाठी प्रॅक्टिस नोट काढा: मुंबई उच्च न्यायालयाचे अधिकाऱ्यांना निर्देश",
+     "text": "Justice Abhay Ahuja यांनी सांगितले की प्रकरण थोडा वेळ थांबवण्याच्या विनंत्या, उदा. ज्येष्ठ वकील येईपर्यंत, CPC किंवा मुंबई उच्च न्यायालय नियमांत समर्थित नाहीत. त्यांनी Prothonotary व Senior Master यांना वकील व पक्षकारांनी अशा विनंत्या थांबवाव्यात यासाठी प्रॅक्टिस नोट काढण्याचे निर्देश दिले आणि बार संस्थांना त्याला प्रसिद्धी देण्यास सांगितले.",
+     "why": "न्यायालयाच्या मते अशा विनंत्यांमुळे क्रमवार यादी बिघडते आणि आपल्या पाळीची वाट पाहणाऱ्यांवर अन्याय होतो."
     }
    }
   },
   {
    "cat": "Bar & Bar Councils",
-   "region": "Madhya Pradesh",
-   "body": "High Court Advocates Bar Association, Jabalpur",
-   "headline": "MP lawyers' body asks High Court to designate more Senior Advocates after only four chosen",
-   "text": "The High Court Advocates Bar Association at Jabalpur has asked the Madhya Pradesh High Court's full court to reconsider candidates for Senior Advocate designation. Only four advocates were designated at the full court meeting of 17 December under Rule 11(2) of the 2025 Designation Rules, which needs a two-thirds majority; the association wants candidates backed by more than half the judges to be looked at again.",
-   "date": "22 Dec 2026",
-   "src": "https://www.barandbench.com/news/madhya-pradesh-high-court-bar-body-seeks-designation-of-more-senior-advocates-after-full-court-designates-only-4",
+   "region": "Kerala",
+   "body": "Ernakulam Bar Association",
+   "headline": "Ernakulam lawyer files police complaint alleging misuse of bar association funds by former office-bearers",
+   "text": "Advocate John Thomas, a member of the Ernakulam Bar Association, has complained to the police against members of the 2023–2025 executive committee, including former president Mathai Muthirenthy. The complaint relies on a sub-committee inquiry that allegedly found inflated project costs, mishandled stamp-sale money and sponsorships, and over ₹34 lakh in lifetime-membership payments. Muthirenthy denies the allegations.",
+   "date": "23 Dec 2026",
+   "src": "https://barandbench.com/news/lawyer-files-police-complaint-against-former-ernakulam-bar-body-president-alleging-misappropriation-of-funds",
    "srcName": "Bar & Bench",
    "i18n": {
     "hi": {
-     "body": "High Court Advocates Bar Association, Jabalpur",
-     "headline": "केवल चार नाम चुने जाने के बाद MP वकील संघ ने उच्च न्यायालय से और वरिष्ठ अधिवक्ता नामित करने की माँग की",
-     "text": "जबलपुर के High Court Advocates Bar Association ने मध्य प्रदेश उच्च न्यायालय की फुल कोर्ट से वरिष्ठ अधिवक्ता पदनाम के उम्मीदवारों पर फिर से विचार करने को कहा है। 17 दिसंबर की फुल कोर्ट बैठक में 2025 के पदनाम नियमों के नियम 11(2) के तहत, जिसमें दो-तिहाई बहुमत ज़रूरी है, केवल चार अधिवक्ता नामित हुए; संघ चाहता है कि आधे से अधिक न्यायाधीशों का समर्थन पाने वाले उम्मीदवारों पर दोबारा विचार हो।"
+     "body": "Ernakulam Bar Association",
+     "headline": "Ernakulam के वकील ने बार एसोसिएशन के पूर्व पदाधिकारियों पर धन के दुरुपयोग की पुलिस शिकायत दर्ज की",
+     "text": "Ernakulam Bar Association के सदस्य अधिवक्ता John Thomas ने 2023–2025 की कार्यकारिणी के सदस्यों, जिनमें पूर्व अध्यक्ष Mathai Muthirenthy भी हैं, के खिलाफ पुलिस में शिकायत की है। शिकायत एक उप-समिति की जाँच पर आधारित है, जिसमें कथित तौर पर परियोजना खर्च बढ़ा-चढ़ाकर दिखाने, स्टांप बिक्री और प्रायोजन की रकम में गड़बड़ी तथा आजीवन सदस्यता के ₹34 लाख से अधिक के भुगतान का पता चला। Muthirenthy ने आरोपों से इनकार किया है।"
     },
     "mr": {
-     "body": "High Court Advocates Bar Association, Jabalpur",
-     "headline": "फक्त चार नावे निवडल्यानंतर MP वकील संघटनेची उच्च न्यायालयाकडे अधिक ज्येष्ठ वकील नियुक्त करण्याची मागणी",
-     "text": "जबलपूर येथील High Court Advocates Bar Association ने मध्य प्रदेश उच्च न्यायालयाच्या फुल कोर्टला ज्येष्ठ वकील पदनामाच्या उमेदवारांचा पुन्हा विचार करण्याची विनंती केली आहे. 17 डिसेंबरच्या फुल कोर्ट बैठकीत 2025 च्या पदनाम नियमांतील नियम 11(2) नुसार, ज्यात दोन-तृतीयांश बहुमत लागते, फक्त चार वकिलांना पदनाम मिळाले; निम्म्याहून अधिक न्यायाधीशांचा पाठिंबा असलेल्या उमेदवारांचा पुन्हा विचार व्हावा, अशी संघटनेची मागणी आहे."
-    }
-   }
-  },
-  {
-   "cat": "Bar & Bar Councils",
-   "region": "Madhya Pradesh",
-   "headline": "MP bar associations oppose proposed State Administrative Tribunal in Bhopal, call work abstention on 23 December",
-   "text": "A joint meeting of bar associations, including the Madhya Pradesh High Court Bar Association, held in Jabalpur on 22 December unanimously resolved to oppose setting up a State Administrative Tribunal in Bhopal. They asked advocates to abstain from judicial work in the High Court and district courts on 23 December and plan further collective steps.",
-   "date": "22 Dec 2026",
-   "src": "https://www.livelaw.in/news-updates/madhya-pradesh-high-court-bar-association-and-others-oppose-proposed-state-administrative-tribunal-in-bhopal-563749",
-   "srcName": "LiveLaw",
-   "i18n": {
-    "hi": {
-     "headline": "MP के बार संघों ने भोपाल में प्रस्तावित राज्य प्रशासनिक अधिकरण का विरोध किया, 23 दिसंबर को काम से विरत रहने का आह्वान",
-     "text": "22 दिसंबर को जबलपुर में मध्य प्रदेश उच्च न्यायालय बार एसोसिएशन सहित कई बार संघों की संयुक्त बैठक में भोपाल में राज्य प्रशासनिक अधिकरण स्थापित करने के प्रस्ताव का सर्वसम्मति से विरोध करने का संकल्प लिया गया। उन्होंने अधिवक्ताओं से 23 दिसंबर को उच्च न्यायालय और ज़िला न्यायालयों में न्यायिक काम से विरत रहने को कहा और आगे सामूहिक कदम उठाने की योजना बनाई।"
-    },
-    "mr": {
-     "headline": "MP मधील बार संघटनांचा भोपाळमधील प्रस्तावित राज्य प्रशासकीय न्यायाधिकरणाला विरोध, 23 डिसेंबरला कामकाजापासून दूर राहण्याचे आवाहन",
-     "text": "22 डिसेंबर रोजी जबलपूर येथे मध्य प्रदेश उच्च न्यायालय बार असोसिएशनसह अनेक बार संघटनांच्या संयुक्त बैठकीत भोपाळमध्ये राज्य प्रशासकीय न्यायाधिकरण स्थापन करण्याच्या प्रस्तावाला एकमताने विरोध करण्याचा ठराव झाला. त्यांनी वकिलांना 23 डिसेंबरला उच्च न्यायालय व जिल्हा न्यायालयांतील न्यायिक कामकाजापासून दूर राहण्याचे आवाहन केले आणि पुढील सामूहिक पावले ठरवली."
-    }
-   }
-  },
-  {
-   "cat": "Executive & Government",
-   "region": "All India",
-   "body": "Department of Justice",
-   "headline": "Department of Justice meets Delhi-NCR law firms to expand pro bono work under Nyaya Bandhu",
-   "text": "Secretary (Justice) Niraj Verma chaired a meeting with Delhi-NCR law firms on 22 December under the Nyaya Bandhu pro bono programme of the DISHA scheme. He urged firms to take a more active role in giving free legal representation to underserved and vulnerable people, and firms offered suggestions to widen the programme.",
-   "date": "22 Dec 2026",
-   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353148&reg=3&lang=1",
-   "srcName": "PIB",
-   "i18n": {
-    "hi": {
-     "body": "Department of Justice",
-     "headline": "न्याय विभाग ने न्याय बंधु के तहत निःशुल्क कानूनी सेवाएँ बढ़ाने के लिए दिल्ली-NCR की लॉ फर्मों से बैठक की",
-     "text": "सचिव (न्याय) Niraj Verma ने 22 दिसंबर को DISHA योजना के न्याय बंधु प्रो बोनो कार्यक्रम के तहत दिल्ली-NCR की लॉ फर्मों के साथ बैठक की अध्यक्षता की। उन्होंने फर्मों से वंचित और कमज़ोर वर्गों को निःशुल्क कानूनी प्रतिनिधित्व देने में अधिक सक्रिय भूमिका निभाने का आग्रह किया, और फर्मों ने कार्यक्रम के विस्तार के सुझाव दिए।"
-    },
-    "mr": {
-     "body": "Department of Justice",
-     "headline": "न्याय विभागाची न्याय बंधु अंतर्गत मोफत कायदेशीर सेवा वाढवण्यासाठी दिल्ली-NCR मधील लॉ फर्मशी बैठक",
-     "text": "सचिव (न्याय) Niraj Verma यांनी 22 डिसेंबर रोजी DISHA योजनेच्या न्याय बंधु प्रो बोनो कार्यक्रमांतर्गत दिल्ली-NCR मधील लॉ फर्मसोबतच्या बैठकीचे अध्यक्षपद भूषवले. वंचित व दुर्बल घटकांना मोफत कायदेशीर प्रतिनिधित्व देण्यात फर्मनी अधिक सक्रिय भूमिका घ्यावी, असे आवाहन त्यांनी केले आणि फर्मनी कार्यक्रमाच्या विस्तारासाठी सूचना दिल्या."
-    }
-   }
-  },
-  {
-   "cat": "Legal Education & Careers",
-   "region": "All India",
-   "body": "Consortium of NLUs",
-   "headline": "CLAT UG 2027: NLU Consortium to ask Supreme Court to club answer-key challenges; counselling stays on hold",
-   "text": "The Consortium of National Law Universities said it will move the Supreme Court to have the petitions against the CLAT UG 2027 final answer key, now pending in several High Courts, heard together by one court. Counselling stays on hold as directed by the Delhi High Court on 21 December; registrations and fees already paid remain valid, and a revised schedule will follow.",
-   "date": "22 Dec 2026",
-   "src": "https://www.livelaw.in/top-stories/nlu-consortium-to-move-supreme-court-for-consolidated-hearing-of-challenge-to-final-answer-key-counselling-to-remain-on-hold-563724",
-   "srcName": "LiveLaw",
-   "i18n": {
-    "hi": {
-     "body": "Consortium of NLUs",
-     "headline": "CLAT UG 2027: NLU कंसोर्टियम उत्तर-कुंजी की चुनौतियों को एक साथ सुनवाने के लिए सुप्रीम कोर्ट जाएगा; काउंसलिंग पर रोक जारी",
-     "text": "Consortium of National Law Universities ने कहा कि वह सुप्रीम कोर्ट से माँग करेगा कि कई उच्च न्यायालयों में लंबित CLAT UG 2027 की अंतिम उत्तर-कुंजी के खिलाफ याचिकाएँ एक ही न्यायालय में एक साथ सुनी जाएँ। दिल्ली उच्च न्यायालय के 21 दिसंबर के निर्देश के अनुसार काउंसलिंग रुकी रहेगी; पहले से किए गए पंजीकरण और जमा शुल्क मान्य रहेंगे, और संशोधित कार्यक्रम बाद में जारी होगा।"
-    },
-    "mr": {
-     "body": "Consortium of NLUs",
-     "headline": "CLAT UG 2027: उत्तरतालिकेवरील आव्हाने एकत्र सुनावणीसाठी NLU कन्सोर्टियम सर्वोच्च न्यायालयात जाणार; समुपदेशन स्थगितच",
-     "text": "Consortium of National Law Universities ने सांगितले की, अनेक उच्च न्यायालयांत प्रलंबित असलेल्या CLAT UG 2027 च्या अंतिम उत्तरतालिकेविरुद्धच्या याचिका एकाच न्यायालयात एकत्र ऐकल्या जाव्यात, यासाठी ते सर्वोच्च न्यायालयात जाणार आहे. दिल्ली उच्च न्यायालयाच्या 21 डिसेंबरच्या निर्देशानुसार समुपदेशन थांबलेलेच राहील; आधी केलेली नोंदणी व भरलेले शुल्क वैध राहील आणि सुधारित वेळापत्रक नंतर जाहीर होईल."
+     "body": "Ernakulam Bar Association",
+     "headline": "Ernakulam च्या वकिलाची बार असोसिएशनच्या माजी पदाधिकाऱ्यांविरुद्ध निधीच्या गैरवापराची पोलीस तक्रार",
+     "text": "Ernakulam Bar Association चे सदस्य अधिवक्ता John Thomas यांनी 2023–2025 च्या कार्यकारिणीच्या सदस्यांविरुद्ध, माजी अध्यक्ष Mathai Muthirenthy यांच्यासह, पोलिसांत तक्रार केली आहे. तक्रार एका उपसमितीच्या चौकशीवर आधारित आहे, ज्यात कथितरीत्या प्रकल्प खर्च फुगवणे, स्टॅम्प विक्री व प्रायोजकत्वाच्या रकमेत गैरव्यवहार आणि आजीव सदस्यत्वाची ₹34 लाखांहून अधिक रक्कम आढळली. Muthirenthy यांनी आरोप फेटाळले आहेत."
     }
    }
   },
   {
    "cat": "Other Legal News",
-   "region": "All India",
-   "body": "NHRC",
-   "headline": "NHRC Full Bench sets aside member's order on non-Christian students and school Christmas events",
-   "text": "On 22 December the Full Bench of the National Human Rights Commission set aside a single-member order of 11 December that had asked States and UTs to ensure Sikh and other non-Christian students were not made to join school Christmas celebrations without parental consent. The Full Bench said the earlier order ran contrary to religious sensitivity and tolerance.",
-   "date": "22 Dec 2026",
-   "src": "https://www.livelaw.in/top-stories/nhrc-withdraws-direction-ensuring-sikh-non-christian-students-are-not-forced-to-participate-in-school-christmas-celebrations-563658",
-   "srcName": "LiveLaw",
+   "region": "West Bengal",
+   "body": "Supreme Court of India",
+   "headline": "PIL in Supreme Court seeks court-monitored probe into Chinakuri coal mine explosion and nationwide mine safety audit",
+   "text": "Advocate Vishal Tiwari has filed a PIL under Article 32 over the 13 December blast at Chinakuri No. 3 Colliery near Asansol, in which over 40 workers are reported dead. He seeks a judicial inquiry led by a former Supreme Court judge or an SIT/CBI probe under the Court's watch, compensation for families, and a safety audit of all underground coal mines.",
+   "why": "The plea also asks that unsafe mining operations be halted until they are independently certified as safe.",
+   "date": "23 Dec 2026",
+   "src": "https://lawbeat.in/top-stories/chinakuri-mine-explosion-pil-in-supreme-court-seeks-judicial-inquiry-sit-or-cbi-probe-and-nationwide-safety-audit-of-coal-mines-1663498",
+   "srcName": "LawBeat",
    "i18n": {
     "hi": {
-     "body": "NHRC",
-     "headline": "NHRC की फुल बेंच ने स्कूलों के क्रिसमस कार्यक्रमों और गैर-ईसाई छात्रों पर सदस्य का आदेश रद्द किया",
-     "text": "22 दिसंबर को राष्ट्रीय मानवाधिकार आयोग की फुल बेंच ने 11 दिसंबर के एकल-सदस्य आदेश को रद्द कर दिया, जिसमें राज्यों और केंद्र शासित प्रदेशों से कहा गया था कि सिख और अन्य गैर-ईसाई छात्रों को माता-पिता की सहमति के बिना स्कूल के क्रिसमस समारोहों में शामिल न कराया जाए। फुल बेंच ने कहा कि पहला आदेश धार्मिक संवेदनशीलता और सहिष्णुता के विपरीत था।"
+     "body": "सर्वोच्च न्यायालय",
+     "headline": "Chinakuri कोयला खदान विस्फोट की न्यायालय-निगरानी में जाँच और देशभर में खदान सुरक्षा ऑडिट के लिए सुप्रीम कोर्ट में जनहित याचिका",
+     "text": "अधिवक्ता Vishal Tiwari ने Asansol के पास Chinakuri No. 3 Colliery में 13 दिसंबर को हुए विस्फोट पर अनुच्छेद 32 के तहत जनहित याचिका दायर की है, जिसमें 40 से अधिक मज़दूरों की मौत की खबर है। उन्होंने सुप्रीम कोर्ट के पूर्व न्यायाधीश की अध्यक्षता में न्यायिक जाँच या न्यायालय की निगरानी में SIT/CBI जाँच, परिवारों को मुआवज़ा और सभी भूमिगत कोयला खदानों के सुरक्षा ऑडिट की माँग की है।",
+     "why": "याचिका में यह भी माँग है कि असुरक्षित खनन कार्य स्वतंत्र रूप से सुरक्षित प्रमाणित होने तक रोके जाएँ।"
     },
     "mr": {
-     "body": "NHRC",
-     "headline": "शाळांतील नाताळ कार्यक्रम व बिगर-ख्रिश्चन विद्यार्थ्यांबाबतचा सदस्याचा आदेश NHRC च्या फुल बेंचने रद्द केला",
-     "text": "22 डिसेंबर रोजी राष्ट्रीय मानवी हक्क आयोगाच्या फुल बेंचने 11 डिसेंबरचा एकल-सदस्य आदेश रद्द केला; त्या आदेशात राज्ये व केंद्रशासित प्रदेशांना शीख व इतर बिगर-ख्रिश्चन विद्यार्थ्यांना पालकांच्या संमतीशिवाय शाळेतील नाताळ समारंभात सहभागी करून घेऊ नये, असे सांगितले होते. आधीचा आदेश धार्मिक संवेदनशीलता व सहिष्णुतेच्या विरोधात होता, असे फुल बेंचने म्हटले."
-    }
-   }
-  },
-  {
-   "cat": "Other Legal News",
-   "region": "Gujarat",
-   "body": "Gujarat State Legal Services Authority",
-   "headline": "Gujarat Legal Services Authority runs 'Surakshit Bachpan' child-protection programme for 12 lakh students",
-   "text": "The Gujarat State Legal Services Authority, with the Gujarat High Court's Juvenile Justice and POCSO Committees and UNICEF, held the 'Surakshit Bachpan – with Nirbhaya Brigade' orientation, joined virtually by about 12 lakh students from 10,000 schools and 32 DLSAs. It covered personal safety, online grooming, cyber harassment and child-friendly reporting; the campaign under NALSA's Surakshit Bachpan Abhiyan runs until November 2027.",
-   "date": "22 Dec 2026",
-   "src": "https://www.livelaw.in/news-updates/gujarat-legal-services-authority-conducts-surakshit-bachpan-with-nirbhaya-brigade-event-aimed-at-strengthening-protection-of-children-563669",
-   "srcName": "LiveLaw",
-   "i18n": {
-    "hi": {
-     "body": "Gujarat State Legal Services Authority",
-     "headline": "गुजरात विधिक सेवा प्राधिकरण ने 12 लाख छात्रों के लिए 'सुरक्षित बचपन' बाल-सुरक्षा कार्यक्रम चलाया",
-     "text": "गुजरात राज्य विधिक सेवा प्राधिकरण ने गुजरात उच्च न्यायालय की किशोर न्याय और POCSO समितियों तथा UNICEF के साथ 'सुरक्षित बचपन – निर्भया ब्रिगेड के साथ' कार्यक्रम आयोजित किया, जिसमें 10,000 स्कूलों के लगभग 12 लाख छात्र और 32 ज़िला विधिक सेवा प्राधिकरण ऑनलाइन जुड़े। इसमें व्यक्तिगत सुरक्षा, ऑनलाइन ग्रूमिंग, साइबर उत्पीड़न और बच्चों के अनुकूल शिकायत व्यवस्था पर बात हुई; NALSA के सुरक्षित बचपन अभियान के तहत यह मुहिम नवंबर 2027 तक चलेगी।"
-    },
-    "mr": {
-     "body": "Gujarat State Legal Services Authority",
-     "headline": "गुजरात विधी सेवा प्राधिकरणाचा 12 लाख विद्यार्थ्यांसाठी 'सुरक्षित बचपन' बालसुरक्षा उपक्रम",
-     "text": "गुजरात राज्य विधी सेवा प्राधिकरणाने गुजरात उच्च न्यायालयाच्या बाल न्याय व POCSO समित्या आणि UNICEF यांच्यासोबत 'सुरक्षित बचपन – निर्भया ब्रिगेडसह' कार्यक्रम घेतला; त्यात 10,000 शाळांतील सुमारे 12 लाख विद्यार्थी व 32 जिल्हा विधी सेवा प्राधिकरणे ऑनलाइन सहभागी झाली. वैयक्तिक सुरक्षितता, ऑनलाइन ग्रूमिंग, सायबर छळ आणि मुलांसाठी सोपी तक्रार व्यवस्था यावर मार्गदर्शन झाले; NALSA च्या सुरक्षित बचपन अभियानांतर्गत ही मोहीम नोव्हेंबर 2027 पर्यंत चालेल."
+     "body": "सर्वोच्च न्यायालय",
+     "headline": "Chinakuri कोळसा खाण स्फोटाची न्यायालयाच्या देखरेखीखाली चौकशी आणि देशभर खाण सुरक्षा ऑडिटसाठी सर्वोच्च न्यायालयात जनहित याचिका",
+     "text": "अधिवक्ता Vishal Tiwari यांनी Asansol जवळील Chinakuri No. 3 Colliery मध्ये 13 डिसेंबरला झालेल्या स्फोटाबाबत अनुच्छेद 32 अंतर्गत जनहित याचिका दाखल केली आहे; या स्फोटात 40 हून अधिक कामगारांचा मृत्यू झाल्याचे वृत्त आहे. त्यांनी सर्वोच्च न्यायालयाच्या माजी न्यायाधीशांच्या अध्यक्षतेखाली न्यायिक चौकशी किंवा न्यायालयाच्या देखरेखीखाली SIT/CBI चौकशी, कुटुंबांना भरपाई आणि सर्व भूमिगत कोळसा खाणींचे सुरक्षा ऑडिट मागितले आहे.",
+     "why": "असुरक्षित खाणकाम स्वतंत्रपणे सुरक्षित प्रमाणित होईपर्यंत थांबवावे, अशीही याचिकेत मागणी आहे."
     }
    }
   }
