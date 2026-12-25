@@ -1,42 +1,42 @@
 {
  "edition": {
-  "vol": "Vol. I · No. 47",
+  "vol": "Vol. I · No. 48",
   "badge": "",
-  "dateLong": "Thursday, 24 December 2026",
-  "dateShort": "24 Dec 2026",
-  "window": "Judgments and orders passed between 10:00 AM IST on 23 December 2026 and 10:00 AM IST on 24 December 2026",
+  "dateLong": "Friday, 25 December 2026",
+  "dateShort": "25 Dec 2026",
+  "window": "Judgments and orders passed between 10:00 AM IST on 24 December 2026 and 10:00 AM IST on 25 December 2026",
   "next": "Next edition: tomorrow at 10:00 AM IST"
  },
  "highlights": [
   {
-   "court": "High Court of Delhi",
-   "caseName": "Chander Shekhar v. State",
-   "text": "Generic, standard-format grounds of arrest violate Article 22(1); accused ordered released",
-   "ref": "hc:Delhi"
-  },
-  {
-   "court": "High Court of Karnataka",
-   "caseName": "Hanamappa @ Rekha s/o Siddappa v. State of Karnataka",
-   "text": "Section 480 BNSS bail benefit for women extended to a transgender woman",
-   "ref": "hc:Karnataka"
-  },
-  {
-   "court": "High Court of Judicature at Allahabad",
-   "caseName": "Manoj v. State of U.P.",
-   "text": "Bail with ₹50,000 compensation for police delay; State faulted over stalled e-Manu portal",
+   "court": "High Court of Allahabad",
+   "caseName": "Uttar Pradesh Public Service Commission v. Ganesh Verma and Others",
+   "text": "Quota migration on merit only at final selection; PCS-2024 and PCS-2025, APO-2025 prelims results restored",
    "ref": "hc:Allahabad"
   },
   {
-   "court": "High Court of Bombay",
-   "caseName": "XYZ v. State of Maharashtra and Others",
-   "text": "Pending divorce is not a change in marital status for abortion under MTP Rules",
-   "ref": "hc:Bombay"
+   "court": "Supreme Court of India",
+   "caseName": "Bishop A Simeon v. Council of Bishops, Methodist Church In India",
+   "text": "Hyderabad Methodist bishop restored until High Court decides appeal",
+   "ref": "sc:1"
   },
   {
-   "court": "High Court of Rajasthan",
-   "caseName": "Abhishek Manu Singhvi v. Assistant Commissioner of Income Tax, Circle 1, Jodhpur",
-   "text": "Reassessment for AY 2015-16 quashed under Rajiv Bansal",
-   "ref": "hc:Rajasthan"
+   "court": "High Court of Calcutta",
+   "caseName": "Sumit Roy v. State of West Bengal",
+   "text": "24-hour production rule runs from service of production warrant; release ordered",
+   "ref": "hc:Calcutta"
+  },
+  {
+   "court": "High Court of Punjab & Haryana",
+   "caseName": "Case title not yet reported",
+   "text": "Punjab women's financial assistance scheme stayed",
+   "ref": "hc:Punjab & Haryana"
+  },
+  {
+   "court": "High Court of Bombay",
+   "caseName": "Case title not yet reported",
+   "text": "Full Bench stays single judge's curbs on pass-over requests",
+   "ref": "hc:Bombay"
   }
  ],
  "chapters": [
@@ -54,7 +54,20 @@
     },
     {
      "title": "Orders",
-     "note": "No Supreme Court order passed in this window with a reported case title was found during the winter vacation."
+     "items": [
+      {
+       "caseName": "Bishop A Simeon v. Council of Bishops, Methodist Church In India",
+       "caseNo": "SLP(C) No. 45908 of 2026",
+       "coram": "Justice PS Narasimha and Justice N Kotiswar Singh",
+       "date": "Decided 24 Dec 2026",
+       "headline": "Hyderabad Methodist bishop restored until High Court Division Bench decides the Church's appeal",
+       "kind": "Held",
+       "text": "The vacation Bench restored the position before the Telangana High Court Division Bench's 21 December interim stay, so the single judge's ruling setting aside Bishop Simeon's suspension is back in effect. This will continue until the Division Bench decides the writ appeal or the interim application. The Court expressed no view on the merits.",
+       "tag": "Civil Law / Religious Bodies",
+       "src": "https://www.livelaw.in/top-stories/supreme-court-restores-hyderabad-methodist-church-bishop-till-hc-division-bench-decides-appeal-563934",
+       "srcName": "LiveLaw"
+      }
+     ]
     }
    ]
   },
@@ -123,27 +136,28 @@
      "court": "Allahabad",
      "items": [
       {
-       "caseName": "Manoj v. State of U.P.",
-       "citation": "2026 LiveLaw (AB) 1068",
-       "coram": "Justice Arun Kumar Singh Deshwal",
-       "date": "Reported 23 Dec 2026",
-       "headline": "Bail in dowry-death case with ₹50,000 compensation for police delay; court flags e-Manu portal funding stalled by State",
+       "caseName": "Uttar Pradesh Public Service Commission v. Ganesh Verma and Others",
+       "citation": "2026 LiveLaw (AB) 1070",
+       "coram": "Justice Saumitra Dayal Singh and Justice Swarupama Chaturvedi",
+       "date": "Decided 24 Dec 2026",
+       "headline": "UPPSC wins quota appeals: PCS-2024 final result and PCS-2025, APO-2025 prelims results restored",
        "kind": "Held",
-       "text": "Granting bail, the Court criticised the UP Government for sitting for over 18 months on the ₹9.24 crore needed for the e-Manu portal, and said some senior officers treat a summons to appear in court as an ego issue. It dropped the plan to summon officials after a Division Bench stayed that direction, and awarded ₹50,000 compensation for police-caused delay, recoverable from erring officers after inquiry.",
-       "tag": "Criminal Law / Bail",
-       "src": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-officers-personal-appearance-ego-issue-563872",
+       "text": "The Division Bench allowed UPPSC's appeals, set aside the single-judge verdicts and dismissed the writ petitions. It held that under Section 3(6) of the UP Reservation Act, 1994, reserved-category candidates migrate to the unreserved list on merit only at final selection, not at the prelims or mains stage. It also found the petitions not maintainable as the petitioners challenged the process only after taking part in it.",
+       "why": "The ruling revives three recruitment processes affecting thousands of candidates.",
+       "tag": "Service Law / Reservation",
+       "src": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-uppsc-quota-migration-merit-final-selection-up-reservation-act-563995",
        "srcName": "LiveLaw"
       },
       {
-       "caseName": "Rajiv Kohli v. State of U.P. and 4 Others",
-       "citation": "2026 LiveLaw (AB) 1067",
-       "coram": "Justice Atul Sreedharan and Justice Achal Sachdev",
-       "date": "Reported 23 Dec 2026",
-       "headline": "Habeas corpus against arrest must be filed promptly, not as an afterthought after bail is refused",
+       "caseName": "Ehsan Elahi (Since Deceased) and Another v. Smt Shyada Begum and 11 Others",
+       "citation": "2026 LiveLaw (AB) 1072",
+       "coram": "Justice Dr. Yogendra Kumar Srivastava",
+       "date": "Reported 24 Dec 2026",
+       "headline": "Judges must read precedents in full; editorial headnotes are only a research aid",
        "kind": "Held",
-       "text": "The Division Bench dismissed a habeas corpus petition filed about a year after arrest, which said the arrest memo did not state the grounds of arrest. It held such pleas cannot replace bail proceedings and the delay was unexplained, but allowed the petitioner to raise the arrest-memo defect in fresh bail applications.",
-       "tag": "Criminal Law / Arrest",
-       "src": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-habeas-corpus-plea-arrest-delay-bail-rejection-563808",
+       "text": "The Court set aside a revisional order that rested on propositions taken from editorial headnotes, holding that headnotes have no precedential force. It restored the trial court's order and asked the Small Causes Court to finish a suit pending since 2000 within about six months.",
+       "tag": "Civil Procedure / Precedent",
+       "src": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-editorial-headnotes-treated-law-declared-court-563999",
        "srcName": "LiveLaw"
       }
      ]
@@ -152,104 +166,42 @@
      "court": "Bombay",
      "items": [
       {
-       "caseName": "XYZ v. State of Maharashtra and Others",
-       "citation": "2026:BHC-AUG:59533-DB",
-       "caseNo": "Writ Petition 17397 of 2026",
-       "coram": "Justice Nitin B. Suryawanshi and Justice Abasaheb D. Shinde",
-       "date": "Reported 23 Dec 2026",
-       "headline": "Pending divorce petition is not a 'change in marital status' for abortion under the MTP Rules",
+       "caseName": "Case title not yet reported",
+       "coram": "Chief Justice Mahesh Chandra Tripathi, Justice Ajay Gadkari and Justice Girish Kulkarni",
+       "date": "Decided 24 Dec 2026",
+       "headline": "Full Bench, on its own motion, stays single judge's directions curbing lawyers' 'pass-over' requests",
        "kind": "Held",
-       "text": "A married woman about 19 weeks pregnant relied on her pending divorce case to seek termination under Rule 3-B(c). The Aurangabad Bench held she was neither divorced nor widowed, and the medical board found no serious foetal anomaly. Her reproductive autonomy must be exercised within the MTP Act, so the petition was dismissed.",
-       "tag": "Medical Termination of Pregnancy",
-       "src": "https://www.verdictum.in/bombay-high-court/xyz-v-state-of-maharashtra-and-others-2026bhc-aug59533-db-medical-termination-of-pregnancy-1628354",
-       "srcName": "Verdictum"
+       "text": "The Full Bench stayed Justice Abhay Ahuja's 17 December order asking the Registry to issue a practice note against short pass-over requests. It said prima facie the single judge had no administrative power to issue such a direction and had overlooked Section 151 CPC and Rule 988 of the Original Side Rules. Senior Advocate Aspi Chinoy was appointed amicus and the matter was adjourned to 15 January.",
+       "tag": "Court Practice",
+       "src": "https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-full-bench-decide-stays-single-judge-adverse-order-563997",
+       "srcName": "LiveLaw"
       }
      ]
     },
     {
-     "court": "Delhi",
+     "court": "Calcutta",
      "items": [
       {
-       "caseName": "Chander Shekhar v. State",
-       "citation": "2026:DHC:11724-DB",
-       "caseNo": "W.P.(CRL.) 3848 of 2026",
-       "coram": "Justice Navin Chawla and Justice Arun Bhardwaj",
-       "date": "Reported 23 Dec 2026",
-       "headline": "Grounds of arrest cannot be in a standard format; must be personal and self-explanatory",
+       "caseName": "Sumit Roy v. State of West Bengal",
+       "caseNo": "CRM (M) 3357 of 2026",
+       "coram": "Justice Chaitali Chatterjee Das",
+       "date": "Reported 25 Dec 2026",
+       "headline": "Abhishek Banerjee's PA ordered released: 24-hour production rule runs from service of production warrant",
        "kind": "Held",
-       "text": "The Division Bench found that the arrest forms given to the petitioner were generic and contained admittedly wrong details, violating Article 22(1). It held that knowledge of the FIR does not cure this, and that the Magistrate erred by not checking the case diary. The remand order was set aside and immediate release ordered, leaving police free to re-arrest by due process.",
-       "why": "Adds to the line of rulings requiring written, person-specific grounds of arrest.",
+       "text": "The Court held that an undertrial arrested on a production warrant is detained once the warrant is served, so Article 22(2) requires production before a Magistrate within 24 hours from then. As Roy was not produced within 24 hours of service on 21 November 2026, his arrest was illegal and a later formal arrest could not cure it. The agency may seek re-arrest through due process.",
        "tag": "Criminal Law / Arrest",
-       "src": "https://www.verdictum.in/delhi-high-court/chander-shekhar-v-state-2026dhc11724-db-first-information-grounds-of-arrest-1628356",
-       "srcName": "Verdictum"
-      },
-      {
-       "caseName": "Case title not yet reported",
-       "caseNo": "Criminal Appeal No. 53 of 2020",
-       "coram": "Justice Prathiba M. Singh and Justice Vikas Mahajan",
-       "date": "Decided 23 Dec 2026",
-       "headline": "Unnao rape case: Kuldeep Singh Sengar gets 7 days' custody parole for medical check-up at AIIMS",
-       "kind": "Held",
-       "text": "On Sengar's plea for interim suspension of sentence citing age and ailments, the Division Bench granted custody parole from 28 December to 4 January so that he can be examined at AIIMS, Delhi. His appeal against conviction is being heard after the Supreme Court set aside an earlier suspension order; the matter returns on 4 January.",
-       "tag": "Criminal Law / Parole",
-       "src": "https://www.livelaw.in/high-court/delhi-high-court/unnao-rape-case-delhi-high-court-grants-7-days-custody-parole-to-kuldeep-singh-sengar-on-medical-grounds-563830",
+       "src": "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-orders-release-of-abhishek-banerjees-pa-sumit-roy-over-violation-of-24-hour-production-rule-564015",
        "srcName": "LiveLaw"
       },
       {
        "caseName": "Case title not yet reported",
-       "coram": "Justice Manoj Jain",
-       "date": "Decided 23 Dec 2026",
-       "headline": "Yusuf Pathan's ₹2 crore defamation suit against Mahua Moitra sent to mediation; both sides told to show restraint",
-       "kind": "Pending",
-       "text": "With the consent of both parties, the Court referred the suit over the 'traitor' remark to mediation and said early sessions may be held by video conference. It asked both sides not to escalate the dispute meanwhile; the suit will be taken up after the winter vacation.",
-       "tag": "Defamation",
-       "src": "https://www.livelaw.in/top-stories/delhi-high-court-former-cricketer-yusuf-pathan-mahua-moitra-defamation-563792",
-       "srcName": "LiveLaw"
-      }
-     ]
-    },
-    {
-     "court": "Gauhati",
-     "items": [
-      {
-       "caseName": "Hafiz Rashid Ahmed Choudhury v. Kripanath Mallah",
-       "caseNo": "Election Petition No. 1/2024; I.A. (Civil) No. 4427/2026",
-       "coram": "Justice Sanjay Kumar Medhi",
-       "date": "Reported 23 Dec 2026",
-       "headline": "Advocate cannot swear an affidavit for his client; BJP MP Kripanath Mallah given final time to file written statement",
+       "coram": "Justice Krishna Rao",
+       "date": "Decided 24 Dec 2026",
+       "headline": "Fresh threat assessment ordered for TMC MP Abhishek Banerjee; Y-category cover until review ends",
        "kind": "Held",
-       "text": "In the petition challenging Mallah's 2024 Lok Sabha election, the Court held that the roles of counsel and deponent are incompatible, so a lawyer cannot depose to facts about his client. Treating the Order VIII Rule 1 CPC limit as directory, it gave a final extension to file the written statement by 6 January 2027.",
-       "tag": "Election Law / Civil Procedure",
-       "src": "https://www.livelaw.in/high-court/gauhati-high-court/advocate-cant-swear-affidavit-on-clients-behalf-gauhati-high-court-in-challenge-to-bjp-mp-kripanath-mallahs-election-563770",
-       "srcName": "LiveLaw"
-      }
-     ]
-    },
-    {
-     "court": "Gujarat",
-     "items": [
-      {
-       "caseName": "Suresh Bhagia v. State of Gujarat & Anr.",
-       "caseNo": "R/Criminal Revision Application No. 467 of 2013",
-       "coram": "Justice R.T. Vachhani",
-       "date": "Reported 23 Dec 2026",
-       "headline": "Awards and experience give a surgeon no immunity from prosecution; discharge in patient-death case refused",
-       "kind": "Held",
-       "text": "A cardiothoracic surgeon sought discharge under Section 304 IPC after a patient died following valve-replacement surgery. The Court held his qualifications, awards and claimed consent are matters of defence at trial, and the post-mortem doctors' opinion of negligence was enough to proceed. The Sessions Court was told to continue the case.",
-       "tag": "Criminal Law / Medical Negligence",
-       "src": "https://www.verdictum.in/gujarat-high-court/awards-dont-confer-immunity-prosecution-1628336",
-       "srcName": "Verdictum"
-      },
-      {
-       "caseName": "Sabir s/o Basir Bhikhan Mansuri Pinjara v. State of Gujarat",
-       "caseNo": "R/Criminal Misc. Application No. 20175 of 2026",
-       "coram": "Justice Hasmukh D. Suthar",
-       "date": "Reported 23 Dec 2026",
-       "headline": "Bail for man accused of hoax bomb call at Surat airport",
-       "kind": "Held",
-       "text": "Granting regular bail, the Court held that even if the call was a hoax, the offence under Section 3A of the Suppression of Unlawful Acts against Safety of Civil Aviation Act was prima facie not made out, as there was no damage or threat to airport safety. No explosives or objectionable material were found.",
-       "tag": "Criminal Law / Bail",
-       "src": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-grants-bail-to-man-booked-for-making-hoax-call-about-alleged-bomb-at-surat-airport-563821",
+       "text": "The Court directed the West Bengal Government to carry out a fresh assessment of the threat to Abhishek Banerjee and to give him Y-category security immediately until it is completed. It refused the State's request to keep the order in abeyance so that it could appeal.",
+       "tag": "Constitutional Law / Security",
+       "src": "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-orders-fresh-threat-assessment-of-abhishek-banerjee-directs-y-category-security-till-completion-of-review-563967",
        "srcName": "LiveLaw"
       }
      ]
@@ -258,146 +210,49 @@
      "court": "Karnataka",
      "items": [
       {
-       "caseName": "Hanamappa @ Rekha s/o Siddappa v. State of Karnataka",
-       "caseNo": "Criminal Petition No. 201618 of 2026",
-       "coram": "Justice Tyagaraja N. Inavally",
-       "date": "Reported 23 Dec 2026",
-       "headline": "Women's bail benefit under Section 480 BNSS extends to transgender woman accused of murder",
-       "kind": "Held",
-       "text": "Relying on the Supreme Court's NALSA judgment, the Court held that a transgender woman accused of killing her sibling is entitled to the special consideration Section 480 BNSS gives women. With no special ground to deny bail and no criminal record shown, she was released on a ₹2 lakh personal bond with conditions.",
-       "why": "One of the first rulings applying the BNSS bail proviso for women to a transgender person.",
-       "tag": "Criminal Law / Bail",
-       "src": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-transgender-woman-entitled-bail-as-woman-section480-bnss-563822",
-       "srcName": "LiveLaw"
-      },
-      {
-       "caseName": "Nithya Dharmananda @ K Lenin v. Nithya Gnanananda",
-       "caseNo": "Criminal Petition No. 1137 of 2019",
-       "coram": "Justice Suraj Govindaraj",
-       "date": "Reported 23 Dec 2026",
-       "headline": "Supplying information to an author is not by itself criminal defamation; case against Nithyananda's ex-disciple quashed",
-       "kind": "Held",
-       "text": "Lenin was accused of giving a journalist information for an allegedly defamatory article. The Court held that merely supplying information does not amount to an offence under Section 500 IPC where no specific imputation or intent is shown, noting the complaint against the author and publisher had been dismissed in 2018.",
-       "tag": "Criminal Law / Defamation",
-       "src": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-supply-information-author-defamation-563866",
-       "srcName": "LiveLaw"
-      },
-      {
-       "caseName": "P v. P",
-       "caseNo": "Rev. Pet. Family Court No. 200044 of 2024",
-       "coram": "Justice P. Sree Sudha",
-       "date": "Reported 23 Dec 2026",
-       "headline": "Father who neglected daughter for 16 years cannot deny maintenance because she became an adult",
-       "kind": "Held",
-       "text": "The Court dismissed a father's revision against a Family Court maintenance order. It upheld the order to pay ₹30,000 until the daughter marries or gets a job, whichever is earlier.",
-       "tag": "Family Law / Maintenance",
-       "src": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-rejects-fathers-plea-deny-maintenance-adult-daughter-563823",
-       "srcName": "LiveLaw"
-      }
-     ]
-    },
-    {
-     "court": "Kerala",
-     "items": [
-      {
-       "caseName": "S.A. Fither v. State of Kerala & Ors.",
-       "citation": "2026:KER:94439",
-       "coram": "Justice Gopinath P.",
-       "date": "Reported 23 Dec 2026",
-       "headline": "State must decide within six months whether to raise retirement age of PSU employees",
-       "kind": "Held",
-       "text": "Disposing of 32 writ petitions, the Court held that the retirement age is a policy matter it cannot dictate. As an expert committee has already reported, the Government must decide within six months whether and how to raise the age, and whether those who retire meanwhile get any benefit.",
-       "tag": "Service Law",
-       "src": "https://www.verdictum.in/kerala-high-court/sa-fither-v-state-of-kerala-psu-employees-retirement-age-1628338",
-       "srcName": "Verdictum"
-      },
-      {
-       "caseName": "Fog Resorts & Spa and Others v. Sesil Joseph and Another",
-       "citation": "2026:KER:98227",
-       "coram": "Justice C. Jayachandran",
-       "date": "Reported 23 Dec 2026",
-       "headline": "Stop taking cognizance by rubber-stamped orders: High Court directs circular to judicial officers",
-       "kind": "Held",
-       "text": "The Court held that cognizance needs application of mind and a seal alone will not do; in cheque-bounce cases at least one line must show the complaint is not time-barred given the COVID-19 limitation extensions. It set aside cognizance in both cases, remanded them, and told the Registry to issue a circular.",
-       "tag": "Negotiable Instruments / Criminal Procedure",
-       "src": "https://www.verdictum.in/kerala-high-court/fog-resorts-spa-v-sesil-joseph-rubber-stamped-cognizance-orders-cheque-bounce-1628343",
-       "srcName": "Verdictum"
-      },
-      {
        "caseName": "Case title not yet reported",
-       "coram": "Justice Raja Vijayaraghavan V and Justice K.V. Jayakumar",
-       "date": "Decided 23 Dec 2026",
-       "headline": "Sabarimala: Court orders action on fake darshan passes, urgent waste clearance and water supply",
-       "kind": "Held",
-       "text": "The Devaswom Bench noted that pilgrims are still buying fake spot-booking and virtual-queue passes despite an earlier police inquiry order. It told the Travancore Devaswom Board not to underestimate crowds within the 90,000-a-day cap, and directed urgent waste removal at Nilakkal and Sannidhanam and a high-level committee on water supply.",
-       "tag": "Temple Administration / Public Safety",
-       "src": "https://www.barandbench.com/news/sabarimala-overcrowding-kerala-high-court-orders-action-on-fake-passes-waste-accumulation",
+       "coram": "Justice CM Poonacha and Justice NV Bhavani",
+       "date": "Reported 24 Dec 2026",
+       "headline": "Notice on Bhumika Trust PIL against one-year practice rule for Civil Judge (Jr. Div.) recruitment",
+       "kind": "Notice",
+       "text": "The PIL challenges the 23 November supplementary notification requiring one year of practice to apply, saying it conflicts with the Supreme Court's 21 August judgment in Bhumika Trust v. Union of India, which let fresh law graduates apply during a transitional period. The Bench issued notice to the State, the Registrar General and the Recruitment Committee but granted no interim stay; the prelims are scheduled for 31 January 2027.",
+       "why": "Fresh law graduates in Karnataka should watch this case before the January exam.",
+       "tag": "Service Law / Judicial Recruitment",
+       "src": "https://www.barandbench.com/news/litigation/plea-before-karnataka-high-court-against-one-year-practice-requirement-to-become-civil-judge",
        "srcName": "Bar & Bench"
       }
      ]
     },
     {
-     "court": "Madras",
+     "court": "Punjab & Haryana",
      "items": [
       {
-       "caseName": "A & Anr. v. The Secretary to Government & Ors.",
-       "caseNo": "WP No. 49858 of 2026",
-       "coram": "Justice P.T. Asha",
-       "date": "Reported 23 Dec 2026",
-       "headline": "ART Act age limit is judged from the date the couple decided to start treatment",
+       "caseName": "Case title not yet reported",
+       "coram": "Justice Sandeep Moudgil",
+       "date": "Decided 24 Dec 2026",
+       "headline": "Punjab's monthly assistance scheme for women voters stayed in pensioners' plea",
        "kind": "Held",
-       "text": "Following the Supreme Court in Vijayakumari v. Union of India, the Court held that the husband was within the age limit when the couple decided to undergo IVF, though he crossed it by the time of the petition. The National ART and Surrogacy Board must assess fitness and risks before the clinic proceeds.",
-       "tag": "Assisted Reproductive Technology",
-       "src": "https://www.verdictum.in/madras-high-court/a-v-the-secretary-to-government-couple-assisted-reproductive-technique-eligibility-1628317",
-       "srcName": "Verdictum"
-      },
-      {
-       "caseName": "Jayakumar Palaniswamy v. R. Sai Prashanth",
-       "citation": "2026 LLBiz HC (MAD) 445",
-       "caseNo": "Crl. O.P. No. 34703 of 2026",
-       "coram": "Justice G.K. Ilanthiraiyan",
-       "date": "Reported 23 Dec 2026",
-       "headline": "Practising advocate running a money-lending business commits professional misconduct; cheque-bounce case quashed",
-       "kind": "Held",
-       "text": "An advocate had filed a Section 138 NI Act complaint to recover a loan lent at 2% monthly interest. The Court held money-lending by a practising advocate is misconduct and against public policy, and quashed the case as the debt was time-barred and not legally enforceable.",
-       "tag": "Negotiable Instruments / Advocates",
-       "src": "https://www.livelawbiz.com/recovery-laws/high-court/practising-advocate-engaging-in-money-lending-business-commits-professional-misconduct-madras-high-court-563848",
-       "srcName": "LiveLaw Biz"
+       "text": "On a petition by Sanjha Mulazam Manch, Punjab, the Court stayed the Mukh Mantri Mawan Dheeyan Satkar Yojana. The petition says the State is spending on the scheme while citing a financial crunch to delay pension arrears; the Court found the grievance prima facie distinct from earlier litigation.",
+       "tag": "Service Law / Public Finance",
+       "src": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-stays-punjabs-women-financial-assistance-scheme-563972",
+       "srcName": "LiveLaw"
       }
      ]
     },
     {
-     "court": "Patna",
+     "court": "Telangana",
      "items": [
       {
-       "caseName": "Anil Kumar Singh v. State of Bihar & Ors.",
-       "caseNo": "CWJC No. 5331 of 2026",
-       "coram": "Justice G. Anupama Chakravarthy",
-       "date": "Reported 23 Dec 2026",
-       "headline": "Father's arms licence gives heir no automatic right to a licence",
-       "kind": "Held",
-       "text": "The Court held that Rule 25 of the Arms Rules, 2016 on legal heirs does not waive the conditions for a licence, and a general fear of danger is not enough. Noting no specific threat was shown, it dismissed the petition while leaving the petitioner free to appeal the District Magistrate's order.",
-       "tag": "Arms Act",
-       "src": "https://www.verdictum.in/patna-high-court/father-holding-arms-licence-doesnt-give-heir-automatic-right-licence-1628342",
-       "srcName": "Verdictum"
-      }
-     ]
-    },
-    {
-     "court": "Rajasthan",
-     "items": [
-      {
-       "caseName": "Abhishek Manu Singhvi v. Assistant Commissioner of Income Tax, Circle 1, Jodhpur",
-       "citation": "2026 LLBiz HC (RAJ) 79",
-       "caseNo": "D.B. Civil Writ Petition No. 14562/2022",
-       "coram": "Justice Arun Monga and Justice Yogendra Kumar Purohit",
-       "date": "Reported 23 Dec 2026",
-       "headline": "Income-tax reassessment against Senior Advocate Abhishek Manu Singhvi for AY 2015-16 quashed",
-       "kind": "Held",
-       "text": "The Division Bench quashed the June 2022 notice under Section 148A(b), the July 2022 order and the related notice. As the Revenue did not dispute that the notice was issued after 1 April 2021, the Court applied the Supreme Court's ruling in Union of India v. Rajiv Bansal.",
-       "tag": "Income Tax / Reassessment",
-       "src": "https://www.livelawbiz.com/income-tax/high-court/rajasthan-high-court-quashes-reassessment-notices-against-congress-mp-abhishek-manu-singhvi-563817",
-       "srcName": "LiveLaw Biz"
+       "caseName": "K Rajeev v. State of Telangana & Ors.",
+       "caseNo": "W.P. No. 42845 of 2026",
+       "coram": "Justice T. Madhavi Devi",
+       "date": "Reported 25 Dec 2026",
+       "headline": "Secunderabad church told to keep noise within limits over Christmas and New Year; police to enforce",
+       "kind": "Pending",
+       "text": "Noting readings slightly above daytime limits, the Court directed Centenary Baptist Church to keep noise within legal limits and the police to act on violations. The church must also keep the access path and street clear for emergency services. The case is listed on 25 January 2027.",
+       "tag": "Environment / Noise Pollution",
+       "src": "https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-church-ahead-christmas-new-year-celebrations-564019",
+       "srcName": "LiveLaw"
       }
      ]
     }
@@ -419,20 +274,20 @@
  ],
  "sources": [
   {
-   "title": "LiveLaw High Courts Daily Highlights: December 23, 2026",
-   "url": "https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-23-2026-563885"
+   "title": "LiveLaw High Courts Daily Highlights: December 24, 2026",
+   "url": "https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-24-2026-564016"
   },
   {
-   "title": "Verdictum: High Courts",
-   "url": "https://www.verdictum.in/court-updates/high-courts"
+   "title": "LiveLaw Top Stories",
+   "url": "https://www.livelaw.in/top-stories"
   },
   {
    "title": "Bar & Bench",
    "url": "https://www.barandbench.com/"
   },
   {
-   "title": "LiveLaw Biz: Corporate Legal News Daily Round-Up, December 23, 2026",
-   "url": "https://www.livelawbiz.com/digests/corporate-legal-news-daily-round-up-december-23-2026-563915"
+   "title": "Verdictum",
+   "url": "https://www.verdictum.in/madras-high-court"
   }
  ]
 }

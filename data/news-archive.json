@@ -1,6 +1,90 @@
 [
  {
   "edition": {
+   "edition_id": "2026-12-24-am",
+   "iso": "2026-12-24",
+   "slot": "10 AM",
+   "dateShort": "24 Dec 2026",
+   "dateLong": "Thursday, 24 December 2026 · Morning edition",
+   "window": "News from 10:00 AM IST, 23 December to 10:00 AM IST, 24 December 2026"
+  },
+  "items": [
+   {
+    "cat": "Judiciary",
+    "region": "Maharashtra",
+    "body": "Bombay High Court",
+    "headline": "Bombay High Court tells officers to issue practice note discouraging requests for short 'pass-overs'",
+    "text": "Justice Abhay Ahuja said neither the CPC nor the Bombay High Court Rules support requests to hold back a matter briefly, for example until senior counsel arrives. He directed the Prothonotary and Senior Master to issue a practice note asking lawyers and litigants to stop such requests, and asked Bar bodies to publicise it.",
+    "why": "The Court says such requests break serial listing and are unfair to those waiting for their turn.",
+    "date": "24 Dec 2026",
+    "src": "https://www.livelaw.in/high-court/bombay-high-court/unfair-to-those-waiting-for-their-turn-bombay-high-court-asks-lawyers-to-refrain-from-seeking-short-pass-overs-563880",
+    "srcName": "LiveLaw",
+    "i18n": {
+     "hi": {
+      "body": "बॉम्बे उच्च न्यायालय",
+      "headline": "बॉम्बे उच्च न्यायालय ने अधिकारियों से थोड़ी देर के 'पास-ओवर' के अनुरोध रोकने के लिए प्रैक्टिस नोट जारी करने को कहा",
+      "text": "Justice Abhay Ahuja ने कहा कि किसी मामले को थोड़ी देर रोकने के अनुरोध, जैसे वरिष्ठ वकील के आने तक, CPC या बॉम्बे उच्च न्यायालय नियमों में समर्थित नहीं हैं। उन्होंने Prothonotary और Senior Master को प्रैक्टिस नोट जारी करने का निर्देश दिया, ताकि वकील और पक्षकार ऐसे अनुरोध बंद करें, और बार संस्थाओं से इसे प्रचारित करने को कहा।",
+      "why": "न्यायालय के अनुसार ऐसे अनुरोध क्रमवार सूची बिगाड़ते हैं और अपनी बारी का इंतज़ार कर रहे लोगों के साथ अन्याय हैं।"
+     },
+     "mr": {
+      "body": "मुंबई उच्च न्यायालय",
+      "headline": "थोड्या वेळाच्या 'पास-ओव्हर' विनंत्या थांबवण्यासाठी प्रॅक्टिस नोट काढा: मुंबई उच्च न्यायालयाचे अधिकाऱ्यांना निर्देश",
+      "text": "Justice Abhay Ahuja यांनी सांगितले की प्रकरण थोडा वेळ थांबवण्याच्या विनंत्या, उदा. ज्येष्ठ वकील येईपर्यंत, CPC किंवा मुंबई उच्च न्यायालय नियमांत समर्थित नाहीत. त्यांनी Prothonotary व Senior Master यांना वकील व पक्षकारांनी अशा विनंत्या थांबवाव्यात यासाठी प्रॅक्टिस नोट काढण्याचे निर्देश दिले आणि बार संस्थांना त्याला प्रसिद्धी देण्यास सांगितले.",
+      "why": "न्यायालयाच्या मते अशा विनंत्यांमुळे क्रमवार यादी बिघडते आणि आपल्या पाळीची वाट पाहणाऱ्यांवर अन्याय होतो."
+     }
+    }
+   },
+   {
+    "cat": "Bar & Bar Councils",
+    "region": "Kerala",
+    "body": "Ernakulam Bar Association",
+    "headline": "Ernakulam lawyer files police complaint alleging misuse of bar association funds by former office-bearers",
+    "text": "Advocate John Thomas, a member of the Ernakulam Bar Association, has complained to the police against members of the 2023–2025 executive committee, including former president Mathai Muthirenthy. The complaint relies on a sub-committee inquiry that allegedly found inflated project costs, mishandled stamp-sale money and sponsorships, and over ₹34 lakh in lifetime-membership payments. Muthirenthy denies the allegations.",
+    "date": "23 Dec 2026",
+    "src": "https://barandbench.com/news/lawyer-files-police-complaint-against-former-ernakulam-bar-body-president-alleging-misappropriation-of-funds",
+    "srcName": "Bar & Bench",
+    "i18n": {
+     "hi": {
+      "body": "Ernakulam Bar Association",
+      "headline": "Ernakulam के वकील ने बार एसोसिएशन के पूर्व पदाधिकारियों पर धन के दुरुपयोग की पुलिस शिकायत दर्ज की",
+      "text": "Ernakulam Bar Association के सदस्य अधिवक्ता John Thomas ने 2023–2025 की कार्यकारिणी के सदस्यों, जिनमें पूर्व अध्यक्ष Mathai Muthirenthy भी हैं, के खिलाफ पुलिस में शिकायत की है। शिकायत एक उप-समिति की जाँच पर आधारित है, जिसमें कथित तौर पर परियोजना खर्च बढ़ा-चढ़ाकर दिखाने, स्टांप बिक्री और प्रायोजन की रकम में गड़बड़ी तथा आजीवन सदस्यता के ₹34 लाख से अधिक के भुगतान का पता चला। Muthirenthy ने आरोपों से इनकार किया है।"
+     },
+     "mr": {
+      "body": "Ernakulam Bar Association",
+      "headline": "Ernakulam च्या वकिलाची बार असोसिएशनच्या माजी पदाधिकाऱ्यांविरुद्ध निधीच्या गैरवापराची पोलीस तक्रार",
+      "text": "Ernakulam Bar Association चे सदस्य अधिवक्ता John Thomas यांनी 2023–2025 च्या कार्यकारिणीच्या सदस्यांविरुद्ध, माजी अध्यक्ष Mathai Muthirenthy यांच्यासह, पोलिसांत तक्रार केली आहे. तक्रार एका उपसमितीच्या चौकशीवर आधारित आहे, ज्यात कथितरीत्या प्रकल्प खर्च फुगवणे, स्टॅम्प विक्री व प्रायोजकत्वाच्या रकमेत गैरव्यवहार आणि आजीव सदस्यत्वाची ₹34 लाखांहून अधिक रक्कम आढळली. Muthirenthy यांनी आरोप फेटाळले आहेत."
+     }
+    }
+   },
+   {
+    "cat": "Other Legal News",
+    "region": "West Bengal",
+    "body": "Supreme Court of India",
+    "headline": "PIL in Supreme Court seeks court-monitored probe into Chinakuri coal mine explosion and nationwide mine safety audit",
+    "text": "Advocate Vishal Tiwari has filed a PIL under Article 32 over the 13 December blast at Chinakuri No. 3 Colliery near Asansol, in which over 40 workers are reported dead. He seeks a judicial inquiry led by a former Supreme Court judge or an SIT/CBI probe under the Court's watch, compensation for families, and a safety audit of all underground coal mines.",
+    "why": "The plea also asks that unsafe mining operations be halted until they are independently certified as safe.",
+    "date": "23 Dec 2026",
+    "src": "https://lawbeat.in/top-stories/chinakuri-mine-explosion-pil-in-supreme-court-seeks-judicial-inquiry-sit-or-cbi-probe-and-nationwide-safety-audit-of-coal-mines-1663498",
+    "srcName": "LawBeat",
+    "i18n": {
+     "hi": {
+      "body": "सर्वोच्च न्यायालय",
+      "headline": "Chinakuri कोयला खदान विस्फोट की न्यायालय-निगरानी में जाँच और देशभर में खदान सुरक्षा ऑडिट के लिए सुप्रीम कोर्ट में जनहित याचिका",
+      "text": "अधिवक्ता Vishal Tiwari ने Asansol के पास Chinakuri No. 3 Colliery में 13 दिसंबर को हुए विस्फोट पर अनुच्छेद 32 के तहत जनहित याचिका दायर की है, जिसमें 40 से अधिक मज़दूरों की मौत की खबर है। उन्होंने सुप्रीम कोर्ट के पूर्व न्यायाधीश की अध्यक्षता में न्यायिक जाँच या न्यायालय की निगरानी में SIT/CBI जाँच, परिवारों को मुआवज़ा और सभी भूमिगत कोयला खदानों के सुरक्षा ऑडिट की माँग की है।",
+      "why": "याचिका में यह भी माँग है कि असुरक्षित खनन कार्य स्वतंत्र रूप से सुरक्षित प्रमाणित होने तक रोके जाएँ।"
+     },
+     "mr": {
+      "body": "सर्वोच्च न्यायालय",
+      "headline": "Chinakuri कोळसा खाण स्फोटाची न्यायालयाच्या देखरेखीखाली चौकशी आणि देशभर खाण सुरक्षा ऑडिटसाठी सर्वोच्च न्यायालयात जनहित याचिका",
+      "text": "अधिवक्ता Vishal Tiwari यांनी Asansol जवळील Chinakuri No. 3 Colliery मध्ये 13 डिसेंबरला झालेल्या स्फोटाबाबत अनुच्छेद 32 अंतर्गत जनहित याचिका दाखल केली आहे; या स्फोटात 40 हून अधिक कामगारांचा मृत्यू झाल्याचे वृत्त आहे. त्यांनी सर्वोच्च न्यायालयाच्या माजी न्यायाधीशांच्या अध्यक्षतेखाली न्यायिक चौकशी किंवा न्यायालयाच्या देखरेखीखाली SIT/CBI चौकशी, कुटुंबांना भरपाई आणि सर्व भूमिगत कोळसा खाणींचे सुरक्षा ऑडिट मागितले आहे.",
+      "why": "असुरक्षित खाणकाम स्वतंत्रपणे सुरक्षित प्रमाणित होईपर्यंत थांबवावे, अशीही याचिकेत मागणी आहे."
+     }
+    }
+   }
+  ]
+ },
+ {
+  "edition": {
    "edition_id": "2026-12-23-am",
    "iso": "2026-12-23",
    "slot": "10 AM",
