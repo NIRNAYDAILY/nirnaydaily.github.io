@@ -1,0 +1,293 @@
+{
+ "edition": {
+  "vol": "Vol. I · No. 48",
+  "badge": "",
+  "dateLong": "Friday, 25 December 2026",
+  "dateShort": "25 Dec 2026",
+  "window": "Judgments and orders passed between 10:00 AM IST on 24 December 2026 and 10:00 AM IST on 25 December 2026",
+  "next": "Next edition: tomorrow at 10:00 AM IST"
+ },
+ "highlights": [
+  {
+   "court": "High Court of Allahabad",
+   "caseName": "Uttar Pradesh Public Service Commission v. Ganesh Verma and Others",
+   "text": "Quota migration on merit only at final selection; PCS-2024 and PCS-2025, APO-2025 prelims results restored",
+   "ref": "hc:Allahabad"
+  },
+  {
+   "court": "Supreme Court of India",
+   "caseName": "Bishop A Simeon v. Council of Bishops, Methodist Church In India",
+   "text": "Hyderabad Methodist bishop restored until High Court decides appeal",
+   "ref": "sc:1"
+  },
+  {
+   "court": "High Court of Calcutta",
+   "caseName": "Sumit Roy v. State of West Bengal",
+   "text": "24-hour production rule runs from service of production warrant; release ordered",
+   "ref": "hc:Calcutta"
+  },
+  {
+   "court": "High Court of Punjab & Haryana",
+   "caseName": "Case title not yet reported",
+   "text": "Punjab women's financial assistance scheme stayed",
+   "ref": "hc:Punjab & Haryana"
+  },
+  {
+   "court": "High Court of Bombay",
+   "caseName": "Case title not yet reported",
+   "text": "Full Bench stays single judge's curbs on pass-over requests",
+   "ref": "hc:Bombay"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "sc",
+   "num": "I",
+   "title": "Supreme Court of India",
+   "short": "Supreme Court",
+   "tab": "SC",
+   "seat": "New Delhi",
+   "pages": [
+    {
+     "title": "Judgments",
+     "note": "No Supreme Court judgment delivered in this window was reported; the Court is on winter vacation."
+    },
+    {
+     "title": "Orders",
+     "items": [
+      {
+       "caseName": "Bishop A Simeon v. Council of Bishops, Methodist Church In India",
+       "caseNo": "SLP(C) No. 45908 of 2026",
+       "coram": "Justice PS Narasimha and Justice N Kotiswar Singh",
+       "date": "Decided 24 Dec 2026",
+       "headline": "Hyderabad Methodist bishop restored until High Court Division Bench decides the Church's appeal",
+       "kind": "Held",
+       "text": "The vacation Bench restored the position before the Telangana High Court Division Bench's 21 December interim stay, so the single judge's ruling setting aside Bishop Simeon's suspension is back in effect. This will continue until the Division Bench decides the writ appeal or the interim application. The Court expressed no view on the merits.",
+       "tag": "Civil Law / Religious Bodies",
+       "src": "https://www.livelaw.in/top-stories/supreme-court-restores-hyderabad-methodist-church-bishop-till-hc-division-bench-decides-appeal-563934",
+       "srcName": "LiveLaw"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hc",
+   "num": "II",
+   "title": "High Courts",
+   "short": "High Courts",
+   "tab": "HC",
+   "roster": [
+    "Allahabad",
+    "Andhra Pradesh",
+    "Bombay",
+    "Calcutta",
+    "Chhattisgarh",
+    "Delhi",
+    "Gauhati",
+    "Gujarat",
+    "Himachal Pradesh",
+    "Jammu & Kashmir and Ladakh",
+    "Jharkhand",
+    "Karnataka",
+    "Kerala",
+    "Madhya Pradesh",
+    "Madras",
+    "Manipur",
+    "Meghalaya",
+    "Orissa",
+    "Patna",
+    "Punjab & Haryana",
+    "Rajasthan",
+    "Sikkim",
+    "Telangana",
+    "Tripura",
+    "Uttarakhand"
+   ],
+   "seats": {
+    "Allahabad": "Prayagraj",
+    "Andhra Pradesh": "Amaravati",
+    "Bombay": "Mumbai",
+    "Calcutta": "Kolkata",
+    "Chhattisgarh": "Bilaspur",
+    "Delhi": "New Delhi",
+    "Gauhati": "Guwahati",
+    "Gujarat": "Ahmedabad",
+    "Himachal Pradesh": "Shimla",
+    "Jammu & Kashmir and Ladakh": "Srinagar & Jammu",
+    "Jharkhand": "Ranchi",
+    "Karnataka": "Bengaluru",
+    "Kerala": "Kochi",
+    "Madhya Pradesh": "Jabalpur",
+    "Madras": "Chennai",
+    "Manipur": "Imphal",
+    "Meghalaya": "Shillong",
+    "Orissa": "Cuttack",
+    "Patna": "Patna",
+    "Punjab & Haryana": "Chandigarh",
+    "Rajasthan": "Jodhpur",
+    "Sikkim": "Gangtok",
+    "Telangana": "Hyderabad",
+    "Tripura": "Agartala",
+    "Uttarakhand": "Nainital"
+   },
+   "pages": [
+    {
+     "court": "Allahabad",
+     "items": [
+      {
+       "caseName": "Uttar Pradesh Public Service Commission v. Ganesh Verma and Others",
+       "citation": "2026 LiveLaw (AB) 1070",
+       "coram": "Justice Saumitra Dayal Singh and Justice Swarupama Chaturvedi",
+       "date": "Decided 24 Dec 2026",
+       "headline": "UPPSC wins quota appeals: PCS-2024 final result and PCS-2025, APO-2025 prelims results restored",
+       "kind": "Held",
+       "text": "The Division Bench allowed UPPSC's appeals, set aside the single-judge verdicts and dismissed the writ petitions. It held that under Section 3(6) of the UP Reservation Act, 1994, reserved-category candidates migrate to the unreserved list on merit only at final selection, not at the prelims or mains stage. It also found the petitions not maintainable as the petitioners challenged the process only after taking part in it.",
+       "why": "The ruling revives three recruitment processes affecting thousands of candidates.",
+       "tag": "Service Law / Reservation",
+       "src": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-uppsc-quota-migration-merit-final-selection-up-reservation-act-563995",
+       "srcName": "LiveLaw"
+      },
+      {
+       "caseName": "Ehsan Elahi (Since Deceased) and Another v. Smt Shyada Begum and 11 Others",
+       "citation": "2026 LiveLaw (AB) 1072",
+       "coram": "Justice Dr. Yogendra Kumar Srivastava",
+       "date": "Reported 24 Dec 2026",
+       "headline": "Judges must read precedents in full; editorial headnotes are only a research aid",
+       "kind": "Held",
+       "text": "The Court set aside a revisional order that rested on propositions taken from editorial headnotes, holding that headnotes have no precedential force. It restored the trial court's order and asked the Small Causes Court to finish a suit pending since 2000 within about six months.",
+       "tag": "Civil Procedure / Precedent",
+       "src": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-editorial-headnotes-treated-law-declared-court-563999",
+       "srcName": "LiveLaw"
+      }
+     ]
+    },
+    {
+     "court": "Bombay",
+     "items": [
+      {
+       "caseName": "Case title not yet reported",
+       "coram": "Chief Justice Mahesh Chandra Tripathi, Justice Ajay Gadkari and Justice Girish Kulkarni",
+       "date": "Decided 24 Dec 2026",
+       "headline": "Full Bench, on its own motion, stays single judge's directions curbing lawyers' 'pass-over' requests",
+       "kind": "Held",
+       "text": "The Full Bench stayed Justice Abhay Ahuja's 17 December order asking the Registry to issue a practice note against short pass-over requests. It said prima facie the single judge had no administrative power to issue such a direction and had overlooked Section 151 CPC and Rule 988 of the Original Side Rules. Senior Advocate Aspi Chinoy was appointed amicus and the matter was adjourned to 15 January.",
+       "tag": "Court Practice",
+       "src": "https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-full-bench-decide-stays-single-judge-adverse-order-563997",
+       "srcName": "LiveLaw"
+      }
+     ]
+    },
+    {
+     "court": "Calcutta",
+     "items": [
+      {
+       "caseName": "Sumit Roy v. State of West Bengal",
+       "caseNo": "CRM (M) 3357 of 2026",
+       "coram": "Justice Chaitali Chatterjee Das",
+       "date": "Reported 25 Dec 2026",
+       "headline": "Abhishek Banerjee's PA ordered released: 24-hour production rule runs from service of production warrant",
+       "kind": "Held",
+       "text": "The Court held that an undertrial arrested on a production warrant is detained once the warrant is served, so Article 22(2) requires production before a Magistrate within 24 hours from then. As Roy was not produced within 24 hours of service on 21 November 2026, his arrest was illegal and a later formal arrest could not cure it. The agency may seek re-arrest through due process.",
+       "tag": "Criminal Law / Arrest",
+       "src": "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-orders-release-of-abhishek-banerjees-pa-sumit-roy-over-violation-of-24-hour-production-rule-564015",
+       "srcName": "LiveLaw"
+      },
+      {
+       "caseName": "Case title not yet reported",
+       "coram": "Justice Krishna Rao",
+       "date": "Decided 24 Dec 2026",
+       "headline": "Fresh threat assessment ordered for TMC MP Abhishek Banerjee; Y-category cover until review ends",
+       "kind": "Held",
+       "text": "The Court directed the West Bengal Government to carry out a fresh assessment of the threat to Abhishek Banerjee and to give him Y-category security immediately until it is completed. It refused the State's request to keep the order in abeyance so that it could appeal.",
+       "tag": "Constitutional Law / Security",
+       "src": "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-orders-fresh-threat-assessment-of-abhishek-banerjee-directs-y-category-security-till-completion-of-review-563967",
+       "srcName": "LiveLaw"
+      }
+     ]
+    },
+    {
+     "court": "Karnataka",
+     "items": [
+      {
+       "caseName": "Case title not yet reported",
+       "coram": "Justice CM Poonacha and Justice NV Bhavani",
+       "date": "Reported 24 Dec 2026",
+       "headline": "Notice on Bhumika Trust PIL against one-year practice rule for Civil Judge (Jr. Div.) recruitment",
+       "kind": "Notice",
+       "text": "The PIL challenges the 23 November supplementary notification requiring one year of practice to apply, saying it conflicts with the Supreme Court's 21 August judgment in Bhumika Trust v. Union of India, which let fresh law graduates apply during a transitional period. The Bench issued notice to the State, the Registrar General and the Recruitment Committee but granted no interim stay; the prelims are scheduled for 31 January 2027.",
+       "why": "Fresh law graduates in Karnataka should watch this case before the January exam.",
+       "tag": "Service Law / Judicial Recruitment",
+       "src": "https://www.barandbench.com/news/litigation/plea-before-karnataka-high-court-against-one-year-practice-requirement-to-become-civil-judge",
+       "srcName": "Bar & Bench"
+      }
+     ]
+    },
+    {
+     "court": "Punjab & Haryana",
+     "items": [
+      {
+       "caseName": "Case title not yet reported",
+       "coram": "Justice Sandeep Moudgil",
+       "date": "Decided 24 Dec 2026",
+       "headline": "Punjab's monthly assistance scheme for women voters stayed in pensioners' plea",
+       "kind": "Held",
+       "text": "On a petition by Sanjha Mulazam Manch, Punjab, the Court stayed the Mukh Mantri Mawan Dheeyan Satkar Yojana. The petition says the State is spending on the scheme while citing a financial crunch to delay pension arrears; the Court found the grievance prima facie distinct from earlier litigation.",
+       "tag": "Service Law / Public Finance",
+       "src": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-stays-punjabs-women-financial-assistance-scheme-563972",
+       "srcName": "LiveLaw"
+      }
+     ]
+    },
+    {
+     "court": "Telangana",
+     "items": [
+      {
+       "caseName": "K Rajeev v. State of Telangana & Ors.",
+       "caseNo": "W.P. No. 42845 of 2026",
+       "coram": "Justice T. Madhavi Devi",
+       "date": "Reported 25 Dec 2026",
+       "headline": "Secunderabad church told to keep noise within limits over Christmas and New Year; police to enforce",
+       "kind": "Pending",
+       "text": "Noting readings slightly above daytime limits, the Court directed Centenary Baptist Church to keep noise within legal limits and the police to act on violations. The church must also keep the access path and street clear for emergency services. The case is listed on 25 January 2027.",
+       "tag": "Environment / Noise Pollution",
+       "src": "https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-church-ahead-christmas-new-year-celebrations-564019",
+       "srcName": "LiveLaw"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dc",
+   "num": "III",
+   "title": "District & Sessions Courts",
+   "short": "District Courts",
+   "tab": "District",
+   "pages": [
+    {
+     "title": "Reported rulings",
+     "note": "No district or sessions court ruling passed in this window was reported with a case title."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "LiveLaw High Courts Daily Highlights: December 24, 2026",
+   "url": "https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-24-2026-564016"
+  },
+  {
+   "title": "LiveLaw Top Stories",
+   "url": "https://www.livelaw.in/top-stories"
+  },
+  {
+   "title": "Bar & Bench",
+   "url": "https://www.barandbench.com/"
+  },
+  {
+   "title": "Verdictum",
+   "url": "https://www.verdictum.in/madras-high-court"
+  }
+ ]
+}
