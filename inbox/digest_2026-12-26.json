@@ -1,0 +1,324 @@
+{
+ "edition": {
+  "vol": "Vol. I · No. 49",
+  "badge": "",
+  "dateLong": "Saturday, 26 December 2026",
+  "dateShort": "26 Dec 2026",
+  "window": "Judgments and orders passed between 10:00 AM IST on 25 December 2026 and 10:00 AM IST on 26 December 2026",
+  "next": "Next edition: tomorrow at 10:00 AM IST"
+ },
+ "highlights": [
+  {
+   "court": "High Court of Bombay",
+   "caseName": "Case title not yet reported",
+   "text": "Full Bench: married woman facing cruelty can end pregnancy without a divorce decree",
+   "ref": "hc:Bombay"
+  },
+  {
+   "court": "High Court of Allahabad",
+   "caseName": "Narottam Singh v. State of U.P. and 2 Others",
+   "text": "'No work, no pay' cannot deny back wages after conviction is set aside",
+   "ref": "hc:Allahabad"
+  },
+  {
+   "court": "High Court of Madhya Pradesh",
+   "caseName": "C v. Union of India",
+   "text": "Juvenile case need not be disclosed in Army recruitment; commission ordered",
+   "ref": "hc:Madhya Pradesh"
+  },
+  {
+   "court": "High Court of Calcutta",
+   "caseName": "Rafiqul Alam @ Rafiqul Sk. & Ors. v. State of West Bengal",
+   "text": "AI used to reconstruct crime scene; life sentences upheld",
+   "ref": "hc:Calcutta"
+  },
+  {
+   "court": "High Court of Jammu & Kashmir and Ladakh",
+   "caseName": "Mohammad Shafi Pinchoo v. Union of India",
+   "text": "Can the LG frame rules without the President's authorisation? Court to decide",
+   "ref": "hc:Jammu & Kashmir and Ladakh"
+  }
+ ],
+ "chapters": [
+  {
+   "id": "sc",
+   "num": "I",
+   "title": "Supreme Court of India",
+   "short": "Supreme Court",
+   "tab": "SC",
+   "seat": "New Delhi",
+   "pages": [
+    {
+     "title": "Judgments",
+     "note": "No Supreme Court judgment delivered in this window was reported; the Court is on winter vacation."
+    },
+    {
+     "title": "Orders",
+     "note": "No Supreme Court order passed in this window was reported."
+    }
+   ]
+  },
+  {
+   "id": "hc",
+   "num": "II",
+   "title": "High Courts",
+   "short": "High Courts",
+   "tab": "HC",
+   "roster": [
+    "Allahabad",
+    "Andhra Pradesh",
+    "Bombay",
+    "Calcutta",
+    "Chhattisgarh",
+    "Delhi",
+    "Gauhati",
+    "Gujarat",
+    "Himachal Pradesh",
+    "Jammu & Kashmir and Ladakh",
+    "Jharkhand",
+    "Karnataka",
+    "Kerala",
+    "Madhya Pradesh",
+    "Madras",
+    "Manipur",
+    "Meghalaya",
+    "Orissa",
+    "Patna",
+    "Punjab & Haryana",
+    "Rajasthan",
+    "Sikkim",
+    "Telangana",
+    "Tripura",
+    "Uttarakhand"
+   ],
+   "seats": {
+    "Allahabad": "Prayagraj",
+    "Andhra Pradesh": "Amaravati",
+    "Bombay": "Mumbai",
+    "Calcutta": "Kolkata",
+    "Chhattisgarh": "Bilaspur",
+    "Delhi": "New Delhi",
+    "Gauhati": "Guwahati",
+    "Gujarat": "Ahmedabad",
+    "Himachal Pradesh": "Shimla",
+    "Jammu & Kashmir and Ladakh": "Srinagar & Jammu",
+    "Jharkhand": "Ranchi",
+    "Karnataka": "Bengaluru",
+    "Kerala": "Kochi",
+    "Madhya Pradesh": "Jabalpur",
+    "Madras": "Chennai",
+    "Manipur": "Imphal",
+    "Meghalaya": "Shillong",
+    "Orissa": "Cuttack",
+    "Patna": "Patna",
+    "Punjab & Haryana": "Chandigarh",
+    "Rajasthan": "Jodhpur",
+    "Sikkim": "Gangtok",
+    "Telangana": "Hyderabad",
+    "Tripura": "Agartala",
+    "Uttarakhand": "Nainital"
+   },
+   "pages": [
+    {
+     "court": "Allahabad",
+     "items": [
+      {
+       "caseName": "Narottam Singh v. State of U.P. and 2 Others",
+       "citation": "2026 LiveLaw (AB) 1075",
+       "coram": "Justice Saumitra Dayal Singh and Justice Indrajeet Shukla",
+       "date": "Reported 25 Dec 2026",
+       "headline": "'No work, no pay' cannot deny back wages to employee dismissed on a conviction later set aside",
+       "kind": "Held",
+       "text": "The Division Bench held that a government servant dismissed only because of a criminal conviction, and later acquitted in appeal, cannot be refused salary on the 'no work, no pay' principle, as the 1979 Government Order allowing such dismissal also provides for reinstatement with benefits on acquittal. It set aside the single judge's order, counted the period up to superannuation for service and pension, and ordered 50% back wages within two months.",
+       "tag": "Service Law",
+       "src": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-employee-dismissed-conviction-acquitted-appeal-denied-salary-564020",
+       "srcName": "LiveLaw"
+      },
+      {
+       "caseName": "Satyendra Kumar Tiwari @ Dabbu @ Satyendra Tiwari v. State of U.P. and Another",
+       "coram": "Justice Pramod Kumar Srivastava",
+       "date": "Reported 25 Dec 2026",
+       "headline": "Prior friendship is not consent to later advances; conviction for outraging modesty upheld",
+       "kind": "Held",
+       "text": "The Court held that an earlier acquaintance between accused and victim, even with admitted letters and messages, does not mean consent to later acts or remove the intent needed under Section 354 IPC. Finding the victim's account of being stopped, pressed to take a ride and pushed credible, it dismissed the criminal revision; corroboration by an independent witness was not required.",
+       "tag": "Criminal Law",
+       "src": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-previous-acquaintance-accused-victim-consent-criminal-force-564022",
+       "srcName": "LiveLaw"
+      },
+      {
+       "caseName": "Dinesh Kumar Sinha and Another v. State of U.P. and 3 Others",
+       "coram": "Justice JJ Munir and Justice Indrajeet Shukla",
+       "date": "Reported 25 Dec 2026",
+       "headline": "Court records appreciation for NOIDA DM for executing UP RERA recovery certificate",
+       "kind": "Pending",
+       "text": "After the District Magistrate reported that the full ₹40,63,225 with interest had been recovered and sent to UP RERA on 15 December, the Bench recorded compliance and commended the officer. It directed the UP RERA Secretary to report on receipt of the draft and further steps.",
+       "tag": "Real Estate (RERA)",
+       "src": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-lauds-noida-dm-medha-roopam-up-rera-recovery-certificates-564042",
+       "srcName": "LiveLaw"
+      },
+      {
+       "caseName": "Case title not yet reported",
+       "citation": "2026 LiveLaw (AB) 1066",
+       "coram": "Justice Avnish Saxena",
+       "date": "Reported 25 Dec 2026",
+       "headline": "Bail for journalist Satyam Verma and student Akriti Chaudhary in Noida workers' protest FIRs",
+       "kind": "Held",
+       "text": "The Court granted bail to both in several FIRs linked to the April 2026 Noida workers' protest, finding neither was present at the spot and that online support for the labour unrest did not prima facie show they created unrest. The foreign-funding allegation against Verma was left to trial.",
+       "tag": "Criminal Law / Bail",
+       "src": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-noida-workers-protest-satyam-verma-akriti-chaudhary-unrest-564032",
+       "srcName": "LiveLaw"
+      }
+     ]
+    },
+    {
+     "court": "Bombay",
+     "items": [
+      {
+       "caseName": "Case title not yet reported",
+       "coram": "Justice GS Kulkarni, Justice Neela Gokhale and Justice Advait Sethna",
+       "date": "Decided 25 Dec 2026",
+       "headline": "Full Bench lets married woman facing cruelty end pregnancy; no divorce decree needed",
+       "kind": "Held",
+       "text": "Sitting on its own motion, the Full Bench held that an earlier Division Bench order, which refused termination because a pending divorce petition did not change her marital status under Rule 3-B(c) of the MTP Rules, 2003, did not state the correct law. It permitted the termination and criticised how doctors had handled the request; a detailed order is awaited.",
+       "why": "Married women facing cruelty need not wait for a divorce decree to seek a later-stage termination.",
+       "tag": "Medical Termination of Pregnancy",
+       "src": "https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-full-bench-allows-woman-to-terminate-23-week-pregnancy-denied-earlier-for-want-of-divorce-decree-564068",
+       "srcName": "LiveLaw"
+      },
+      {
+       "caseName": "Tanmay Sunil Singh v. State of Maharashtra and Another",
+       "caseNo": "Writ Petition No. 7067 of 2026",
+       "coram": "Justice Shreeram Shirsat (vacation court)",
+       "date": "Decided 25 Dec 2026",
+       "headline": "Interim protection from arrest for Bigg Boss runner-up 'ScoutOP' in SC/ST Act case",
+       "kind": "Pending",
+       "text": "The vacation court told Navi Mumbai Police not to take coercive steps against him until 31 December over alleged casteist remarks on the show. He must attend the police station on 28 and 29 December.",
+       "tag": "Criminal Law / SC-ST Act",
+       "src": "https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-interim-protection-bigboss-scoutop-fir-564064",
+       "srcName": "LiveLaw"
+      }
+     ]
+    },
+    {
+     "court": "Calcutta",
+     "items": [
+      {
+       "caseName": "Rafiqul Alam @ Rafiqul Sk. & Ors. v. State of West Bengal",
+       "coram": "Justice Rajasekhar Mantha and Justice Anuj Singh",
+       "date": "Reported 25 Dec 2026",
+       "headline": "Court uses AI to reconstruct crime scene; life sentences of nine convicts upheld",
+       "kind": "Held",
+       "text": "As the investigating officer's sketch left out key details, the Bench rebuilt the crime scene with AI from the witnesses' oral evidence, treating it as demonstrative evidence. It upheld the life sentences from a Rampurhat fast track court but said the elderly convicts may apply for remission.",
+       "tag": "Criminal Law / Evidence",
+       "src": "https://www.barandbench.com/news/litigation/calcutta-high-court-uses-ai-to-reconstruct-crime-scene-in-murder-case",
+       "srcName": "Bar & Bench"
+      }
+     ]
+    },
+    {
+     "court": "Delhi",
+     "items": [
+      {
+       "caseName": "Rajesh Agarwal v. Delhi Development Authority & Anr",
+       "coram": "Justice Jasmeet Singh",
+       "date": "Reported 25 Dec 2026",
+       "headline": "DDA told not to let weddings disrupt sport at Siri Fort and Qutub Golf Course",
+       "kind": "Pending",
+       "text": "In interim directions, the Court said already-booked events may go ahead, but future events may be held only after sporting hours, in non-playing areas and after 8 PM, with cars kept off playing areas and debris cleared overnight. It also ordered washroom renovation and asked DDA for an affidavit in four weeks; next hearing 15 February 2027.",
+       "tag": "Public Spaces / Sports",
+       "src": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-restrains-dda-from-allowing-wedding-events-to-disrupt-sports-activities-at-siri-fort-qutub-golf-course-564063",
+       "srcName": "LiveLaw"
+      }
+     ]
+    },
+    {
+     "court": "Jammu & Kashmir and Ladakh",
+     "items": [
+      {
+       "caseName": "Mohammad Shafi Pinchoo v. Union of India",
+       "coram": "Justice Sanjeev Kumar and Justice Mohd. Yousuf Wani",
+       "date": "Reported 25 Dec 2026",
+       "headline": "Court to examine whether LG can frame rules under central Acts without President's authorisation",
+       "kind": "Pending",
+       "text": "Treating it as an important constitutional question, the Bench agreed to decide whether the Lieutenant Governor of J&K can frame rules under a central Act without specific authorisation under Article 239(1). It asked the Advocate General to assist on 17 February 2027.",
+       "tag": "Constitutional Law",
+       "src": "https://www.barandbench.com/news/litigation/jk-high-court-to-examine-lgs-power-to-frame-rules-without-presidential-authorisation-under-article-239",
+       "srcName": "Bar & Bench"
+      }
+     ]
+    },
+    {
+     "court": "Madhya Pradesh",
+     "items": [
+      {
+       "caseName": "C v. Union of India",
+       "citation": "2026 LiveLaw (MP) 497",
+       "caseNo": "WA-2625-2026",
+       "coram": "Justice Anand Pathak and Justice BP Sharma",
+       "date": "Reported 25 Dec 2026",
+       "headline": "Not disclosing a juvenile case is not suppression in Army recruitment; commission ordered",
+       "kind": "Held",
+       "text": "The Division Bench held that the Juvenile Justice Act's confidentiality and fresh-start principles mean a juvenile cannot be forced to reveal offence details, and Section 24 protects against disqualification. It allowed the appeal and directed that the appellant be granted commission from completion of basic training.",
+       "tag": "Service Law / Juvenile Justice",
+       "src": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-juvenile-not-compelled-to-disclose-details-of-offence-to-recruiting-authority-under-juvenile-justice-act-564024",
+       "srcName": "LiveLaw"
+      },
+      {
+       "caseName": "Ghanshyam Sharma v. Rashm Dwivedi",
+       "citation": "2026 LiveLaw (MP) 506",
+       "caseNo": "MP-5682-2024",
+       "coram": "Justice Ramkumar Choubey",
+       "date": "Reported 25 Dec 2026",
+       "headline": "Husband may produce secret recording of wife's call with her mother in divorce case",
+       "kind": "Held",
+       "text": "The Court held that privacy and admissibility are separate questions and a recording cannot be excluded only because it was made without consent; Section 122 of the Evidence Act did not apply as the call was not between spouses. It set aside the Family Court's order excluding the recording.",
+       "tag": "Family Law / Evidence",
+       "src": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-indian-evidence-act-puts-no-absolute-bar-on-admissibility-of-telephonic-conversation-recorded-without-knowledge-or-consent-of-parties-564021",
+       "srcName": "LiveLaw"
+      },
+      {
+       "caseName": "Miss Riya Tomar v. Union of India",
+       "citation": "2026 LiveLaw (MP) 505",
+       "caseNo": "WP-20058-2026",
+       "coram": "Justice GS Ahluwalia and Justice Anuradha Shukla",
+       "date": "Reported 25 Dec 2026",
+       "headline": "₹30,000 costs on JEE aspirant for unfounded allegations of score card manipulation",
+       "kind": "Held",
+       "text": "After NTA produced its records and its Director explained the security safeguards, the Bench dismissed the petition alleging manipulation of the score card. It said baseless attacks on premier agencies should be discouraged, limiting the remark to the facts of the case.",
+       "tag": "Education / Examinations",
+       "src": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhyapradesh-high-court-imposes-cost-on-student-for-levelign-unfounded-allegations-on-nta-or-nic-564023",
+       "srcName": "LiveLaw"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dc",
+   "num": "III",
+   "title": "District & Sessions Courts",
+   "short": "District Courts",
+   "tab": "District",
+   "pages": [
+    {
+     "title": "Reported rulings",
+     "note": "No district or sessions court ruling passed in this window was reported with a case title."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "LiveLaw High Courts Daily Highlights: December 25, 2026",
+   "url": "https://www.livelaw.in/high-court/high-courts-daily-highlights-december-25-2026-564082"
+  },
+  {
+   "title": "Bar & Bench: Calcutta High Court uses AI to reconstruct crime scene in murder case",
+   "url": "https://www.barandbench.com/news/litigation/calcutta-high-court-uses-ai-to-reconstruct-crime-scene-in-murder-case"
+  },
+  {
+   "title": "Bar & Bench: J&K High Court to examine LG's power to frame rules under Article 239",
+   "url": "https://www.barandbench.com/news/litigation/jk-high-court-to-examine-lgs-power-to-frame-rules-without-presidential-authorisation-under-article-239"
+  }
+ ]
+}
