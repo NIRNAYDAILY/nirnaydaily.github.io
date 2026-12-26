@@ -1,78 +1,24 @@
 {
  "edition": {
-  "dateLong": "Friday, 25 December 2026",
-  "dateShort": "25 Dec 2026",
-  "window": "Orders and decisions passed or reported between 10:00 AM IST on 24 December 2026 and 10:00 AM IST on 25 December 2026"
+  "dateLong": "Saturday, 26 December 2026",
+  "dateShort": "26 Dec 2026",
+  "window": "Orders and decisions passed or reported between 10:00 AM IST on 25 December 2026 and 10:00 AM IST on 26 December 2026"
  },
  "items": [
   {
-   "tribunal": "NCLAT",
+   "tribunal": "CESTAT",
    "bench": "Chennai",
-   "caseName": "Jasmine Varghese v. Tata Capital Limited & C.A. Jasin Jose",
-   "caseNo": "Company Appeal (AT) (CH) (Insolvency) Nos. 338, 340, 341 and 342 of 2025",
-   "coram": "Justice N. Seshasayee (Judicial Member) and Jatindranath Swain (Technical Member)",
-   "date": "Reported 24 Dec 2026",
-   "headline": "Insolvency admissions against four personal guarantors set aside over judgment allegedly uploaded before final hearing",
+   "caseName": "Suhasini Rajaram (Sneha) v. Commissioner of GST and Central Excise, Chennai South Commissionerate",
+   "citation": "2026 LLBiz CESTAT(CHE) 718",
+   "caseNo": "Service Tax Appeal No. 40795 of 2016",
+   "coram": "Ajayan T.V. (Judicial Member) and Vasa Seshagiri Rao (Technical Member)",
+   "date": "Reported 25 Dec 2026",
+   "headline": "₹31.78 lakh service tax demand on actress Sneha's brand endorsements set aside",
    "kind": "Held",
-   "text": "The appellants said the NCLT had uploaded its judgment before the final hearing, and the respondents did not specifically deny this. Finding that the guarantors of Simtel Trading Corporation may not have had a fair hearing, the Appellate Tribunal remanded the matters to the NCLT for a fresh hearing.",
-   "tag": "Insolvency (IBC)",
-   "src": "https://www.livelawbiz.com/ibc/nclat-sets-aside-insolvency-orders-after-nclt-allegedly-uploads-judgment-before-final-hearing-563977",
+   "text": "The Tribunal held that celebrity endorsements were not taxable as Business Auxiliary Services before 1 July 2010, when Brand Promotion Service became a separate taxable category, and that the later amendment could not apply retrospectively. It also rejected the demand on TV and event receipts because the Department had not shown whose goods were being promoted, and held the extended limitation period could not be invoked, setting aside the interest and the Section 78 penalty.",
+   "tag": "Service Tax",
+   "src": "https://www.livelawbiz.com/custom-excise-service-tax/celebrity-endorsements-not-taxable-as-business-auxiliary-services-before-july-1-2010-564035",
    "srcName": "LiveLaw Biz"
-  },
-  {
-   "tribunal": "NCLT",
-   "bench": "Hyderabad",
-   "caseName": "M/s Chemino Pharma Limited v. M/s Matra Kaushal Enterprise Limited",
-   "caseNo": "CP (IB) No. 207/7/HDB/2025",
-   "coram": "Rajeev Bhardwaj (Judicial Member) and Sanjay Puri (Technical Member)",
-   "date": "Reported 24 Dec 2026",
-   "headline": "Section 7 plea rejected as collusive attempt to turn operational dues into a financial loan",
-   "kind": "Held",
-   "text": "The Tribunal found the claimed debt was an arrangement to convert operational dues into a financial loan to trigger insolvency, not a genuine resolution effort. It rejected the application and told the Registry to issue show-cause notices to both parties under Section 65 of the IBC.",
-   "tag": "Insolvency (IBC)",
-   "src": "https://www.livelawbiz.com/nclt/nclt-rejects-insolvency-plea-after-finding-collusive-arrangement-to-convert-operational-debt-into-financial-debt-to-trigger-cirp-563978",
-   "srcName": "LiveLaw Biz"
-  },
-  {
-   "tribunal": "ITAT",
-   "bench": "Mumbai",
-   "caseName": "Tata Sons v. DCIT",
-   "coram": "Amit Shukla (Judicial Member) and Makarand Vasant Mahadeokar (Accountant Member)",
-   "date": "Reported 24 Dec 2026",
-   "headline": "₹12,057 crore additions to Tata Sons' income deleted",
-   "kind": "Held",
-   "text": "The Tribunal held that the department could not refuse the set-off of accumulated business losses at the Section 143(1) processing stage merely because dividends were treated as income from other sources. It left the merits of the set-off open and directed the Assessing Officer to delete the adjustments and recompute income and interest.",
-   "tag": "Income Tax",
-   "src": "https://www.barandbench.com/news/litigation/itat-sets-aside-12057-crore-additions-to-tata-sons-income-over-dividend-tax-dispute",
-   "srcName": "Bar & Bench"
-  },
-  {
-   "tribunal": "ITAT",
-   "bench": "Mumbai",
-   "caseName": "GE Vernova International LLC v. Assistant Commissioner of Income Tax",
-   "coram": "Amit Shukla (Judicial Member) and Ratna Dasgupta (Accountant Member)",
-   "date": "Reported 24 Dec 2026",
-   "headline": "Training staff in leadership, communication or Excel is not necessarily 'transfer of technology' under India-US DTAA",
-   "kind": "Held",
-   "text": "The Tribunal found the tax authorities had not shown that the training programmes enabled recipients to apply a technology on their own. It deleted additions of about ₹1.21 crore in training fees for assessment years 2011-12, 2014-15 and 2015-16.",
-   "tag": "International Tax",
-   "src": "https://www.barandbench.com/news/litigation/teaching-employees-to-use-ms-excel-does-not-necessarily-amount-to-transfer-of-technology-itat",
-   "srcName": "Bar & Bench"
-  },
-  {
-   "tribunal": "APTEL",
-   "bench": "New Delhi",
-   "caseName": "Adani Power Ltd. v. Rajasthan ERC",
-   "citation": "2026 SCC OnLine APTEL 128",
-   "caseNo": "Appeal Nos. 522 of 2023 and 333 of 2024",
-   "coram": "Seema Gupta (Officiating Chairperson) and Virender Bhat (Judicial Member)",
-   "date": "Reported 24 Dec 2026",
-   "headline": "Carrying cost on Change in Law events payable at PPA's late-payment rate, compounded monthly",
-   "kind": "Held",
-   "text": "Allowing both appeals, the Tribunal held that RERC went beyond the limited remand by denying carrying cost for want of borrowing proof and by applying the 2022 LPS Rules from 3 June 2022. It sent the matters back to RERC to compute the amounts within six weeks.",
-   "tag": "Electricity Law",
-   "src": "https://scconline.com/blog/post/2026/12/24/aptel-adani-power-carrying-cost-lps-rate-monthly-compounding-limited-remand-rerc",
-   "srcName": "SCC Online"
   }
  ]
 }

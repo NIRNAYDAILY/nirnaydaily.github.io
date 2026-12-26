@@ -1,8 +1,13 @@
 {
- "ran": "2026-12-26T04:40+05:30",
+ "ran": "2026-12-26T10:37+05:30",
  "processed": [
+  "booklet_2026-12-26.json: careers booklet 2026-12-26",
+  "digest_2026-12-26.json: judgments & orders 26 Dec 2026: 12 items",
+  "news_2026-12-26-am.json: legal news 2026-12-26-am: 3 items",
+  "pool_2026-12-26.json: careers portal: 8 listings (0 closed removed)",
   "sc_2026-12-17-auto.json: supreme court full texts: 0 added, 12 could not be verified",
-  "sc_2026-12-18-auto.json: supreme court full texts: 0 added, 13 could not be verified"
+  "sc_2026-12-18-auto.json: supreme court full texts: 0 added, 13 could not be verified",
+  "tribunals_2026-12-26.json: tribunals 26 Dec 2026: 1 items"
  ],
  "errors": [],
  "notes": [

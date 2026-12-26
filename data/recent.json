@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-26T04:40+05:30",
+ "updated": "2026-12-26T10:37+05:30",
  "news": [
+  {
+   "edition": "2026-12-26-am",
+   "headline": "GST Appellate Tribunal invites applications for 15 Judicial Member posts; last date 30 December",
+   "src": "https://www.livelaw.in/job-updates/judicial-member-vacancy-at-goods-and-services-tax-appellate-tribunal-gstat-564030"
+  },
+  {
+   "edition": "2026-12-26-am",
+   "headline": "Tapi district in Gujarat seeks four Additional Public Prosecutors; apply by 30 December",
+   "src": "https://www.livelaw.in/job-updates/additional-public-prosecutors-vacancy-at-tapi-district-gujarat-564033"
+  },
+  {
+   "edition": "2026-12-26-am",
+   "headline": "Boudh District Legal Services Authority in Odisha invites applications for Para Legal Volunteers; last date 31 December",
+   "src": "https://livelaw.in/job-updates/para-legal-volunteers-plvsnyaya-adhikar-mitra-vacancy-at-district-legal-services-authority-boudh-564096"
+  },
   {
    "edition": "2026-12-25-am",
    "headline": "Justices Girish Kathpalia and Manoj Jain retire from Delhi High Court; Justice Kathpalia criticises collegium in farewell",
@@ -435,19 +450,14 @@
    "edition": "2026-12-01-am",
    "headline": "MP Legal Services Authority and State police begin 40-hour community mediation training",
    "src": "https://www.livelaw.in/news-updates/madhya-pradesh-slsa-organises-40-hour-community-mediation-training-programme-560610"
-  },
-  {
-   "edition": "2026-11-30-am",
-   "headline": "Constitution (132nd Amendment) Bill and Delimitation (Second) Bill listed for introduction in Lok Sabha on 30 November",
-   "src": "https://www.livelaw.in/top-stories/constitution-132nd-amendment-bill-delimitation-second-bill-2026-to-be-introduced-in-lok-sabha-tomorrow-560482"
-  },
-  {
-   "edition": "2026-11-30-am",
-   "headline": "Jammu and Kashmir notifies establishment of its National Law University, with headquarters in Budgam and a campus at Jammu",
-   "src": "https://www.barandbench.com/news/jammu-kashmir-issues-notification-establishing-national-law-university-with-campus-at-jammu"
   }
  ],
  "tribunals": [
+  {
+   "edition": "26 Dec 2026",
+   "caseName": "Suhasini Rajaram (Sneha) v. Commissioner of GST and Central Excise, Chennai South Commissionerate",
+   "src": "https://www.livelawbiz.com/custom-excise-service-tax/celebrity-endorsements-not-taxable-as-business-auxiliary-services-before-july-1-2010-564035"
+  },
   {
    "edition": "25 Dec 2026",
    "caseName": "Jasmine Varghese v. Tata Capital Limited & C.A. Jasin Jose",
@@ -655,10 +665,10 @@
   }
  ],
  "latest": {
-  "digest": "25 Dec 2026",
-  "tribunals": "25 Dec 2026",
-  "news": "2026-12-25-am",
-  "careersBooklet": "2026-12-05",
-  "careersPool": "2026-12-05"
+  "digest": "26 Dec 2026",
+  "tribunals": "26 Dec 2026",
+  "news": "2026-12-26-am",
+  "careersBooklet": "2026-12-26",
+  "careersPool": "2026-12-26"
  }
 }

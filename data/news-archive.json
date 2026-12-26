@@ -1,6 +1,112 @@
 [
  {
   "edition": {
+   "edition_id": "2026-12-25-am",
+   "iso": "2026-12-25",
+   "slot": "10 AM",
+   "dateShort": "25 Dec 2026",
+   "dateLong": "Friday, 25 December 2026 · Morning edition",
+   "window": "News from 10:00 AM IST, 24 December to 10:00 AM IST, 25 December 2026"
+  },
+  "items": [
+   {
+    "cat": "Judiciary",
+    "region": "Delhi",
+    "body": "Delhi High Court",
+    "headline": "Justices Girish Kathpalia and Manoj Jain retire from Delhi High Court; Justice Kathpalia criticises collegium in farewell",
+    "text": "Both judges, who came from the Delhi Higher Judicial Service and had served as Registrar General, retired on 24 December 2026. In his farewell address, Justice Kathpalia said the collegium system is opaque and arbitrary and had superseded him twice, costing him his seniority.",
+    "why": "The retirements reduce the Delhi High Court's working strength, and the remarks add to the debate on how judges are chosen.",
+    "date": "24 Dec 2026",
+    "src": "https://www.barandbench.com/news/justices-girish-kathpalia-and-manoj-jain-retire-from-delhi-high-court",
+    "srcName": "Bar & Bench",
+    "i18n": {
+     "hi": {
+      "body": "दिल्ली उच्च न्यायालय",
+      "headline": "Justice Girish Kathpalia और Justice Manoj Jain दिल्ली उच्च न्यायालय से सेवानिवृत्त; विदाई में Justice Kathpalia ने कॉलेजियम की आलोचना की",
+      "text": "दोनों न्यायाधीश दिल्ली उच्चतर न्यायिक सेवा से आए थे और रजिस्ट्रार जनरल रह चुके थे; वे 24 दिसंबर 2026 को सेवानिवृत्त हुए। विदाई भाषण में Justice Kathpalia ने कहा कि कॉलेजियम व्यवस्था अपारदर्शी और मनमानी है और उन्हें दो बार पीछे छोड़ा गया, जिससे उनकी वरिष्ठता गई।",
+      "why": "इन सेवानिवृत्तियों से दिल्ली उच्च न्यायालय में कार्यरत न्यायाधीशों की संख्या घटती है, और इन टिप्पणियों से न्यायाधीशों के चयन पर बहस तेज़ होती है।"
+     },
+     "mr": {
+      "body": "दिल्ली उच्च न्यायालय",
+      "headline": "Justice Girish Kathpalia व Justice Manoj Jain दिल्ली उच्च न्यायालयातून निवृत्त; निरोप समारंभात Justice Kathpalia यांची कॉलेजियमवर टीका",
+      "text": "दोन्ही न्यायमूर्ती दिल्ली उच्च न्यायिक सेवेतून आले होते आणि रजिस्ट्रार जनरल राहिले होते; ते 24 डिसेंबर 2026 रोजी निवृत्त झाले. निरोपाच्या भाषणात Justice Kathpalia म्हणाले की कॉलेजियम पद्धत अपारदर्शक व मनमानी आहे आणि त्यांना दोनदा डावलले गेल्याने त्यांची ज्येष्ठता गेली.",
+      "why": "या निवृत्तीमुळे दिल्ली उच्च न्यायालयातील कार्यरत न्यायमूर्तींची संख्या कमी होते, आणि या विधानांमुळे न्यायमूर्ती निवडीवरील चर्चा वाढते."
+     }
+    }
+   },
+   {
+    "cat": "Bar & Bar Councils",
+    "region": "Gujarat",
+    "body": "Gujarat High Court",
+    "headline": "Gujarat High Court designates six lawyers as Senior Advocates",
+    "text": "The High Court conferred the senior gown on Pitamber Ramesh Abhichandani, Premal Rajnikant Joshi, Manish Jitendra Shah, Dipan Akhilbhai Desai, Sharvil Pradip Majmudar and Hardik Ashokkumar Dave. It had invited applications in July and received 22 before inviting objections.",
+    "date": "24 Dec 2026",
+    "src": "https://www.barandbench.com/news/gujarat-high-court-designates-six-lawyers-as-senior-advocates",
+    "srcName": "Bar & Bench",
+    "i18n": {
+     "hi": {
+      "body": "गुजरात उच्च न्यायालय",
+      "headline": "गुजरात उच्च न्यायालय ने छह वकीलों को वरिष्ठ अधिवक्ता नामित किया",
+      "text": "उच्च न्यायालय ने Pitamber Ramesh Abhichandani, Premal Rajnikant Joshi, Manish Jitendra Shah, Dipan Akhilbhai Desai, Sharvil Pradip Majmudar और Hardik Ashokkumar Dave को वरिष्ठ अधिवक्ता का दर्जा दिया। न्यायालय ने जुलाई में आवेदन मांगे थे, 22 आवेदन आए और फिर आपत्तियां मंगाई गईं।"
+     },
+     "mr": {
+      "body": "गुजरात उच्च न्यायालय",
+      "headline": "गुजरात उच्च न्यायालयाकडून सहा वकिलांना ज्येष्ठ वकील पद",
+      "text": "उच्च न्यायालयाने Pitamber Ramesh Abhichandani, Premal Rajnikant Joshi, Manish Jitendra Shah, Dipan Akhilbhai Desai, Sharvil Pradip Majmudar आणि Hardik Ashokkumar Dave यांना ज्येष्ठ वकील म्हणून नियुक्त केले. न्यायालयाने जुलैमध्ये अर्ज मागवले होते, 22 अर्ज आले आणि नंतर हरकती मागवल्या गेल्या."
+     }
+    }
+   },
+   {
+    "cat": "Legislature",
+    "region": "All India",
+    "body": "Lok Sabha",
+    "headline": "Lok Sabha passes CGST (Amendment) Bill, 2026, which drops GST officers' arrest power",
+    "text": "The Bill, introduced on 21 December, was passed by the Lok Sabha on 24 December 2026. It removes the power to arrest for specified GST offences, raises the money thresholds for imprisonment and replaces some jail-and-fine penalties with civil penalties. It also allows input tax credit on outdoor catering and life and health insurance, and bars notices for amounts below ₹10,000.",
+    "why": "The Bill now needs Rajya Sabha approval before it can become law.",
+    "date": "24 Dec 2026",
+    "src": "https://prsindia.org/billtrack/the-central-goods-and-services-tax-amendment-bill-2026",
+    "srcName": "PRS Legislative Research",
+    "i18n": {
+     "hi": {
+      "body": "लोकसभा",
+      "headline": "लोकसभा ने CGST (संशोधन) विधेयक, 2026 पारित किया; GST अधिकारियों की गिरफ़्तारी की शक्ति हटेगी",
+      "text": "21 दिसंबर को पेश यह विधेयक 24 दिसंबर 2026 को लोकसभा में पारित हुआ। यह निर्दिष्ट GST अपराधों में गिरफ़्तारी की शक्ति हटाता है, कारावास के लिए राशि की सीमा बढ़ाता है और कुछ जेल-व-जुर्माने वाले दंडों की जगह सिविल दंड लाता है। यह आउटडोर कैटरिंग तथा जीवन और स्वास्थ्य बीमा पर इनपुट टैक्स क्रेडिट की अनुमति देता है और ₹10,000 से कम राशि के नोटिस पर रोक लगाता है।",
+      "why": "कानून बनने से पहले विधेयक को अब राज्यसभा की मंज़ूरी चाहिए।"
+     },
+     "mr": {
+      "body": "लोकसभा",
+      "headline": "लोकसभेत CGST (सुधारणा) विधेयक, 2026 मंजूर; GST अधिकाऱ्यांचा अटकेचा अधिकार रद्द होणार",
+      "text": "21 डिसेंबर रोजी मांडलेले हे विधेयक 24 डिसेंबर 2026 रोजी लोकसभेत मंजूर झाले. ते ठरावीक GST गुन्ह्यांतील अटकेचा अधिकार काढून टाकते, तुरुंगवासासाठीची रकमेची मर्यादा वाढवते आणि काही तुरुंगवास-व-दंडाच्या शिक्षांऐवजी दिवाणी दंड आणते. आउटडोर केटरिंग तसेच जीवन व आरोग्य विम्यावर इनपुट टॅक्स क्रेडिट मिळेल आणि ₹10,000 पेक्षा कमी रकमेसाठी नोटीस काढता येणार नाही.",
+      "why": "कायदा होण्यापूर्वी या विधेयकाला आता राज्यसभेची मंजुरी लागेल."
+     }
+    }
+   },
+   {
+    "cat": "Executive & Government",
+    "region": "All India",
+    "body": "EPFO",
+    "headline": "EPFO extends VISHWAS Scheme, 2026 by six months to 28 June 2027",
+    "text": "By a circular dated 23 December 2026, the Employees' Provident Fund Organisation gave eligible establishments six more months to settle pending cases on damages under Section 14B of the EPF & MP Act, 1952. Field offices have been told to follow up with establishments that have pending litigation and to clear pending applications quickly.",
+    "date": "25 Dec 2026",
+    "src": "https://www.scconline.com/blog/post/2026/12/25/epfo-vishwas-scheme-2026-extension-june-2027/",
+    "srcName": "SCC Online",
+    "i18n": {
+     "hi": {
+      "body": "EPFO",
+      "headline": "EPFO ने VISHWAS योजना, 2026 को छह महीने बढ़ाकर 28 जून 2027 तक किया",
+      "text": "23 दिसंबर 2026 के परिपत्र से कर्मचारी भविष्य निधि संगठन ने पात्र प्रतिष्ठानों को EPF & MP Act, 1952 की धारा 14B के तहत हर्जाने के लंबित मामले निपटाने के लिए छह महीने और दिए। क्षेत्रीय कार्यालयों से कहा गया है कि लंबित मुक़दमों वाले प्रतिष्ठानों से संपर्क करें और लंबित आवेदन जल्दी निपटाएं।"
+     },
+     "mr": {
+      "body": "EPFO",
+      "headline": "EPFO कडून VISHWAS योजना, 2026 ला सहा महिन्यांची मुदतवाढ; आता 28 जून 2027 पर्यंत",
+      "text": "23 डिसेंबर 2026 च्या परिपत्रकाद्वारे कर्मचारी भविष्य निर्वाह निधी संघटनेने पात्र आस्थापनांना EPF & MP Act, 1952 च्या कलम 14B अंतर्गत नुकसानभरपाईची प्रलंबित प्रकरणे मिटवण्यासाठी आणखी सहा महिने दिले. प्रलंबित खटले असलेल्या आस्थापनांशी पाठपुरावा करावा आणि प्रलंबित अर्ज लवकर निकाली काढावेत, असे क्षेत्रीय कार्यालयांना सांगितले आहे."
+     }
+    }
+   }
+  ]
+ },
+ {
+  "edition": {
    "edition_id": "2026-12-24-am",
    "iso": "2026-12-24",
    "slot": "10 AM",
