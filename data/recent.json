@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-27T03:52+05:30",
+ "updated": "2026-12-27T10:33+05:30",
  "news": [
+  {
+   "edition": "2026-12-27-am",
+   "headline": "UPPSC invites applications for 365 Civil Judge (Junior Division) posts; last date 28 December",
+   "src": "https://www.livelaw.in/job-updates/up-judicial-service-civil-judge-junior-division-examination-2026-564156"
+  },
+  {
+   "edition": "2026-12-27-am",
+   "headline": "Bangalore Metro invites applications for three senior law posts; apply online by 5 January 2027",
+   "src": "https://www.livelaw.in/job-updates/multiple-vacancies-at-bangalore-metro-rail-corporation-limited-564157"
+  },
+  {
+   "edition": "2026-12-27-am",
+   "headline": "Bureau of Civil Aviation Security seeks a Law Officer on deputation; last date 28 December",
+   "src": "https://www.livelaw.in/job-updates/law-officer-vacancy-at-bureau-of-civil-aviation-security-564155"
+  },
+  {
+   "edition": "2026-12-27-am",
+   "headline": "Amravati Divisional Commissioner's office invites applications for a contractual Law Officer; last date 31 December",
+   "src": "https://www.livelaw.in/job-updates/law-officer-contractual-vacancy-at-divisional-commissioners-office-amravati-564099"
+  },
   {
    "edition": "2026-12-26-am",
    "headline": "GST Appellate Tribunal invites applications for 15 Judicial Member posts; last date 30 December",
@@ -410,49 +430,39 @@
    "edition": "2026-12-02-am",
    "headline": "Madhya Pradesh High Court order ends with a chatbot-style question, suggesting AI was used to draft it",
    "src": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-indicates-use-of-ai-to-draft-order-560833"
-  },
-  {
-   "edition": "2026-12-01-am",
-   "headline": "Supreme Court asks High Courts to make sure judgments and orders are uploaded on time",
-   "src": "https://www.livelaw.in/supreme-court/supreme-court-urges-high-courts-to-ensure-timely-uploading-of-judgmentsorders-560555"
-  },
-  {
-   "edition": "2026-12-01-am",
-   "headline": "Punjab and Haryana High Court says lack of space is 'severely curtailing' its work, asks Centre to approve expansion plan",
-   "src": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-urges-centre-to-approve-holistic-plan-for-high-court-infrastructure-560492"
-  },
-  {
-   "edition": "2026-12-01-am",
-   "headline": "Former Calcutta High Court judge and BJP MP Abhijit Gangopadhyay dies at 64",
-   "src": "https://www.livelaw.in/top-stories/bjp-mp-former-calcutta-hc-judge-abhijit-gangopadhyay-passes-away-560689"
-  },
-  {
-   "edition": "2026-12-01-am",
-   "headline": "Constitution (132nd Amendment), Delimitation (Second) and UT Laws Bills introduced in Lok Sabha; vote on Amendment Bill set for 1 December",
-   "src": "https://lawbeat.in/top-stories/amit-shah-rejects-gerrymandering-charge-says-50-lok-sabha-seat-increase-was-opposition-demand-1656599"
-  },
-  {
-   "edition": "2026-12-01-am",
-   "headline": "NLU Tripura launches Nyaya Sangam 2.0 to spread constitutional literacy in villages",
-   "src": "https://www.scconline.com/blog/post/2026/11/30/nyaya-sangam-2-0-nlu-tripura-constitution-villages/"
-  },
-  {
-   "edition": "2026-12-01-am",
-   "headline": "Supreme Court refuses to stay Home Ministry orders requiring all six stanzas of Vande Mataram at State events",
-   "src": "https://www.barandbench.com/news/supreme-court-declines-to-stay-centres-memo-on-compulsory-singing-of-full-version-of-vande-mataram"
-  },
-  {
-   "edition": "2026-12-01-am",
-   "headline": "Digital arrest scams: banks must release frozen money to victims within 48 hours of a refund order, says Supreme Court",
-   "src": "https://www.barandbench.com/news/digital-arrest-scams-supreme-court-says-banks-should-release-frozen-funds-to-victims-within-48-hours-of-refund-orders"
-  },
-  {
-   "edition": "2026-12-01-am",
-   "headline": "MP Legal Services Authority and State police begin 40-hour community mediation training",
-   "src": "https://www.livelaw.in/news-updates/madhya-pradesh-slsa-organises-40-hour-community-mediation-training-programme-560610"
   }
  ],
  "tribunals": [
+  {
+   "edition": "27 Dec 2026",
+   "caseName": "34912-H Sqn Ldr Saharsh Sandesh v. Union of India and Ors.",
+   "src": "https://www.livelaw.in/news-updates/armed-forces-tribunal-denies-bail-to-iaf-squadron-leader-convicted-for-disobeying-orders-during-operation-sindoor-564117"
+  },
+  {
+   "edition": "27 Dec 2026",
+   "caseName": "Sanjeev Chaddha & Ors v. State Bank of India & Ors.",
+   "src": "https://www.livelawbiz.com/ibc/jet-airways-liquidation-nclat-directs-sbi-to-disburse-32265-crore-to-six-banks-564119"
+  },
+  {
+   "edition": "27 Dec 2026",
+   "caseName": "BAA Television Network Private Limited v. CMYK Printech Limited",
+   "src": "https://www.livelawbiz.com/ibc/nclat-upholds-rejection-of-baa-televisions-insolvency-plea-against-the-pioneer-publisher-564134"
+  },
+  {
+   "edition": "27 Dec 2026",
+   "caseName": "Bosch Home Comfort India Limited v. Anoopama Shah & Ors.",
+   "src": "https://www.livelawbiz.com/company-law/nclat/enhanced-kyc-verification-required-before-issuing-duplicate-share-certificates-nclat-finds-rta-negligent-564126"
+  },
+  {
+   "edition": "27 Dec 2026",
+   "caseName": "Niramaya Hospitals Private Limited",
+   "src": "https://www.livelawbiz.com/nclt/nclt-mumbai-admits-niramaya-hospitals-into-cirp-despite-pending-sarfaesi-auction-cites-public-interest-in-continuity-of-healthcare-services-564100"
+  },
+  {
+   "edition": "27 Dec 2026",
+   "caseName": "D. Kothai v. Commissioner of Central Excise and Service Tax",
+   "src": "https://www.livelawbiz.com/custom-excise-service-tax/rent-from-hotel-buildings-including-dining-halls-and-kitchens-exempt-from-service-tax-564130"
+  },
   {
    "edition": "26 Dec 2026",
    "caseName": "Suhasini Rajaram (Sneha) v. Commissioner of GST and Central Excise, Chennai South Commissionerate",
@@ -587,87 +597,12 @@
    "edition": "21 Dec 2026",
    "caseName": "GROWW Invest Tech Pvt Ltd & Anr v. Ranajana Priya",
    "src": "https://livelaw.in/consumer-cases/karnataka-state-commission-stays-consumer-forum-order-directing-groww-to-pay-woman-investor-563445"
-  },
-  {
-   "edition": "8 Dec 2026",
-   "caseName": "Amrish Navinchandra Gandhi, Resolution Professional of Silver-East Infrastructure Private Limited v. Silver-East Infrastructure Private Limited",
-   "src": "https://www.livelawbiz.com/nclt/nclt-approves-rs-6-crore-plan-for-silver-east-infrastructure-against-rs-371781-crore-claims-561456"
-  },
-  {
-   "edition": "8 Dec 2026",
-   "caseName": "Prasaditya ARC Limited v. Arainfra Projects Private Limited",
-   "src": "https://www.livelawbiz.com/nclt/pending-nclat-appeal-does-not-stay-liquidation-nclt-orders-liquidation-of-megi-agro-chem-561523"
-  },
-  {
-   "edition": "8 Dec 2026",
-   "caseName": "Ravindra Madala v. 3RDFLIX Visual Effects Pvt Ltd",
-   "src": "https://www.livelawbiz.com/nclt/debtor-that-helps-build-creditors-case-but-does-not-contest-it-is-not-a-genuine-adversary-nclt-hyderabad-561545"
-  },
-  {
-   "edition": "8 Dec 2026",
-   "caseName": "Rottex Mercantile Private Limited v. Ewyndotha Infra Ventures Private Limited",
-   "src": "https://www.livelawbiz.com/nclt/creditors-cannot-be-compelled-to-accept-the-equity-shares-nclt-bengaluru-561511"
-  },
-  {
-   "edition": "8 Dec 2026",
-   "caseName": "Prof. Dr. Satish Chandra v. United Breweries Limited & Anr.",
-   "src": "https://www.livelawbiz.com/nclt/nclt-deletes-united-breweries-from-share-dispute-finds-original-company-became-ubhl-561533"
-  },
-  {
-   "edition": "8 Dec 2026",
-   "caseName": "Veeraiah Annadurai v. Aurz Pharmaceuticals Private Limited & Ors.",
-   "src": "https://www.livelawbiz.com/company-law/nclt/interim-relief-must-aid-final-relief-cannot-replace-it-nclt-bengaluru-561531"
-  },
-  {
-   "edition": "8 Dec 2026",
-   "caseName": "Jeneferson Dkhar v. Mr. Avishek Gupta and Ors",
-   "src": "https://www.livelawbiz.com/nclt/national-company-law-tribunal-guwahati-contractual-safeguards-alone-do-not-make-lender-related-party-561512"
-  },
-  {
-   "edition": "8 Dec 2026",
-   "caseName": "LG Electronics India Limited v. Commissioner of Central Tax, Pune-I",
-   "src": "https://www.livelawbiz.com/gst-vat-cst/buyer-cannot-seek-refund-by-asking-authority-to-reassess-suppliers-tax-liability-gstat-pune-561504"
-  },
-  {
-   "edition": "8 Dec 2026",
-   "caseName": "Swarna Constructions",
-   "src": "https://www.taxscan.in/gst/suppliers-retrospective-gst-registration-cancellation-cannot-be-introduced-as-fresh-ground-for-itc-denial-at-appellate-stage-gstat-read-order"
-  },
-  {
-   "edition": "8 Dec 2026",
-   "caseName": "SMM Infratech Private Limited v. Principal Commissioner, CGST & Central Excise, Lucknow",
-   "src": "https://www.livelawbiz.com/custom-excise-service-tax/revenue-cannot-enrich-itself-cestat-allahabad-says-service-tax-cannot-be-demanded-twice-on-same-transaction-561516"
-  },
-  {
-   "edition": "8 Dec 2026",
-   "caseName": "M/s Bajaj Energy (P) Ltd. v. Commissioner of Central Excise & CGST, Lucknow",
-   "src": "https://www.livelawbiz.com/excise/cestat/cestat-refers-bajaj-energys-claim-for-interest-on-excise-duty-deposits-to-larger-bench-561463"
-  },
-  {
-   "edition": "8 Dec 2026",
-   "caseName": "Indus Towers",
-   "src": "https://www.taxscan.in/income-tax/depreciation-on-passive-infrastructure-assets-received-under-court-approved-demerger-scheme-allowable-itat-rejects-revenues-appeals-against-indus-towers"
-  },
-  {
-   "edition": "8 Dec 2026",
-   "caseName": "Shiva Mishra",
-   "src": "https://www.taxscan.in/income-tax/no-specific-doubt-against-cash-receipts-no-ad-hoc-s-68-addition-itat-deletes-10-lakh-under-income-tax-act-read-order"
-  },
-  {
-   "edition": "8 Dec 2026",
-   "caseName": "Vartika Singhal v. Gurukripa Buildhome Private Limited",
-   "src": "https://www.livelawbiz.com/rera/builders-demand-letters-cannot-justify-treating-buyer-as-defaulter-in-stalled-project-rajasthan-rera-561503"
-  },
-  {
-   "edition": "8 Dec 2026",
-   "caseName": "Ajit Makhijani v. AOS Developments LLP & Others",
-   "src": "https://www.livelawbiz.com/rera/non-disclosure-of-pending-litigation-doesnt-warrant-project-registration-revocation-maharashtra-rera-561506"
   }
  ],
  "latest": {
-  "digest": "26 Dec 2026",
-  "tribunals": "26 Dec 2026",
-  "news": "2026-12-26-am",
+  "digest": "27 Dec 2026",
+  "tribunals": "27 Dec 2026",
+  "news": "2026-12-27-am",
   "careersBooklet": "2026-12-26",
   "careersPool": "2026-12-26"
  }

@@ -1,42 +1,42 @@
 {
  "edition": {
-  "vol": "Vol. I · No. 49",
+  "vol": "Vol. I · No. 50",
   "badge": "",
-  "dateLong": "Saturday, 26 December 2026",
-  "dateShort": "26 Dec 2026",
-  "window": "Judgments and orders passed between 10:00 AM IST on 25 December 2026 and 10:00 AM IST on 26 December 2026",
+  "dateLong": "Sunday, 27 December 2026",
+  "dateShort": "27 Dec 2026",
+  "window": "Judgments and orders passed between 10:00 AM IST on 26 December 2026 and 10:00 AM IST on 27 December 2026",
   "next": "Next edition: tomorrow at 10:00 AM IST"
  },
  "highlights": [
   {
-   "court": "High Court of Bombay",
-   "caseName": "Case title not yet reported",
-   "text": "Full Bench: married woman facing cruelty can end pregnancy without a divorce decree",
-   "ref": "hc:Bombay"
-  },
-  {
    "court": "High Court of Allahabad",
-   "caseName": "Narottam Singh v. State of U.P. and 2 Others",
-   "text": "'No work, no pay' cannot deny back wages after conviction is set aside",
+   "caseName": "Roshan Ahmad v. State of U.P. and Others",
+   "text": "Survival of the UP Gangsters Act after the Supreme Court's 'stillborn' ruling referred to a Larger Bench",
    "ref": "hc:Allahabad"
   },
   {
-   "court": "High Court of Madhya Pradesh",
-   "caseName": "C v. Union of India",
-   "text": "Juvenile case need not be disclosed in Army recruitment; commission ordered",
-   "ref": "hc:Madhya Pradesh"
+   "court": "High Court of Bombay",
+   "caseName": "XYZ v. State of Maharashtra & Ors.",
+   "text": "Full Bench: doctors cannot demand a court order for a lawful abortion; 'motherhood as gift' remark reflects patriarchy",
+   "ref": "hc:Bombay"
   },
   {
-   "court": "High Court of Calcutta",
-   "caseName": "Rafiqul Alam @ Rafiqul Sk. & Ors. v. State of West Bengal",
-   "text": "AI used to reconstruct crime scene; life sentences upheld",
-   "ref": "hc:Calcutta"
+   "court": "High Court of Karnataka",
+   "caseName": "Sri. Arun Ullal v. State of Karnataka",
+   "text": "Speech urging Hindus to use Hindu-owned schools and halls is not hate speech under Section 196 BNS",
+   "ref": "hc:Karnataka"
   },
   {
-   "court": "High Court of Jammu & Kashmir and Ladakh",
-   "caseName": "Mohammad Shafi Pinchoo v. Union of India",
-   "text": "Can the LG frame rules without the President's authorisation? Court to decide",
-   "ref": "hc:Jammu & Kashmir and Ladakh"
+   "court": "High Court of Delhi",
+   "caseName": "Sukash Chadrashekhar v. Union of India & Ors.",
+   "text": "No interim takedown of Netflix documentary on Sukesh Chandrashekhar",
+   "ref": "hc:Delhi"
+  },
+  {
+   "court": "High Court of Madras",
+   "caseName": "The Assistant General Manager, United India Insurance Co. Ltd. and Others v. G. Chandrakanthan",
+   "text": "Termination for missed targets is not a penalty; pension cannot be forfeited",
+   "ref": "hc:Madras"
   }
  ],
  "chapters": [
@@ -123,49 +123,16 @@
      "court": "Allahabad",
      "items": [
       {
-       "caseName": "Narottam Singh v. State of U.P. and 2 Others",
-       "citation": "2026 LiveLaw (AB) 1075",
-       "coram": "Justice Saumitra Dayal Singh and Justice Indrajeet Shukla",
-       "date": "Reported 25 Dec 2026",
-       "headline": "'No work, no pay' cannot deny back wages to employee dismissed on a conviction later set aside",
-       "kind": "Held",
-       "text": "The Division Bench held that a government servant dismissed only because of a criminal conviction, and later acquitted in appeal, cannot be refused salary on the 'no work, no pay' principle, as the 1979 Government Order allowing such dismissal also provides for reinstatement with benefits on acquittal. It set aside the single judge's order, counted the period up to superannuation for service and pension, and ordered 50% back wages within two months.",
-       "tag": "Service Law",
-       "src": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-employee-dismissed-conviction-acquitted-appeal-denied-salary-564020",
-       "srcName": "LiveLaw"
-      },
-      {
-       "caseName": "Satyendra Kumar Tiwari @ Dabbu @ Satyendra Tiwari v. State of U.P. and Another",
-       "coram": "Justice Pramod Kumar Srivastava",
-       "date": "Reported 25 Dec 2026",
-       "headline": "Prior friendship is not consent to later advances; conviction for outraging modesty upheld",
-       "kind": "Held",
-       "text": "The Court held that an earlier acquaintance between accused and victim, even with admitted letters and messages, does not mean consent to later acts or remove the intent needed under Section 354 IPC. Finding the victim's account of being stopped, pressed to take a ride and pushed credible, it dismissed the criminal revision; corroboration by an independent witness was not required.",
+       "caseName": "Roshan Ahmad v. State of U.P. and Others",
+       "citation": "2026 LiveLaw (AB) 1077",
+       "coram": "Justice Abdul Moin and Justice Pramod Kumar Srivastava",
+       "date": "Reported 26 Dec 2026",
+       "headline": "Does the UP Gangsters Act survive the Supreme Court's 'stillborn' ruling? Question sent to a Larger Bench",
+       "kind": "Referred",
+       "text": "The Lucknow Division Bench doubted the earlier Division Bench ruling in Pranay Aneja, which treated the UP Gangsters Act, 1986 as still operative, because it did not deal with the Supreme Court's finding that the Act was 'stillborn' or with Article 13(2). It framed three questions, on the Act's survival, the validity of the 2021 Rules and the correctness of Pranay Aneja, and asked that a Larger Bench be constituted.",
+       "why": "Until the Larger Bench decides, the status of FIRs and gang-charts under the Act across Uttar Pradesh remains contested.",
        "tag": "Criminal Law",
-       "src": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-previous-acquaintance-accused-victim-consent-criminal-force-564022",
-       "srcName": "LiveLaw"
-      },
-      {
-       "caseName": "Dinesh Kumar Sinha and Another v. State of U.P. and 3 Others",
-       "coram": "Justice JJ Munir and Justice Indrajeet Shukla",
-       "date": "Reported 25 Dec 2026",
-       "headline": "Court records appreciation for NOIDA DM for executing UP RERA recovery certificate",
-       "kind": "Pending",
-       "text": "After the District Magistrate reported that the full ₹40,63,225 with interest had been recovered and sent to UP RERA on 15 December, the Bench recorded compliance and commended the officer. It directed the UP RERA Secretary to report on receipt of the draft and further steps.",
-       "tag": "Real Estate (RERA)",
-       "src": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-lauds-noida-dm-medha-roopam-up-rera-recovery-certificates-564042",
-       "srcName": "LiveLaw"
-      },
-      {
-       "caseName": "Case title not yet reported",
-       "citation": "2026 LiveLaw (AB) 1066",
-       "coram": "Justice Avnish Saxena",
-       "date": "Reported 25 Dec 2026",
-       "headline": "Bail for journalist Satyam Verma and student Akriti Chaudhary in Noida workers' protest FIRs",
-       "kind": "Held",
-       "text": "The Court granted bail to both in several FIRs linked to the April 2026 Noida workers' protest, finding neither was present at the spot and that online support for the labour unrest did not prima facie show they created unrest. The foreign-funding allegation against Verma was left to trial.",
-       "tag": "Criminal Law / Bail",
-       "src": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-noida-workers-protest-satyam-verma-akriti-chaudhary-unrest-564032",
+       "src": "https://www.livelaw.in/high-court/allahabad-high-court/up-gangsters-act-stillborn-ruling-allahabad-hc-larger-bench-564113",
        "srcName": "LiveLaw"
       }
      ]
@@ -174,27 +141,14 @@
      "court": "Bombay",
      "items": [
       {
-       "caseName": "Case title not yet reported",
-       "coram": "Justice GS Kulkarni, Justice Neela Gokhale and Justice Advait Sethna",
+       "caseName": "XYZ v. State of Maharashtra & Ors.",
+       "coram": "Justice Girish Kulkarni, Justice Dr Neela Gokhale and Justice Advait Sethna (Full Bench)",
        "date": "Decided 25 Dec 2026",
-       "headline": "Full Bench lets married woman facing cruelty end pregnancy; no divorce decree needed",
+       "headline": "Full Bench reasons: calling motherhood a 'gift to be cherished' reflects a patriarchal mindset; doctors cannot insist on a court order for abortion",
        "kind": "Held",
-       "text": "Sitting on its own motion, the Full Bench held that an earlier Division Bench order, which refused termination because a pending divorce petition did not change her marital status under Rule 3-B(c) of the MTP Rules, 2003, did not state the correct law. It permitted the termination and criticised how doctors had handled the request; a detailed order is awaited.",
-       "why": "Married women facing cruelty need not wait for a divorce decree to seek a later-stage termination.",
-       "tag": "Medical Termination of Pregnancy",
-       "src": "https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-full-bench-allows-woman-to-terminate-23-week-pregnancy-denied-earlier-for-want-of-divorce-decree-564068",
-       "srcName": "LiveLaw"
-      },
-      {
-       "caseName": "Tanmay Sunil Singh v. State of Maharashtra and Another",
-       "caseNo": "Writ Petition No. 7067 of 2026",
-       "coram": "Justice Shreeram Shirsat (vacation court)",
-       "date": "Decided 25 Dec 2026",
-       "headline": "Interim protection from arrest for Bigg Boss runner-up 'ScoutOP' in SC/ST Act case",
-       "kind": "Pending",
-       "text": "The vacation court told Navi Mumbai Police not to take coercive steps against him until 31 December over alleged casteist remarks on the show. He must attend the police station on 28 and 29 December.",
-       "tag": "Criminal Law / SC-ST Act",
-       "src": "https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-interim-protection-bigboss-scoutop-fir-564064",
+       "text": "In its detailed judgment, the Full Bench set aside the 17 December Division Bench order that had refused a married woman permission to end her pregnancy because her divorce was still pending, holding that refusal had no legal basis. It said medical practitioners cannot demand a court order before providing abortion services permitted by law, and allowed the termination.",
+       "tag": "Reproductive Rights",
+       "src": "https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-labelling-motherhood-sacred-gift-cherished-reflects-deep-rooted-patriarchal-mindset-564137",
        "srcName": "LiveLaw"
       }
      ]
@@ -203,15 +157,17 @@
      "court": "Calcutta",
      "items": [
       {
-       "caseName": "Rafiqul Alam @ Rafiqul Sk. & Ors. v. State of West Bengal",
-       "coram": "Justice Rajasekhar Mantha and Justice Anuj Singh",
-       "date": "Reported 25 Dec 2026",
-       "headline": "Court uses AI to reconstruct crime scene; life sentences of nine convicts upheld",
+       "caseName": "Chetan Logistics Pvt. Ltd. & Anr. v. Assistant Commissioner, State Tax, Durgapur Range & Ors.",
+       "citation": "2026 LLBiz HC (CAL) 302",
+       "caseNo": "WPA 1737 of 2021",
+       "coram": "Justice Uday Kumar",
+       "date": "Reported 26 Dec 2026",
+       "headline": "No Section 129 GST penalty where e-way bill lapsed because Cyclone Fani stranded the goods",
        "kind": "Held",
-       "text": "As the investigating officer's sketch left out key details, the Bench rebuilt the crime scene with AI from the witnesses' oral evidence, treating it as demonstrative evidence. It upheld the life sentences from a Rampurhat fast track court but said the elderly convicts may apply for remission.",
-       "tag": "Criminal Law / Evidence",
-       "src": "https://www.barandbench.com/news/litigation/calcutta-high-court-uses-ai-to-reconstruct-crime-scene-in-murder-case",
-       "srcName": "Bar & Bench"
+       "text": "The Court set aside a ₹3.42 lakh tax and penalty demand under Section 129 of the West Bengal GST Act, 2017, finding the e-way bill expired only because of cyclone-related traffic curbs and power and network failures, with no intent to evade tax. It ordered a refund and allowed only a ₹1,000 penalty under Section 125.",
+       "tag": "GST",
+       "src": "https://www.livelawbiz.com/gst/high-court/gst-authorities-cannot-impose-section-129-penalty-for-bona-fide-e-way-bill-lapse-564128",
+       "srcName": "LiveLaw Biz"
       }
      ]
     },
@@ -219,74 +175,120 @@
      "court": "Delhi",
      "items": [
       {
-       "caseName": "Rajesh Agarwal v. Delhi Development Authority & Anr",
-       "coram": "Justice Jasmeet Singh",
-       "date": "Reported 25 Dec 2026",
-       "headline": "DDA told not to let weddings disrupt sport at Siri Fort and Qutub Golf Course",
-       "kind": "Pending",
-       "text": "In interim directions, the Court said already-booked events may go ahead, but future events may be held only after sporting hours, in non-playing areas and after 8 PM, with cars kept off playing areas and debris cleared overnight. It also ordered washroom renovation and asked DDA for an affidavit in four weeks; next hearing 15 February 2027.",
-       "tag": "Public Spaces / Sports",
-       "src": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-restrains-dda-from-allowing-wedding-events-to-disrupt-sports-activities-at-siri-fort-qutub-golf-course-564063",
-       "srcName": "LiveLaw"
-      }
-     ]
-    },
-    {
-     "court": "Jammu & Kashmir and Ladakh",
-     "items": [
-      {
-       "caseName": "Mohammad Shafi Pinchoo v. Union of India",
-       "coram": "Justice Sanjeev Kumar and Justice Mohd. Yousuf Wani",
-       "date": "Reported 25 Dec 2026",
-       "headline": "Court to examine whether LG can frame rules under central Acts without President's authorisation",
-       "kind": "Pending",
-       "text": "Treating it as an important constitutional question, the Bench agreed to decide whether the Lieutenant Governor of J&K can frame rules under a central Act without specific authorisation under Article 239(1). It asked the Advocate General to assist on 17 February 2027.",
-       "tag": "Constitutional Law",
-       "src": "https://www.barandbench.com/news/litigation/jk-high-court-to-examine-lgs-power-to-frame-rules-without-presidential-authorisation-under-article-239",
+       "caseName": "Sukash Chadrashekhar v. Union of India & Ors.",
+       "coram": "Justice Amit Mahajan",
+       "date": "Reported 26 Dec 2026",
+       "headline": "No interim order to take down Netflix documentary on Sukesh Chandrashekhar",
+       "kind": "Held",
+       "text": "The Court refused interim relief that would have required Netflix to remove the documentary and its teaser. It found the film relies largely on material already in the public domain, such as court orders and media reports, and carries a disclaimer that the matters are sub judice, so privacy, defamation and fair-trial objections did not justify a restraint at this stage.",
+       "tag": "Media Law",
+       "src": "https://www.barandbench.com/news/delhi-high-court-refuses-to-order-removal-of-netflix-documentary-on-sukesh-chandrashekhar",
        "srcName": "Bar & Bench"
+      },
+      {
+       "caseName": "Pr. Commissioner of Income Tax (Central)-3, New Delhi v. M/s Urjaa Metalics Pvt. Ltd.",
+       "citation": "2026 LLBiz HC (DEL) 1429",
+       "caseNo": "ITA 1009/2026",
+       "coram": "Justice Subramonium Prasad and Justice Renu Bhatnagar",
+       "date": "Reported 26 Dec 2026",
+       "headline": "Time for fresh assessment runs from the day the Departmental Representative receives the ITAT order",
+       "kind": "Held",
+       "text": "The Division Bench held that the limitation under Section 153(3) of the Income Tax Act begins when the Departmental Representative receives the Tribunal's order, not when it later reaches other officers. It dismissed the Revenue's appeal and upheld the finding that the AY 2016-17 reassessment was time-barred.",
+       "tag": "Income Tax",
+       "src": "https://www.livelawbiz.com/income-tax/high-court/receipt-of-itat-order-by-departmental-representative-triggers-limitation-for-fresh-assessment-delhi-high-court-564118",
+       "srcName": "LiveLaw Biz"
+      },
+      {
+       "caseName": "Mr. Vikas Nagpal v. The Registrar of Trademarks & Anr.",
+       "citation": "2026 LLBiz HC (DEL) 1432",
+       "caseNo": "C.A.(COMM.IPD-TM) 72/2026",
+       "coram": "Justice Purushaindra Kumar Kaurav",
+       "date": "Reported 26 Dec 2026",
+       "headline": "Registration of 'ELEKTRON' trademark stayed on appeal by user since 1998",
+       "kind": "Pending",
+       "text": "Finding a strong prima facie case for the appellant, whose earlier registration covers commercially related goods, the Court stayed the registration of the 'ELEKTRON' mark granted to a Chandigarh business. The registered owner cannot enforce the registration while the appeal is pending; no finding on bad faith was made.",
+       "tag": "Trademark",
+       "src": "https://www.livelawbiz.com/trademark/delhi-high-court-stays-registration-of-elektron-trademark-granted-to-chandigarh-business-in-appeal-by-prior-user-564136",
+       "srcName": "LiveLaw Biz"
       }
      ]
     },
     {
-     "court": "Madhya Pradesh",
+     "court": "Gujarat",
      "items": [
       {
-       "caseName": "C v. Union of India",
-       "citation": "2026 LiveLaw (MP) 497",
-       "caseNo": "WA-2625-2026",
-       "coram": "Justice Anand Pathak and Justice BP Sharma",
-       "date": "Reported 25 Dec 2026",
-       "headline": "Not disclosing a juvenile case is not suppression in Army recruitment; commission ordered",
+       "caseName": "State of Gujarat v. Kaushikkumar Krushnkant Kanojia & Anr.",
+       "citation": "2026 LiveLaw (Guj) 353",
+       "coram": "Justice J.C. Doshi and Justice D.N. Ray",
+       "date": "Reported 26 Dec 2026",
+       "headline": "Murder acquittal upheld: police witnesses could not explain how they identified the accused",
        "kind": "Held",
-       "text": "The Division Bench held that the Juvenile Justice Act's confidentiality and fresh-start principles mean a juvenile cannot be forced to reveal offence details, and Section 24 protects against disqualification. It allowed the appeal and directed that the appellant be granted commission from completion of basic training.",
-       "tag": "Service Law / Juvenile Justice",
-       "src": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-juvenile-not-compelled-to-disclose-details-of-offence-to-recruiting-authority-under-juvenile-justice-act-564024",
+       "text": "The Division Bench dismissed the State's appeal against the acquittal of two men, noting that the case rested only on police witnesses who could not say how they singled out the accused when several people fled. Eyewitnesses had turned hostile, panch witnesses did not support the panchnama and the informant was also the investigating officer.",
+       "tag": "Criminal Law",
+       "src": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-upholds-murder-acquittal-citing-doubts-over-police-witnesses-testimony-in-identifying-accused-564088",
+       "srcName": "LiveLaw"
+      }
+     ]
+    },
+    {
+     "court": "Karnataka",
+     "items": [
+      {
+       "caseName": "Sri. Arun Ullal v. State of Karnataka",
+       "coram": "Justice Rajesh Rai K",
+       "date": "Reported 26 Dec 2026",
+       "headline": "Urging Hindus to use Hindu-owned schools and halls is not hate speech; FIR quashed",
+       "kind": "Held",
+       "text": "The Court quashed the FIR against a Mangaluru man over his speech, holding that Section 196 BNS needs a reference to at least two groups and the speech did not name or target any other community. It also found the offences under Section 351 BNS and Section 66C of the IT Act were not made out.",
+       "tag": "Criminal Law",
+       "src": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-speech-urging-hindus-promote-enmity-564111",
+       "srcName": "LiveLaw"
+      }
+     ]
+    },
+    {
+     "court": "Kerala",
+     "items": [
+      {
+       "caseName": "Dr. Affin A. v. State of Kerala and Ors.",
+       "citation": "2026 LiveLaw (Ker) 701",
+       "caseNo": "BA No. 8665 of 2026",
+       "coram": "Dr. Justice Kauser Edappagath",
+       "date": "Reported 26 Dec 2026",
+       "headline": "Anticipatory bail refused to faculty doctor accused of sexually assaulting a PG student",
+       "kind": "Held",
+       "text": "The Court declined pre-arrest bail under Section 482 BNSS, noting that the investigation is at an early stage and custodial interrogation is needed. It also weighed the seriousness of the allegations and the risk of witnesses being influenced.",
+       "tag": "Bail",
+       "src": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-kollam-pg-student-harassment-prearrest-bail-564093",
+       "srcName": "LiveLaw"
+      }
+     ]
+    },
+    {
+     "court": "Madras",
+     "items": [
+      {
+       "caseName": "The Assistant General Manager, United India Insurance Co. Ltd. and Others v. G. Chandrakanthan",
+       "caseNo": "W.A(MD) No. 13 of 2022",
+       "coram": "Justice M. Dhandapani and Justice N. Dilip Kumar",
+       "date": "Reported 26 Dec 2026",
+       "headline": "Development Officer terminated for missing targets is not 'penalised'; pension cannot be forfeited",
+       "kind": "Held",
+       "text": "The Division Bench held that ending a Development Officer's service for failing to meet the prescribed cost ratio and targets is not a penalty, as the 1987 scheme itself says so, so the pension forfeiture clause does not apply. It dismissed the insurer's appeal and ordered all terminal benefits, including pension, to be settled within four weeks.",
+       "tag": "Service Law",
+       "src": "https://www.livelaw.in/high-court/madras-high-court/termination-of-development-officer-for-failure-to-achieve-prescribed-targets-not-a-penalty-pension-benefits-cant-be-denied-madras-high-court-564091",
        "srcName": "LiveLaw"
       },
       {
-       "caseName": "Ghanshyam Sharma v. Rashm Dwivedi",
-       "citation": "2026 LiveLaw (MP) 506",
-       "caseNo": "MP-5682-2024",
-       "coram": "Justice Ramkumar Choubey",
-       "date": "Reported 25 Dec 2026",
-       "headline": "Husband may produce secret recording of wife's call with her mother in divorce case",
+       "caseName": "Assistant General Manager (Works) & Anr. v. K. Jegadeesan & Anr.",
+       "caseNo": "W.A.(MD) No. 2630 of 2025",
+       "coram": "Justice P. Velmurugan and Justice P. Murugan",
+       "date": "Reported 26 Dec 2026",
+       "headline": "When dismissal is converted to compulsory retirement, service for terminal benefits counts only up to the dismissal date",
        "kind": "Held",
-       "text": "The Court held that privacy and admissibility are separate questions and a recording cannot be excluded only because it was made without consent; Section 122 of the Evidence Act did not apply as the call was not between spouses. It set aside the Family Court's order excluding the recording.",
-       "tag": "Family Law / Evidence",
-       "src": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-indian-evidence-act-puts-no-absolute-bar-on-admissibility-of-telephonic-conversation-recorded-without-knowledge-or-consent-of-parties-564021",
-       "srcName": "LiveLaw"
-      },
-      {
-       "caseName": "Miss Riya Tomar v. Union of India",
-       "citation": "2026 LiveLaw (MP) 505",
-       "caseNo": "WP-20058-2026",
-       "coram": "Justice GS Ahluwalia and Justice Anuradha Shukla",
-       "date": "Reported 25 Dec 2026",
-       "headline": "₹30,000 costs on JEE aspirant for unfounded allegations of score card manipulation",
-       "kind": "Held",
-       "text": "After NTA produced its records and its Director explained the security safeguards, the Bench dismissed the petition alleging manipulation of the score card. It said baseless attacks on premier agencies should be discouraged, limiting the remark to the facts of the case.",
-       "tag": "Education / Examinations",
-       "src": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhyapradesh-high-court-imposes-cost-on-student-for-levelign-unfounded-allegations-on-nta-or-nic-564023",
+       "text": "The Division Bench held that continuity of service for terminal benefits cannot run to superannuation once a dismissal is modified into compulsory retirement. As the employee had not challenged the review order on back wages, it counted service from 8 July 1996 to 29 June 2001 and partly allowed the Corporation's appeal.",
+       "tag": "Service Law",
+       "src": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-continuity-of-service-for-terminal-benefits-cant-go-beyond-date-of-dismissal-when-dismissal-is-modified-into-compulsory-retirement-564094",
        "srcName": "LiveLaw"
       }
      ]
@@ -309,16 +311,48 @@
  ],
  "sources": [
   {
-   "title": "LiveLaw High Courts Daily Highlights: December 25, 2026",
-   "url": "https://www.livelaw.in/high-court/high-courts-daily-highlights-december-25-2026-564082"
+   "title": "LiveLaw: Does the UP Gangsters Act survive the Supreme Court's 'stillborn' ruling? Question sent to a Larger Bench",
+   "url": "https://www.livelaw.in/high-court/allahabad-high-court/up-gangsters-act-stillborn-ruling-allahabad-hc-larger-bench-564113"
   },
   {
-   "title": "Bar & Bench: Calcutta High Court uses AI to reconstruct crime scene in murder case",
-   "url": "https://www.barandbench.com/news/litigation/calcutta-high-court-uses-ai-to-reconstruct-crime-scene-in-murder-case"
+   "title": "LiveLaw: Full Bench reasons: calling motherhood a 'gift to be cherished' reflects a patriarchal mindset; doctors cannot insist on a court order for abortion",
+   "url": "https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-labelling-motherhood-sacred-gift-cherished-reflects-deep-rooted-patriarchal-mindset-564137"
   },
   {
-   "title": "Bar & Bench: J&K High Court to examine LG's power to frame rules under Article 239",
-   "url": "https://www.barandbench.com/news/litigation/jk-high-court-to-examine-lgs-power-to-frame-rules-without-presidential-authorisation-under-article-239"
+   "title": "LiveLaw Biz: No Section 129 GST penalty where e-way bill lapsed because Cyclone Fani stranded the goods",
+   "url": "https://www.livelawbiz.com/gst/high-court/gst-authorities-cannot-impose-section-129-penalty-for-bona-fide-e-way-bill-lapse-564128"
+  },
+  {
+   "title": "Bar & Bench: No interim order to take down Netflix documentary on Sukesh Chandrashekhar",
+   "url": "https://www.barandbench.com/news/delhi-high-court-refuses-to-order-removal-of-netflix-documentary-on-sukesh-chandrashekhar"
+  },
+  {
+   "title": "LiveLaw Biz: Time for fresh assessment runs from the day the Departmental Representative receives the ITAT order",
+   "url": "https://www.livelawbiz.com/income-tax/high-court/receipt-of-itat-order-by-departmental-representative-triggers-limitation-for-fresh-assessment-delhi-high-court-564118"
+  },
+  {
+   "title": "LiveLaw Biz: Registration of 'ELEKTRON' trademark stayed on appeal by user since 1998",
+   "url": "https://www.livelawbiz.com/trademark/delhi-high-court-stays-registration-of-elektron-trademark-granted-to-chandigarh-business-in-appeal-by-prior-user-564136"
+  },
+  {
+   "title": "LiveLaw: Murder acquittal upheld: police witnesses could not explain how they identified the accused",
+   "url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-upholds-murder-acquittal-citing-doubts-over-police-witnesses-testimony-in-identifying-accused-564088"
+  },
+  {
+   "title": "LiveLaw: Urging Hindus to use Hindu-owned schools and halls is not hate speech; FIR quashed",
+   "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-speech-urging-hindus-promote-enmity-564111"
+  },
+  {
+   "title": "LiveLaw: Anticipatory bail refused to faculty doctor accused of sexually assaulting a PG student",
+   "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-kollam-pg-student-harassment-prearrest-bail-564093"
+  },
+  {
+   "title": "LiveLaw: Development Officer terminated for missing targets is not 'penalised'; pension cannot be forfeited",
+   "url": "https://www.livelaw.in/high-court/madras-high-court/termination-of-development-officer-for-failure-to-achieve-prescribed-targets-not-a-penalty-pension-benefits-cant-be-denied-madras-high-court-564091"
+  },
+  {
+   "title": "LiveLaw: When dismissal is converted to compulsory retirement, service for terminal benefits counts only up to the dismissal date",
+   "url": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-continuity-of-service-for-terminal-benefits-cant-go-beyond-date-of-dismissal-when-dismissal-is-modified-into-compulsory-retirement-564094"
   }
  ]
 }
