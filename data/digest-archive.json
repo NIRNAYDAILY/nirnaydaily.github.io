@@ -1,6 +1,364 @@
 [
  {
   "edition": {
+   "vol": "Vol. I · No. 50",
+   "badge": "",
+   "dateLong": "Sunday, 27 December 2026",
+   "dateShort": "27 Dec 2026",
+   "window": "Judgments and orders passed between 10:00 AM IST on 26 December 2026 and 10:00 AM IST on 27 December 2026",
+   "next": "Next edition: tomorrow at 10:00 AM IST"
+  },
+  "highlights": [
+   {
+    "court": "High Court of Allahabad",
+    "caseName": "Roshan Ahmad v. State of U.P. and Others",
+    "text": "Survival of the UP Gangsters Act after the Supreme Court's 'stillborn' ruling referred to a Larger Bench",
+    "ref": "hc:Allahabad"
+   },
+   {
+    "court": "High Court of Bombay",
+    "caseName": "XYZ v. State of Maharashtra & Ors.",
+    "text": "Full Bench: doctors cannot demand a court order for a lawful abortion; 'motherhood as gift' remark reflects patriarchy",
+    "ref": "hc:Bombay"
+   },
+   {
+    "court": "High Court of Karnataka",
+    "caseName": "Sri. Arun Ullal v. State of Karnataka",
+    "text": "Speech urging Hindus to use Hindu-owned schools and halls is not hate speech under Section 196 BNS",
+    "ref": "hc:Karnataka"
+   },
+   {
+    "court": "High Court of Delhi",
+    "caseName": "Sukash Chadrashekhar v. Union of India & Ors.",
+    "text": "No interim takedown of Netflix documentary on Sukesh Chandrashekhar",
+    "ref": "hc:Delhi"
+   },
+   {
+    "court": "High Court of Madras",
+    "caseName": "The Assistant General Manager, United India Insurance Co. Ltd. and Others v. G. Chandrakanthan",
+    "text": "Termination for missed targets is not a penalty; pension cannot be forfeited",
+    "ref": "hc:Madras"
+   }
+  ],
+  "chapters": [
+   {
+    "id": "sc",
+    "num": "I",
+    "title": "Supreme Court of India",
+    "short": "Supreme Court",
+    "tab": "SC",
+    "seat": "New Delhi",
+    "pages": [
+     {
+      "title": "Judgments",
+      "note": "No Supreme Court judgment delivered in this window was reported; the Court is on winter vacation."
+     },
+     {
+      "title": "Orders",
+      "note": "No Supreme Court order passed in this window was reported."
+     }
+    ]
+   },
+   {
+    "id": "hc",
+    "num": "II",
+    "title": "High Courts",
+    "short": "High Courts",
+    "tab": "HC",
+    "roster": [
+     "Allahabad",
+     "Andhra Pradesh",
+     "Bombay",
+     "Calcutta",
+     "Chhattisgarh",
+     "Delhi",
+     "Gauhati",
+     "Gujarat",
+     "Himachal Pradesh",
+     "Jammu & Kashmir and Ladakh",
+     "Jharkhand",
+     "Karnataka",
+     "Kerala",
+     "Madhya Pradesh",
+     "Madras",
+     "Manipur",
+     "Meghalaya",
+     "Orissa",
+     "Patna",
+     "Punjab & Haryana",
+     "Rajasthan",
+     "Sikkim",
+     "Telangana",
+     "Tripura",
+     "Uttarakhand"
+    ],
+    "seats": {
+     "Allahabad": "Prayagraj",
+     "Andhra Pradesh": "Amaravati",
+     "Bombay": "Mumbai",
+     "Calcutta": "Kolkata",
+     "Chhattisgarh": "Bilaspur",
+     "Delhi": "New Delhi",
+     "Gauhati": "Guwahati",
+     "Gujarat": "Ahmedabad",
+     "Himachal Pradesh": "Shimla",
+     "Jammu & Kashmir and Ladakh": "Srinagar & Jammu",
+     "Jharkhand": "Ranchi",
+     "Karnataka": "Bengaluru",
+     "Kerala": "Kochi",
+     "Madhya Pradesh": "Jabalpur",
+     "Madras": "Chennai",
+     "Manipur": "Imphal",
+     "Meghalaya": "Shillong",
+     "Orissa": "Cuttack",
+     "Patna": "Patna",
+     "Punjab & Haryana": "Chandigarh",
+     "Rajasthan": "Jodhpur",
+     "Sikkim": "Gangtok",
+     "Telangana": "Hyderabad",
+     "Tripura": "Agartala",
+     "Uttarakhand": "Nainital"
+    },
+    "pages": [
+     {
+      "court": "Allahabad",
+      "items": [
+       {
+        "caseName": "Roshan Ahmad v. State of U.P. and Others",
+        "citation": "2026 LiveLaw (AB) 1077",
+        "coram": "Justice Abdul Moin and Justice Pramod Kumar Srivastava",
+        "date": "Reported 26 Dec 2026",
+        "headline": "Does the UP Gangsters Act survive the Supreme Court's 'stillborn' ruling? Question sent to a Larger Bench",
+        "kind": "Referred",
+        "text": "The Lucknow Division Bench doubted the earlier Division Bench ruling in Pranay Aneja, which treated the UP Gangsters Act, 1986 as still operative, because it did not deal with the Supreme Court's finding that the Act was 'stillborn' or with Article 13(2). It framed three questions, on the Act's survival, the validity of the 2021 Rules and the correctness of Pranay Aneja, and asked that a Larger Bench be constituted.",
+        "why": "Until the Larger Bench decides, the status of FIRs and gang-charts under the Act across Uttar Pradesh remains contested.",
+        "tag": "Criminal Law",
+        "src": "https://www.livelaw.in/high-court/allahabad-high-court/up-gangsters-act-stillborn-ruling-allahabad-hc-larger-bench-564113",
+        "srcName": "LiveLaw"
+       }
+      ]
+     },
+     {
+      "court": "Bombay",
+      "items": [
+       {
+        "caseName": "XYZ v. State of Maharashtra & Ors.",
+        "coram": "Justice Girish Kulkarni, Justice Dr Neela Gokhale and Justice Advait Sethna (Full Bench)",
+        "date": "Decided 25 Dec 2026",
+        "headline": "Full Bench reasons: calling motherhood a 'gift to be cherished' reflects a patriarchal mindset; doctors cannot insist on a court order for abortion",
+        "kind": "Held",
+        "text": "In its detailed judgment, the Full Bench set aside the 17 December Division Bench order that had refused a married woman permission to end her pregnancy because her divorce was still pending, holding that refusal had no legal basis. It said medical practitioners cannot demand a court order before providing abortion services permitted by law, and allowed the termination.",
+        "tag": "Reproductive Rights",
+        "src": "https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-labelling-motherhood-sacred-gift-cherished-reflects-deep-rooted-patriarchal-mindset-564137",
+        "srcName": "LiveLaw"
+       }
+      ]
+     },
+     {
+      "court": "Calcutta",
+      "items": [
+       {
+        "caseName": "Chetan Logistics Pvt. Ltd. & Anr. v. Assistant Commissioner, State Tax, Durgapur Range & Ors.",
+        "citation": "2026 LLBiz HC (CAL) 302",
+        "caseNo": "WPA 1737 of 2021",
+        "coram": "Justice Uday Kumar",
+        "date": "Reported 26 Dec 2026",
+        "headline": "No Section 129 GST penalty where e-way bill lapsed because Cyclone Fani stranded the goods",
+        "kind": "Held",
+        "text": "The Court set aside a ₹3.42 lakh tax and penalty demand under Section 129 of the West Bengal GST Act, 2017, finding the e-way bill expired only because of cyclone-related traffic curbs and power and network failures, with no intent to evade tax. It ordered a refund and allowed only a ₹1,000 penalty under Section 125.",
+        "tag": "GST",
+        "src": "https://www.livelawbiz.com/gst/high-court/gst-authorities-cannot-impose-section-129-penalty-for-bona-fide-e-way-bill-lapse-564128",
+        "srcName": "LiveLaw Biz"
+       }
+      ]
+     },
+     {
+      "court": "Delhi",
+      "items": [
+       {
+        "caseName": "Sukash Chadrashekhar v. Union of India & Ors.",
+        "coram": "Justice Amit Mahajan",
+        "date": "Reported 26 Dec 2026",
+        "headline": "No interim order to take down Netflix documentary on Sukesh Chandrashekhar",
+        "kind": "Held",
+        "text": "The Court refused interim relief that would have required Netflix to remove the documentary and its teaser. It found the film relies largely on material already in the public domain, such as court orders and media reports, and carries a disclaimer that the matters are sub judice, so privacy, defamation and fair-trial objections did not justify a restraint at this stage.",
+        "tag": "Media Law",
+        "src": "https://www.barandbench.com/news/delhi-high-court-refuses-to-order-removal-of-netflix-documentary-on-sukesh-chandrashekhar",
+        "srcName": "Bar & Bench"
+       },
+       {
+        "caseName": "Pr. Commissioner of Income Tax (Central)-3, New Delhi v. M/s Urjaa Metalics Pvt. Ltd.",
+        "citation": "2026 LLBiz HC (DEL) 1429",
+        "caseNo": "ITA 1009/2026",
+        "coram": "Justice Subramonium Prasad and Justice Renu Bhatnagar",
+        "date": "Reported 26 Dec 2026",
+        "headline": "Time for fresh assessment runs from the day the Departmental Representative receives the ITAT order",
+        "kind": "Held",
+        "text": "The Division Bench held that the limitation under Section 153(3) of the Income Tax Act begins when the Departmental Representative receives the Tribunal's order, not when it later reaches other officers. It dismissed the Revenue's appeal and upheld the finding that the AY 2016-17 reassessment was time-barred.",
+        "tag": "Income Tax",
+        "src": "https://www.livelawbiz.com/income-tax/high-court/receipt-of-itat-order-by-departmental-representative-triggers-limitation-for-fresh-assessment-delhi-high-court-564118",
+        "srcName": "LiveLaw Biz"
+       },
+       {
+        "caseName": "Mr. Vikas Nagpal v. The Registrar of Trademarks & Anr.",
+        "citation": "2026 LLBiz HC (DEL) 1432",
+        "caseNo": "C.A.(COMM.IPD-TM) 72/2026",
+        "coram": "Justice Purushaindra Kumar Kaurav",
+        "date": "Reported 26 Dec 2026",
+        "headline": "Registration of 'ELEKTRON' trademark stayed on appeal by user since 1998",
+        "kind": "Pending",
+        "text": "Finding a strong prima facie case for the appellant, whose earlier registration covers commercially related goods, the Court stayed the registration of the 'ELEKTRON' mark granted to a Chandigarh business. The registered owner cannot enforce the registration while the appeal is pending; no finding on bad faith was made.",
+        "tag": "Trademark",
+        "src": "https://www.livelawbiz.com/trademark/delhi-high-court-stays-registration-of-elektron-trademark-granted-to-chandigarh-business-in-appeal-by-prior-user-564136",
+        "srcName": "LiveLaw Biz"
+       }
+      ]
+     },
+     {
+      "court": "Gujarat",
+      "items": [
+       {
+        "caseName": "State of Gujarat v. Kaushikkumar Krushnkant Kanojia & Anr.",
+        "citation": "2026 LiveLaw (Guj) 353",
+        "coram": "Justice J.C. Doshi and Justice D.N. Ray",
+        "date": "Reported 26 Dec 2026",
+        "headline": "Murder acquittal upheld: police witnesses could not explain how they identified the accused",
+        "kind": "Held",
+        "text": "The Division Bench dismissed the State's appeal against the acquittal of two men, noting that the case rested only on police witnesses who could not say how they singled out the accused when several people fled. Eyewitnesses had turned hostile, panch witnesses did not support the panchnama and the informant was also the investigating officer.",
+        "tag": "Criminal Law",
+        "src": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-upholds-murder-acquittal-citing-doubts-over-police-witnesses-testimony-in-identifying-accused-564088",
+        "srcName": "LiveLaw"
+       }
+      ]
+     },
+     {
+      "court": "Karnataka",
+      "items": [
+       {
+        "caseName": "Sri. Arun Ullal v. State of Karnataka",
+        "coram": "Justice Rajesh Rai K",
+        "date": "Reported 26 Dec 2026",
+        "headline": "Urging Hindus to use Hindu-owned schools and halls is not hate speech; FIR quashed",
+        "kind": "Held",
+        "text": "The Court quashed the FIR against a Mangaluru man over his speech, holding that Section 196 BNS needs a reference to at least two groups and the speech did not name or target any other community. It also found the offences under Section 351 BNS and Section 66C of the IT Act were not made out.",
+        "tag": "Criminal Law",
+        "src": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-speech-urging-hindus-promote-enmity-564111",
+        "srcName": "LiveLaw"
+       }
+      ]
+     },
+     {
+      "court": "Kerala",
+      "items": [
+       {
+        "caseName": "Dr. Affin A. v. State of Kerala and Ors.",
+        "citation": "2026 LiveLaw (Ker) 701",
+        "caseNo": "BA No. 8665 of 2026",
+        "coram": "Dr. Justice Kauser Edappagath",
+        "date": "Reported 26 Dec 2026",
+        "headline": "Anticipatory bail refused to faculty doctor accused of sexually assaulting a PG student",
+        "kind": "Held",
+        "text": "The Court declined pre-arrest bail under Section 482 BNSS, noting that the investigation is at an early stage and custodial interrogation is needed. It also weighed the seriousness of the allegations and the risk of witnesses being influenced.",
+        "tag": "Bail",
+        "src": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-kollam-pg-student-harassment-prearrest-bail-564093",
+        "srcName": "LiveLaw"
+       }
+      ]
+     },
+     {
+      "court": "Madras",
+      "items": [
+       {
+        "caseName": "The Assistant General Manager, United India Insurance Co. Ltd. and Others v. G. Chandrakanthan",
+        "caseNo": "W.A(MD) No. 13 of 2022",
+        "coram": "Justice M. Dhandapani and Justice N. Dilip Kumar",
+        "date": "Reported 26 Dec 2026",
+        "headline": "Development Officer terminated for missing targets is not 'penalised'; pension cannot be forfeited",
+        "kind": "Held",
+        "text": "The Division Bench held that ending a Development Officer's service for failing to meet the prescribed cost ratio and targets is not a penalty, as the 1987 scheme itself says so, so the pension forfeiture clause does not apply. It dismissed the insurer's appeal and ordered all terminal benefits, including pension, to be settled within four weeks.",
+        "tag": "Service Law",
+        "src": "https://www.livelaw.in/high-court/madras-high-court/termination-of-development-officer-for-failure-to-achieve-prescribed-targets-not-a-penalty-pension-benefits-cant-be-denied-madras-high-court-564091",
+        "srcName": "LiveLaw"
+       },
+       {
+        "caseName": "Assistant General Manager (Works) & Anr. v. K. Jegadeesan & Anr.",
+        "caseNo": "W.A.(MD) No. 2630 of 2025",
+        "coram": "Justice P. Velmurugan and Justice P. Murugan",
+        "date": "Reported 26 Dec 2026",
+        "headline": "When dismissal is converted to compulsory retirement, service for terminal benefits counts only up to the dismissal date",
+        "kind": "Held",
+        "text": "The Division Bench held that continuity of service for terminal benefits cannot run to superannuation once a dismissal is modified into compulsory retirement. As the employee had not challenged the review order on back wages, it counted service from 8 July 1996 to 29 June 2001 and partly allowed the Corporation's appeal.",
+        "tag": "Service Law",
+        "src": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-continuity-of-service-for-terminal-benefits-cant-go-beyond-date-of-dismissal-when-dismissal-is-modified-into-compulsory-retirement-564094",
+        "srcName": "LiveLaw"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "dc",
+    "num": "III",
+    "title": "District & Sessions Courts",
+    "short": "District Courts",
+    "tab": "District",
+    "pages": [
+     {
+      "title": "Reported rulings",
+      "note": "No district or sessions court ruling passed in this window was reported with a case title."
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "LiveLaw: Does the UP Gangsters Act survive the Supreme Court's 'stillborn' ruling? Question sent to a Larger Bench",
+    "url": "https://www.livelaw.in/high-court/allahabad-high-court/up-gangsters-act-stillborn-ruling-allahabad-hc-larger-bench-564113"
+   },
+   {
+    "title": "LiveLaw: Full Bench reasons: calling motherhood a 'gift to be cherished' reflects a patriarchal mindset; doctors cannot insist on a court order for abortion",
+    "url": "https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-labelling-motherhood-sacred-gift-cherished-reflects-deep-rooted-patriarchal-mindset-564137"
+   },
+   {
+    "title": "LiveLaw Biz: No Section 129 GST penalty where e-way bill lapsed because Cyclone Fani stranded the goods",
+    "url": "https://www.livelawbiz.com/gst/high-court/gst-authorities-cannot-impose-section-129-penalty-for-bona-fide-e-way-bill-lapse-564128"
+   },
+   {
+    "title": "Bar & Bench: No interim order to take down Netflix documentary on Sukesh Chandrashekhar",
+    "url": "https://www.barandbench.com/news/delhi-high-court-refuses-to-order-removal-of-netflix-documentary-on-sukesh-chandrashekhar"
+   },
+   {
+    "title": "LiveLaw Biz: Time for fresh assessment runs from the day the Departmental Representative receives the ITAT order",
+    "url": "https://www.livelawbiz.com/income-tax/high-court/receipt-of-itat-order-by-departmental-representative-triggers-limitation-for-fresh-assessment-delhi-high-court-564118"
+   },
+   {
+    "title": "LiveLaw Biz: Registration of 'ELEKTRON' trademark stayed on appeal by user since 1998",
+    "url": "https://www.livelawbiz.com/trademark/delhi-high-court-stays-registration-of-elektron-trademark-granted-to-chandigarh-business-in-appeal-by-prior-user-564136"
+   },
+   {
+    "title": "LiveLaw: Murder acquittal upheld: police witnesses could not explain how they identified the accused",
+    "url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-upholds-murder-acquittal-citing-doubts-over-police-witnesses-testimony-in-identifying-accused-564088"
+   },
+   {
+    "title": "LiveLaw: Urging Hindus to use Hindu-owned schools and halls is not hate speech; FIR quashed",
+    "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-speech-urging-hindus-promote-enmity-564111"
+   },
+   {
+    "title": "LiveLaw: Anticipatory bail refused to faculty doctor accused of sexually assaulting a PG student",
+    "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-kollam-pg-student-harassment-prearrest-bail-564093"
+   },
+   {
+    "title": "LiveLaw: Development Officer terminated for missing targets is not 'penalised'; pension cannot be forfeited",
+    "url": "https://www.livelaw.in/high-court/madras-high-court/termination-of-development-officer-for-failure-to-achieve-prescribed-targets-not-a-penalty-pension-benefits-cant-be-denied-madras-high-court-564091"
+   },
+   {
+    "title": "LiveLaw: When dismissal is converted to compulsory retirement, service for terminal benefits counts only up to the dismissal date",
+    "url": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-continuity-of-service-for-terminal-benefits-cant-go-beyond-date-of-dismissal-when-dismissal-is-modified-into-compulsory-retirement-564094"
+   }
+  ]
+ },
+ {
+  "edition": {
    "vol": "Vol. I · No. 49",
    "badge": "",
    "dateLong": "Saturday, 26 December 2026",
