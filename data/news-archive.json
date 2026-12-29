@@ -1,6 +1,65 @@
 [
  {
   "edition": {
+   "edition_id": "2026-12-28-am",
+   "iso": "2026-12-28",
+   "slot": "10 AM",
+   "dateShort": "28 Dec 2026",
+   "dateLong": "Monday, 28 December 2026 · Morning edition",
+   "window": "News from 10:00 AM IST, 27 December to 10:00 AM IST, 28 December 2026"
+  },
+  "items": [
+   {
+    "cat": "Judiciary",
+    "region": "Jammu & Kashmir and Ladakh",
+    "body": "High Court of Jammu & Kashmir and Ladakh",
+    "headline": "J&K and Ladakh High Court asks courts to favour virtual hearings on 28 December due to bad weather",
+    "text": "An order issued through the Registrar General asks all courts in the Union Territories to encourage virtual hearings on 28 December 2026, as snow and rain have blocked roads and disrupted flights. Judicial officers are told not to pass adverse orders only because a party or advocate could not appear, and to post virtual-hearing links on their courts' websites.",
+    "why": "Litigants and lawyers from remote areas will not lose their cases for being unable to travel.",
+    "date": "27 Dec 2026",
+    "src": "https://www.livelaw.in/high-court/jammu-kashmir/jkl-high-court-encourages-virtual-hearings-on-december-28-amid-inclement-weather-asks-courts-to-avoid-adverse-orders-for-non-appearance-564172",
+    "srcName": "LiveLaw",
+    "i18n": {
+     "hi": {
+      "body": "High Court of Jammu & Kashmir and Ladakh",
+      "headline": "खराब मौसम के कारण J&K और लद्दाख उच्च न्यायालय ने 28 दिसंबर को अदालतों से वर्चुअल सुनवाई को प्राथमिकता देने को कहा",
+      "text": "रजिस्ट्रार जनरल के माध्यम से जारी आदेश में दोनों केंद्र शासित प्रदेशों की सभी अदालतों से 28 दिसंबर 2026 को वर्चुअल सुनवाई को बढ़ावा देने को कहा गया है, क्योंकि बर्फबारी और बारिश से सड़कें बंद हैं और उड़ानें प्रभावित हुई हैं। न्यायिक अधिकारियों से कहा गया है कि केवल इस कारण कि कोई पक्षकार या अधिवक्ता उपस्थित नहीं हो सका, कोई प्रतिकूल आदेश न दें, और वर्चुअल सुनवाई के लिंक अपनी अदालतों की वेबसाइट पर डालें।",
+      "why": "दूर-दराज़ के इलाकों के पक्षकार और वकील यात्रा न कर पाने के कारण अपना मामला नहीं हारेंगे।"
+     },
+     "mr": {
+      "body": "High Court of Jammu & Kashmir and Ladakh",
+      "headline": "खराब हवामानामुळे J&K आणि लडाख उच्च न्यायालयाने 28 डिसेंबरला न्यायालयांना व्हर्च्युअल सुनावणीला प्राधान्य देण्यास सांगितले",
+      "text": "रजिस्ट्रार जनरलमार्फत जारी केलेल्या आदेशात दोन्ही केंद्रशासित प्रदेशांतील सर्व न्यायालयांना 28 डिसेंबर 2026 रोजी व्हर्च्युअल सुनावणीला प्रोत्साहन देण्यास सांगितले आहे, कारण बर्फवृष्टी आणि पावसामुळे रस्ते बंद झाले असून विमानसेवा विस्कळीत झाली आहे. केवळ एखादा पक्षकार किंवा वकील हजर राहू शकला नाही म्हणून कोणताही प्रतिकूल आदेश देऊ नये आणि व्हर्च्युअल सुनावणीच्या लिंक न्यायालयांच्या संकेतस्थळावर टाकाव्यात, असे न्यायिक अधिकाऱ्यांना सांगितले आहे.",
+      "why": "दुर्गम भागातील पक्षकार आणि वकील प्रवास करू न शकल्यामुळे आपला खटला गमावणार नाहीत."
+     }
+    }
+   },
+   {
+    "cat": "Executive & Government",
+    "region": "Uttar Pradesh",
+    "body": "Government of Uttar Pradesh",
+    "headline": "Former Supreme Court judge Justice Pankaj Mithal appointed Uttar Pradesh Lokayukta",
+    "text": "By a notification dated 26 December 2026, the Governor appointed Justice Pankaj Mithal as Lokayukta under Section 3(1) of the Uttar Pradesh Lokayukta and Up-Lokayuktas Act, 1975. He will hold office for five years from taking charge or until he turns 70, whichever is earlier. Justice Mithal retired from the Supreme Court in June 2026 after serving as Chief Justice of the J&K and Ladakh and Rajasthan High Courts.",
+    "date": "27 Dec 2026",
+    "src": "https://www.livelaw.in/top-stories/justice-pankaj-mithal-appointed-uttar-pradesh-lokayukta-564160",
+    "srcName": "LiveLaw",
+    "i18n": {
+     "hi": {
+      "body": "Government of Uttar Pradesh",
+      "headline": "सुप्रीम कोर्ट के पूर्व न्यायाधीश जस्टिस पंकज मित्तल उत्तर प्रदेश के लोकायुक्त नियुक्त",
+      "text": "26 दिसंबर 2026 की अधिसूचना द्वारा राज्यपाल ने उत्तर प्रदेश लोकायुक्त तथा उप-लोकायुक्त अधिनियम, 1975 की धारा 3(1) के तहत जस्टिस पंकज मित्तल को लोकायुक्त नियुक्त किया है। वे पदभार ग्रहण करने से पाँच साल तक या 70 वर्ष की आयु पूरी होने तक, जो भी पहले हो, पद पर रहेंगे। जस्टिस मित्तल J&K और लद्दाख तथा राजस्थान उच्च न्यायालयों के मुख्य न्यायाधीश रहने के बाद जून 2026 में सुप्रीम कोर्ट से सेवानिवृत्त हुए थे।"
+     },
+     "mr": {
+      "body": "Government of Uttar Pradesh",
+      "headline": "सर्वोच्च न्यायालयाचे माजी न्यायमूर्ती पंकज मित्तल उत्तर प्रदेशचे लोकायुक्त म्हणून नियुक्त",
+      "text": "26 डिसेंबर 2026 च्या अधिसूचनेद्वारे राज्यपालांनी उत्तर प्रदेश लोकायुक्त व उप-लोकायुक्त अधिनियम, 1975 च्या कलम 3(1) अंतर्गत न्यायमूर्ती पंकज मित्तल यांची लोकायुक्त म्हणून नियुक्ती केली आहे. पदभार स्वीकारल्यापासून पाच वर्षे किंवा वयाची 70 वर्षे पूर्ण होईपर्यंत, यापैकी जे आधी होईल तोपर्यंत ते पदावर राहतील. J&K आणि लडाख तसेच राजस्थान उच्च न्यायालयांचे मुख्य न्यायमूर्ती म्हणून काम केल्यानंतर न्यायमूर्ती मित्तल जून 2026 मध्ये सर्वोच्च न्यायालयातून निवृत्त झाले."
+     }
+    }
+   }
+  ]
+ },
+ {
+  "edition": {
    "edition_id": "2026-12-27-am",
    "iso": "2026-12-27",
    "slot": "10 AM",

@@ -1,6 +1,404 @@
 [
  {
   "edition": {
+   "vol": "Vol. I · No. 51",
+   "badge": "",
+   "dateLong": "Monday, 28 December 2026",
+   "dateShort": "28 Dec 2026",
+   "window": "Judgments and orders passed between 10:00 AM IST on 27 December 2026 and 10:30 AM IST on 28 December 2026",
+   "next": "Next edition: tomorrow at 10:00 AM IST"
+  },
+  "highlights": [
+   {
+    "court": "High Court of Punjab & Haryana",
+    "caseName": "State of Punjab v. Amritpal Singh",
+    "text": "Order letting jailed MP Amritpal Singh attend Lok Sabha sittings quashed",
+    "ref": "hc:Punjab & Haryana"
+   },
+   {
+    "court": "High Court of Punjab & Haryana",
+    "caseName": "Kamaljeet Dhillon and Another v. State of Punjab and Others",
+    "text": "CBI to hold preliminary inquiry into PPSC selection for PCS (Executive) posts",
+    "ref": "hc:Punjab & Haryana"
+   },
+   {
+    "court": "High Court of Calcutta",
+    "caseName": "Hasanur Islam and Another v. State of West Bengal and Others",
+    "text": "Rubel Sheikh police-firing death: second post-mortem refused, State to file full report",
+    "ref": "hc:Calcutta"
+   },
+   {
+    "court": "High Court of Allahabad",
+    "caseName": "Narendra Bahadur Tiwari and 53 Others v. State of U.P. and 3 Others",
+    "text": "Automatic removal of deceased, elevated and senior-designated advocates from cause lists",
+    "ref": "hc:Allahabad"
+   },
+   {
+    "court": "High Court of Delhi",
+    "caseName": "Alka Braunia v. State Govt. of NCT of Delhi",
+    "text": "Hiding another FIR in the affidavit disentitles an accused to anticipatory bail",
+    "ref": "hc:Delhi"
+   }
+  ],
+  "chapters": [
+   {
+    "id": "sc",
+    "num": "I",
+    "title": "Supreme Court of India",
+    "short": "Supreme Court",
+    "tab": "SC",
+    "seat": "New Delhi",
+    "pages": [
+     {
+      "title": "Judgments",
+      "note": "No Supreme Court judgment delivered in this window was reported; the Court is on winter vacation."
+     },
+     {
+      "title": "Orders",
+      "note": "No Supreme Court order passed in this window was reported."
+     }
+    ]
+   },
+   {
+    "id": "hc",
+    "num": "II",
+    "title": "High Courts",
+    "short": "High Courts",
+    "tab": "HC",
+    "roster": [
+     "Allahabad",
+     "Andhra Pradesh",
+     "Bombay",
+     "Calcutta",
+     "Chhattisgarh",
+     "Delhi",
+     "Gauhati",
+     "Gujarat",
+     "Himachal Pradesh",
+     "Jammu & Kashmir and Ladakh",
+     "Jharkhand",
+     "Karnataka",
+     "Kerala",
+     "Madhya Pradesh",
+     "Madras",
+     "Manipur",
+     "Meghalaya",
+     "Orissa",
+     "Patna",
+     "Punjab & Haryana",
+     "Rajasthan",
+     "Sikkim",
+     "Telangana",
+     "Tripura",
+     "Uttarakhand"
+    ],
+    "seats": {
+     "Allahabad": "Prayagraj",
+     "Andhra Pradesh": "Amaravati",
+     "Bombay": "Mumbai",
+     "Calcutta": "Kolkata",
+     "Chhattisgarh": "Bilaspur",
+     "Delhi": "New Delhi",
+     "Gauhati": "Guwahati",
+     "Gujarat": "Ahmedabad",
+     "Himachal Pradesh": "Shimla",
+     "Jammu & Kashmir and Ladakh": "Srinagar & Jammu",
+     "Jharkhand": "Ranchi",
+     "Karnataka": "Bengaluru",
+     "Kerala": "Kochi",
+     "Madhya Pradesh": "Jabalpur",
+     "Madras": "Chennai",
+     "Manipur": "Imphal",
+     "Meghalaya": "Shillong",
+     "Orissa": "Cuttack",
+     "Patna": "Patna",
+     "Punjab & Haryana": "Chandigarh",
+     "Rajasthan": "Jodhpur",
+     "Sikkim": "Gangtok",
+     "Telangana": "Hyderabad",
+     "Tripura": "Agartala",
+     "Uttarakhand": "Nainital"
+    },
+    "pages": [
+     {
+      "court": "Allahabad",
+      "items": [
+       {
+        "caseName": "Narendra Bahadur Tiwari and 53 Others v. State of U.P. and 3 Others",
+        "citation": "2026 LiveLaw (AB) 1079",
+        "coram": "Justice Anish Kumar Gupta",
+        "date": "Reported 27 Dec 2026",
+        "headline": "Names of deceased, elevated and senior-designated advocates to be dropped from cause lists automatically",
+        "kind": "Held",
+        "text": "The High Court directed its Registrar General to build a mechanism that automatically removes from cause lists the names of advocates who have died, become judges or been designated Senior Advocates, with simultaneous notice to the parties to engage new counsel. When a new advocate files a vakalatnama after a No Objection, the earlier counsel's name is also to be deleted. The Bar Association was asked to help the Registry learn of advocates' deaths.",
+        "why": "Stale names on record leave parties unaware that they are effectively unrepresented.",
+        "tag": "Court Administration",
+        "src": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-deceased-elevated-senior-advocates-cause-list-564162",
+        "srcName": "LiveLaw"
+       }
+      ]
+     },
+     {
+      "court": "Bombay",
+      "items": [
+       {
+        "caseName": "Adv. Kamal Lakhmichand Satuja v. The Union of India, Thr. Secretary, Ministry of Electronics and Information Technology and Anr.",
+        "caseNo": "Writ Petition No. 10879 of 2026",
+        "coram": "Justice Rajnish R. Vyas and Justice Anil S. Kilor",
+        "date": "Reported 27 Dec 2026",
+        "headline": "Notice to WhatsApp on advocate's plea against suspension of his account without a hearing",
+        "kind": "Notice",
+        "text": "The Bench issued notice to WhatsApp LLC on a petition by an advocate whose account was disabled without reasons or a hearing. He relies on Rule 4(8) of the IT (Intermediary Guidelines) Rules, 2021, which he says requires notice and an opportunity to be heard before suspension. The matter returns on 12 January 2027.",
+        "tag": "Information Technology",
+        "src": "https://www.verdictum.in/bombay-high-court/adv-kamal-lakhmichand-satuja-v-the-union-of-india-notice-whatsapp-account-suspension-1628496",
+        "srcName": "Verdictum"
+       }
+      ]
+     },
+     {
+      "court": "Calcutta",
+      "items": [
+       {
+        "caseName": "Hasanur Islam and Another v. State of West Bengal and Others",
+        "caseNo": "WPA 37673 of 2026",
+        "coram": "Justice Atarup Banerjee",
+        "date": "Decided 27 Dec 2026",
+        "headline": "Rubel Sheikh police-firing death: Sunday sitting refuses second post-mortem, calls for full State report",
+        "kind": "Pending",
+        "text": "At a special Sunday sitting, the Court refused interim prayers for a second post-mortem of truck driver Rubel Sheikh, who died in police firing while in custody, noting that the brother's original complaint did not seek one and the request came later. It directed the State to file a comprehensive report covering events from the arrest until burial. The plea for an SIT probe, an FIR and preservation of CCTV footage will be heard by the regular Bench on 6 January 2027.",
+        "tag": "Criminal Law / Custodial Death",
+        "src": "https://www.livelaw.in/top-stories/rubel-sheikh-encounter-killing-calcutta-high-court-rejects-second-post-mortem-plea-calls-complaint-an-afterthought-564179",
+        "srcName": "LiveLaw"
+       },
+       {
+        "caseName": "Rafiqul Alam @ Rafiqul Sk. & Ors. v. The State of West Bengal",
+        "citation": "2026:CHC-AS:2288-DB",
+        "caseNo": "CRA 403 of 2005",
+        "coram": "Justice Rajasekhar Mantha and Justice Anuj Singh",
+        "date": "Reported 27 Dec 2026",
+        "headline": "Life sentences of nine upheld in 2005 Rampurhat murder; Bench used an AI-assisted sketch of witnesses' homes",
+        "kind": "Held",
+        "text": "The Division Bench dismissed the 2005 appeal and upheld the life sentences of all nine appellants, finding the eyewitness and medical evidence proved guilt beyond reasonable doubt and treating police lapses as not fatal. It used an AI-assisted sketch, based on the investigating officer's map and the testimony, to show where the witnesses lived, while saying the sketch was not the key to its conclusion. Appellants on bail must surrender within seven days but may apply for remission.",
+        "tag": "Criminal Law",
+        "src": "https://www.verdictum.in/calcutta-high-court/rafiqul-alam-rafiqul-sk-ors-v-the-state-of-west-bengal-2026chc-as2288-db-1628522",
+        "srcName": "Verdictum"
+       }
+      ]
+     },
+     {
+      "court": "Chhattisgarh",
+      "items": [
+       {
+        "caseName": "Naveen Kumar Sharma v. Sonali Sharma",
+        "coram": "Justice Parth Prateem Sahu and Justice Sushma Sawant",
+        "date": "Reported 28 Dec 2026",
+        "headline": "Husband's divorce appeal on cruelty dismissed; 'parental alienation' not shown on the record",
+        "kind": "Held",
+        "text": "The Division Bench upheld the Raipur Family Court's refusal of divorce, finding no proof that the wife deliberately kept the husband from the child and no real effort by him to meet the child. It held that quarrels over trivial issues do not amount to cruelty under Section 13(1)(ia) of the Hindu Marriage Act, and that incompatibility or irretrievable breakdown is not a statutory ground. Costs were imposed on the husband.",
+        "tag": "Family Law",
+        "src": "https://www.livelaw.in/high-court/chhattisgarh-high-court/chhattisgarh-high-court-parental-alienation-deliberate-denial-access-child-established-claim-mental-cruelty-564182",
+        "srcName": "LiveLaw"
+       },
+       {
+        "caseName": "Prakant Baghel v. Kavita Baghel",
+        "coram": "Justice Ravindra Kumar Agrawal",
+        "date": "Reported 28 Dec 2026",
+        "headline": "Husband allowed to file documents after closing evidence in divorce case, on undertaking not to seek re-examination",
+        "kind": "Held",
+        "text": "The Family Court had refused to take on record certified copies from earlier restitution proceedings, fearing the husband would use them to fill gaps through re-examination. Accepting his undertaking not to re-examine himself or his witnesses on those documents, the High Court allowed the application under Order VII Rule 14 CPC. Admissibility and evidentiary value were left to the trial court.",
+        "tag": "Civil Procedure / Family Law",
+        "src": "https://www.livelaw.in/high-court/chhattisgarh-high-court/chhattisgarh-high-court-husband-allowed-produce-documents-after-closure-evidence-divorce-case-undertaking-against-re-examination-564186",
+        "srcName": "LiveLaw"
+       }
+      ]
+     },
+     {
+      "court": "Delhi",
+      "items": [
+       {
+        "caseName": "Alka Braunia v. State Govt. of NCT of Delhi",
+        "citation": "2026:DHC:11564",
+        "caseNo": "BAIL APPLN. 2849/2026",
+        "coram": "Justice Girish Kathpalia",
+        "date": "Reported 27 Dec 2026",
+        "headline": "Hiding another FIR in the mandatory affidavit is enough to deny anticipatory bail",
+        "kind": "Held",
+        "text": "The Court dismissed the pre-arrest bail plea of a woman accused of a photo-studio fraud on modelling aspirants. Concealing a pending FIR in Bhopal in the affidavit required under Zeba Khan v. State of U.P. by itself disentitled her to relief. Her evasive replies and refusal to share device passwords also justified custodial interrogation.",
+        "tag": "Criminal Law / Bail",
+        "src": "https://www.verdictum.in/delhi-high-court/2026-dhc-11564-alka-braunia-v-state-1628495",
+        "srcName": "Verdictum"
+       },
+       {
+        "caseName": "Hira v. State",
+        "citation": "2026:DHC:11769",
+        "coram": "Justice Ravinder Dudeja",
+        "date": "Reported 27 Dec 2026",
+        "headline": "A loosened tooth without fracture or dislocation is not grievous hurt",
+        "kind": "Held",
+        "text": "The Court held that mere loosening or increased mobility of a tooth does not fall within clause 'Seventhly' of Section 320 IPC, and that a doctor's label of 'grievous' is not conclusive. It set aside the Section 335 IPC conviction, convicted the appellant for simple hurt under Section 323 IPC and limited the sentence to the period already undergone.",
+        "tag": "Criminal Law",
+        "src": "https://www.verdictum.in/delhi-high-court/hira-v-state-mere-loosening-of-tooth-fracture-1628486",
+        "srcName": "Verdictum"
+       }
+      ]
+     },
+     {
+      "court": "Jammu & Kashmir and Ladakh",
+      "items": [
+       {
+        "caseName": "Union Territory of J&K & Ors. v. Jahangir Khan",
+        "coram": "Justice Sanjeev Kumar and Justice M.A. Chowdhary",
+        "date": "Reported 27 Dec 2026",
+        "headline": "Reinstatement of prison warden discharged over alleged second marriage upheld; no regular enquiry was held",
+        "kind": "Held",
+        "text": "The Division Bench dismissed cross-petitions against the CAT's order quashing the warden's discharge. The employer had acted on a preliminary enquiry even though a formal enquiry was directed after a chargesheet, and it did not prove a second marriage without permission under Rule 22(1) of the J&K Government Employees (Conduct) Rules, 1971. The 50% back-wages award was upheld because he had not pleaded unemployment.",
+        "tag": "Service Law",
+        "src": "https://www.livelaw.in/high-court/jammu-kashmir/jkl-high-court-upholds-reinstatement-of-prison-warden-discharged-over-alleged-multiple-marriages-without-regular-enquiry-564177",
+        "srcName": "LiveLaw"
+       }
+      ]
+     },
+     {
+      "court": "Jharkhand",
+      "items": [
+       {
+        "caseName": "Jharkhand Urja Vikas Nigam Ltd. v. M/s Khatu Shyam Udyog",
+        "caseNo": "W.P.(C) No. 5166 of 2014",
+        "coram": "Justice Sanjay Kumar Dwivedi",
+        "date": "Reported 28 Dec 2026",
+        "headline": "Special Court in electricity theft cases can fix civil liability; power utility's writ dismissed",
+        "kind": "Held",
+        "text": "The Court dismissed the power utility's challenge to an appellate order under Section 127 of the Electricity Act, 2003 in a 2012 excess-load dispute. It held that a Special Court trying theft cases may determine civil liability under Section 154, which is distinct from assessment under Section 126, and found no ground to interfere with the modified assessment.",
+        "tag": "Electricity Law",
+        "src": "https://www.livelaw.in/high-court/jharkhand-high-court/jharkhand-high-court-dismisses-power-utility-plea-564173",
+        "srcName": "LiveLaw"
+       }
+      ]
+     },
+     {
+      "court": "Madras",
+      "items": [
+       {
+        "caseName": "The Assistant General Manager (Works) & Anr. v. K. Jegadeesan & Anr.",
+        "caseNo": "WA(MD) No. 2630 of 2025",
+        "coram": "Justice P. Velmurugan and Justice P. Murugan",
+        "date": "Reported 28 Dec 2026",
+        "headline": "Dismissal converted to compulsory retirement: service counts from joining to retirement for terminal benefits",
+        "kind": "Held",
+        "text": "The Madurai Bench held that when a dismissal is modified into compulsory retirement, continuity of service for terminal benefits runs from the date of joining to the date of compulsory retirement. For the period from 8 July 1996 to 29 June 2001, only 80% is to be credited, and the writ appeal was allowed to that extent.",
+        "tag": "Service Law",
+        "src": "https://www.verdictum.in/madras-high-court/the-assistant-general-manager-works-v-kjegadeesan-continuity-service-terminal-benefits-1628563",
+        "srcName": "Verdictum"
+       }
+      ]
+     },
+     {
+      "court": "Punjab & Haryana",
+      "items": [
+       {
+        "caseName": "State of Punjab v. Amritpal Singh",
+        "coram": "Justice Anoop Chitkara",
+        "date": "Decided 27 Dec 2026",
+        "headline": "Order letting jailed MP Amritpal Singh attend Lok Sabha from 28 to 30 December quashed",
+        "kind": "Held",
+        "text": "In a late-night Sunday sitting, the Court set aside the Amritsar Additional Sessions Judge's 26 December order allowing the Khadoor Sahib MP, detained in Dibrugarh jail, to be escorted to Parliament. It held that attending Parliament is not a ground under Section 3(1) of the Punjab Good Conduct Prisoners (Temporary Release) Act, 1962 nor by itself an 'emergent circumstance' for custody parole, and that the trial court gave no reasons for departing from its own August refusal. The State was held to have standing to challenge the order.",
+        "why": "Clarifies that elected office alone does not entitle a detained legislator to custody parole to attend sittings.",
+        "tag": "Criminal Law / Parole",
+        "src": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-quashes-order-allowing-jailed-mp-amritpal-singh-to-attend-parliament-564180",
+        "srcName": "LiveLaw"
+       },
+       {
+        "caseName": "Kamaljeet Dhillon and Another v. State of Punjab and Others",
+        "caseNo": "CWP-41369-2026 and connected matters",
+        "coram": "Justice Sandeep Moudgil",
+        "date": "Reported 28 Dec 2026",
+        "headline": "CBI to hold preliminary inquiry into PPSC selection for PCS (Executive) posts; advocates' scrutiny committee dissolved",
+        "kind": "Pending",
+        "text": "The Court dissolved the six-member committee of advocates set up on 16 December to examine about 150 trunks of PPSC records, which a Division Bench had stayed. It directed the CBI to conduct a preliminary inquiry into alleged irregularities, including extended deadlines, duplicate applications and doubtful sports certificates, and to file a fact-finding report in a sealed cover. The matter is listed before the Vacation Bench on 31 December 2026.",
+        "why": "An independent agency will now examine a contested State civil-service selection.",
+        "tag": "Service Law / Recruitment",
+        "src": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-orders-cbi-preliminary-inquiry-into-ppsc-selection-564183",
+        "srcName": "LiveLaw"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "dc",
+    "num": "III",
+    "title": "District & Sessions Courts",
+    "short": "District Courts",
+    "tab": "District",
+    "pages": [
+     {
+      "title": "Reported rulings",
+      "note": "No district or sessions court ruling passed in this window was reported with a case title."
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "LiveLaw: Names of deceased, elevated and senior-designated advocates to be dropped from cause lists automatically",
+    "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-deceased-elevated-senior-advocates-cause-list-564162"
+   },
+   {
+    "title": "Verdictum: Notice to WhatsApp on advocate's plea against suspension of his account without a hearing",
+    "url": "https://www.verdictum.in/bombay-high-court/adv-kamal-lakhmichand-satuja-v-the-union-of-india-notice-whatsapp-account-suspension-1628496"
+   },
+   {
+    "title": "LiveLaw: Rubel Sheikh police-firing death: Sunday sitting refuses second post-mortem, calls for full State report",
+    "url": "https://www.livelaw.in/top-stories/rubel-sheikh-encounter-killing-calcutta-high-court-rejects-second-post-mortem-plea-calls-complaint-an-afterthought-564179"
+   },
+   {
+    "title": "Verdictum: Life sentences of nine upheld in 2005 Rampurhat murder; Bench used an AI-assisted sketch of witnesses' homes",
+    "url": "https://www.verdictum.in/calcutta-high-court/rafiqul-alam-rafiqul-sk-ors-v-the-state-of-west-bengal-2026chc-as2288-db-1628522"
+   },
+   {
+    "title": "LiveLaw: Husband's divorce appeal on cruelty dismissed; 'parental alienation' not shown on the record",
+    "url": "https://www.livelaw.in/high-court/chhattisgarh-high-court/chhattisgarh-high-court-parental-alienation-deliberate-denial-access-child-established-claim-mental-cruelty-564182"
+   },
+   {
+    "title": "LiveLaw: Husband allowed to file documents after closing evidence in divorce case, on undertaking not to seek re-examination",
+    "url": "https://www.livelaw.in/high-court/chhattisgarh-high-court/chhattisgarh-high-court-husband-allowed-produce-documents-after-closure-evidence-divorce-case-undertaking-against-re-examination-564186"
+   },
+   {
+    "title": "Verdictum: Hiding another FIR in the mandatory affidavit is enough to deny anticipatory bail",
+    "url": "https://www.verdictum.in/delhi-high-court/2026-dhc-11564-alka-braunia-v-state-1628495"
+   },
+   {
+    "title": "Verdictum: A loosened tooth without fracture or dislocation is not grievous hurt",
+    "url": "https://www.verdictum.in/delhi-high-court/hira-v-state-mere-loosening-of-tooth-fracture-1628486"
+   },
+   {
+    "title": "LiveLaw: Reinstatement of prison warden discharged over alleged second marriage upheld; no regular enquiry was held",
+    "url": "https://www.livelaw.in/high-court/jammu-kashmir/jkl-high-court-upholds-reinstatement-of-prison-warden-discharged-over-alleged-multiple-marriages-without-regular-enquiry-564177"
+   },
+   {
+    "title": "LiveLaw: Special Court in electricity theft cases can fix civil liability; power utility's writ dismissed",
+    "url": "https://www.livelaw.in/high-court/jharkhand-high-court/jharkhand-high-court-dismisses-power-utility-plea-564173"
+   },
+   {
+    "title": "Verdictum: Dismissal converted to compulsory retirement: service counts from joining to retirement for terminal benefits",
+    "url": "https://www.verdictum.in/madras-high-court/the-assistant-general-manager-works-v-kjegadeesan-continuity-service-terminal-benefits-1628563"
+   },
+   {
+    "title": "LiveLaw: Order letting jailed MP Amritpal Singh attend Lok Sabha from 28 to 30 December quashed",
+    "url": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-quashes-order-allowing-jailed-mp-amritpal-singh-to-attend-parliament-564180"
+   },
+   {
+    "title": "LiveLaw: CBI to hold preliminary inquiry into PPSC selection for PCS (Executive) posts; advocates' scrutiny committee dissolved",
+    "url": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-orders-cbi-preliminary-inquiry-into-ppsc-selection-564183"
+   },
+   {
+    "title": "Bar & Bench: Punjab and Haryana High Court quashes trial court order allowing MP Amritpal Singh to attend parliament",
+    "url": "https://www.barandbench.com/news/punjab-and-haryana-high-court-quashes-trial-court-order-allowing-mp-amritpal-singh-to-attend-parliament"
+   }
+  ]
+ },
+ {
+  "edition": {
    "vol": "Vol. I · No. 50",
    "badge": "",
    "dateLong": "Sunday, 27 December 2026",

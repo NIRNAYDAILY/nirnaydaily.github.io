@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-29T07:34+05:30",
+ "updated": "2026-12-29T10:21+05:30",
  "news": [
+  {
+   "edition": "2026-12-29-am",
+   "headline": "Centre notifies six new judges for Chhattisgarh High Court",
+   "src": "https://www.livelaw.in/top-stories/centre-notifies-appointment-of-6-judges-to-chhattisgarh-high-court-564265"
+  },
+  {
+   "edition": "2026-12-29-am",
+   "headline": "Twelve Additional Judges appointed to Madhya Pradesh High Court",
+   "src": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/centre-notifies-appointment-of-12-additional-judges-to-madhya-pradesh-high-court-564264"
+  },
+  {
+   "edition": "2026-12-29-am",
+   "headline": "MHA's Immigration and Foreigners (Second Amendment) Order, 2026 bars foreigners from protests and tightens hiring checks",
+   "src": "https://www.scconline.com/blog/post/2026/12/29/immigration-foreigners-amendment-order-2026/"
+  },
   {
    "edition": "2026-12-28-am",
    "headline": "J&K and Ladakh High Court asks courts to favour virtual hearings on 28 December due to bad weather",
@@ -345,49 +360,24 @@
    "edition": "2026-12-04-am",
    "headline": "Maharashtra brings Social Security Code into force through new State Rules",
    "src": "https://www.scconline.com/blog/post/2026/12/03/social-security-maharashtra-rules-2026-notified/"
-  },
-  {
-   "edition": "2026-12-03-am",
-   "headline": "CJI Surya Kant lays foundation stone for ₹479-crore lawyers' chambers and arbitration-mediation complex in Delhi",
-   "src": "https://www.barandbench.com/news/litigation/cji-surya-kant-performs-groundbreaking-ceremony-for-new-lawyers-chambers-arbitration-and-mediation-centres"
-  },
-  {
-   "edition": "2026-12-03-am",
-   "headline": "Democracy can be weakened by steps that look lawful, warns Justice Vikram Nath",
-   "src": "https://www.barandbench.com/news/litigation/coups-not-sole-way-to-weaken-democracy-seemingly-lawful-measures-can-also-undermine-it-justice-vikram-nath"
-  },
-  {
-   "edition": "2026-12-03-am",
-   "headline": "Winning an election does not free a government from constitutional limits, says Justice BV Nagarathna",
-   "src": "https://www.barandbench.com/news/election-victories-do-not-relieve-governments-of-obligation-to-exercise-power-within-constitutional-limits-justice-bv-nagarathna"
-  },
-  {
-   "edition": "2026-12-03-am",
-   "headline": "Advocate asks BCI to act against GAIL condition that counts legal experience only from large law firms",
-   "src": "https://www.barandbench.com/news/advocate-moves-bci-against-gail-recruitment-condition-alleges-discrimination-against-lawyers-from-small-law-firms"
-  },
-  {
-   "edition": "2026-12-03-am",
-   "headline": "P&H High Court Bar Association issues show-cause notice to Senior Advocate over separate event with CJI",
-   "src": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-bar-association-issues-show-cause-notice-to-senior-advocate-over-senior-advocates-associations-event-inviting-cji-surya-kant-560952"
-  },
-  {
-   "edition": "2026-12-03-am",
-   "headline": "Rajya Sabha takes up Constitution (132nd Amendment) Bill and the two delimitation-linked Bills",
-   "src": "https://lawbeat.in/top-stories/women-reservation-biggest-decision-on-women-empowerment-since-independence-pm-modi-in-rajya-sabha-1657273"
-  },
-  {
-   "edition": "2026-12-03-am",
-   "headline": "SEBI extends its IT and cybersecurity frameworks to subsidiaries of stock exchanges and other market institutions from 1 April 2027",
-   "src": "https://www.livelawbiz.com/securities-law/sebi/securities-and-exchange-board-of-india-it-cybersecurity-framework-to-apply-to-mii-subsidiaries-from-april-2027-560926"
-  },
-  {
-   "edition": "2026-12-03-am",
-   "headline": "JGU announces Global Academy for Lawyers and Judges at its first Global Lawyers Fellowship Programme",
-   "src": "https://www.barandbench.com/Law-School/jgu-announces-global-academy-for-lawyers-and-judges-at-first-global-lawyers-fellowship-programme"
   }
  ],
  "tribunals": [
+  {
+   "edition": "29 Dec 2026",
+   "caseName": "Sunil Kumar Goyal v. Zircon Advance Fuels Pvt. Ltd. & Ors.",
+   "src": "https://livelawbiz.com/company-law/nclt/increase-in-directors-shareholding-alone-no-ground-to-suspend-voting-rights-on-transferred-shares-nclt-564197"
+  },
+  {
+   "edition": "29 Dec 2026",
+   "caseName": "Shri Bajrang Alliance Limited v. Bridge and Roof Co. (India) Limited",
+   "src": "https://www.livelaw.in/law-firms/litigation/nclt-kolkata-dismisses-bajrang-alliances-insolvency-plea-against-bridge-roof-says-unilateral-interest-clause-invoices-cannot-form-part-of-operational-debt-564210"
+  },
+  {
+   "edition": "29 Dec 2026",
+   "caseName": "M/s. Vedanta Limited (formerly Sesa Sterlite Ltd)",
+   "src": "https://www.taxscan.in/service-tax/no-service-tax-on-water-charges-paid-to-odisha-government-for-water-drawn-from-hirakud-reservoir-cestat-read-order"
+  },
   {
    "edition": "27 Dec 2026",
    "caseName": "34912-H Sqn Ldr Saharsh Sandesh v. Union of India and Ors.",
@@ -512,22 +502,12 @@
    "edition": "23 Dec 2026",
    "caseName": "Navio Shipping Private Limited v. Green Ocean Shipping Private Limited",
    "src": "https://www.livelawbiz.com/nclt/cheque-bounce-proceedings-initiated-after-demand-notice-not-pre-existing-dispute-nclt-chennai-563603"
-  },
-  {
-   "edition": "22 Dec 2026",
-   "caseName": "Kalpana Sharma & Others v. SRS Real Estate Ltd",
-   "src": "https://www.livelawbiz.com/ibc/nclt-chandigarh-admits-insolvency-plea-by-105-homebuyers-against-srs-real-estates-palm-homes-project-563517"
-  },
-  {
-   "edition": "22 Dec 2026",
-   "caseName": "Mujjakar Khan v. Chhaya Gupta",
-   "src": "https://www.livelawbiz.com/ibc/homebuyer-claim-based-on-allotment-letter-and-receipts-must-be-filed-within-prescribed-time-for-verification-by-rp-nclat-563527"
   }
  ],
  "latest": {
-  "digest": "28 Dec 2026",
-  "tribunals": "28 Dec 2026",
-  "news": "2026-12-28-am",
+  "digest": "29 Dec 2026",
+  "tribunals": "29 Dec 2026",
+  "news": "2026-12-29-am",
   "careersBooklet": "2026-12-26",
   "careersPool": "2026-12-26"
  }
