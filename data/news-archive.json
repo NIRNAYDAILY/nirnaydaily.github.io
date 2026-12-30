@@ -1,6 +1,93 @@
 [
  {
   "edition": {
+   "edition_id": "2026-12-29-am",
+   "iso": "2026-12-29",
+   "slot": "10 AM",
+   "dateShort": "29 Dec 2026",
+   "dateLong": "Tuesday, 29 December 2026 · Morning edition",
+   "window": "News from 10:00 AM IST, 28 December to 10:00 AM IST, 29 December 2026"
+  },
+  "items": [
+   {
+    "cat": "Judiciary",
+    "region": "Chhattisgarh",
+    "body": "High Court of Chhattisgarh",
+    "headline": "Centre notifies six new judges for Chhattisgarh High Court",
+    "text": "The Central Government has notified the appointment of six judges to the Chhattisgarh High Court: advocates Anand Shukla, Ratna Nidhi Pusty, Shashank Thakur and Sourabh Sharma, and judicial officers Rajnish Shrivastava and Balram Prasad Verma. The Supreme Court Collegium had recommended them on 26 October, and Union Law Minister Arjun Ram Meghwal announced the appointments on 28 December.",
+    "why": "More judges should help the High Court reduce its pending cases.",
+    "date": "28 Dec 2026",
+    "src": "https://www.livelaw.in/top-stories/centre-notifies-appointment-of-6-judges-to-chhattisgarh-high-court-564265",
+    "srcName": "LiveLaw",
+    "i18n": {
+     "hi": {
+      "body": "High Court of Chhattisgarh",
+      "headline": "केंद्र ने छत्तीसगढ़ उच्च न्यायालय में छह नए न्यायाधीशों की नियुक्ति अधिसूचित की",
+      "text": "केंद्र सरकार ने छत्तीसगढ़ उच्च न्यायालय में छह न्यायाधीशों की नियुक्ति की अधिसूचना जारी की है: अधिवक्ता Anand Shukla, Ratna Nidhi Pusty, Shashank Thakur और Sourabh Sharma, तथा न्यायिक अधिकारी Rajnish Shrivastava और Balram Prasad Verma। सुप्रीम कोर्ट कॉलेजियम ने 26 अक्टूबर को इनके नामों की सिफारिश की थी, और केंद्रीय विधि मंत्री Arjun Ram Meghwal ने 28 दिसंबर को इन नियुक्तियों की घोषणा की।",
+      "why": "अधिक न्यायाधीश होने से उच्च न्यायालय में लंबित मामलों को कम करने में मदद मिलेगी।"
+     },
+     "mr": {
+      "body": "High Court of Chhattisgarh",
+      "headline": "केंद्राने छत्तीसगड उच्च न्यायालयात सहा नव्या न्यायाधीशांची नियुक्ती अधिसूचित केली",
+      "text": "केंद्र सरकारने छत्तीसगड उच्च न्यायालयात सहा न्यायाधीशांच्या नियुक्तीची अधिसूचना जारी केली आहे: वकील Anand Shukla, Ratna Nidhi Pusty, Shashank Thakur आणि Sourabh Sharma, तसेच न्यायिक अधिकारी Rajnish Shrivastava आणि Balram Prasad Verma. सर्वोच्च न्यायालयाच्या कॉलेजियमने 26 ऑक्टोबर रोजी त्यांच्या नावांची शिफारस केली होती आणि केंद्रीय कायदा मंत्री Arjun Ram Meghwal यांनी 28 डिसेंबर रोजी या नियुक्त्यांची घोषणा केली.",
+      "why": "अधिक न्यायाधीशांमुळे उच्च न्यायालयातील प्रलंबित खटले कमी होण्यास मदत होईल."
+     }
+    }
+   },
+   {
+    "cat": "Judiciary",
+    "region": "Madhya Pradesh",
+    "body": "High Court of Madhya Pradesh",
+    "headline": "Twelve Additional Judges appointed to Madhya Pradesh High Court",
+    "text": "The Centre has notified seven advocates — Dr. Vivek Sharan, Rajesh Shukla, Kanak Gaharwar, Bhakti Vyas, Shreyas Pandit, Mrinal Elkar and Avinash Zargar — and five judicial officers — Renuka Kanchan, Krishnamurty Mishra, Virendra Singh Rajput, Mamta Jain and Ashita Shrivastava — as Additional Judges of the Madhya Pradesh High Court. The Supreme Court Collegium had recommended the advocates on 26 October and the judicial officers on 30 October.",
+    "why": "Twelve new judges add to the High Court's working strength.",
+    "date": "28 Dec 2026",
+    "src": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/centre-notifies-appointment-of-12-additional-judges-to-madhya-pradesh-high-court-564264",
+    "srcName": "LiveLaw",
+    "i18n": {
+     "hi": {
+      "body": "High Court of Madhya Pradesh",
+      "headline": "मध्य प्रदेश उच्च न्यायालय में बारह अतिरिक्त न्यायाधीश नियुक्त",
+      "text": "केंद्र ने सात अधिवक्ताओं — Dr. Vivek Sharan, Rajesh Shukla, Kanak Gaharwar, Bhakti Vyas, Shreyas Pandit, Mrinal Elkar और Avinash Zargar — तथा पाँच न्यायिक अधिकारियों — Renuka Kanchan, Krishnamurty Mishra, Virendra Singh Rajput, Mamta Jain और Ashita Shrivastava — को मध्य प्रदेश उच्च न्यायालय का अतिरिक्त न्यायाधीश नियुक्त करने की अधिसूचना जारी की है। सुप्रीम कोर्ट कॉलेजियम ने अधिवक्ताओं के नामों की सिफारिश 26 अक्टूबर को और न्यायिक अधिकारियों की 30 अक्टूबर को की थी।",
+      "why": "बारह नए न्यायाधीशों से उच्च न्यायालय में कार्यरत न्यायाधीशों की संख्या बढ़ेगी।"
+     },
+     "mr": {
+      "body": "High Court of Madhya Pradesh",
+      "headline": "मध्य प्रदेश उच्च न्यायालयात बारा अतिरिक्त न्यायाधीशांची नियुक्ती",
+      "text": "केंद्राने सात वकील — Dr. Vivek Sharan, Rajesh Shukla, Kanak Gaharwar, Bhakti Vyas, Shreyas Pandit, Mrinal Elkar आणि Avinash Zargar — तसेच पाच न्यायिक अधिकारी — Renuka Kanchan, Krishnamurty Mishra, Virendra Singh Rajput, Mamta Jain आणि Ashita Shrivastava — यांची मध्य प्रदेश उच्च न्यायालयाचे अतिरिक्त न्यायाधीश म्हणून नियुक्ती अधिसूचित केली आहे. सर्वोच्च न्यायालयाच्या कॉलेजियमने वकिलांच्या नावांची शिफारस 26 ऑक्टोबर रोजी आणि न्यायिक अधिकाऱ्यांची 30 ऑक्टोबर रोजी केली होती.",
+      "why": "बारा नव्या न्यायाधीशांमुळे उच्च न्यायालयातील कार्यरत न्यायाधीशांची संख्या वाढेल."
+     }
+    }
+   },
+   {
+    "cat": "Executive & Government",
+    "region": "All India",
+    "body": "Ministry of Home Affairs",
+    "headline": "MHA's Immigration and Foreigners (Second Amendment) Order, 2026 bars foreigners from protests and tightens hiring checks",
+    "text": "The Ministry of Home Affairs has issued the Immigration and Foreigners (Second Amendment) Order, 2026, dated 21 December 2026, which bars foreigners from joining protests, strikes or unlawful assemblies against the State. Employers must now check a foreign national's passport and valid visa or OCI registration before hiring and keep copies, and knowingly employing or housing an illegal migrant is prohibited. The order also revises the protected-area lists for Jammu and Kashmir, Ladakh and Uttarakhand.",
+    "why": "Employers and landlords who deal with foreign nationals now carry clear verification duties.",
+    "date": "29 Dec 2026",
+    "src": "https://www.scconline.com/blog/post/2026/12/29/immigration-foreigners-amendment-order-2026/",
+    "srcName": "SCC Online",
+    "i18n": {
+     "hi": {
+      "body": "Ministry of Home Affairs",
+      "headline": "गृह मंत्रालय के Immigration and Foreigners (Second Amendment) Order, 2026 से विदेशियों के विरोध-प्रदर्शनों में भाग लेने पर रोक, नियुक्ति से पहले जाँच सख्त",
+      "text": "गृह मंत्रालय ने 21 दिसंबर 2026 का Immigration and Foreigners (Second Amendment) Order, 2026 जारी किया है, जिसके तहत विदेशी नागरिक राज्य के विरुद्ध विरोध-प्रदर्शन, हड़ताल या अवैध जमावड़े में भाग नहीं ले सकेंगे। अब नियोक्ताओं को किसी विदेशी नागरिक को काम पर रखने से पहले उसका पासपोर्ट और वैध वीज़ा या OCI पंजीकरण जाँचना होगा और उनकी प्रतियाँ रखनी होंगी, तथा जानबूझकर किसी अवैध प्रवासी को काम या रहने की जगह देना प्रतिबंधित है। आदेश में जम्मू-कश्मीर, लद्दाख और उत्तराखंड की संरक्षित क्षेत्र सूचियों में भी बदलाव किया गया है।",
+      "why": "विदेशी नागरिकों से जुड़े नियोक्ताओं और मकान-मालिकों पर अब जाँच की स्पष्ट जिम्मेदारी है।"
+     },
+     "mr": {
+      "body": "Ministry of Home Affairs",
+      "headline": "गृह मंत्रालयाच्या Immigration and Foreigners (Second Amendment) Order, 2026 मुळे परदेशी नागरिकांना आंदोलनांत सहभागी होण्यास बंदी, नोकरी देण्यापूर्वीची तपासणी कडक",
+      "text": "गृह मंत्रालयाने 21 डिसेंबर 2026 रोजीचा Immigration and Foreigners (Second Amendment) Order, 2026 जारी केला असून त्यानुसार परदेशी नागरिकांना राज्याविरुद्धच्या आंदोलनांत, संपांत किंवा बेकायदेशीर जमावात सहभागी होता येणार नाही. परदेशी नागरिकाला नोकरी देण्यापूर्वी नियोक्त्यांनी त्याचा पासपोर्ट आणि वैध व्हिसा किंवा OCI नोंदणी तपासून त्यांच्या प्रती ठेवाव्या लागतील, तसेच जाणूनबुजून बेकायदेशीर स्थलांतरिताला काम किंवा निवारा देण्यास मनाई आहे. या आदेशाने जम्मू-काश्मीर, लडाख आणि उत्तराखंडमधील संरक्षित क्षेत्रांच्या यादीतही बदल केले आहेत.",
+      "why": "परदेशी नागरिकांशी व्यवहार करणाऱ्या नियोक्त्यांवर आणि घरमालकांवर आता तपासणीची स्पष्ट जबाबदारी आहे."
+     }
+    }
+   }
+  ]
+ },
+ {
+  "edition": {
    "edition_id": "2026-12-28-am",
    "iso": "2026-12-28",
    "slot": "10 AM",

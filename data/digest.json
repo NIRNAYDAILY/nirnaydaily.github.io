@@ -1,48 +1,42 @@
 {
  "edition": {
-  "vol": "Vol. I · No. 52",
+  "vol": "Vol. I · No. 53",
   "badge": "",
-  "dateLong": "Tuesday, 29 December 2026",
-  "dateShort": "29 Dec 2026",
-  "window": "Judgments and orders passed between 10:00 AM IST on 28 December 2026 and 10:30 AM IST on 29 December 2026",
+  "dateLong": "Wednesday, 30 December 2026",
+  "dateShort": "30 Dec 2026",
+  "window": "Judgments and orders passed between 10:00 AM IST on 29 December 2026 and 10:00 AM IST on 30 December 2026",
   "next": "Next edition: tomorrow at 10:00 AM IST"
  },
  "highlights": [
   {
-   "court": "High Court of Calcutta",
-   "caseName": "Saheb Ali Sk. v. State of West Bengal and Ors.",
-   "text": "DIG (CID) to probe Rubel Sheikh 'encounter' death and report in 10 days",
-   "ref": "hc:Calcutta"
-  },
-  {
-   "court": "High Court of Madhya Pradesh",
-   "caseName": "Shivang Pandey v. Registrar of Samrat Vikramaditya Vishwavidyalaya Ujjain",
-   "text": "Guest teachers cannot replace regular law faculty; BCI to inspect university",
-   "ref": "hc:Madhya Pradesh"
-  },
-  {
-   "court": "High Court of Kerala",
-   "caseName": "Shihab C.H. v. State of Kerala and Anr.",
-   "text": "Default bail where NDPS investigation time was extended without producing the accused",
-   "ref": "hc:Kerala"
-  },
-  {
-   "court": "High Court of Jammu & Kashmir and Ladakh",
-   "caseName": "Hayat Ali v. Union of India",
-   "text": "Section 223 BNSS pre-cognizance hearing applies to NDPS Special Courts on NCB complaints",
-   "ref": "hc:Jammu & Kashmir and Ladakh"
+   "court": "High Court of Andhra Pradesh",
+   "caseName": "K.V. Niranjan Reddy and Others v. State of Andhra Pradesh and Others",
+   "text": "Full Bench: Collectors can issue land acquisition notifications only after the State notifies the area",
+   "ref": "hc:Andhra Pradesh"
   },
   {
    "court": "High Court of Delhi",
-   "caseName": "Ashok Kumar v. New Delhi Municipal Council and Ors",
-   "text": "Costs on lawyer for unverified AI-drafted petition",
+   "caseName": "SNV Aviation Pvt Ltd v. ABS Tour and Travels",
+   "text": "₹1.08 crore decree set aside as trial court appeared to use AI without checking; judges must verify AI content",
    "ref": "hc:Delhi"
   },
   {
-   "court": "High Court of Karnataka",
-   "caseName": "Thajunnisa Khan v. State of Karnataka & Others",
-   "text": "State cannot indefinitely delay decision on premature release after Review Board's nod",
-   "ref": "hc:Karnataka"
+   "court": "High Court of Orissa",
+   "caseName": "Smt. Jharana Panda @ Geeta Behera v. State of Odisha & Ors.",
+   "text": "Detention grounds must be explained to an illiterate detenu; order quashed",
+   "ref": "hc:Orissa"
+  },
+  {
+   "court": "High Court of Allahabad",
+   "caseName": "Ullas Raghuvanshi v. State of U.P. Thru. Prin. Secy. Home Deptt. Lko. and 2 Others",
+   "text": "Section 223 BNSS: accused heard after complainant's statements, before cognizance",
+   "ref": "hc:Allahabad"
+  },
+  {
+   "court": "High Court of Delhi",
+   "caseName": "Ravi Gupta & Ors. v. State Govt. of NCT of Delhi, Department of Social Welfare",
+   "text": "Total-support guardianship under RPwD Act possible even without rules",
+   "ref": "hc:Delhi"
   }
  ],
  "chapters": [
@@ -129,73 +123,52 @@
      "court": "Allahabad",
      "items": [
       {
-       "caseName": "Renu Mishra v. Uttar Pradesh Advocate Welfare Trustee Committee and 2 Others",
-       "citation": "2026 LiveLaw (AB) 1080",
-       "coram": "Justice Ajit Kumar and Justice Garima Prashad",
-       "date": "Reported 28 Dec 2026",
-       "headline": "Bar Association's endorsement can serve as certificate of practice for a deceased advocate's welfare claim",
+       "caseName": "Ullas Raghuvanshi v. State of U.P. Thru. Prin. Secy. Home Deptt. Lko. and 2 Others",
+       "citation": "2026 LiveLaw (AB) 1083",
+       "coram": "Justice Brij Raj Singh",
+       "date": "Reported 29 Dec 2026",
+       "headline": "Under Section 223 BNSS, the proposed accused is heard only after the complainant's statements are recorded",
        "kind": "Held",
-       "text": "A Division Bench set aside the Trustee Committee's rejection of a widow's claim under the UP Advocates Welfare Fund, which was refused because no Certificate of Practice or vakalatnama was filed. It held that the Bar Association's endorsement of the advocate's practice, once endorsed by the UP Bar Council, can be treated as that certificate. The State Bar Council must endorse the application within two weeks, after which the Committee will decide it.",
-       "why": "Families of deceased lawyers cannot be turned away on a curable technical defect.",
-       "tag": "Advocates' welfare",
-       "src": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-bar-association-endorsement-certificate-practice-deceased-lawyer-compensation-564212",
-       "srcName": "LiveLaw"
-      },
-      {
-       "caseName": "Sudhanshu Pandey and 10 Others v. U.P. Education Service Selection Commission",
-       "coram": "Justice Manjive Shukla",
-       "date": "Reported 28 Dec 2026",
-       "headline": "Result of UP LT Grade teacher written exam put on hold over disability quota",
-       "kind": "Pending",
-       "text": "The Court found prima facie that the LT Grade Assistant Teacher recruitment did not identify posts or fix reserved vacancies for persons with benchmark disabilities under the RPwD Act, 2016 and a 2022 Government Order. The written exam already held on 23–24 December may stand, but its result cannot be declared until the next hearing. The State and the Commission must file counter-affidavits within two weeks; the matter is listed on 11 January.",
-       "tag": "Service law · Disability rights",
-       "src": "https://www.livelaw.in/high-court/allahabad-high-court/up-lt-grade-teacher-recruitment-result-hold-disability-quota-allahabad-hc-564267",
+       "text": "The Lucknow Bench held that the Magistrate must first record the statements of the complainant and witnesses, and only then hear the proposed accused before taking cognizance. The proposed accused cannot take part in recording those statements. As the statements were not yet recorded, the accused's application was rejected as premature.",
+       "why": "Clarifies the order of steps in private complaint cases under the new criminal procedure law.",
+       "tag": "Criminal procedure · BNSS",
+       "src": "https://www.livelaw.in/high-court/allahabad-high-court/section-223-bnss-magistrate-hear-proposed-accused-allahabad-hc-564348",
        "srcName": "LiveLaw"
       }
      ]
     },
     {
-     "court": "Calcutta",
+     "court": "Andhra Pradesh",
      "items": [
       {
-       "caseName": "Saheb Ali Sk. v. State of West Bengal and Ors.",
-       "caseNo": "WPA(P)/568/2026",
-       "coram": "Justice Reetobroto Kumar Mitra and Justice Sudib Deb",
-       "date": "Decided 28 Dec 2026",
-       "headline": "DIG, CID appointed to probe Rubel Sheikh 'encounter' death; report within 10 days",
-       "kind": "Pending",
-       "text": "A Division Bench admitted a PIL seeking an independent probe into the death of truck driver Rubel Sheikh, allegedly shot by police while in custody after a fatal school-van accident in Nadia. It appointed Dr. K Kannan, IPS, DIG (CID), to investigate under the Supreme Court's guidelines and file a report within 10 days. The matter is listed on 8 January 2027.",
-       "tag": "Criminal law · Custodial death",
-       "src": "https://www.livelaw.in/top-stories/calcutta-high-court-rubel-sheikh-pil-fir-cops-independent-probe-564203",
-       "srcName": "LiveLaw"
-      },
-      {
-       "caseName": "Hasanur Islam and Another v. State of West Bengal and Others",
-       "coram": "Justice Reetobroto Kumar Mitra and Justice Sudib Deb",
-       "date": "Decided 28 Dec 2026",
-       "headline": "On appeal, Division Bench orders first post-mortem report in sealed cover and keeps second-autopsy plea open",
-       "kind": "Pending",
-       "text": "Hearing an appeal against the single judge's refusal of an interim second autopsy of Rubel Sheikh, the Division Bench directed the State to file the first post-mortem report in a sealed cover. It set aside the objection to the second post-mortem prayer, so the family can renew it once the report is seen. It also stayed the single judge's observations on religious identity as not relevant to the case.",
-       "tag": "Criminal law · Custodial death",
-       "src": "https://www.livelaw.in/top-stories/calcutta-high-court-rubel-sheikh-second-post-mortem-appeal-564223",
+       "caseName": "K.V. Niranjan Reddy and Others v. State of Andhra Pradesh and Others",
+       "caseNo": "W.P. No. 20415 of 2025 and connected matters; W.A. No. 483 of 2025",
+       "coram": "Justice Ravi Nath Tilhari, Justice Nyapathy Vijay and Justice Tuhin Kumar Gedela (Full Bench)",
+       "date": "Reported 29 Dec 2026",
+       "headline": "District Collector can act as 'appropriate Government' for land acquisition only after the State notifies the area",
+       "kind": "Held",
+       "text": "A Full Bench held that a Collector becomes the 'appropriate Government' under the land acquisition law only after the State Government issues a notification for that area. A State rule cannot by itself empower Collectors to issue preliminary notifications under Section 11. Notifications issued without such State notification were held to be without jurisdiction, but completed acquisitions and settled matters are not disturbed.",
+       "why": "Many pending land acquisitions in the State started by Collectors may now be open to challenge.",
+       "tag": "Land acquisition",
+       "src": "https://www.livelaw.in/high-court/andhra-pradesh-high-court/ap-high-court-state-govt-issue-preliminary-land-acquisition-notification-564309",
        "srcName": "LiveLaw"
       }
      ]
     },
     {
-     "court": "Chhattisgarh",
+     "court": "Bombay",
      "items": [
       {
-       "caseName": "Manik Lal Banjare & Others v. State of Chhattisgarh & Others",
-       "caseNo": "WPC No. 2582 of 2022",
-       "coram": "Justice Amitendra Kishore Prasad",
-       "date": "Reported 28 Dec 2026",
-       "headline": "Old revenue entries give no individual right over land reserved as common grazing ground",
+       "caseName": "Waman Vitthal Shende v. State of Maharashtra and Anr.",
+       "citation": "2026:BHC-NAG:16989-DB",
+       "coram": "Justice Urmila Joshi Phalke and Justice Raj D. Wakode",
+       "date": "Reported 29 Dec 2026",
+       "headline": "Grandfather's life sentence for sexually abusing his orphaned granddaughter upheld",
        "kind": "Held",
-       "text": "The petitioners wanted duplicate Rin Pustika (Kisan Kitab) for land set aside as common grazing land under a consolidation scheme. The Court held that earlier revenue entries cannot override the land's recorded communal classification, and distinguished the Supreme Court's Jai Singh ruling as one about compensation. The writ petition was dismissed.",
-       "tag": "Land revenue",
-       "src": "https://www.livelaw.in/high-court/chhattisgarh-high-court/chhattisgarh-high-court-rin-pustika-cant-issued-land-reserved-common-grazing-ground-consolidation-scheme-merely-earlier-revenue-entries-564188",
-       "srcName": "LiveLaw"
+       "text": "The Nagpur Bench dismissed the grandfather's appeal and confirmed his conviction and life sentence under POCSO. It found the DNA chain of custody was proved even though a blood sample was delayed in reaching the lab, and rejected the argument on delay in lodging the FIR. The Court said leniency in sentence is not called for in such cases.",
+       "tag": "POCSO · Sentencing",
+       "src": "https://www.verdictum.in/bombay-high-court/waman-vitthal-shende-v-state-of-maharashtra-grandfathers-pocso-life-term-1628665",
+       "srcName": "Verdictum"
       }
      ]
     },
@@ -203,70 +176,121 @@
      "court": "Delhi",
      "items": [
       {
-       "caseName": "Ashok Kumar v. New Delhi Municipal Council and Ors",
-       "coram": "Justice Prathiba Singh and Justice Dinesh Bhatt",
-       "date": "Reported 28 Dec 2026",
-       "headline": "₹10,000 costs on lawyer for filing an unverified AI-drafted petition",
+       "caseName": "SNV Aviation Pvt Ltd v. ABS Tour and Travels",
+       "coram": "Justice Prathiba M Singh and Justice Dinesh Bhatt",
+       "date": "Reported 29 Dec 2026",
+       "headline": "₹1.08 crore decree against Akasa Air's operator set aside after trial court appeared to use AI without checking",
        "kind": "Held",
-       "text": "A Division Bench imposed costs on an advocate whose petition for two street vendors still carried an AI prompt, blank spaces, a wrongly named petitioner and apparently edited photographs. It said petitions filed without checking the final draft will not be entertained.",
-       "why": "A clear warning that lawyers remain answerable for every word an AI tool drafts for them.",
-       "tag": "Professional conduct · AI",
-       "src": "https://www.barandbench.com/news/delhi-high-court-slaps-10000-costs-on-lawyer-for-filing-ai-generated-petition",
+       "text": "The Division Bench set aside a commercial court decree because the judgment appeared to be AI-drafted without proper review, and even cited the same Supreme Court ruling for opposite points. The suit was sent to another commercial court for fresh arguments, without new evidence. The Bench said judges may use AI for research and drafting but must personally verify the content before signing.",
+       "why": "A clear signal to trial courts that AI-assisted judgments must be checked by the judge.",
+       "tag": "Commercial suits · Use of AI by courts",
+       "src": "https://www.barandbench.com/news/litigation/delhi-high-court-sets-aside-108-crore-decree-against-akasa-air-after-trial-court-used-ai",
        "srcName": "Bar & Bench"
+      },
+      {
+       "caseName": "Court on Its Own Motion v. Govt. of NCT of Delhi and Ors.",
+       "citation": "2026 LiveLaw (Del) 1221",
+       "caseNo": "W.P.(C) 2495/2018 and connected matter",
+       "coram": "Acting Chief Justice Nitin Wasudeo Sambre and Justice Sanjay Sharma",
+       "date": "Reported 29 Dec 2026",
+       "headline": "Contempt notice to WCD Director over years of delay in building homes for children in conflict with law",
+       "kind": "Notice",
+       "text": "The Court found that the Women and Child Development Department had not built the child care homes planned since 2022-23 and criticised its delaying tactics. It issued contempt notice to the Director for not following its 18 February 2026 order. The Secretary must file a time-bound affidavit by 4 January 2027; the matter is listed on 5 January.",
+       "tag": "Juvenile justice · Contempt",
+       "src": "https://www.livelaw.in/high-court/delhi-high-court/not-a-single-brick-has-been-laid-delhi-high-court-issues-contempt-notice-to-wcd-director-over-delay-in-building-child-care-homes-564300",
+       "srcName": "LiveLaw"
+      },
+      {
+       "caseName": "Ravi Gupta & Ors. v. State Govt. of NCT of Delhi, Department of Social Welfare",
+       "coram": "Justice Manoj Kumar Ohri",
+       "date": "Reported 29 Dec 2026",
+       "headline": "Courts can grant 'total support' guardianship to persons with disabilities even without State rules",
+       "kind": "Held",
+       "text": "The Court held that Section 14 of the RPwD Act allows total-support guardianship even though no rules lay down how it is to be given. It set aside the District Court's refusal and appointed the parents as guardians, with a welfare trust to join once its deed is amended. The guardians will work under DLSA supervision and must file accounts every six months.",
+       "tag": "Disability rights · Guardianship",
+       "src": "https://www.livelaw.in/high-court/delhi-high-court/absence-of-rules-cannot-prevent-courts-from-granting-total-support-guardianship-to-persons-with-disabilities-delhi-high-court-564308",
+       "srcName": "LiveLaw"
+      },
+      {
+       "caseName": "PA v. SA",
+       "citation": "2026 LiveLaw (Del) 1218",
+       "caseNo": "MAT.APP.(F.C.) 167/2026 & connected matters",
+       "coram": "Justice Subramonium Prasad and Justice Renu Bhatnagar",
+       "date": "Reported 29 Dec 2026",
+       "headline": "Family Court rebuked for vilifying wife; her maintenance execution pleas restored",
+       "kind": "Held",
+       "text": "The Division Bench allowed the wife's four appeals against dismissal of her execution petitions for maintenance arrears. It held the Family Court misread the Supreme Court's order, which required the husband to keep paying interim maintenance while her appeal was pending. It disapproved the Family Court's remarks against the wife and directed it to proceed with execution.",
+       "tag": "Family law · Maintenance",
+       "src": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-pulls-up-family-court-for-vilifying-wife-while-dismissing-maintenance-execution-pleas-564294",
+       "srcName": "LiveLaw"
+      },
+      {
+       "caseName": "Esai Kumar K v. Union of India Through Its Secretary & Anr.",
+       "citation": "2026:DHC:11540-DB",
+       "coram": "Justice Jyoti Singh and Justice Gurvinder Pal Singh",
+       "date": "Reported 29 Dec 2026",
+       "headline": "Not disclosing a criminal case that ended in acquittal cannot by itself justify sacking a CISF constable",
+       "kind": "Held",
+       "text": "The constable had been discharged in one FIR and acquitted in another before filling his attestation form. Given his limited education, the Court found his 'No' answer could be an honest mistake rather than deliberate concealment. It quashed the termination as mechanical and ordered reinstatement with all consequential benefits.",
+       "tag": "Service law",
+       "src": "https://www.verdictum.in/delhi-high-court/esai-kumar-k-v-union-of-india-2026dhc11540-db-non-disclosure-criminal-case-acquittal-termination-1628675",
+       "srcName": "Verdictum"
+      },
+      {
+       "caseName": "Siddhant Tomar v. Union of India through Secretary, Department of Revenue, Ministry of Finance & Ors.",
+       "citation": "2026 LiveLaw (Del) 1216",
+       "caseNo": "W.P.(C) 19235/2026",
+       "coram": "Acting Chief Justice Nitin Wasudeo Sambre and Justice Sanjay Sharma",
+       "date": "Reported 29 Dec 2026",
+       "headline": "PIL against e-commerce delivery, handling and late-night fees dismissed; petitioner can go to consumer forum",
+       "kind": "Held",
+       "text": "The petitioner argued that such charges were indirect taxes that violate Article 265 and the Consumer Protection Act, 2019. The Division Bench found no public interest involved, since an aggrieved buyer can approach the consumer commission. The PIL was dismissed with that liberty.",
+       "tag": "Public interest litigation · Consumer law",
+       "src": "https://www.livelaw.in/high-court/delhi-high-court/no-public-interest-delhi-high-court-dismisses-pil-against-delivery-handling-late-night-fees-charged-by-e-commerce-platforms-564295",
+       "srcName": "LiveLaw"
+      },
+      {
+       "caseName": "UiPath SRL v. Deputy Commissioner of Income Tax, International Tax Circle 3(1)(1), New Delhi & Ors.",
+       "citation": "2026:DHC:10795-DB",
+       "caseNo": "W.P.(C) 12628/2026",
+       "coram": "Justice Dinesh Mehta and Justice Aditi Choudhary",
+       "date": "Reported 29 Dec 2026",
+       "headline": "Inability to revise a belated return does not bar a TDS credit claim before the appellate authority",
+       "kind": "Held",
+       "text": "The Court held that the bar on revising a belated return limits only what the assessee can do before the Assessing Officer, not the appellate authority's powers. A foreign company could therefore claim TDS credit for the first time in appeal. The department must refund about ₹3.75 crore with interest by 28 February 2027.",
+       "tag": "Income tax",
+       "src": "https://www.verdictum.in/delhi-high-court/2026-dhc-10795-db-uipath-srl-v-deputy-commissioner-of-income-tax-1628678",
+       "srcName": "Verdictum"
+      },
+      {
+       "caseName": "FDC Limited v. Johnson and Johnson Pte. Ltd. and Anr.",
+       "citation": "2026 LLBiz HC (DEL) 1440",
+       "caseNo": "CS(COMM) 327/2026",
+       "coram": "Justice Jyoti Singh",
+       "date": "Reported 29 Dec 2026",
+       "headline": "Johnson & Johnson restrained from selling electrolyte drinks as 'ERZL', found similar to FDC's 'ENERZAL'",
+       "kind": "Held",
+       "text": "The Court granted FDC an interim injunction, finding the ERZL mark confusingly similar to ENERZAL for identical products. It rejected the arguments that 'ENER' is common to the trade and that FDC's prosecution history weakened its case. The packaging itself was not found deceptively similar and may be used without the ERZL name.",
+       "tag": "Trade marks",
+       "src": "https://www.livelawbiz.com/trademark/delhi-high-court-restrains-johnson-johnson-from-using-erzl-mark-finds-it-similar-to-fdcs-enerzal-564349",
+       "srcName": "LiveLaw Biz"
       }
      ]
     },
     {
-     "court": "Jammu & Kashmir and Ladakh",
+     "court": "Gujarat",
      "items": [
       {
-       "caseName": "Hayat Ali v. Union of India",
-       "coram": "Justice Shahzad Azeem",
-       "date": "Reported 28 Dec 2026",
-       "headline": "Pre-cognizance hearing under Section 223 BNSS applies to NDPS Special Court acting on NCB complaint",
+       "caseName": "M/s Surmount Chemicals India Pvt Ltd through Vinay Vasudev Vishwakarma & Anr. v. State of Gujarat & Anr.",
+       "citation": "2026 LiveLaw (Guj) 355",
+       "caseNo": "R/Special Criminal Application (Quashing) No. 1759 of 2022",
+       "coram": "Justice JC Doshi",
+       "date": "Reported 29 Dec 2026",
+       "headline": "No cheque-bounce offence where the full amount was paid before the cheque was presented",
        "kind": "Held",
-       "text": "The Court held that the safeguard in the first proviso to Section 223(1) BNSS — hearing the proposed accused before cognizance — applies when an NDPS Special Court takes cognizance on an NCB complaint under Section 36A(1)(d) of the NDPS Act. The Special Judge's order, passed without hearing the petitioner, was set aside and the court was told to hear him and proceed afresh.",
-       "tag": "Criminal procedure · NDPS",
-       "src": "https://www.livelaw.in/high-court/jammu-kashmir/section-223-bnss-safeguard-applies-to-ndps-special-court-taking-cognizance-on-ncb-complaint-jkl-high-court-564218",
-       "srcName": "LiveLaw"
-      },
-      {
-       "caseName": "Rahila Kawoosa & Anr. v. Sheikh Umar",
-       "coram": "Justice Sanjay Dhar",
-       "date": "Reported 28 Dec 2026",
-       "headline": "Notice to proposed accused under Section 223 BNSS must come before recording preliminary evidence",
-       "kind": "Held",
-       "text": "The Court held that a Magistrate must issue notice to the proposed accused before recording the complainant's preliminary evidence, since that step amounts to taking cognizance. At this stage the accused can raise only limited objections such as jurisdiction, limitation, sanction or a statutory bar. It did not quash the case but told the Magistrate to consider the petitioners' reply on those limited grounds.",
-       "tag": "Criminal procedure · BNSS",
-       "src": "https://www.livelaw.in/high-court/jammu-kashmir/notice-to-proposed-accused-under-section-223-bnss-must-precede-recording-of-preliminary-evidence-jkl-high-court-564176",
-       "srcName": "LiveLaw"
-      },
-      {
-       "caseName": "Ghulam Nabi v. Divisional Manager, J&K State Forest Corporation and Others",
-       "coram": "Justice M.A. Chowdhary",
-       "date": "Reported 28 Dec 2026",
-       "headline": "Principal employer must pay wages award when the contractor fails to pay",
-       "kind": "Held",
-       "text": "Relying on Section 3(2) of the Payment of Wages Act, 1936 and Section 21(4) of the Contract Labour Act, 1970, the Court held that a principal employer cannot escape liability under a wages award when its contractor does not pay. It made the J&K State Forest Corporation liable along with the contractor and directed it to pay Rs. 4,83,949 within four weeks.",
-       "tag": "Labour law",
-       "src": "https://www.livelaw.in/high-court/jammu-kashmir/payment-of-wages-act-principal-employer-cannot-deny-liability-to-satisfy-wages-award-where-contractor-fails-to-pay-jkl-high-court-564170",
-       "srcName": "LiveLaw"
-      }
-     ]
-    },
-    {
-     "court": "Jharkhand",
-     "items": [
-      {
-       "caseName": "Shyam Nandan Kumar Sinha v. Krishna Kant Bihari Sinha and Ors.",
-       "caseNo": "C.M.P. No. 1054 of 2026",
-       "coram": "Justice Sanjay Kumar Dwivedi",
-       "date": "Reported 28 Dec 2026",
-       "headline": "Filing a fresh suit and seeking restoration are parallel remedies; one does not bar the other",
-       "kind": "Held",
-       "text": "The Court dismissed an Article 227 petition against the rejection of a recall application in a restoration case linked to execution proceedings, noting the judgment-debtor had ignored notice and used delaying tactics. It reiterated that a plaintiff whose suit is dismissed under Order IX Rule 4 CPC may either file a fresh suit or seek restoration.",
-       "tag": "Civil procedure",
-       "src": "https://www.livelaw.in/high-court/jharkhand-high-court/jharkhand-high-court-remedies-filing-fresh-suit-seeking-restoration-simultaneous-564174",
+       "text": "Bank records showed the full amounts had been paid electronically before the cheques were presented, so no enforceable debt existed. The Court also found the complainant had hidden these payments and the reply to the legal notice. The Section 138 NI Act complaint against the company and its director was quashed.",
+       "tag": "Negotiable Instruments Act",
+       "src": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-cheque-bouncing-suppression-online-receipt-564320",
        "srcName": "LiveLaw"
       }
      ]
@@ -275,27 +299,14 @@
      "court": "Karnataka",
      "items": [
       {
-       "caseName": "Thajunnisa Khan v. State of Karnataka & Others; Nazmuddin @ Munna & Others v. State of Karnataka & Others",
-       "caseNo": "WP No. 37057/2025; WP No. 875/2026",
-       "coram": "Justice Sachin Shankar Magadum",
-       "date": "Reported 28 Dec 2026",
-       "headline": "State cannot sit indefinitely on Sentence Review Board's recommendation for premature release",
+       "caseName": "Rohith Eshwaran K v. State of Karnataka & Anr.",
+       "coram": "Justice Rajesh Rai K",
+       "date": "Reported 29 Dec 2026",
+       "headline": "Section 114 IPC applies only if the abettor is physically present when the offence is committed",
        "kind": "Held",
-       "text": "The Court held that once a Sentence Review Board recommends premature release, the State cannot leave the decision pending without end. In one petition it ordered a Review Board to be constituted promptly and released the petitioners on general parole meanwhile; in the other it declined to interfere with a deferral based on alleged parole violations.",
-       "tag": "Prisoners' rights",
-       "src": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-state-cannot-indefinitely-delay-decision-premature-release-convict-564189",
-       "srcName": "LiveLaw"
-      },
-      {
-       "caseName": "Vijay Kumar K & Others v. The State of Karnataka & Others",
-       "caseNo": "Writ Petition No. 37470 of 2026",
-       "coram": "Justice S Sunil Dutt Yadav",
-       "date": "Reported 28 Dec 2026",
-       "headline": "State told to decide within two weeks on filling about 3,066 vacant Hindi teacher posts",
-       "kind": "Held",
-       "text": "Holders of Hindi Shikshak Certificates said about 3,066 Hindi teacher posts in government schools were vacant and being filled only with guest teachers. The Court directed the State to consider their request meaningfully and decide within two weeks, and asked the Commissioner of Public Instruction to take steps.",
-       "tag": "Service law · Education",
-       "src": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-state-government-steps-fill-up-sanction-hindi-teachers-post-564232",
+       "text": "A coffee planter was accused of instigating four others to assault the complainant but was not present at the scene. The Court held Section 114 IPC could not apply to him, and found no material to support the instigation charge. Continuing the case was an abuse of process, so the proceedings were quashed.",
+       "tag": "Criminal law · Abetment",
+       "src": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-physical-presence-necessary-constitute-abetment-564317",
        "srcName": "LiveLaw"
       }
      ]
@@ -304,74 +315,79 @@
      "court": "Kerala",
      "items": [
       {
-       "caseName": "Shihab C.H. v. State of Kerala and Anr.",
-       "citation": "2026 LiveLaw (Ker) 702",
-       "caseNo": "BA No. 7686 of 2026",
-       "coram": "Dr. Justice Kauser Edappagath",
-       "date": "Reported 28 Dec 2026",
-       "headline": "Extending NDPS investigation time without producing the accused violates Article 21; default bail granted",
+       "caseName": "MB v. State of Kerala and Anr.",
+       "caseNo": "WP(C) 21065/2026",
+       "coram": "Justice P.M. Manoj",
+       "date": "Decided 29 Dec 2026",
+       "headline": "DGP told to secure CCTV and MP Police phone videos of the arrest of 'Kumbh Mela star's' husband",
        "kind": "Held",
-       "text": "The Court granted statutory bail to the first accused in an NDPS case from Kannur, holding the Special Court's extension of the investigation period unsustainable because the accused was not produced, physically or virtually, when the extension was considered. As no final report was filed within the statutory period, he was released on conditions.",
-       "tag": "Criminal law · NDPS · Bail",
-       "src": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-default-bail-non-presence-accused-time-extension-investigation-564191",
+       "text": "On an interim application in the woman's plea for police protection, the Court directed the Kerala DGP to collect the phone videos taken by Madhya Pradesh Police and CCTV footage from the Aluva apartment of the 26 December arrest. The footage is to be produced in a sealed cover. The Court only preserved the evidence and did not rule on the allegation that she was manhandled.",
+       "tag": "Police powers · Evidence",
+       "src": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-kumbh-mela-star-madhya-pradesh-police-manhandle-564336",
        "srcName": "LiveLaw"
       },
       {
-       "caseName": "Ameya Santhosh v. Director of General Education and Ors.",
-       "citation": "2026 LiveLaw (Ker) 703",
-       "caseNo": "WP(C) No. 44817 of 2026",
-       "coram": "Justice P.V. Kunhikrishnan",
-       "date": "Reported 28 Dec 2026",
-       "headline": "Kathakali runner-up allowed to compete at State Kalolsavam after rain disrupted her district performance",
+       "caseName": "Kerala Fishermen's Welfare Fund Board & Anr. v. Ajeena K.J. & Ors.",
+       "citation": "2026:KER:96778",
+       "caseNo": "W.A. No. 2201 of 2026",
+       "coram": "Justice Anil K. Narendran and Justice Muralee Krishna S.",
+       "date": "Reported 29 Dec 2026",
+       "headline": "A headload or cycle-load fish seller is a 'fisherman' only if from a fisherman's family",
        "kind": "Held",
-       "text": "A 17-year-old artist who came second at the Ernakulam district school arts festival said heavy rain disrupted her audio and the judges' attention. Treating it as a question of fair assessment under Article 226, the Court allowed her to take part in the State-level Kathakali event, while making clear it was not re-marking her performance.",
-       "tag": "Education",
-       "src": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-kathakali-artist-state-level-kalolsavam-564194",
+       "text": "The Division Bench held that such a seller is otherwise only an 'allied worker' under the welfare scheme. As the student's father was registered as an allied worker, she could not claim the fee concession meant for fishermen's children. The Single Judge's order was set aside, but she may make a fresh claim based on her grandfather's status within two months.",
+       "tag": "Welfare schemes · Education",
+       "src": "https://www.verdictum.in/kerala-high-court/2026-ker-96778-kerala-fishermen-welfare-fund-board-v-ajeena-kj-1628667",
+       "srcName": "Verdictum"
+      }
+     ]
+    },
+    {
+     "court": "Orissa",
+     "items": [
+      {
+       "caseName": "Smt. Jharana Panda @ Geeta Behera v. State of Odisha & Ors.",
+       "citation": "2026 LiveLaw (Ori) 136",
+       "coram": "Acting Chief Justice Bibhu Prasad Routray and Justice Gourishankar Satapathy",
+       "date": "Reported 29 Dec 2026",
+       "headline": "Detention grounds must be explained to an illiterate detenu; detention order quashed",
+       "kind": "Held",
+       "text": "The woman was given written grounds in Odia, which she could not read, and nobody explained them to her. The Division Bench held that merely handing over the text does not meet Article 22(5) when the detenu cannot read it. The preventive detention order was set aside and her release ordered.",
+       "why": "Protects detenus who cannot read from a formal-only compliance with their constitutional rights.",
+       "tag": "Preventive detention · Article 22",
+       "src": "https://www.livelaw.in/high-court/orissa-high-court/orissa-high-court-annuls-preventive-detention-illiterate-lady-564275",
        "srcName": "LiveLaw"
       }
      ]
     },
     {
-     "court": "Madhya Pradesh",
+     "court": "Sikkim",
      "items": [
       {
-       "caseName": "Shivang Pandey v. Registrar of Samrat Vikramaditya Vishwavidyalaya Ujjain",
-       "citation": "2026 LiveLaw (MP) 510",
-       "caseNo": "WP-45874-2025",
-       "coram": "Justice Sandeep N Bhatt",
+       "caseName": "Sanjay Kumar Jain & Anr. v. Tenzing Wangyal Bhutia",
+       "caseNo": "R.F.A. No. 04 of 2025",
+       "coram": "Justice Bhaskar Raj Pradhan",
        "date": "Reported 29 Dec 2026",
-       "headline": "University cannot run law faculty on guest teachers in breach of BCI rules; BCI told to inspect",
+       "headline": "An 89-page eviction decree set aside: a long judgment is not necessarily a reasoned one",
        "kind": "Held",
-       "text": "On a law student's petition, the Court held that the university is bound by BCI rules and cannot replace regular law teachers with casual, part-time or guest faculty. It directed the Bar Council of India to inspect the university regularly and the university to appoint the prescribed minimum full-time core faculty at once; the fee prayer was left to a representation.",
-       "why": "Law students are entitled to the full-time faculty that BCI norms require.",
-       "tag": "Legal education",
-       "src": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-directs-bci-to-conduct-regular-inspection-of-university-564270",
-       "srcName": "LiveLaw"
-      },
+       "text": "The Court found the trial court had repeated pleadings and precedents without properly weighing the evidence on each issue. It set aside the eviction decree. The suit was sent back to the District Judge for fresh decision, with liberty to frame additional issues.",
+       "tag": "Civil procedure · Eviction",
+       "src": "https://www.verdictum.in/sikkim-high-court/sanjay-kumar-jain-v-tenzing-wangyal-bhutia-89-page-lengthy-judgment-not-reasoned-1628654",
+       "srcName": "Verdictum"
+      }
+     ]
+    },
+    {
+     "court": "Telangana",
+     "items": [
       {
-       "caseName": "Jafar Khan v. Noor Mohammad",
-       "citation": "2026 LiveLaw (MP) 508",
-       "caseNo": "Misc Petition 3519 of 2026",
-       "coram": "Justice Ashish Shroti",
-       "date": "Reported 28 Dec 2026",
-       "headline": "Lawyers cannot walk out of a hearing in anger over a judge's direction",
+       "caseName": "KB v. Union of India and Others",
+       "coram": "Justice E.V. Venugopal",
+       "date": "Reported 29 Dec 2026",
+       "headline": "Embassy in Tokyo told to issue emergency travel certificate without gender-change papers while transition is ongoing",
        "kind": "Held",
-       "text": "The Court said counsel who disagrees with a direction should register a respectful protest and, if needed, have it recorded in the order sheet, rather than leaving the client unrepresented. It set aside a ₹2,000 costs order passed by the trial court and partly allowed the petition.",
-       "tag": "Professional conduct",
-       "src": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-advocate-cannot-walk-out-of-court-over-disagreement-with-judge-564190",
-       "srcName": "LiveLaw"
-      },
-      {
-       "caseName": "RV v. B",
-       "citation": "2026 LiveLaw (MP) 509",
-       "caseNo": "MCRC-13470-2023",
-       "coram": "Justice Gajendra Singh",
-       "date": "Reported 28 Dec 2026",
-       "headline": "Advocate's challenge to ₹15,000 monthly maintenance dismissed; Court criticises him for abandoning wife over alleged epilepsy",
-       "kind": "Held",
-       "text": "The Court dismissed an advocate's petition against an order granting his wife ₹15,000 a month under Section 125 CrPC. It criticised him for turning her out of the matrimonial home over alleged epilepsy and leaving her to raise their son alone, and found no ground to interfere.",
-       "tag": "Family law · Maintenance",
-       "src": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-criticises-advocate-for-abandoning-wife-suffering-from-epilepsy-564225",
+       "text": "The Court held it was illegal to demand apostilled gender-change documents from India before issuing an emergency travel certificate, as the petitioner's transition had not reached surgery or a change of records. This violated her constitutional rights. The Embassy of India in Tokyo was directed to issue the certificate without further delay.",
+       "tag": "Transgender rights · Passports",
+       "src": "https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-directs-indian-embassy-tokyo-issue-emergency-travel-certificate-564280",
        "srcName": "LiveLaw"
       }
      ]
@@ -394,76 +410,80 @@
  ],
  "sources": [
   {
-   "title": "LiveLaw: High Courts Daily Highlights, 28 December 2026",
-   "url": "https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-28-2026-564268"
+   "title": "LiveLaw: High Courts Daily Highlights, 29 December 2026",
+   "url": "https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-29-2026-564368"
   },
   {
-   "title": "LiveLaw: Bar Association's endorsement can serve as certificate of practice for a deceased advocate's welfare claim",
-   "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-bar-association-endorsement-certificate-practice-deceased-lawyer-compensation-564212"
+   "title": "LiveLaw: Under Section 223 BNSS, the proposed accused is heard only after the complainant's statements are recorded",
+   "url": "https://www.livelaw.in/high-court/allahabad-high-court/section-223-bnss-magistrate-hear-proposed-accused-allahabad-hc-564348"
   },
   {
-   "title": "LiveLaw: Result of UP LT Grade teacher written exam put on hold over disability quota",
-   "url": "https://www.livelaw.in/high-court/allahabad-high-court/up-lt-grade-teacher-recruitment-result-hold-disability-quota-allahabad-hc-564267"
+   "title": "LiveLaw: District Collector can act as 'appropriate Government' for land acquisition only after the State notifies the area",
+   "url": "https://www.livelaw.in/high-court/andhra-pradesh-high-court/ap-high-court-state-govt-issue-preliminary-land-acquisition-notification-564309"
   },
   {
-   "title": "LiveLaw: DIG, CID appointed to probe Rubel Sheikh 'encounter' death; report within 10 days",
-   "url": "https://www.livelaw.in/top-stories/calcutta-high-court-rubel-sheikh-pil-fir-cops-independent-probe-564203"
+   "title": "Verdictum: Grandfather's life sentence for sexually abusing his orphaned granddaughter upheld",
+   "url": "https://www.verdictum.in/bombay-high-court/waman-vitthal-shende-v-state-of-maharashtra-grandfathers-pocso-life-term-1628665"
   },
   {
-   "title": "LiveLaw: On appeal, Division Bench orders first post-mortem report in sealed cover and keeps second-autopsy plea open",
-   "url": "https://www.livelaw.in/top-stories/calcutta-high-court-rubel-sheikh-second-post-mortem-appeal-564223"
+   "title": "Bar & Bench: ₹1.08 crore decree against Akasa Air's operator set aside after trial court appeared to use AI without checking",
+   "url": "https://www.barandbench.com/news/litigation/delhi-high-court-sets-aside-108-crore-decree-against-akasa-air-after-trial-court-used-ai"
   },
   {
-   "title": "LiveLaw: Old revenue entries give no individual right over land reserved as common grazing ground",
-   "url": "https://www.livelaw.in/high-court/chhattisgarh-high-court/chhattisgarh-high-court-rin-pustika-cant-issued-land-reserved-common-grazing-ground-consolidation-scheme-merely-earlier-revenue-entries-564188"
+   "title": "LiveLaw: Contempt notice to WCD Director over years of delay in building homes for children in conflict with law",
+   "url": "https://www.livelaw.in/high-court/delhi-high-court/not-a-single-brick-has-been-laid-delhi-high-court-issues-contempt-notice-to-wcd-director-over-delay-in-building-child-care-homes-564300"
   },
   {
-   "title": "Bar & Bench: ₹10,000 costs on lawyer for filing an unverified AI-drafted petition",
-   "url": "https://www.barandbench.com/news/delhi-high-court-slaps-10000-costs-on-lawyer-for-filing-ai-generated-petition"
+   "title": "LiveLaw: Courts can grant 'total support' guardianship to persons with disabilities even without State rules",
+   "url": "https://www.livelaw.in/high-court/delhi-high-court/absence-of-rules-cannot-prevent-courts-from-granting-total-support-guardianship-to-persons-with-disabilities-delhi-high-court-564308"
   },
   {
-   "title": "LiveLaw: Pre-cognizance hearing under Section 223 BNSS applies to NDPS Special Court acting on NCB complaint",
-   "url": "https://www.livelaw.in/high-court/jammu-kashmir/section-223-bnss-safeguard-applies-to-ndps-special-court-taking-cognizance-on-ncb-complaint-jkl-high-court-564218"
+   "title": "LiveLaw: Family Court rebuked for vilifying wife; her maintenance execution pleas restored",
+   "url": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-pulls-up-family-court-for-vilifying-wife-while-dismissing-maintenance-execution-pleas-564294"
   },
   {
-   "title": "LiveLaw: Notice to proposed accused under Section 223 BNSS must come before recording preliminary evidence",
-   "url": "https://www.livelaw.in/high-court/jammu-kashmir/notice-to-proposed-accused-under-section-223-bnss-must-precede-recording-of-preliminary-evidence-jkl-high-court-564176"
+   "title": "Verdictum: Not disclosing a criminal case that ended in acquittal cannot by itself justify sacking a CISF constable",
+   "url": "https://www.verdictum.in/delhi-high-court/esai-kumar-k-v-union-of-india-2026dhc11540-db-non-disclosure-criminal-case-acquittal-termination-1628675"
   },
   {
-   "title": "LiveLaw: Principal employer must pay wages award when the contractor fails to pay",
-   "url": "https://www.livelaw.in/high-court/jammu-kashmir/payment-of-wages-act-principal-employer-cannot-deny-liability-to-satisfy-wages-award-where-contractor-fails-to-pay-jkl-high-court-564170"
+   "title": "LiveLaw: PIL against e-commerce delivery, handling and late-night fees dismissed; petitioner can go to consumer forum",
+   "url": "https://www.livelaw.in/high-court/delhi-high-court/no-public-interest-delhi-high-court-dismisses-pil-against-delivery-handling-late-night-fees-charged-by-e-commerce-platforms-564295"
   },
   {
-   "title": "LiveLaw: Filing a fresh suit and seeking restoration are parallel remedies; one does not bar the other",
-   "url": "https://www.livelaw.in/high-court/jharkhand-high-court/jharkhand-high-court-remedies-filing-fresh-suit-seeking-restoration-simultaneous-564174"
+   "title": "Verdictum: Inability to revise a belated return does not bar a TDS credit claim before the appellate authority",
+   "url": "https://www.verdictum.in/delhi-high-court/2026-dhc-10795-db-uipath-srl-v-deputy-commissioner-of-income-tax-1628678"
   },
   {
-   "title": "LiveLaw: State cannot sit indefinitely on Sentence Review Board's recommendation for premature release",
-   "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-state-cannot-indefinitely-delay-decision-premature-release-convict-564189"
+   "title": "LiveLaw Biz: Johnson & Johnson restrained from selling electrolyte drinks as 'ERZL', found similar to FDC's 'ENERZAL'",
+   "url": "https://www.livelawbiz.com/trademark/delhi-high-court-restrains-johnson-johnson-from-using-erzl-mark-finds-it-similar-to-fdcs-enerzal-564349"
   },
   {
-   "title": "LiveLaw: State told to decide within two weeks on filling about 3,066 vacant Hindi teacher posts",
-   "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-state-government-steps-fill-up-sanction-hindi-teachers-post-564232"
+   "title": "LiveLaw: No cheque-bounce offence where the full amount was paid before the cheque was presented",
+   "url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-cheque-bouncing-suppression-online-receipt-564320"
   },
   {
-   "title": "LiveLaw: Extending NDPS investigation time without producing the accused violates Article 21; default bail granted",
-   "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-default-bail-non-presence-accused-time-extension-investigation-564191"
+   "title": "LiveLaw: Section 114 IPC applies only if the abettor is physically present when the offence is committed",
+   "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-physical-presence-necessary-constitute-abetment-564317"
   },
   {
-   "title": "LiveLaw: Kathakali runner-up allowed to compete at State Kalolsavam after rain disrupted her district performance",
-   "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-kathakali-artist-state-level-kalolsavam-564194"
+   "title": "LiveLaw: DGP told to secure CCTV and MP Police phone videos of the arrest of 'Kumbh Mela star's' husband",
+   "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-kumbh-mela-star-madhya-pradesh-police-manhandle-564336"
   },
   {
-   "title": "LiveLaw: University cannot run law faculty on guest teachers in breach of BCI rules; BCI told to inspect",
-   "url": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-directs-bci-to-conduct-regular-inspection-of-university-564270"
+   "title": "Verdictum: A headload or cycle-load fish seller is a 'fisherman' only if from a fisherman's family",
+   "url": "https://www.verdictum.in/kerala-high-court/2026-ker-96778-kerala-fishermen-welfare-fund-board-v-ajeena-kj-1628667"
   },
   {
-   "title": "LiveLaw: Lawyers cannot walk out of a hearing in anger over a judge's direction",
-   "url": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-advocate-cannot-walk-out-of-court-over-disagreement-with-judge-564190"
+   "title": "LiveLaw: Detention grounds must be explained to an illiterate detenu; detention order quashed",
+   "url": "https://www.livelaw.in/high-court/orissa-high-court/orissa-high-court-annuls-preventive-detention-illiterate-lady-564275"
   },
   {
-   "title": "LiveLaw: Advocate's challenge to ₹15,000 monthly maintenance dismissed; Court criticises him for abandoning wife over alleged epilepsy",
-   "url": "https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-criticises-advocate-for-abandoning-wife-suffering-from-epilepsy-564225"
+   "title": "Verdictum: An 89-page eviction decree set aside: a long judgment is not necessarily a reasoned one",
+   "url": "https://www.verdictum.in/sikkim-high-court/sanjay-kumar-jain-v-tenzing-wangyal-bhutia-89-page-lengthy-judgment-not-reasoned-1628654"
+  },
+  {
+   "title": "LiveLaw: Embassy in Tokyo told to issue emergency travel certificate without gender-change papers while transition is ongoing",
+   "url": "https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-directs-indian-embassy-tokyo-issue-emergency-travel-certificate-564280"
   }
  ]
 }

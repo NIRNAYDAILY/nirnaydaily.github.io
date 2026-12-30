@@ -1,6 +1,57 @@
 [
  {
   "edition": {
+   "dateLong": "Tuesday, 29 December 2026",
+   "dateShort": "29 Dec 2026",
+   "window": "Orders and decisions passed or reported between 10:00 AM IST on 28 December 2026 and 10:30 AM IST on 29 December 2026"
+  },
+  "items": [
+   {
+    "tribunal": "NCLT",
+    "bench": "Indore",
+    "caseName": "Sunil Kumar Goyal v. Zircon Advance Fuels Pvt. Ltd. & Ors.",
+    "citation": "2026 LLBiz NCLT (IND) 1349",
+    "caseNo": "Company Application No. 7 of 2026 in Company Petition No. 36 of 2026",
+    "coram": "Brajendra Mani Tripathi (Judicial Member) and Man Mohan Gupta (Technical Member)",
+    "date": "Reported 28 Dec 2026",
+    "headline": "A rise in majority shareholders' stake alone is no ground to suspend their voting rights",
+    "kind": "Held",
+    "text": "A 21.11% shareholder sought interim relief after two directors raised their combined stake from 63.34% to about 78.88% through a share purchase. The Tribunal refused to suspend voting rights on the transferred shares or interfere with the challenged resolutions, but barred any dilutive share issue and ordered status quo on fixed assets.",
+    "tag": "Company law · Oppression and mismanagement",
+    "src": "https://livelawbiz.com/company-law/nclt/increase-in-directors-shareholding-alone-no-ground-to-suspend-voting-rights-on-transferred-shares-nclt-564197",
+    "srcName": "LiveLaw Biz"
+   },
+   {
+    "tribunal": "NCLT",
+    "bench": "Kolkata",
+    "caseName": "Shri Bajrang Alliance Limited v. Bridge and Roof Co. (India) Limited",
+    "caseNo": "C.P.(IB) No. 189/KB/2025",
+    "coram": "Bidisha Banerjee (Judicial Member) and Rekha Kantilal Shah (Technical Member)",
+    "date": "Reported 28 Dec 2026",
+    "headline": "Interest claimed only under a one-sided invoice clause is not operational debt; insolvency plea dismissed",
+    "kind": "Held",
+    "text": "The supplier sought insolvency proceedings over about Rs. 3.09 crore for structural steel, but the full principal was paid during the case. The Tribunal held that the remaining interest claim rested only on a unilateral 24% clause printed on invoices, dismissed the petition as the IBC is not a recovery tool, and left the creditor free to claim interest elsewhere.",
+    "tag": "Insolvency · Section 9 IBC",
+    "src": "https://www.livelaw.in/law-firms/litigation/nclt-kolkata-dismisses-bajrang-alliances-insolvency-plea-against-bridge-roof-says-unilateral-interest-clause-invoices-cannot-form-part-of-operational-debt-564210",
+    "srcName": "LiveLaw"
+   },
+   {
+    "tribunal": "CESTAT",
+    "bench": "Kolkata",
+    "caseName": "M/s. Vedanta Limited (formerly Sesa Sterlite Ltd)",
+    "citation": "2026 TAXSCAN (CESTAT) 1175",
+    "date": "Reported 28 Dec 2026",
+    "headline": "No service tax on water charges paid to Odisha for drawing water from Hirakud reservoir",
+    "kind": "Held",
+    "text": "The Tribunal held that service tax was not payable on the water charges Vedanta paid to the Odisha government for drawing water from the Hirakud reservoir, following earlier rulings. The demand and penalty were set aside and the appeals allowed.",
+    "tag": "Indirect tax · Service tax",
+    "src": "https://www.taxscan.in/service-tax/no-service-tax-on-water-charges-paid-to-odisha-government-for-water-drawn-from-hirakud-reservoir-cestat-read-order",
+    "srcName": "Taxscan"
+   }
+  ]
+ },
+ {
+  "edition": {
    "dateLong": "Monday, 28 December 2026",
    "dateShort": "28 Dec 2026",
    "window": "Orders and decisions passed or reported between 10:00 AM IST on 27 December 2026 and 10:30 AM IST on 28 December 2026"

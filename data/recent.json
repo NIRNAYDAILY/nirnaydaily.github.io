@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-30T05:24+05:30",
+ "updated": "2026-12-30T10:35+05:30",
  "news": [
+  {
+   "edition": "2026-12-30-am",
+   "headline": "PIL in Kerala High Court challenges plan to cut Fast Track POCSO courts from 55 to 23",
+   "src": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-public-interest-litigation-pocso-courts-reduction-564316"
+  },
+  {
+   "edition": "2026-12-30-am",
+   "headline": "Plea in Supreme Court seeks CBI probe and judicial inquiry into West Bengal police encounter killings",
+   "src": "https://www.livelaw.in/top-stories/plea-in-supreme-court-seeks-probe-into-west-bengal-encounter-killings-564326"
+  },
   {
    "edition": "2026-12-29-am",
    "headline": "Centre notifies six new judges for Chhattisgarh High Court",
@@ -330,39 +340,29 @@
    "edition": "2026-12-05-am",
    "headline": "Bar Council of Delhi revises fees for enrolment-related services; transfer and notary NOCs now cost ₹10,000",
    "src": "https://www.scconline.com/blog/post/2026/12/04/bar-council-of-delhi-revises-service-charges-for-enrolment-nocs-and-certificates/"
-  },
-  {
-   "edition": "2026-12-04-am",
-   "headline": "Supreme Court: extra time to file counter or rejoinder affidavits needs a court order, not a circulated letter",
-   "src": "https://lawbeat.in/top-stories/a-judicial-order-is-required-supreme-court-says-no-circulation-of-letters-to-seek-time-for-counter-or-rejoinder-affidavits-1657464"
-  },
-  {
-   "edition": "2026-12-04-am",
-   "headline": "Suspended Sikkim district judge moves High Court against disciplinary case, seeks ₹5 crore compensation",
-   "src": "https://www.barandbench.com/news/litigation/suspended-sikkim-judge-moves-high-court-alleging-victimisation-after-complaint-against-ex-acj-meenakshi-rai"
-  },
-  {
-   "edition": "2026-12-04-am",
-   "headline": "SCBA rift: 17 of 21 Executive Committee members object to President Pradeep Rai's letter crediting only the Treasurer",
-   "src": "https://www.barandbench.com/news/rift-in-scba-as-17-of-21-executive-committee-members-object-to-president-pradeep-rais-unilateral-letter-on-medical-facility-expansion"
-  },
-  {
-   "edition": "2026-12-04-am",
-   "headline": "Punjab & Haryana HC Bar Association withdraws show-cause notice over Senior Advocates' Association event with CJI",
-   "src": "https://www.barandbench.com/news/punjab-haryana-high-court-bar-association-withdraws-show-cause-notice-against-senior-advocates-association-event"
-  },
-  {
-   "edition": "2026-12-04-am",
-   "headline": "Parliament clears delimitation package: Rajya Sabha passes Constitution (132nd Amendment) Bill 177–65",
-   "src": "https://lawbeat.in/top-stories/women-reservation-after-lok-sabha-rajya-sabha-passes-three-bills-to-expand-legislative-strength-by-50-1657560"
-  },
-  {
-   "edition": "2026-12-04-am",
-   "headline": "Maharashtra brings Social Security Code into force through new State Rules",
-   "src": "https://www.scconline.com/blog/post/2026/12/03/social-security-maharashtra-rules-2026-notified/"
   }
  ],
  "tribunals": [
+  {
+   "edition": "30 Dec 2026",
+   "caseName": "Twitter Communications India Private Limited v. Assistant Commissioner, CGST, Delhi South Commissionerate",
+   "src": "https://www.livelawbiz.com/gstat/gstat-directs-734-crore-gst-refund-to-x-india-holds-marketing-services-to-singapore-entity-are-exports-564313"
+  },
+  {
+   "edition": "30 Dec 2026",
+   "caseName": "Houlihan Lokey Advisory India Private Limited",
+   "src": "https://www.livelawbiz.com/gstat/houlihan-lokeys-advisory-services-to-foreign-clients-are-export-of-services-564324"
+  },
+  {
+   "edition": "30 Dec 2026",
+   "caseName": "United Spirits Limited v. Vivek Pandey, Commissioner, CGST and Central Excise, Mumbai Central Commissionerate & Ors.",
+   "src": "https://www.livelawbiz.com/gstat/liquor-exports-are-zero-rated-supplies-gst-paid-by-united-spirits-on-inputs-refundable-gstat-mumbai-564339"
+  },
+  {
+   "edition": "30 Dec 2026",
+   "caseName": "Commissioner (CGST) v. KNMV Motors (P) Ltd.",
+   "src": "https://www.scconline.com/blog/post/2026/12/29/gstat-bhopal-knmv-motors-sez-supply-refund-rule-89-specified-officer-authorised-operations/"
+  },
   {
    "edition": "29 Dec 2026",
    "caseName": "Sunil Kumar Goyal v. Zircon Advance Fuels Pvt. Ltd. & Ors.",
@@ -482,32 +482,12 @@
    "edition": "24 Dec 2026",
    "caseName": "JMS Mining Private Limited v. Commissioner of Customs (Preventive)",
    "src": "https://www.livelawbiz.com/custom-excise-service-tax/coal-mining-qualifies-as-other-operations-under-moowr-scheme-563847"
-  },
-  {
-   "edition": "23 Dec 2026",
-   "caseName": "Oil India Limited v. Vijay Pitamber Lulla & Ors.",
-   "src": "https://www.livelawbiz.com/ibc/nclat-dismisses-oil-indias-appeal-seeking-rs-8694-crore-in-project-cost-overruns-from-fabtech-projects-563693"
-  },
-  {
-   "edition": "23 Dec 2026",
-   "caseName": "Nitin Kumar Jain v. Sunshine Strips Pvt. Ltd. & Ors.",
-   "src": "https://www.livelawbiz.com/company-law/nclat-allows-shareholder-intervention-in-sunshine-strips-company-restoration-proceedings-563708"
-  },
-  {
-   "edition": "23 Dec 2026",
-   "caseName": "LEEL Electricals Limited v. Mahavir Ship Breakers & Ors.",
-   "src": "https://www.livelawbiz.com/company-law/nclat/nclat-holds-leels-going-concern-sale-did-not-include-all-assets-dismisses-appeals-563589"
-  },
-  {
-   "edition": "23 Dec 2026",
-   "caseName": "Navio Shipping Private Limited v. Green Ocean Shipping Private Limited",
-   "src": "https://www.livelawbiz.com/nclt/cheque-bounce-proceedings-initiated-after-demand-notice-not-pre-existing-dispute-nclt-chennai-563603"
   }
  ],
  "latest": {
-  "digest": "29 Dec 2026",
-  "tribunals": "29 Dec 2026",
-  "news": "2026-12-29-am",
+  "digest": "30 Dec 2026",
+  "tribunals": "30 Dec 2026",
+  "news": "2026-12-30-am",
   "careersBooklet": "2026-12-26",
   "careersPool": "2026-12-26"
  }
