@@ -1,0 +1,84 @@
+{
+ "edition": {
+  "dateLong": "Thursday, 31 December 2026",
+  "dateShort": "31 Dec 2026",
+  "window": "Orders and decisions passed or reported between 10:00 AM IST on 30 December 2026 and 10:00 AM IST on 31 December 2026"
+ },
+ "items": [
+  {
+   "tribunal": "GSTAT",
+   "bench": "Hyderabad Bench",
+   "caseName": "Alpla India Private Limited v. G Rajesh Kumar, Appellate Joint Commissioner (ST) & Ors.",
+   "citation": "2026 LLBiz GSTAT(HYD) 142",
+   "caseNo": "APL/186/HYD/2026",
+   "coram": "A.P. Ravi (Judicial Member) and Duvvuri Krishna Srinivas (Technical Member)",
+   "date": "Reported 30 Dec 2026",
+   "headline": "GST demand quashed because the only reasoned order issued with it was about another company",
+   "kind": "Held",
+   "text": "The tax department served Alpla India with a GST demand, but the detailed order attached to it was about a different company, Advanced Fluorine Technologies. GSTAT Hyderabad held that this was not a harmless clerical slip. It treated the department's later 'rectification' as a fresh decision, made out of time and without notice, and set aside both the demand and the appellate order, directing refund of the pre-deposit with interest.",
+   "tag": "GST · Natural justice",
+   "src": "https://www.livelawbiz.com/gstat/gstat-hyderabad-quashes-gst-demand-after-finding-accompanying-order-related-to-another-taxpayer-564435",
+   "srcName": "LiveLaw Biz"
+  },
+  {
+   "tribunal": "ITAT",
+   "bench": "Delhi Bench",
+   "caseName": "DCIT, Central Circle 32 v. Rajhans Infratech Private Limited",
+   "citation": "2026 LLBiz ITAT(DEL) 326",
+   "caseNo": "ITA Nos. 2376 to 2380/DEL/2026 with CO Nos. 535 to 539/DEL/2026",
+   "coram": "Satbeer Singh Godara (Judicial Member) and Sanjay Awasthi (Accountant Member)",
+   "date": "Reported 30 Dec 2026",
+   "headline": "Reopening notice giving only 90 days instead of the statutory three months is invalid",
+   "kind": "Held",
+   "text": "The reassessment notices under Section 148 gave the taxpayer 90 days to file returns, when the law allows three months from the end of the month in which the notice is issued. ITAT Delhi held that this defect is fatal and quashed the reopenings for five assessment years. It followed an earlier coordinate-bench ruling, refused the Revenue's plea to look at the 'totality of circumstances', and dismissed the Revenue's appeals.",
+   "tag": "Income Tax · Reassessment",
+   "src": "https://livelawbiz.com/income-tax/itat/only-90-days-notice-to-file-returns-instead-of-3-months-itat-delhi-quashes-income-tax-reopening-564417",
+   "srcName": "LiveLaw Biz"
+  },
+  {
+   "tribunal": "CESTAT",
+   "bench": "Hyderabad Bench",
+   "caseName": "Commissioner of Customs (Preventive), Vijayawada v. Shri Donthamsetty Varun",
+   "citation": "2026 LLBiz CESTAT(HYD) 728",
+   "caseNo": "Customs Appeal No. 30312 of 2024",
+   "coram": "P. Anjani Kumar (Technical Member) and Angad Prasad (Judicial Member)",
+   "date": "Reported 30 Dec 2026",
+   "headline": "Rs 2.55 crore seized cash to be released; foreign-origin gold is not automatically smuggled",
+   "kind": "Held",
+   "text": "CESTAT Hyderabad held that cash can be confiscated under Section 121 of the Customs Act only if it is shown to be sale proceeds of smuggled goods, and that gold of foreign origin is not by itself proof of smuggling. The department had not rebutted the respondent's explanations, including loans confirmed by eight people, or linked WhatsApp messages to any identified sale of smuggled gold. The tribunal refused to remand the case to let the department fill gaps in its evidence, dismissed its appeals, and ordered the cash released.",
+   "tag": "Customs · Confiscation",
+   "src": "https://www.livelawbiz.com/customs/cestat/cestat-hyderabad-orders-release-of-255-crore-seized-in-alleged-gold-smuggling-case-564416",
+   "srcName": "LiveLaw Biz"
+  },
+  {
+   "tribunal": "NCLT",
+   "bench": "Hyderabad Bench",
+   "caseName": "AU Small Finance Bank Limited v. SLN Projects Private Limited",
+   "citation": "2026 LLBiz NCLT (HYD) 1352",
+   "caseNo": "CP (IB) No. 129/7/HDB/2025",
+   "coram": "Rajeev Bhardwaj (Judicial Member) and Sanjay Puri (Technical Member)",
+   "date": "Reported 30 Dec 2026",
+   "headline": "Wrong default date for part of the claim does not defeat an insolvency plea if the rest crosses Rs 1 crore",
+   "kind": "Held",
+   "text": "NCLT Hyderabad admitted AU Small Finance Bank's Section 7 petition against SLN Projects even though the bank gave a wrong default date for part of its claim. The unpaid devolved letters of credit, in default since 15 February 2025, by themselves exceeded the Rs 1 crore threshold. The bench treated the bank-guarantee liability as contingent until invoked and left that amount and its default date for the interim resolution professional to verify.",
+   "tag": "IBC · Admission",
+   "src": "https://livelawbiz.com/nclt/wrong-default-date-for-part-of-claim-does-not-defeat-insolvency-plea-if-remaining-default-crosses-rs-1-crore-nclt-hyderabad-564410",
+   "srcName": "LiveLaw Biz"
+  },
+  {
+   "tribunal": "CESTAT",
+   "bench": "Chennai Bench",
+   "caseName": "PPG Asian Paints Pvt. Ltd. v. Commissioner of CGST & Central Excise",
+   "citation": "2026 LLBiz CESTAT(CHE) 727",
+   "caseNo": "Excise Appeal No. 42391 of 2018",
+   "coram": "Ajayan T.V. (Judicial Member) and Vasa Seshagiri Rao (Technical Member)",
+   "date": "Reported 30 Dec 2026",
+   "headline": "Spotting irregular CENVAT credit in an audit does not by itself prove suppression",
+   "kind": "Held",
+   "text": "CESTAT Chennai held that finding irregular CENVAT credit during an audit does not, on its own, show suppression or an intent to evade duty, so the extended limitation period could not be invoked. It set aside the time-barred demand and the Rule 15 penalty. The remaining demand was sent back for recalculation of the trading-related credit and interest.",
+   "tag": "Central Excise · Limitation",
+   "src": "https://www.livelawbiz.com/excise/cestat/audit-detection-alone-cannot-establish-suppression-in-cenvat-credit-dispute-564407",
+   "srcName": "LiveLaw Biz"
+  }
+ ]
+}
