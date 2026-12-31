@@ -1,57 +1,85 @@
 {
  "edition": {
-  "edition_id": "2026-12-30-am",
-  "iso": "2026-12-30",
+  "edition_id": "2026-12-31-am",
+  "iso": "2026-12-31",
   "slot": "10 AM",
-  "dateShort": "30 Dec 2026",
-  "dateLong": "Wednesday, 30 December 2026 · Morning edition",
-  "window": "News from 10:00 AM IST, 29 December to 10:00 AM IST, 30 December 2026"
+  "dateShort": "31 Dec 2026",
+  "dateLong": "Thursday, 31 December 2026 · Morning edition",
+  "window": "News from 10:00 AM IST, 30 December to 10:00 AM IST, 31 December 2026"
  },
  "items": [
   {
-   "cat": "Judiciary",
-   "region": "Kerala",
-   "body": "High Court of Kerala",
-   "headline": "PIL in Kerala High Court challenges plan to cut Fast Track POCSO courts from 55 to 23",
-   "text": "The Lady Lawyers Association of Wayanad and Sakhi Women's Resource Centre have challenged the Centre's plan to reduce Kerala's Fast Track POCSO courts from 55 to 23 from 1 January 2027. They want the cut declared arbitrary, a stay on closing 32 courts and a transition plan. On 29 December a vacation Bench made the High Court a party, ordered the PIL to be numbered and listed it on 4 January.",
-   "why": "Fewer special courts could slow trials of child sexual abuse cases in the State.",
-   "date": "29 Dec 2026",
-   "src": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-public-interest-litigation-pocso-courts-reduction-564316",
-   "srcName": "LiveLaw",
+   "cat": "Legislature",
+   "region": "All India",
+   "body": "Parliament of India",
+   "headline": "Winter Session of Parliament ends; seven Bills passed by both Houses",
+   "text": "Both Houses of Parliament adjourned sine die on 30 December after a Winter Session that began on 21 December and had 7 sittings; Lok Sabha's productivity was about 141% and Rajya Sabha's about 119%. Bills passed by both Houses include the CGST, IGST and UTGST (Amendment) Bills, the Railways (Amendment) Bill, the National Anti-Doping (Amendment) Bill, the NCT of Delhi Laws (Special Provisions) Second (Amendment) Bill and the Appropriation (No. 4) Bill. Bills on trade marks, designs, geographical indications, motor vehicles, national highways, banking governance and the Tobacco Board were introduced but are not yet passed by both Houses.",
+   "why": "The passed Bills now go to the President for assent before they become law.",
+   "date": "30 Dec 2026",
+   "src": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357125&reg=48&lang=2",
+   "srcName": "PIB",
    "i18n": {
     "hi": {
-     "body": "High Court of Kerala",
-     "headline": "केरल उच्च न्यायालय में जनहित याचिका: फास्ट ट्रैक POCSO अदालतें 55 से घटाकर 23 करने की योजना को चुनौती",
-     "text": "Lady Lawyers Association of Wayanad और Sakhi Women's Resource Centre ने 1 जनवरी 2027 से केरल की फास्ट ट्रैक POCSO अदालतों की संख्या 55 से घटाकर 23 करने की केंद्र की योजना को चुनौती दी है। उन्होंने इस कटौती को मनमाना घोषित करने, 32 अदालतें बंद करने पर रोक और बदलाव की योजना की मांग की है। 29 दिसंबर को अवकाश पीठ ने उच्च न्यायालय को पक्षकार बनाया, याचिका को नंबर देने का आदेश दिया और इसे 4 जनवरी को सूचीबद्ध किया।",
-     "why": "कम विशेष अदालतें होने से राज्य में बाल यौन शोषण के मामलों की सुनवाई धीमी हो सकती है।"
+     "body": "Parliament of India",
+     "headline": "संसद का शीतकालीन सत्र समाप्त; दोनों सदनों ने सात विधेयक पारित किए",
+     "text": "21 दिसंबर से शुरू हुए और 7 बैठकों वाले शीतकालीन सत्र के बाद 30 दिसंबर को संसद के दोनों सदन अनिश्चित काल के लिए स्थगित हो गए; लोकसभा की उत्पादकता लगभग 141% और राज्यसभा की लगभग 119% रही। दोनों सदनों से पारित विधेयकों में CGST, IGST and UTGST (Amendment) Bills, Railways (Amendment) Bill, National Anti-Doping (Amendment) Bill, NCT of Delhi Laws (Special Provisions) Second (Amendment) Bill और Appropriation (No. 4) Bill शामिल हैं। ट्रेड मार्क, डिज़ाइन, भौगोलिक संकेत, मोटर वाहन, राष्ट्रीय राजमार्ग, बैंकिंग शासन और तंबाकू बोर्ड से जुड़े विधेयक पेश तो हुए, पर अभी दोनों सदनों से पारित नहीं हुए हैं।",
+     "why": "पारित विधेयक अब कानून बनने से पहले राष्ट्रपति की स्वीकृति के लिए जाएँगे।"
     },
     "mr": {
-     "body": "High Court of Kerala",
-     "headline": "केरळ उच्च न्यायालयात जनहित याचिका: फास्ट ट्रॅक POCSO न्यायालये 55 वरून 23 करण्याच्या योजनेला आव्हान",
-     "text": "Lady Lawyers Association of Wayanad आणि Sakhi Women's Resource Centre यांनी 1 जानेवारी 2027 पासून केरळमधील फास्ट ट्रॅक POCSO न्यायालयांची संख्या 55 वरून 23 करण्याच्या केंद्राच्या योजनेला आव्हान दिले आहे. ही कपात मनमानी असल्याचे जाहीर करावे, 32 न्यायालये बंद करण्यास स्थगिती द्यावी आणि बदलाची योजना द्यावी, अशी त्यांची मागणी आहे. 29 डिसेंबर रोजी सुट्टीकालीन खंडपीठाने उच्च न्यायालयाला पक्षकार केले, याचिकेला क्रमांक देण्याचा आदेश दिला आणि ती 4 जानेवारी रोजी सूचीबद्ध केली.",
-     "why": "विशेष न्यायालये कमी झाल्यास राज्यातील बाल लैंगिक शोषणाच्या खटल्यांची सुनावणी मंदावू शकते."
+     "body": "Parliament of India",
+     "headline": "संसदेचे हिवाळी अधिवेशन संपले; दोन्ही सभागृहांनी सात विधेयके मंजूर केली",
+     "text": "21 डिसेंबरपासून सुरू झालेल्या आणि 7 बैठका झालेल्या हिवाळी अधिवेशनानंतर 30 डिसेंबरला संसदेची दोन्ही सभागृहे अनिश्चित काळासाठी तहकूब झाली; लोकसभेची उत्पादकता सुमारे 141% आणि राज्यसभेची सुमारे 119% राहिली. दोन्ही सभागृहांनी मंजूर केलेल्या विधेयकांमध्ये CGST, IGST and UTGST (Amendment) Bills, Railways (Amendment) Bill, National Anti-Doping (Amendment) Bill, NCT of Delhi Laws (Special Provisions) Second (Amendment) Bill आणि Appropriation (No. 4) Bill यांचा समावेश आहे. ट्रेड मार्क, डिझाइन, भौगोलिक संकेत, मोटार वाहन, राष्ट्रीय महामार्ग, बँकिंग प्रशासन आणि तंबाखू मंडळ यांच्याशी संबंधित विधेयके मांडली गेली, पण ती अद्याप दोन्ही सभागृहांत मंजूर झालेली नाहीत.",
+     "why": "मंजूर विधेयके कायदा बनण्यापूर्वी आता राष्ट्रपतींच्या संमतीसाठी जातील."
+    }
+   }
+  },
+  {
+   "cat": "Executive & Government",
+   "region": "All India",
+   "body": "Ministry of Law and Justice",
+   "headline": "Former Supreme Court judge Satish Chandra Sharma appointed Chairperson of Delimitation Commission",
+   "text": "The Union Law Ministry on 30 December notified the constitution of the Delimitation Commission under the Delimitation Act, 2026, which received Presidential assent on 12 December, with retired Supreme Court Justice Satish Chandra Sharma as Chairperson. Chief Election Commissioner Gyanesh Kumar and the State Election Commissioners of the States concerned are ex-officio members, five Lok Sabha MPs and five members of the respective State Assemblies will be associate members without voting rights, and the Commission has a two-year term from the notification's publication. Justice Sharma retired from the Supreme Court on 29 November 2026.",
+   "why": "The Commission's work will decide the boundaries of parliamentary and assembly constituencies.",
+   "date": "30 Dec 2026",
+   "src": "https://www.barandbench.com/news/former-supreme-court-justice-satish-chandra-sharma-appointed-chairperson-of-delimitation-commission",
+   "srcName": "Bar & Bench",
+   "i18n": {
+    "hi": {
+     "body": "Ministry of Law and Justice",
+     "headline": "सर्वोच्च न्यायालय के पूर्व न्यायाधीश Satish Chandra Sharma परिसीमन आयोग के अध्यक्ष नियुक्त",
+     "text": "केंद्रीय विधि मंत्रालय ने 30 दिसंबर को Delimitation Act, 2026 के तहत परिसीमन आयोग के गठन की अधिसूचना जारी की और सर्वोच्च न्यायालय के सेवानिवृत्त न्यायमूर्ति Satish Chandra Sharma को अध्यक्ष बनाया; इस अधिनियम को 12 दिसंबर को राष्ट्रपति की स्वीकृति मिली थी। मुख्य निर्वाचन आयुक्त Gyanesh Kumar और संबंधित राज्यों के राज्य निर्वाचन आयुक्त पदेन सदस्य होंगे, पाँच लोकसभा सांसद और संबंधित राज्य विधानसभाओं के पाँच सदस्य बिना मताधिकार वाले सहयोगी सदस्य होंगे, और आयोग का कार्यकाल अधिसूचना प्रकाशित होने से दो साल का है। न्यायमूर्ति Sharma 29 नवंबर 2026 को सर्वोच्च न्यायालय से सेवानिवृत्त हुए थे।",
+     "why": "यह आयोग लोकसभा और विधानसभा निर्वाचन क्षेत्रों की सीमाएँ तय करेगा।"
+    },
+    "mr": {
+     "body": "Ministry of Law and Justice",
+     "headline": "सर्वोच्च न्यायालयाचे माजी न्यायाधीश Satish Chandra Sharma यांची परिसीमन आयोगाच्या अध्यक्षपदी नियुक्ती",
+     "text": "केंद्रीय विधि मंत्रालयाने 30 डिसेंबरला Delimitation Act, 2026 अंतर्गत परिसीमन आयोगाच्या स्थापनेची अधिसूचना जारी केली आणि सर्वोच्च न्यायालयाचे निवृत्त न्यायमूर्ती Satish Chandra Sharma यांना अध्यक्ष नेमले; या कायद्याला 12 डिसेंबरला राष्ट्रपतींची संमती मिळाली होती. मुख्य निवडणूक आयुक्त Gyanesh Kumar आणि संबंधित राज्यांचे राज्य निवडणूक आयुक्त पदसिद्ध सदस्य असतील, पाच लोकसभा खासदार आणि संबंधित राज्य विधानसभांचे पाच सदस्य मतदानाचा अधिकार नसलेले सहयोगी सदस्य असतील, आणि अधिसूचना प्रसिद्ध झाल्यापासून आयोगाचा कार्यकाळ दोन वर्षांचा आहे. न्यायमूर्ती Sharma 29 नोव्हेंबर 2026 रोजी सर्वोच्च न्यायालयातून निवृत्त झाले होते.",
+     "why": "हा आयोग लोकसभा आणि विधानसभा मतदारसंघांच्या सीमा ठरवेल."
     }
    }
   },
   {
    "cat": "Other Legal News",
-   "region": "West Bengal",
+   "region": "Tamil Nadu",
    "body": "Supreme Court of India",
-   "headline": "Plea in Supreme Court seeks CBI probe and judicial inquiry into West Bengal police encounter killings",
-   "text": "Advocate Vishal Tiwari has filed an application in his pending 2023 PIL on police encounters, asking for a CBI probe into encounter killings by West Bengal Police since May 2026. He also seeks a judicial commission headed by a former Supreme Court judge. The plea follows the death of truck driver Rubel Sheikh in police firing while in custody.",
-   "date": "29 Dec 2026",
-   "src": "https://www.livelaw.in/top-stories/plea-in-supreme-court-seeks-probe-into-west-bengal-encounter-killings-564326",
-   "srcName": "LiveLaw",
+   "headline": "Tamil Nadu moves Supreme Court against Madras High Court ruling that struck down backward class entries for several communities",
+   "text": "The Tamil Nadu government appealed to the Supreme Court on 30 December against the Madras High Court's 22 December judgment striking down ten BC and MBC entries in the State's 2016 law on government servants' service conditions, including entries for several Christian communities. The Division Bench of Justices GR Swaminathan and MD Sumathi had held that the State did not show backwardness and inadequate representation as Article 16(4) requires, while protecting existing appointments. The State is seeking a stay of the High Court judgment.",
+   "why": "The appeal will decide whether these communities keep reservation in Tamil Nadu government jobs.",
+   "date": "30 Dec 2026",
+   "src": "https://www.barandbench.com/news/litigation/tamil-nadu-moves-supreme-court-against-madras-hc-verdict-quashing-reservation-for-several-christian-communities",
+   "srcName": "Bar & Bench",
    "i18n": {
     "hi": {
      "body": "Supreme Court of India",
-     "headline": "सुप्रीम कोर्ट में याचिका: पश्चिम बंगाल पुलिस की मुठभेड़ हत्याओं की CBI जांच और न्यायिक जांच की मांग",
-     "text": "अधिवक्ता Vishal Tiwari ने पुलिस मुठभेड़ों पर 2023 की अपनी लंबित जनहित याचिका में आवेदन दायर कर मई 2026 से पश्चिम बंगाल पुलिस द्वारा की गई मुठभेड़ हत्याओं की CBI जांच की मांग की है। उन्होंने सुप्रीम कोर्ट के किसी पूर्व न्यायाधीश की अध्यक्षता में न्यायिक आयोग की भी मांग की है। यह याचिका ट्रक चालक Rubel Sheikh की हिरासत में पुलिस गोलीबारी में मौत के बाद आई है।"
+     "headline": "कई समुदायों की पिछड़ा वर्ग प्रविष्टियाँ रद्द करने वाले मद्रास उच्च न्यायालय के निर्णय के खिलाफ तमिलनाडु सर्वोच्च न्यायालय पहुँचा",
+     "text": "तमिलनाडु सरकार ने 30 दिसंबर को मद्रास उच्च न्यायालय के 22 दिसंबर के उस निर्णय के खिलाफ सर्वोच्च न्यायालय में अपील की, जिसमें सरकारी कर्मचारियों की सेवा शर्तों से जुड़े राज्य के 2016 के कानून की दस BC और MBC प्रविष्टियाँ रद्द की गई थीं, जिनमें कई ईसाई समुदायों की प्रविष्टियाँ भी शामिल हैं। न्यायमूर्ति GR Swaminathan और न्यायमूर्ति MD Sumathi की खंडपीठ ने कहा था कि राज्य ने Article 16(4) के अनुसार पिछड़ापन और अपर्याप्त प्रतिनिधित्व नहीं दिखाया, हालाँकि मौजूदा नियुक्तियों को सुरक्षित रखा गया था। राज्य उच्च न्यायालय के निर्णय पर रोक चाहता है।",
+     "why": "यह अपील तय करेगी कि इन समुदायों को तमिलनाडु की सरकारी नौकरियों में आरक्षण मिलता रहेगा या नहीं।"
     },
     "mr": {
      "body": "Supreme Court of India",
-     "headline": "सर्वोच्च न्यायालयात याचिका: पश्चिम बंगाल पोलिसांच्या चकमकीतील हत्यांची CBI चौकशी आणि न्यायिक चौकशीची मागणी",
-     "text": "वकील Vishal Tiwari यांनी पोलीस चकमकींवरील 2023 च्या त्यांच्या प्रलंबित जनहित याचिकेत अर्ज दाखल करून मे 2026 पासून पश्चिम बंगाल पोलिसांनी केलेल्या चकमकीतील हत्यांची CBI चौकशी करण्याची मागणी केली आहे. सर्वोच्च न्यायालयाच्या माजी न्यायाधीशांच्या अध्यक्षतेखाली न्यायिक आयोग नेमावा, अशीही मागणी त्यांनी केली आहे. ट्रक चालक Rubel Sheikh यांचा कोठडीत असताना पोलीस गोळीबारात मृत्यू झाल्यानंतर ही याचिका आली आहे."
+     "headline": "अनेक समुदायांच्या मागासवर्गीय नोंदी रद्द करणाऱ्या मद्रास उच्च न्यायालयाच्या निकालाविरोधात तमिळनाडू सर्वोच्च न्यायालयात",
+     "text": "तमिळनाडू सरकारने 30 डिसेंबरला मद्रास उच्च न्यायालयाच्या 22 डिसेंबरच्या निकालाविरोधात सर्वोच्च न्यायालयात अपील केले; त्या निकालात सरकारी कर्मचाऱ्यांच्या सेवा शर्तींबाबतच्या राज्याच्या 2016 च्या कायद्यातील दहा BC आणि MBC नोंदी रद्द झाल्या होत्या, ज्यात अनेक ख्रिश्चन समुदायांच्या नोंदींचाही समावेश आहे. न्यायमूर्ती GR Swaminathan आणि न्यायमूर्ती MD Sumathi यांच्या खंडपीठाने म्हटले होते की राज्याने Article 16(4) नुसार मागासलेपण आणि अपुरे प्रतिनिधित्व दाखवले नाही, मात्र विद्यमान नियुक्त्या संरक्षित ठेवल्या होत्या. राज्याने उच्च न्यायालयाच्या निकालाला स्थगिती मागितली आहे.",
+     "why": "या समुदायांना तमिळनाडूतील सरकारी नोकऱ्यांमध्ये आरक्षण मिळत राहील की नाही, हे या अपिलावर ठरेल."
     }
    }
   }
