@@ -1,0 +1,131 @@
+{
+ "edition": {
+  "edition_id": "2027-01-01-am",
+  "iso": "2027-01-01",
+  "slot": "10 AM",
+  "dateShort": "1 Jan 2027",
+  "dateLong": "Friday, 1 January 2027 · Morning edition",
+  "window": "News from 10:00 AM IST, 31 December 2026 to 10:00 AM IST, 1 January 2027"
+ },
+ "items": [
+  {
+   "cat": "Judiciary",
+   "region": "All India",
+   "body": "Ministry of Law and Justice",
+   "headline": "Centre notifies new Chief Justices for Delhi, Gujarat, Telangana, Uttarakhand and Tripura High Courts",
+   "text": "The Central Government on 31 December notified the appointment of Justice P Sam Koshy as Chief Justice of the Delhi High Court, Justice Manash Ranjan Pathak of the Gujarat High Court, Justice Tapabrata Chakraborty of the Telangana High Court, Justice Sudhir Singh of the Uttarakhand High Court and Justice Vivek Singh Thakur of the Tripura High Court. Union Law Minister Arjun Ram Meghwal announced the notification; the President made the appointments after consulting the Chief Justice of India.",
+   "why": "Chief Justices head the administration and the roster of their High Courts.",
+   "date": "31 Dec 2026",
+   "src": "https://www.livelaw.in/top-stories/centre-notifies-appointments-of-chief-justices-at-five-high-courts-564493",
+   "srcName": "LiveLaw",
+   "i18n": {
+    "hi": {
+     "headline": "केंद्र ने दिल्ली, गुजरात, तेलंगाना, उत्तराखंड और त्रिपुरा उच्च न्यायालयों के नए मुख्य न्यायाधीशों की अधिसूचना जारी की",
+     "text": "केंद्र सरकार ने 31 दिसंबर को Justice P Sam Koshy को दिल्ली उच्च न्यायालय, Justice Manash Ranjan Pathak को गुजरात उच्च न्यायालय, Justice Tapabrata Chakraborty को तेलंगाना उच्च न्यायालय, Justice Sudhir Singh को उत्तराखंड उच्च न्यायालय और Justice Vivek Singh Thakur को त्रिपुरा उच्च न्यायालय का मुख्य न्यायाधीश नियुक्त करने की अधिसूचना जारी की। केंद्रीय विधि मंत्री Arjun Ram Meghwal ने इसकी घोषणा की; राष्ट्रपति ने भारत के मुख्य न्यायाधीश से परामर्श के बाद ये नियुक्तियाँ कीं।",
+     "why": "मुख्य न्यायाधीश अपने उच्च न्यायालय के प्रशासन और मामलों के आवंटन (रोस्टर) के प्रमुख होते हैं।",
+     "body": "Ministry of Law and Justice"
+    },
+    "mr": {
+     "headline": "केंद्राने दिल्ली, गुजरात, तेलंगणा, उत्तराखंड आणि त्रिपुरा उच्च न्यायालयांच्या नव्या मुख्य न्यायमूर्तींची अधिसूचना जारी केली",
+     "text": "केंद्र सरकारने 31 डिसेंबरला Justice P Sam Koshy यांची दिल्ली उच्च न्यायालय, Justice Manash Ranjan Pathak यांची गुजरात उच्च न्यायालय, Justice Tapabrata Chakraborty यांची तेलंगणा उच्च न्यायालय, Justice Sudhir Singh यांची उत्तराखंड उच्च न्यायालय आणि Justice Vivek Singh Thakur यांची त्रिपुरा उच्च न्यायालयाचे मुख्य न्यायमूर्ती म्हणून नियुक्ती करण्याची अधिसूचना जारी केली. केंद्रीय कायदा मंत्री Arjun Ram Meghwal यांनी याची घोषणा केली; राष्ट्रपतींनी भारताच्या सरन्यायाधीशांशी सल्लामसलत करून या नियुक्त्या केल्या.",
+     "why": "मुख्य न्यायमूर्ती आपल्या उच्च न्यायालयाच्या प्रशासनाचे आणि खटल्यांच्या वाटपाचे (रोस्टर) प्रमुख असतात.",
+     "body": "Ministry of Law and Justice"
+    }
+   }
+  },
+  {
+   "cat": "Judiciary",
+   "region": "All India",
+   "body": "Ministry of Law and Justice",
+   "headline": "Justice Vibhu Bakhru moves to Jharkhand and Justice MS Ramachandra Rao to Karnataka as Chief Justices",
+   "text": "The Centre on 31 December notified the transfer of Karnataka High Court Chief Justice Vibhu Bakhru as Chief Justice of the Jharkhand High Court, and of Tripura High Court Chief Justice MS Ramachandra Rao as Chief Justice of the Karnataka High Court. Both transfers were made under Article 222(1) of the Constitution on the Supreme Court Collegium's recommendation made in November.",
+   "why": "The Jharkhand Chief Justice's post has been vacant since the previous Chief Justice retired on 27 November 2026.",
+   "date": "31 Dec 2026",
+   "src": "https://www.livelaw.in/top-stories/centre-clears-appointments-of-justice-vibhu-bakhru-as-jharkhand-hc-chief-justice-justice-ramachandra-rao-as-karnataka-hc-chief-justice-564507",
+   "srcName": "LiveLaw",
+   "i18n": {
+    "hi": {
+     "headline": "Justice Vibhu Bakhru झारखंड और Justice MS Ramachandra Rao कर्नाटक उच्च न्यायालय के मुख्य न्यायाधीश बने",
+     "text": "केंद्र ने 31 दिसंबर को कर्नाटक उच्च न्यायालय के मुख्य न्यायाधीश Vibhu Bakhru का झारखंड उच्च न्यायालय के मुख्य न्यायाधीश के रूप में और त्रिपुरा उच्च न्यायालय के मुख्य न्यायाधीश MS Ramachandra Rao का कर्नाटक उच्च न्यायालय के मुख्य न्यायाधीश के रूप में स्थानांतरण अधिसूचित किया। दोनों स्थानांतरण नवंबर में की गई सुप्रीम कोर्ट कॉलेजियम की सिफारिश पर संविधान के अनुच्छेद 222(1) के तहत किए गए।",
+     "why": "27 नवंबर 2026 को पिछले मुख्य न्यायाधीश की सेवानिवृत्ति के बाद से झारखंड में मुख्य न्यायाधीश का पद खाली था।",
+     "body": "Ministry of Law and Justice"
+    },
+    "mr": {
+     "headline": "Justice Vibhu Bakhru झारखंड आणि Justice MS Ramachandra Rao कर्नाटक उच्च न्यायालयाचे मुख्य न्यायमूर्ती",
+     "text": "केंद्राने 31 डिसेंबरला कर्नाटक उच्च न्यायालयाचे मुख्य न्यायमूर्ती Vibhu Bakhru यांची झारखंड उच्च न्यायालयाचे मुख्य न्यायमूर्ती म्हणून आणि त्रिपुरा उच्च न्यायालयाचे मुख्य न्यायमूर्ती MS Ramachandra Rao यांची कर्नाटक उच्च न्यायालयाचे मुख्य न्यायमूर्ती म्हणून बदली अधिसूचित केली. दोन्ही बदल्या नोव्हेंबरमध्ये झालेल्या सर्वोच्च न्यायालय कॉलेजियमच्या शिफारशीवरून संविधानाच्या अनुच्छेद 222(1) अंतर्गत करण्यात आल्या.",
+     "why": "27 नोव्हेंबर 2026 रोजी आधीचे मुख्य न्यायमूर्ती निवृत्त झाल्यापासून झारखंडमधील मुख्य न्यायमूर्तींचे पद रिक्त होते.",
+     "body": "Ministry of Law and Justice"
+    }
+   }
+  },
+  {
+   "cat": "Executive & Government",
+   "region": "Punjab",
+   "body": "Government of Punjab",
+   "headline": "Former High Court judge Justice Sanjiv Berry appointed Punjab Lokpal",
+   "text": "The Punjab Government has appointed Justice (Retd.) Sanjiv Berry, who retired from the Punjab and Haryana High Court in November 2026, as the State's Lokpal under Section 4(1) of the Punjab Lokpal Act, 1996. The notification dated 29 December was published in the Extraordinary Gazette on 30 December and takes effect from the date he assumes charge.",
+   "why": "The post had been vacant since 8 October 2025, and a PIL in the High Court had questioned the delay in filling it.",
+   "date": "31 Dec 2026",
+   "src": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/former-high-court-judge-of-punjab-haryana-high-court-justice-sanjiv-berry-appointed-as-lok-pal-564465",
+   "srcName": "LiveLaw",
+   "i18n": {
+    "hi": {
+     "headline": "पूर्व उच्च न्यायालय न्यायाधीश Justice Sanjiv Berry पंजाब के लोकपाल नियुक्त",
+     "text": "पंजाब सरकार ने Punjab Lokpal Act, 1996 की धारा 4(1) के तहत Justice (Retd.) Sanjiv Berry को राज्य का लोकपाल नियुक्त किया है; वे नवंबर 2026 में पंजाब एवं हरियाणा उच्च न्यायालय से सेवानिवृत्त हुए थे। 29 दिसंबर की यह अधिसूचना 30 दिसंबर को असाधारण राजपत्र में प्रकाशित हुई और उनके पदभार ग्रहण करने की तारीख से लागू होगी।",
+     "why": "यह पद 8 अक्टूबर 2025 से खाली था, और उच्च न्यायालय में एक जनहित याचिका में इसे भरने में देरी पर सवाल उठाया गया था।",
+     "body": "Government of Punjab"
+    },
+    "mr": {
+     "headline": "माजी उच्च न्यायालय न्यायमूर्ती Justice Sanjiv Berry पंजाबचे लोकपाल म्हणून नियुक्त",
+     "text": "पंजाब सरकारने Punjab Lokpal Act, 1996 च्या कलम 4(1) अंतर्गत Justice (Retd.) Sanjiv Berry यांची राज्याचे लोकपाल म्हणून नियुक्ती केली आहे; ते नोव्हेंबर 2026 मध्ये पंजाब आणि हरियाणा उच्च न्यायालयातून निवृत्त झाले. 29 डिसेंबरची ही अधिसूचना 30 डिसेंबरला असाधारण राजपत्रात प्रसिद्ध झाली असून ते पदभार स्वीकारतील त्या दिवसापासून लागू होईल.",
+     "why": "हे पद 8 ऑक्टोबर 2025 पासून रिक्त होते आणि उच्च न्यायालयातील एका जनहित याचिकेत ते भरण्यातील विलंबावर प्रश्न उपस्थित करण्यात आला होता.",
+     "body": "Government of Punjab"
+    }
+   }
+  },
+  {
+   "cat": "Legal Education & Careers",
+   "region": "Rajasthan",
+   "body": "Rajasthan High Court",
+   "headline": "Rajasthan High Court seeks a Legal Researcher; fresh law graduates can apply by 5 January",
+   "text": "The Rajasthan High Court, Jodhpur, has invited online applications for one contractual Legal Researcher post, attached to Justice Sanjeet Purohit. Law graduates or postgraduates aged up to 33 with basic computer knowledge may apply online by 5 January 2027.",
+   "date": "31 Dec 2026",
+   "src": "https://www.livelaw.in/job-updates/legal-researcher-vacancy-at-rajasthan-high-court-jodhpur-564446",
+   "srcName": "LiveLaw",
+   "i18n": {
+    "hi": {
+     "headline": "राजस्थान उच्च न्यायालय में लीगल रिसर्चर का पद; नए विधि स्नातक 5 जनवरी तक आवेदन कर सकते हैं",
+     "text": "राजस्थान उच्च न्यायालय, जोधपुर ने Justice Sanjeet Purohit के साथ संविदा आधार पर एक लीगल रिसर्चर पद के लिए ऑनलाइन आवेदन मांगे हैं। 33 वर्ष तक की आयु के और बुनियादी कंप्यूटर ज्ञान वाले विधि स्नातक या स्नातकोत्तर 5 जनवरी 2027 तक ऑनलाइन आवेदन कर सकते हैं।",
+     "body": "Rajasthan High Court"
+    },
+    "mr": {
+     "headline": "राजस्थान उच्च न्यायालयात लीगल रिसर्चरचे पद; नवे विधी पदवीधर 5 जानेवारीपर्यंत अर्ज करू शकतात",
+     "text": "राजस्थान उच्च न्यायालय, जोधपूरने Justice Sanjeet Purohit यांच्यासोबत कंत्राटी तत्त्वावर एका लीगल रिसर्चर पदासाठी ऑनलाइन अर्ज मागवले आहेत. 33 वर्षांपर्यंत वयाचे आणि मूलभूत संगणक ज्ञान असलेले विधी पदवीधर किंवा पदव्युत्तर उमेदवार 5 जानेवारी 2027 पर्यंत ऑनलाइन अर्ज करू शकतात.",
+     "body": "Rajasthan High Court"
+    }
+   }
+  },
+  {
+   "cat": "Legal Education & Careers",
+   "region": "Maharashtra",
+   "body": "Zilla Parishad Amravati",
+   "headline": "Zilla Parishad Amravati invites applications for a contractual Legal Officer; last date 10 January",
+   "text": "Zilla Parishad Amravati has advertised one contractual Legal Officer post with a consolidated honorarium of ₹45,000 a month. Applicants need an LLB and at least five years' practice as an advocate, and must apply by Speed Post or by hand by 10 January 2027.",
+   "date": "31 Dec 2026",
+   "src": "https://verdictum.in/job-updates/zilla-parishad-amravati-1628841",
+   "srcName": "Verdictum",
+   "i18n": {
+    "hi": {
+     "headline": "ज़िला परिषद अमरावती में संविदा विधि अधिकारी का पद; अंतिम तिथि 10 जनवरी",
+     "text": "ज़िला परिषद अमरावती ने ₹45,000 मासिक समेकित मानदेय पर एक संविदा विधि अधिकारी (Legal Officer) पद विज्ञापित किया है। आवेदकों के पास LLB और वकील के रूप में कम से कम पाँच वर्ष की प्रैक्टिस होनी चाहिए, और वे 10 जनवरी 2027 तक स्पीड पोस्ट से या हाथ से आवेदन जमा कर सकते हैं।",
+     "body": "Zilla Parishad Amravati"
+    },
+    "mr": {
+     "headline": "जिल्हा परिषद अमरावतीत कंत्राटी विधी अधिकारी पद; अंतिम तारीख 10 जानेवारी",
+     "text": "जिल्हा परिषद अमरावतीने दरमहा ₹45,000 एकत्रित मानधनावर एका कंत्राटी विधी अधिकारी (Legal Officer) पदाची जाहिरात दिली आहे. उमेदवारांकडे LLB आणि वकील म्हणून किमान पाच वर्षांची प्रॅक्टिस असणे आवश्यक असून त्यांनी 10 जानेवारी 2027 पर्यंत स्पीड पोस्टने किंवा प्रत्यक्ष अर्ज सादर करावा.",
+     "body": "Zilla Parishad Amravati"
+    }
+   }
+  }
+ ]
+}
