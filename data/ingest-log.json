@@ -1,8 +1,11 @@
 {
- "ran": "2027-01-01T05:22+05:30",
+ "ran": "2027-01-01T10:26+05:30",
  "processed": [
+  "digest_2027-01-01.json: judgments & orders 1 Jan 2027: 13 items",
+  "news_2027-01-01-am.json: legal news 2027-01-01-am: 5 items",
   "sc_2026-12-17-auto.json: supreme court full texts: 0 added, 12 could not be verified",
-  "sc_2026-12-18-auto.json: supreme court full texts: 0 added, 13 could not be verified"
+  "sc_2026-12-18-auto.json: supreme court full texts: 0 added, 13 could not be verified",
+  "tribunals_2027-01-01.json: tribunals 1 Jan 2027: 1 items"
  ],
  "errors": [],
  "notes": [

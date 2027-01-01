@@ -1,85 +1,129 @@
 {
  "edition": {
-  "edition_id": "2026-12-31-am",
-  "iso": "2026-12-31",
+  "edition_id": "2027-01-01-am",
+  "iso": "2027-01-01",
   "slot": "10 AM",
-  "dateShort": "31 Dec 2026",
-  "dateLong": "Thursday, 31 December 2026 · Morning edition",
-  "window": "News from 10:00 AM IST, 30 December to 10:00 AM IST, 31 December 2026"
+  "dateShort": "1 Jan 2027",
+  "dateLong": "Friday, 1 January 2027 · Morning edition",
+  "window": "News from 10:00 AM IST, 31 December 2026 to 10:00 AM IST, 1 January 2027"
  },
  "items": [
   {
-   "cat": "Legislature",
+   "cat": "Judiciary",
    "region": "All India",
-   "body": "Parliament of India",
-   "headline": "Winter Session of Parliament ends; seven Bills passed by both Houses",
-   "text": "Both Houses of Parliament adjourned sine die on 30 December after a Winter Session that began on 21 December and had 7 sittings; Lok Sabha's productivity was about 141% and Rajya Sabha's about 119%. Bills passed by both Houses include the CGST, IGST and UTGST (Amendment) Bills, the Railways (Amendment) Bill, the National Anti-Doping (Amendment) Bill, the NCT of Delhi Laws (Special Provisions) Second (Amendment) Bill and the Appropriation (No. 4) Bill. Bills on trade marks, designs, geographical indications, motor vehicles, national highways, banking governance and the Tobacco Board were introduced but are not yet passed by both Houses.",
-   "why": "The passed Bills now go to the President for assent before they become law.",
-   "date": "30 Dec 2026",
-   "src": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357125&reg=48&lang=2",
-   "srcName": "PIB",
+   "body": "Ministry of Law and Justice",
+   "headline": "Centre notifies new Chief Justices for Delhi, Gujarat, Telangana, Uttarakhand and Tripura High Courts",
+   "text": "The Central Government on 31 December notified the appointment of Justice P Sam Koshy as Chief Justice of the Delhi High Court, Justice Manash Ranjan Pathak of the Gujarat High Court, Justice Tapabrata Chakraborty of the Telangana High Court, Justice Sudhir Singh of the Uttarakhand High Court and Justice Vivek Singh Thakur of the Tripura High Court. Union Law Minister Arjun Ram Meghwal announced the notification; the President made the appointments after consulting the Chief Justice of India.",
+   "why": "Chief Justices head the administration and the roster of their High Courts.",
+   "date": "31 Dec 2026",
+   "src": "https://www.livelaw.in/top-stories/centre-notifies-appointments-of-chief-justices-at-five-high-courts-564493",
+   "srcName": "LiveLaw",
    "i18n": {
     "hi": {
-     "body": "Parliament of India",
-     "headline": "संसद का शीतकालीन सत्र समाप्त; दोनों सदनों ने सात विधेयक पारित किए",
-     "text": "21 दिसंबर से शुरू हुए और 7 बैठकों वाले शीतकालीन सत्र के बाद 30 दिसंबर को संसद के दोनों सदन अनिश्चित काल के लिए स्थगित हो गए; लोकसभा की उत्पादकता लगभग 141% और राज्यसभा की लगभग 119% रही। दोनों सदनों से पारित विधेयकों में CGST, IGST and UTGST (Amendment) Bills, Railways (Amendment) Bill, National Anti-Doping (Amendment) Bill, NCT of Delhi Laws (Special Provisions) Second (Amendment) Bill और Appropriation (No. 4) Bill शामिल हैं। ट्रेड मार्क, डिज़ाइन, भौगोलिक संकेत, मोटर वाहन, राष्ट्रीय राजमार्ग, बैंकिंग शासन और तंबाकू बोर्ड से जुड़े विधेयक पेश तो हुए, पर अभी दोनों सदनों से पारित नहीं हुए हैं।",
-     "why": "पारित विधेयक अब कानून बनने से पहले राष्ट्रपति की स्वीकृति के लिए जाएँगे।"
+     "headline": "केंद्र ने दिल्ली, गुजरात, तेलंगाना, उत्तराखंड और त्रिपुरा उच्च न्यायालयों के नए मुख्य न्यायाधीशों की अधिसूचना जारी की",
+     "text": "केंद्र सरकार ने 31 दिसंबर को Justice P Sam Koshy को दिल्ली उच्च न्यायालय, Justice Manash Ranjan Pathak को गुजरात उच्च न्यायालय, Justice Tapabrata Chakraborty को तेलंगाना उच्च न्यायालय, Justice Sudhir Singh को उत्तराखंड उच्च न्यायालय और Justice Vivek Singh Thakur को त्रिपुरा उच्च न्यायालय का मुख्य न्यायाधीश नियुक्त करने की अधिसूचना जारी की। केंद्रीय विधि मंत्री Arjun Ram Meghwal ने इसकी घोषणा की; राष्ट्रपति ने भारत के मुख्य न्यायाधीश से परामर्श के बाद ये नियुक्तियाँ कीं।",
+     "why": "मुख्य न्यायाधीश अपने उच्च न्यायालय के प्रशासन और मामलों के आवंटन (रोस्टर) के प्रमुख होते हैं।",
+     "body": "Ministry of Law and Justice"
     },
     "mr": {
-     "body": "Parliament of India",
-     "headline": "संसदेचे हिवाळी अधिवेशन संपले; दोन्ही सभागृहांनी सात विधेयके मंजूर केली",
-     "text": "21 डिसेंबरपासून सुरू झालेल्या आणि 7 बैठका झालेल्या हिवाळी अधिवेशनानंतर 30 डिसेंबरला संसदेची दोन्ही सभागृहे अनिश्चित काळासाठी तहकूब झाली; लोकसभेची उत्पादकता सुमारे 141% आणि राज्यसभेची सुमारे 119% राहिली. दोन्ही सभागृहांनी मंजूर केलेल्या विधेयकांमध्ये CGST, IGST and UTGST (Amendment) Bills, Railways (Amendment) Bill, National Anti-Doping (Amendment) Bill, NCT of Delhi Laws (Special Provisions) Second (Amendment) Bill आणि Appropriation (No. 4) Bill यांचा समावेश आहे. ट्रेड मार्क, डिझाइन, भौगोलिक संकेत, मोटार वाहन, राष्ट्रीय महामार्ग, बँकिंग प्रशासन आणि तंबाखू मंडळ यांच्याशी संबंधित विधेयके मांडली गेली, पण ती अद्याप दोन्ही सभागृहांत मंजूर झालेली नाहीत.",
-     "why": "मंजूर विधेयके कायदा बनण्यापूर्वी आता राष्ट्रपतींच्या संमतीसाठी जातील."
+     "headline": "केंद्राने दिल्ली, गुजरात, तेलंगणा, उत्तराखंड आणि त्रिपुरा उच्च न्यायालयांच्या नव्या मुख्य न्यायमूर्तींची अधिसूचना जारी केली",
+     "text": "केंद्र सरकारने 31 डिसेंबरला Justice P Sam Koshy यांची दिल्ली उच्च न्यायालय, Justice Manash Ranjan Pathak यांची गुजरात उच्च न्यायालय, Justice Tapabrata Chakraborty यांची तेलंगणा उच्च न्यायालय, Justice Sudhir Singh यांची उत्तराखंड उच्च न्यायालय आणि Justice Vivek Singh Thakur यांची त्रिपुरा उच्च न्यायालयाचे मुख्य न्यायमूर्ती म्हणून नियुक्ती करण्याची अधिसूचना जारी केली. केंद्रीय कायदा मंत्री Arjun Ram Meghwal यांनी याची घोषणा केली; राष्ट्रपतींनी भारताच्या सरन्यायाधीशांशी सल्लामसलत करून या नियुक्त्या केल्या.",
+     "why": "मुख्य न्यायमूर्ती आपल्या उच्च न्यायालयाच्या प्रशासनाचे आणि खटल्यांच्या वाटपाचे (रोस्टर) प्रमुख असतात.",
+     "body": "Ministry of Law and Justice"
+    }
+   }
+  },
+  {
+   "cat": "Judiciary",
+   "region": "All India",
+   "body": "Ministry of Law and Justice",
+   "headline": "Justice Vibhu Bakhru moves to Jharkhand and Justice MS Ramachandra Rao to Karnataka as Chief Justices",
+   "text": "The Centre on 31 December notified the transfer of Karnataka High Court Chief Justice Vibhu Bakhru as Chief Justice of the Jharkhand High Court, and of Tripura High Court Chief Justice MS Ramachandra Rao as Chief Justice of the Karnataka High Court. Both transfers were made under Article 222(1) of the Constitution on the Supreme Court Collegium's recommendation made in November.",
+   "why": "The Jharkhand Chief Justice's post has been vacant since the previous Chief Justice retired on 27 November 2026.",
+   "date": "31 Dec 2026",
+   "src": "https://www.livelaw.in/top-stories/centre-clears-appointments-of-justice-vibhu-bakhru-as-jharkhand-hc-chief-justice-justice-ramachandra-rao-as-karnataka-hc-chief-justice-564507",
+   "srcName": "LiveLaw",
+   "i18n": {
+    "hi": {
+     "headline": "Justice Vibhu Bakhru झारखंड और Justice MS Ramachandra Rao कर्नाटक उच्च न्यायालय के मुख्य न्यायाधीश बने",
+     "text": "केंद्र ने 31 दिसंबर को कर्नाटक उच्च न्यायालय के मुख्य न्यायाधीश Vibhu Bakhru का झारखंड उच्च न्यायालय के मुख्य न्यायाधीश के रूप में और त्रिपुरा उच्च न्यायालय के मुख्य न्यायाधीश MS Ramachandra Rao का कर्नाटक उच्च न्यायालय के मुख्य न्यायाधीश के रूप में स्थानांतरण अधिसूचित किया। दोनों स्थानांतरण नवंबर में की गई सुप्रीम कोर्ट कॉलेजियम की सिफारिश पर संविधान के अनुच्छेद 222(1) के तहत किए गए।",
+     "why": "27 नवंबर 2026 को पिछले मुख्य न्यायाधीश की सेवानिवृत्ति के बाद से झारखंड में मुख्य न्यायाधीश का पद खाली था।",
+     "body": "Ministry of Law and Justice"
+    },
+    "mr": {
+     "headline": "Justice Vibhu Bakhru झारखंड आणि Justice MS Ramachandra Rao कर्नाटक उच्च न्यायालयाचे मुख्य न्यायमूर्ती",
+     "text": "केंद्राने 31 डिसेंबरला कर्नाटक उच्च न्यायालयाचे मुख्य न्यायमूर्ती Vibhu Bakhru यांची झारखंड उच्च न्यायालयाचे मुख्य न्यायमूर्ती म्हणून आणि त्रिपुरा उच्च न्यायालयाचे मुख्य न्यायमूर्ती MS Ramachandra Rao यांची कर्नाटक उच्च न्यायालयाचे मुख्य न्यायमूर्ती म्हणून बदली अधिसूचित केली. दोन्ही बदल्या नोव्हेंबरमध्ये झालेल्या सर्वोच्च न्यायालय कॉलेजियमच्या शिफारशीवरून संविधानाच्या अनुच्छेद 222(1) अंतर्गत करण्यात आल्या.",
+     "why": "27 नोव्हेंबर 2026 रोजी आधीचे मुख्य न्यायमूर्ती निवृत्त झाल्यापासून झारखंडमधील मुख्य न्यायमूर्तींचे पद रिक्त होते.",
+     "body": "Ministry of Law and Justice"
     }
    }
   },
   {
    "cat": "Executive & Government",
-   "region": "All India",
-   "body": "Ministry of Law and Justice",
-   "headline": "Former Supreme Court judge Satish Chandra Sharma appointed Chairperson of Delimitation Commission",
-   "text": "The Union Law Ministry on 30 December notified the constitution of the Delimitation Commission under the Delimitation Act, 2026, which received Presidential assent on 12 December, with retired Supreme Court Justice Satish Chandra Sharma as Chairperson. Chief Election Commissioner Gyanesh Kumar and the State Election Commissioners of the States concerned are ex-officio members, five Lok Sabha MPs and five members of the respective State Assemblies will be associate members without voting rights, and the Commission has a two-year term from the notification's publication. Justice Sharma retired from the Supreme Court on 29 November 2026.",
-   "why": "The Commission's work will decide the boundaries of parliamentary and assembly constituencies.",
-   "date": "30 Dec 2026",
-   "src": "https://www.barandbench.com/news/former-supreme-court-justice-satish-chandra-sharma-appointed-chairperson-of-delimitation-commission",
-   "srcName": "Bar & Bench",
+   "region": "Punjab",
+   "body": "Government of Punjab",
+   "headline": "Former High Court judge Justice Sanjiv Berry appointed Punjab Lokpal",
+   "text": "The Punjab Government has appointed Justice (Retd.) Sanjiv Berry, who retired from the Punjab and Haryana High Court in November 2026, as the State's Lokpal under Section 4(1) of the Punjab Lokpal Act, 1996. The notification dated 29 December was published in the Extraordinary Gazette on 30 December and takes effect from the date he assumes charge.",
+   "why": "The post had been vacant since 8 October 2025, and a PIL in the High Court had questioned the delay in filling it.",
+   "date": "31 Dec 2026",
+   "src": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/former-high-court-judge-of-punjab-haryana-high-court-justice-sanjiv-berry-appointed-as-lok-pal-564465",
+   "srcName": "LiveLaw",
    "i18n": {
     "hi": {
-     "body": "Ministry of Law and Justice",
-     "headline": "सर्वोच्च न्यायालय के पूर्व न्यायाधीश Satish Chandra Sharma परिसीमन आयोग के अध्यक्ष नियुक्त",
-     "text": "केंद्रीय विधि मंत्रालय ने 30 दिसंबर को Delimitation Act, 2026 के तहत परिसीमन आयोग के गठन की अधिसूचना जारी की और सर्वोच्च न्यायालय के सेवानिवृत्त न्यायमूर्ति Satish Chandra Sharma को अध्यक्ष बनाया; इस अधिनियम को 12 दिसंबर को राष्ट्रपति की स्वीकृति मिली थी। मुख्य निर्वाचन आयुक्त Gyanesh Kumar और संबंधित राज्यों के राज्य निर्वाचन आयुक्त पदेन सदस्य होंगे, पाँच लोकसभा सांसद और संबंधित राज्य विधानसभाओं के पाँच सदस्य बिना मताधिकार वाले सहयोगी सदस्य होंगे, और आयोग का कार्यकाल अधिसूचना प्रकाशित होने से दो साल का है। न्यायमूर्ति Sharma 29 नवंबर 2026 को सर्वोच्च न्यायालय से सेवानिवृत्त हुए थे।",
-     "why": "यह आयोग लोकसभा और विधानसभा निर्वाचन क्षेत्रों की सीमाएँ तय करेगा।"
+     "headline": "पूर्व उच्च न्यायालय न्यायाधीश Justice Sanjiv Berry पंजाब के लोकपाल नियुक्त",
+     "text": "पंजाब सरकार ने Punjab Lokpal Act, 1996 की धारा 4(1) के तहत Justice (Retd.) Sanjiv Berry को राज्य का लोकपाल नियुक्त किया है; वे नवंबर 2026 में पंजाब एवं हरियाणा उच्च न्यायालय से सेवानिवृत्त हुए थे। 29 दिसंबर की यह अधिसूचना 30 दिसंबर को असाधारण राजपत्र में प्रकाशित हुई और उनके पदभार ग्रहण करने की तारीख से लागू होगी।",
+     "why": "यह पद 8 अक्टूबर 2025 से खाली था, और उच्च न्यायालय में एक जनहित याचिका में इसे भरने में देरी पर सवाल उठाया गया था।",
+     "body": "Government of Punjab"
     },
     "mr": {
-     "body": "Ministry of Law and Justice",
-     "headline": "सर्वोच्च न्यायालयाचे माजी न्यायाधीश Satish Chandra Sharma यांची परिसीमन आयोगाच्या अध्यक्षपदी नियुक्ती",
-     "text": "केंद्रीय विधि मंत्रालयाने 30 डिसेंबरला Delimitation Act, 2026 अंतर्गत परिसीमन आयोगाच्या स्थापनेची अधिसूचना जारी केली आणि सर्वोच्च न्यायालयाचे निवृत्त न्यायमूर्ती Satish Chandra Sharma यांना अध्यक्ष नेमले; या कायद्याला 12 डिसेंबरला राष्ट्रपतींची संमती मिळाली होती. मुख्य निवडणूक आयुक्त Gyanesh Kumar आणि संबंधित राज्यांचे राज्य निवडणूक आयुक्त पदसिद्ध सदस्य असतील, पाच लोकसभा खासदार आणि संबंधित राज्य विधानसभांचे पाच सदस्य मतदानाचा अधिकार नसलेले सहयोगी सदस्य असतील, आणि अधिसूचना प्रसिद्ध झाल्यापासून आयोगाचा कार्यकाळ दोन वर्षांचा आहे. न्यायमूर्ती Sharma 29 नोव्हेंबर 2026 रोजी सर्वोच्च न्यायालयातून निवृत्त झाले होते.",
-     "why": "हा आयोग लोकसभा आणि विधानसभा मतदारसंघांच्या सीमा ठरवेल."
+     "headline": "माजी उच्च न्यायालय न्यायमूर्ती Justice Sanjiv Berry पंजाबचे लोकपाल म्हणून नियुक्त",
+     "text": "पंजाब सरकारने Punjab Lokpal Act, 1996 च्या कलम 4(1) अंतर्गत Justice (Retd.) Sanjiv Berry यांची राज्याचे लोकपाल म्हणून नियुक्ती केली आहे; ते नोव्हेंबर 2026 मध्ये पंजाब आणि हरियाणा उच्च न्यायालयातून निवृत्त झाले. 29 डिसेंबरची ही अधिसूचना 30 डिसेंबरला असाधारण राजपत्रात प्रसिद्ध झाली असून ते पदभार स्वीकारतील त्या दिवसापासून लागू होईल.",
+     "why": "हे पद 8 ऑक्टोबर 2025 पासून रिक्त होते आणि उच्च न्यायालयातील एका जनहित याचिकेत ते भरण्यातील विलंबावर प्रश्न उपस्थित करण्यात आला होता.",
+     "body": "Government of Punjab"
     }
    }
   },
   {
-   "cat": "Other Legal News",
-   "region": "Tamil Nadu",
-   "body": "Supreme Court of India",
-   "headline": "Tamil Nadu moves Supreme Court against Madras High Court ruling that struck down backward class entries for several communities",
-   "text": "The Tamil Nadu government appealed to the Supreme Court on 30 December against the Madras High Court's 22 December judgment striking down ten BC and MBC entries in the State's 2016 law on government servants' service conditions, including entries for several Christian communities. The Division Bench of Justices GR Swaminathan and MD Sumathi had held that the State did not show backwardness and inadequate representation as Article 16(4) requires, while protecting existing appointments. The State is seeking a stay of the High Court judgment.",
-   "why": "The appeal will decide whether these communities keep reservation in Tamil Nadu government jobs.",
-   "date": "30 Dec 2026",
-   "src": "https://www.barandbench.com/news/litigation/tamil-nadu-moves-supreme-court-against-madras-hc-verdict-quashing-reservation-for-several-christian-communities",
-   "srcName": "Bar & Bench",
+   "cat": "Legal Education & Careers",
+   "region": "Rajasthan",
+   "body": "Rajasthan High Court",
+   "headline": "Rajasthan High Court seeks a Legal Researcher; fresh law graduates can apply by 5 January",
+   "text": "The Rajasthan High Court, Jodhpur, has invited online applications for one contractual Legal Researcher post, attached to Justice Sanjeet Purohit. Law graduates or postgraduates aged up to 33 with basic computer knowledge may apply online by 5 January 2027.",
+   "date": "31 Dec 2026",
+   "src": "https://www.livelaw.in/job-updates/legal-researcher-vacancy-at-rajasthan-high-court-jodhpur-564446",
+   "srcName": "LiveLaw",
    "i18n": {
     "hi": {
-     "body": "Supreme Court of India",
-     "headline": "कई समुदायों की पिछड़ा वर्ग प्रविष्टियाँ रद्द करने वाले मद्रास उच्च न्यायालय के निर्णय के खिलाफ तमिलनाडु सर्वोच्च न्यायालय पहुँचा",
-     "text": "तमिलनाडु सरकार ने 30 दिसंबर को मद्रास उच्च न्यायालय के 22 दिसंबर के उस निर्णय के खिलाफ सर्वोच्च न्यायालय में अपील की, जिसमें सरकारी कर्मचारियों की सेवा शर्तों से जुड़े राज्य के 2016 के कानून की दस BC और MBC प्रविष्टियाँ रद्द की गई थीं, जिनमें कई ईसाई समुदायों की प्रविष्टियाँ भी शामिल हैं। न्यायमूर्ति GR Swaminathan और न्यायमूर्ति MD Sumathi की खंडपीठ ने कहा था कि राज्य ने Article 16(4) के अनुसार पिछड़ापन और अपर्याप्त प्रतिनिधित्व नहीं दिखाया, हालाँकि मौजूदा नियुक्तियों को सुरक्षित रखा गया था। राज्य उच्च न्यायालय के निर्णय पर रोक चाहता है।",
-     "why": "यह अपील तय करेगी कि इन समुदायों को तमिलनाडु की सरकारी नौकरियों में आरक्षण मिलता रहेगा या नहीं।"
+     "headline": "राजस्थान उच्च न्यायालय में लीगल रिसर्चर का पद; नए विधि स्नातक 5 जनवरी तक आवेदन कर सकते हैं",
+     "text": "राजस्थान उच्च न्यायालय, जोधपुर ने Justice Sanjeet Purohit के साथ संविदा आधार पर एक लीगल रिसर्चर पद के लिए ऑनलाइन आवेदन मांगे हैं। 33 वर्ष तक की आयु के और बुनियादी कंप्यूटर ज्ञान वाले विधि स्नातक या स्नातकोत्तर 5 जनवरी 2027 तक ऑनलाइन आवेदन कर सकते हैं।",
+     "body": "Rajasthan High Court"
     },
     "mr": {
-     "body": "Supreme Court of India",
-     "headline": "अनेक समुदायांच्या मागासवर्गीय नोंदी रद्द करणाऱ्या मद्रास उच्च न्यायालयाच्या निकालाविरोधात तमिळनाडू सर्वोच्च न्यायालयात",
-     "text": "तमिळनाडू सरकारने 30 डिसेंबरला मद्रास उच्च न्यायालयाच्या 22 डिसेंबरच्या निकालाविरोधात सर्वोच्च न्यायालयात अपील केले; त्या निकालात सरकारी कर्मचाऱ्यांच्या सेवा शर्तींबाबतच्या राज्याच्या 2016 च्या कायद्यातील दहा BC आणि MBC नोंदी रद्द झाल्या होत्या, ज्यात अनेक ख्रिश्चन समुदायांच्या नोंदींचाही समावेश आहे. न्यायमूर्ती GR Swaminathan आणि न्यायमूर्ती MD Sumathi यांच्या खंडपीठाने म्हटले होते की राज्याने Article 16(4) नुसार मागासलेपण आणि अपुरे प्रतिनिधित्व दाखवले नाही, मात्र विद्यमान नियुक्त्या संरक्षित ठेवल्या होत्या. राज्याने उच्च न्यायालयाच्या निकालाला स्थगिती मागितली आहे.",
-     "why": "या समुदायांना तमिळनाडूतील सरकारी नोकऱ्यांमध्ये आरक्षण मिळत राहील की नाही, हे या अपिलावर ठरेल."
+     "headline": "राजस्थान उच्च न्यायालयात लीगल रिसर्चरचे पद; नवे विधी पदवीधर 5 जानेवारीपर्यंत अर्ज करू शकतात",
+     "text": "राजस्थान उच्च न्यायालय, जोधपूरने Justice Sanjeet Purohit यांच्यासोबत कंत्राटी तत्त्वावर एका लीगल रिसर्चर पदासाठी ऑनलाइन अर्ज मागवले आहेत. 33 वर्षांपर्यंत वयाचे आणि मूलभूत संगणक ज्ञान असलेले विधी पदवीधर किंवा पदव्युत्तर उमेदवार 5 जानेवारी 2027 पर्यंत ऑनलाइन अर्ज करू शकतात.",
+     "body": "Rajasthan High Court"
+    }
+   }
+  },
+  {
+   "cat": "Legal Education & Careers",
+   "region": "Maharashtra",
+   "body": "Zilla Parishad Amravati",
+   "headline": "Zilla Parishad Amravati invites applications for a contractual Legal Officer; last date 10 January",
+   "text": "Zilla Parishad Amravati has advertised one contractual Legal Officer post with a consolidated honorarium of ₹45,000 a month. Applicants need an LLB and at least five years' practice as an advocate, and must apply by Speed Post or by hand by 10 January 2027.",
+   "date": "31 Dec 2026",
+   "src": "https://verdictum.in/job-updates/zilla-parishad-amravati-1628841",
+   "srcName": "Verdictum",
+   "i18n": {
+    "hi": {
+     "headline": "ज़िला परिषद अमरावती में संविदा विधि अधिकारी का पद; अंतिम तिथि 10 जनवरी",
+     "text": "ज़िला परिषद अमरावती ने ₹45,000 मासिक समेकित मानदेय पर एक संविदा विधि अधिकारी (Legal Officer) पद विज्ञापित किया है। आवेदकों के पास LLB और वकील के रूप में कम से कम पाँच वर्ष की प्रैक्टिस होनी चाहिए, और वे 10 जनवरी 2027 तक स्पीड पोस्ट से या हाथ से आवेदन जमा कर सकते हैं।",
+     "body": "Zilla Parishad Amravati"
+    },
+    "mr": {
+     "headline": "जिल्हा परिषद अमरावतीत कंत्राटी विधी अधिकारी पद; अंतिम तारीख 10 जानेवारी",
+     "text": "जिल्हा परिषद अमरावतीने दरमहा ₹45,000 एकत्रित मानधनावर एका कंत्राटी विधी अधिकारी (Legal Officer) पदाची जाहिरात दिली आहे. उमेदवारांकडे LLB आणि वकील म्हणून किमान पाच वर्षांची प्रॅक्टिस असणे आवश्यक असून त्यांनी 10 जानेवारी 2027 पर्यंत स्पीड पोस्टने किंवा प्रत्यक्ष अर्ज सादर करावा.",
+     "body": "Zilla Parishad Amravati"
     }
    }
   }

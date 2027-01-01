@@ -1,6 +1,31 @@
 {
- "updated": "2027-01-01T05:22+05:30",
+ "updated": "2027-01-01T10:26+05:30",
  "news": [
+  {
+   "edition": "2027-01-01-am",
+   "headline": "Centre notifies new Chief Justices for Delhi, Gujarat, Telangana, Uttarakhand and Tripura High Courts",
+   "src": "https://www.livelaw.in/top-stories/centre-notifies-appointments-of-chief-justices-at-five-high-courts-564493"
+  },
+  {
+   "edition": "2027-01-01-am",
+   "headline": "Justice Vibhu Bakhru moves to Jharkhand and Justice MS Ramachandra Rao to Karnataka as Chief Justices",
+   "src": "https://www.livelaw.in/top-stories/centre-clears-appointments-of-justice-vibhu-bakhru-as-jharkhand-hc-chief-justice-justice-ramachandra-rao-as-karnataka-hc-chief-justice-564507"
+  },
+  {
+   "edition": "2027-01-01-am",
+   "headline": "Former High Court judge Justice Sanjiv Berry appointed Punjab Lokpal",
+   "src": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/former-high-court-judge-of-punjab-haryana-high-court-justice-sanjiv-berry-appointed-as-lok-pal-564465"
+  },
+  {
+   "edition": "2027-01-01-am",
+   "headline": "Rajasthan High Court seeks a Legal Researcher; fresh law graduates can apply by 5 January",
+   "src": "https://www.livelaw.in/job-updates/legal-researcher-vacancy-at-rajasthan-high-court-jodhpur-564446"
+  },
+  {
+   "edition": "2027-01-01-am",
+   "headline": "Zilla Parishad Amravati invites applications for a contractual Legal Officer; last date 10 January",
+   "src": "https://verdictum.in/job-updates/zilla-parishad-amravati-1628841"
+  },
   {
    "edition": "2026-12-31-am",
    "headline": "Winter Session of Parliament ends; seven Bills passed by both Houses",
@@ -290,34 +315,14 @@
    "edition": "2026-12-07-am",
    "headline": "Mamata Banerjee seeks to join Supreme Court challenge to 2023 law on appointing Election Commissioners, cites coming delimitation",
    "src": "https://www.livelaw.in/top-stories/mamata-banerjee-moves-supreme-court-to-intervene-in-challenge-to-election-commissioners-appointment-act-561385"
-  },
-  {
-   "edition": "2026-12-06-am",
-   "headline": "Rajasthan High Court says unauthorised live-streaming of court hearings is contempt, orders platforms to preserve and take down videos",
-   "src": "https://www.verdictum.in/rajasthan-high-court/mahendra-kumar-regar-and-others-v-rajasthan-staff-selection-board-and-another-2026rj-jp49236-1627133"
-  },
-  {
-   "edition": "2026-12-06-am",
-   "headline": "CLAT 2027 is being held today, 6 December, from 2 pm to 4 pm",
-   "src": "https://www.barandbench.com/Law-School/clat-2027-paper-format-what-to-carry-and-answer-key-objection-process"
-  },
-  {
-   "edition": "2026-12-06-am",
-   "headline": "MP State Legal Services Authority runs 21-day winter internship for about 90 law students in Jabalpur",
-   "src": "https://www.livelaw.in/news-updates/21-day-winter-internship-programme-for-law-students-commences-at-madhya-pradesh-state-legal-services-authority-561299"
-  },
-  {
-   "edition": "2026-12-06-am",
-   "headline": "RGNUL Punjab announces second national competition on corporate liquidation under the IBC",
-   "src": "https://www.livelaw.in/lawschool/competitions/rgnul-to-organise-2nd-national-corporate-liquidation-process-competition-561378"
-  },
-  {
-   "edition": "2026-12-06-am",
-   "headline": "Telangana High Court summons Jangaon Collector over revenue orders that appear to be written entirely by AI",
-   "src": "https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-summons-jangaon-district-collector-passing-quasi-judicial-orders-ai-561297"
   }
  ],
  "tribunals": [
+  {
+   "edition": "1 Jan 2027",
+   "caseName": "India Green Reality Limited v. Kanara Consumer Products Limited",
+   "src": "https://livelawbiz.com/ibc/nclat-upholds-restoration-of-kanara-consumer-products-insolvency-petition-against-india-green-reality-564482"
+  },
   {
    "edition": "31 Dec 2026",
    "caseName": "Alpla India Private Limited v. G Rajesh Kumar, Appellate Joint Commissioner (ST) & Ors.",
@@ -412,37 +417,12 @@
    "edition": "26 Dec 2026",
    "caseName": "Suhasini Rajaram (Sneha) v. Commissioner of GST and Central Excise, Chennai South Commissionerate",
    "src": "https://www.livelawbiz.com/custom-excise-service-tax/celebrity-endorsements-not-taxable-as-business-auxiliary-services-before-july-1-2010-564035"
-  },
-  {
-   "edition": "25 Dec 2026",
-   "caseName": "Jasmine Varghese v. Tata Capital Limited & C.A. Jasin Jose",
-   "src": "https://www.livelawbiz.com/ibc/nclat-sets-aside-insolvency-orders-after-nclt-allegedly-uploads-judgment-before-final-hearing-563977"
-  },
-  {
-   "edition": "25 Dec 2026",
-   "caseName": "M/s Chemino Pharma Limited v. M/s Matra Kaushal Enterprise Limited",
-   "src": "https://www.livelawbiz.com/nclt/nclt-rejects-insolvency-plea-after-finding-collusive-arrangement-to-convert-operational-debt-into-financial-debt-to-trigger-cirp-563978"
-  },
-  {
-   "edition": "25 Dec 2026",
-   "caseName": "Tata Sons v. DCIT",
-   "src": "https://www.barandbench.com/news/litigation/itat-sets-aside-12057-crore-additions-to-tata-sons-income-over-dividend-tax-dispute"
-  },
-  {
-   "edition": "25 Dec 2026",
-   "caseName": "GE Vernova International LLC v. Assistant Commissioner of Income Tax",
-   "src": "https://www.barandbench.com/news/litigation/teaching-employees-to-use-ms-excel-does-not-necessarily-amount-to-transfer-of-technology-itat"
-  },
-  {
-   "edition": "25 Dec 2026",
-   "caseName": "Adani Power Ltd. v. Rajasthan ERC",
-   "src": "https://scconline.com/blog/post/2026/12/24/aptel-adani-power-carrying-cost-lps-rate-monthly-compounding-limited-remand-rerc"
   }
  ],
  "latest": {
-  "digest": "31 Dec 2026",
-  "tribunals": "31 Dec 2026",
-  "news": "2026-12-31-am",
+  "digest": "1 Jan 2027",
+  "tribunals": "1 Jan 2027",
+  "news": "2027-01-01-am",
   "careersBooklet": "2026-12-26",
   "careersPool": "2026-12-26"
  }
