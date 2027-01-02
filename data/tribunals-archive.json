@@ -1,6 +1,30 @@
 [
  {
   "edition": {
+   "dateLong": "Friday, 1 January 2027",
+   "dateShort": "1 Jan 2027",
+   "window": "Orders and decisions passed or reported between 10:00 AM IST on 31 December 2026 and 10:00 AM IST on 1 January 2027"
+  },
+  "items": [
+   {
+    "tribunal": "NCLAT",
+    "bench": "New Delhi",
+    "caseName": "India Green Reality Limited v. Kanara Consumer Products Limited",
+    "citation": "2026 LLBiz NCLAT 502",
+    "caseNo": "Company Appeal (AT) (Ins) No. 2629/ND/2026",
+    "coram": "Justice Rajesh Bindal (Chairperson) and Barun Mitra (Technical Member)",
+    "date": "Reported 31 Dec 2026",
+    "headline": "Restoration of Kanara's insolvency plea against India Green Reality upheld",
+    "kind": "Held",
+    "text": "Kanara's insolvency petition had been disposed of in 2023 only because another creditor's petition against the same company had been admitted; that proceeding later ended, leaving nothing pending. In an order dated 24 December, the NCLAT upheld the NCLT's decision to restore Kanara's petition, rejecting the argument that the earlier liberty allowed only a fresh filing, and stressed that the Code aims at resolution, not recovery.",
+    "tag": "IBC · Restoration",
+    "src": "https://livelawbiz.com/ibc/nclat-upholds-restoration-of-kanara-consumer-products-insolvency-petition-against-india-green-reality-564482",
+    "srcName": "LiveLaw Biz"
+   }
+  ]
+ },
+ {
+  "edition": {
    "dateLong": "Thursday, 31 December 2026",
    "dateShort": "31 Dec 2026",
    "window": "Orders and decisions passed or reported between 10:00 AM IST on 30 December 2026 and 10:00 AM IST on 31 December 2026"

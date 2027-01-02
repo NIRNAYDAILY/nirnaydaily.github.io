@@ -1,6 +1,46 @@
 {
- "updated": "2027-01-02T05:33+05:30",
+ "updated": "2027-01-02T10:34+05:30",
  "news": [
+  {
+   "edition": "2027-01-02-am",
+   "headline": "President recommends Parliament consider private member's Bill for a National Commission for Men",
+   "src": "https://lawbeat.in/top-stories/president-murmu-recommends-consideration-of-national-commission-for-men-bill-mp-ashok-mittal-said-1666571"
+  },
+  {
+   "edition": "2027-01-02-am",
+   "headline": "Amended e-commerce consumer protection rules take effect from 1 January",
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2308759&lang=1&reg=48"
+  },
+  {
+   "edition": "2027-01-02-am",
+   "headline": "New vehicle resale rules in force from 1 January: ownership passes to dealer if transfer is not done in six months",
+   "src": "https://www.scconline.com/blog/post/2026/12/29/central-motor-vehicles-amendment-rules-2026/"
+  },
+  {
+   "edition": "2027-01-02-am",
+   "headline": "NLU Odisha opens registration for 14th International Maritime Arbitration Moot; deadline 12 January",
+   "src": "https://www.scconline.com/blog/post/2027/01/01/nlu-odisha-international-maritime-arbitration-moot-2027/"
+  },
+  {
+   "edition": "2027-01-02-am",
+   "headline": "Dharamputra College of Law, Sonipat, invites applications for 16 law teaching posts; last date 8 January",
+   "src": "https://www.livelaw.in/job-updates/professor-law-associate-professor-law-and-assistant-professor-law-vacancy-at-dharamputra-college-of-law-564517"
+  },
+  {
+   "edition": "2027-01-02-am",
+   "headline": "Rajasthan High Court advertises another Legal Researcher post; apply online by 7 January",
+   "src": "https://www.livelaw.in/job-updates/legal-researcher-vacancy-at-rajasthan-high-court-jodhpur-564519"
+  },
+  {
+   "edition": "2027-01-02-am",
+   "headline": "Tamil Nadu children's welfare department seeks a Legal cum Probation Officer; last date 13 January",
+   "src": "https://www.verdictum.in/job-updates/department-of-children-welfare-and-special-services-1628904"
+  },
+  {
+   "edition": "2027-01-02-am",
+   "headline": "NCLAT pendency rises nearly ninefold since 2022; insolvency cases now take 751 days on average",
+   "src": "https://www.barandbench.com/news/nclat-pendency-up-nearly-ninefold-since-2022-insolvency-resolution-now-takes-751-days"
+  },
   {
    "edition": "2027-01-01-am",
    "headline": "Centre notifies new Chief Justices for Delhi, Gujarat, Telangana, Uttarakhand and Tripura High Courts",
@@ -300,21 +340,6 @@
    "edition": "2026-12-08-am",
    "headline": "One Stop Centre in Imphal East seeks a Case Worker and a Para Legal Personnel/Lawyer; last date 11 December",
    "src": "https://www.livelaw.in/job-updates/case-worker-and-para-legal-personnel-lawyer-vacancy-at-one-stop-centre-osc-sakhi-imphal-east-district-561570"
-  },
-  {
-   "edition": "2026-12-07-am",
-   "headline": "Odisha Human Rights Commission invites law students for winter internship, 28 December to 15 January; apply by 11 December",
-   "src": "https://www.livelaw.in/job-updates/winter-internship-programme-at-odisha-human-rights-commission-561383"
-  },
-  {
-   "edition": "2026-12-07-am",
-   "headline": "NALSA launches 8,053 legal services clinics in Bihar's gram panchayats, plus a mobile app and internship portal",
-   "src": "https://www.livelaw.in/news-updates/nalsa-launches-8053-legal-services-clinics-in-bihar-gram-panchayats-unveils-digital-initiatives-at-patna-conference-561389"
-  },
-  {
-   "edition": "2026-12-07-am",
-   "headline": "Mamata Banerjee seeks to join Supreme Court challenge to 2023 law on appointing Election Commissioners, cites coming delimitation",
-   "src": "https://www.livelaw.in/top-stories/mamata-banerjee-moves-supreme-court-to-intervene-in-challenge-to-election-commissioners-appointment-act-561385"
   }
  ],
  "tribunals": [
@@ -412,18 +437,13 @@
    "edition": "27 Dec 2026",
    "caseName": "D. Kothai v. Commissioner of Central Excise and Service Tax",
    "src": "https://www.livelawbiz.com/custom-excise-service-tax/rent-from-hotel-buildings-including-dining-halls-and-kitchens-exempt-from-service-tax-564130"
-  },
-  {
-   "edition": "26 Dec 2026",
-   "caseName": "Suhasini Rajaram (Sneha) v. Commissioner of GST and Central Excise, Chennai South Commissionerate",
-   "src": "https://www.livelawbiz.com/custom-excise-service-tax/celebrity-endorsements-not-taxable-as-business-auxiliary-services-before-july-1-2010-564035"
   }
  ],
  "latest": {
-  "digest": "1 Jan 2027",
-  "tribunals": "1 Jan 2027",
-  "news": "2027-01-01-am",
-  "careersBooklet": "2026-12-26",
-  "careersPool": "2026-12-26"
+  "digest": "2 Jan 2027",
+  "tribunals": "2 Jan 2027",
+  "news": "2027-01-02-am",
+  "careersBooklet": "2027-01-02",
+  "careersPool": "2027-01-02"
  }
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2027-01-02",
  "sections": [
   {
    "id": "judiciary",
@@ -84,6 +84,10 @@
      {
       "text": "High Court of Jammu & Kashmir and Ladakh: District Judge (Entry Level), 16 posts by direct recruitment from the Bar (practice required); last date for online applications extended again by a notice dated 27 Nov 2026, check the notice for the current date",
       "url": "https://jkhighcourt.nic.in/notice.php"
+     },
+     {
+      "text": "UPPSC Advt. No. A-6/E-1/2026: U.P. Judicial Service Civil Judge (Junior Division) Examination 2026, 365 posts; the advertisement asks for enrolment as an advocate and at least one year of practice on the advertisement date (time since the LLB up to 21 Aug 2026 counts as practice); last date to apply and pay the fee is today, 2 Jan 2027 (corrections and fee reconciliation until 8 Jan 2027)",
+      "url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx"
      }
     ]
    }
@@ -98,7 +102,7 @@
      "name": "Research Assistant, Action Research Project on 'Enhancing Judicial Efficiency in India'",
      "org": "National Law University Delhi, Centre for Transnational Commercial Law (with the Department of Justice, Ministry of Law and Justice)",
      "sector": "Government",
-     "status": "Open",
+     "status": "Closing soon",
      "eligibility": "<b>Bachelor's or postgraduate law degree</b> from a recognised university (LL.M. preferred); understanding of the Indian judicial system, research methods and MS Office. Prior empirical-research experience is desirable, not essential.",
      "facts": [
       {
@@ -119,7 +123,7 @@
        "iso": "2027-01-03"
       }
      ],
-     "note": "Apply only through the online form linked in the official call; email or physical applications are not accepted. The same call has 60 Field Researcher posts, but those need district-court practice experience.",
+     "note": "Closes tomorrow, 3 January, at 5:00 PM. Apply only through the online form linked in the official call; email or physical applications are not accepted. The same call has 60 Field Researcher posts, but those need district-court practice experience.",
      "links": [
       {
        "label": "Official call for applications (PDF)",
@@ -162,7 +166,7 @@
        "v": "None (unpaid)"
       }
      ],
-     "note": "The January window (1–10 January 2027) is for internships starting from March 2027. NITI Aayog's internship page still says the online link is open from the 1st to the 10th of every month (checked 26 December 2026); apply only through that link.",
+     "note": "The January window (1–10 January 2027) is now open, for internships starting from March 2027. NITI Aayog's internship page still says the online link is open from the 1st to the 10th of every month (checked 2 January 2027); apply only through that link.",
      "links": [
       {
        "label": "Official internship page",
@@ -175,6 +179,101 @@
       }
      ],
      "added": "2026-11-21"
+    },
+    {
+     "name": "Young Professional (Legal), through CLAT PG 2026 scores",
+     "org": "National Highways Authority of India (NHAI), Ministry of Road Transport & Highways",
+     "sector": "Government",
+     "status": "Open",
+     "eligibility": "<b>Law degree</b> from a recognised university, National Law School or institute, and a <b>CLAT (PG) 2026 score</b>; age <b>below 32 on the closing date</b> (relaxation for SC/ST, OBC and PwBD). No work experience is asked for.",
+     "facts": [
+      {
+       "k": "Posts",
+       "v": "11 (UR 6, OBC-NCL 2, SC 1, ST 1, EWS 1); 1 for PwBD"
+      },
+      {
+       "k": "Pay",
+       "v": "₹60,000 a month, all-inclusive, with a 5% yearly rise on good performance"
+      },
+      {
+       "k": "Tenure",
+       "v": "Up to 2 years, extendable by 1 year (3 years at most); NHAI offices across India"
+      },
+      {
+       "k": "Selection",
+       "v": "Merit in the CLAT (PG) 2026 score"
+      },
+      {
+       "k": "Last date",
+       "v": "15 Jan 2027, 6:00 PM",
+       "iso": "2027-01-15"
+      }
+     ],
+     "note": "Apply online only, on the NHAI website (About Us → Recruitment → Vacancies → Current → Young Professional (Legal)). This is a contract post and NHAI may end it at any time.",
+     "links": [
+      {
+       "label": "Detailed advertisement (PDF)",
+       "url": "https://nhai.gov.in/nhai/sites/default/files/vacancy_files/Detailed_Advertisement_4.pdf",
+       "primary": true
+      }
+     ],
+     "added": "2027-01-02",
+     "i18n": {
+      "hi": {
+       "name": "यंग प्रोफेशनल (लीगल), CLAT PG 2026 स्कोर के आधार पर",
+       "eligibility": "किसी मान्यता प्राप्त विश्वविद्यालय, नेशनल लॉ स्कूल या संस्थान से <b>विधि की डिग्री</b> और <b>CLAT (PG) 2026 स्कोर</b>; अंतिम तिथि पर आयु <b>32 वर्ष से कम</b> (SC/ST, OBC और PwBD को छूट)। कार्य अनुभव की शर्त नहीं है।",
+       "note": "आवेदन केवल NHAI की वेबसाइट पर ऑनलाइन (About Us → Recruitment → Vacancies → Current → Young Professional (Legal))। यह अनुबंध पद है और NHAI इसे कभी भी समाप्त कर सकता है।",
+       "facts": [
+        {
+         "k": "Posts",
+         "v": "11 (UR 6, OBC-NCL 2, SC 1, ST 1, EWS 1); 1 PwBD के लिए"
+        },
+        {
+         "k": "Pay",
+         "v": "₹60,000 प्रति माह, सब कुछ शामिल; अच्छे प्रदर्शन पर हर वर्ष 5% वृद्धि"
+        },
+        {
+         "k": "Tenure",
+         "v": "2 वर्ष तक, 1 वर्ष और बढ़ सकता है (अधिकतम 3 वर्ष); पूरे भारत में NHAI कार्यालय"
+        },
+        {
+         "k": "Selection",
+         "v": "CLAT (PG) 2026 स्कोर की मेरिट"
+        },
+        {
+         "k": "Last date",
+         "v": "15 जनवरी 2027, शाम 6:00 बजे"
+        }
+       ]
+      },
+      "mr": {
+       "name": "यंग प्रोफेशनल (लीगल), CLAT PG 2026 स्कोअरच्या आधारे",
+       "eligibility": "मान्यताप्राप्त विद्यापीठ, नॅशनल लॉ स्कूल किंवा संस्थेतून <b>विधी पदवी</b> आणि <b>CLAT (PG) 2026 स्कोअर</b>; शेवटच्या तारखेला वय <b>32 वर्षांपेक्षा कमी</b> (SC/ST, OBC व PwBD ना सूट). कामाच्या अनुभवाची अट नाही.",
+       "note": "अर्ज फक्त NHAI च्या संकेतस्थळावर ऑनलाइन (About Us → Recruitment → Vacancies → Current → Young Professional (Legal)). हे करार पद आहे आणि NHAI ते कधीही संपवू शकते.",
+       "facts": [
+        {
+         "k": "Posts",
+         "v": "11 (UR 6, OBC-NCL 2, SC 1, ST 1, EWS 1); 1 PwBD साठी"
+        },
+        {
+         "k": "Pay",
+         "v": "दरमहा ₹60,000, सर्व समाविष्ट; चांगल्या कामगिरीवर दरवर्षी 5% वाढ"
+        },
+        {
+         "k": "Tenure",
+         "v": "2 वर्षांपर्यंत, 1 वर्ष वाढ शक्य (जास्तीत जास्त 3 वर्षे); संपूर्ण भारतातील NHAI कार्यालये"
+        },
+        {
+         "k": "Selection",
+         "v": "CLAT (PG) 2026 स्कोअरची गुणवत्ता"
+        },
+        {
+         "k": "Last date",
+         "v": "15 जानेवारी 2027, सायं. 6:00"
+        }
+       ]
+      }
+     }
     },
     {
      "name": "Officer Grade A (Assistant Manager) 2026, Legal stream",
@@ -222,10 +321,6 @@
    "also": {
     "title": "Also open, but they need practice experience",
     "list": [
-     {
-      "text": "UPSC Advt. No. 15/2026: Assistant Legislative Counsel (Grade IV, Indian Legal Service), Legislative Department, 8 posts; needs 7 years' practice or equivalent service; apply online by 1 Jan 2027, 6:00 PM",
-      "url": "https://www.upsc.gov.in/uploads/2026/12/AdvtNo-15-2026-Engl-111226.pdf"
-     },
      {
       "text": "Directorate of Enforcement: 124 Legal Consultants on contract (₹80,000 a month, age up to 35); needs 3 years at the Bar in criminal and fiscal law; apply within 30 days of the notice's publication on the ED website",
       "url": "https://enforcementdirectorate.gov.in/media/vacancy-documents/da8b065c-15af-4e79-9b7e-2ea33787cdbd_Notice%20for%20hiring%20the%20additional%20124%20LCs.pdf"

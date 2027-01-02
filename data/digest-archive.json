@@ -1,6 +1,408 @@
 [
  {
   "edition": {
+   "vol": "Vol. I · No. 55",
+   "badge": "",
+   "dateLong": "Friday, 1 January 2027",
+   "dateShort": "1 Jan 2027",
+   "window": "Judgments and orders passed between 10:00 AM IST on 31 December 2026 and 10:00 AM IST on 1 January 2027",
+   "next": "Next edition: tomorrow at 10:00 AM IST"
+  },
+  "highlights": [
+   {
+    "court": "High Court of Delhi",
+    "caseName": "Dr Pravin Singhal v. State of NCT of Delhi",
+    "text": "Bail for lawyer accused of disrupting a Supreme Court hearing and questioning the CJI's integrity",
+    "ref": "hc:Delhi"
+   },
+   {
+    "court": "High Court of Meghalaya",
+    "caseName": "Sanbor Shullai v. State of Meghalaya and Others",
+    "text": "Cabinet Minister gets anticipatory bail in POCSO case on strict conditions",
+    "ref": "hc:Meghalaya"
+   },
+   {
+    "court": "High Court of Gujarat",
+    "caseName": "Uvesh S/o Ilyashbhai Chopra v. State of Gujarat & Ors.",
+    "text": "Police cannot debit-freeze bank accounts under Sections 94 or 106 BNSS",
+    "ref": "hc:Gujarat"
+   },
+   {
+    "court": "High Court of Judicature at Allahabad",
+    "caseName": "Tara Devi v. State of U.P. & Ors.",
+    "text": "Revenue courts must proceed even when lawyers are on strike",
+    "ref": "hc:Allahabad"
+   },
+   {
+    "court": "High Court of Calcutta",
+    "caseName": "Jatin Anup Ladwal v. The State of West Bengal",
+    "text": "No bail pending appeal for convict in ₹1 crore digital arrest scam",
+    "ref": "hc:Calcutta"
+   }
+  ],
+  "chapters": [
+   {
+    "id": "sc",
+    "num": "I",
+    "title": "Supreme Court of India",
+    "short": "Supreme Court",
+    "tab": "SC",
+    "seat": "New Delhi",
+    "pages": [
+     {
+      "title": "Judgments",
+      "note": "No Supreme Court judgment delivered in this window was reported; the Court is on winter vacation."
+     },
+     {
+      "title": "Orders",
+      "note": "No Supreme Court order passed in this window was reported."
+     }
+    ]
+   },
+   {
+    "id": "hc",
+    "num": "II",
+    "title": "High Courts",
+    "short": "High Courts",
+    "tab": "HC",
+    "roster": [
+     "Allahabad",
+     "Andhra Pradesh",
+     "Bombay",
+     "Calcutta",
+     "Chhattisgarh",
+     "Delhi",
+     "Gauhati",
+     "Gujarat",
+     "Himachal Pradesh",
+     "Jammu & Kashmir and Ladakh",
+     "Jharkhand",
+     "Karnataka",
+     "Kerala",
+     "Madhya Pradesh",
+     "Madras",
+     "Manipur",
+     "Meghalaya",
+     "Orissa",
+     "Patna",
+     "Punjab & Haryana",
+     "Rajasthan",
+     "Sikkim",
+     "Telangana",
+     "Tripura",
+     "Uttarakhand"
+    ],
+    "seats": {
+     "Allahabad": "Prayagraj",
+     "Andhra Pradesh": "Amaravati",
+     "Bombay": "Mumbai",
+     "Calcutta": "Kolkata",
+     "Chhattisgarh": "Bilaspur",
+     "Delhi": "New Delhi",
+     "Gauhati": "Guwahati",
+     "Gujarat": "Ahmedabad",
+     "Himachal Pradesh": "Shimla",
+     "Jammu & Kashmir and Ladakh": "Srinagar & Jammu",
+     "Jharkhand": "Ranchi",
+     "Karnataka": "Bengaluru",
+     "Kerala": "Kochi",
+     "Madhya Pradesh": "Jabalpur",
+     "Madras": "Chennai",
+     "Manipur": "Imphal",
+     "Meghalaya": "Shillong",
+     "Orissa": "Cuttack",
+     "Patna": "Patna",
+     "Punjab & Haryana": "Chandigarh",
+     "Rajasthan": "Jodhpur",
+     "Sikkim": "Gangtok",
+     "Telangana": "Hyderabad",
+     "Tripura": "Agartala",
+     "Uttarakhand": "Nainital"
+    },
+    "pages": [
+     {
+      "court": "Allahabad",
+      "items": [
+       {
+        "caseName": "Tara Devi v. State of U.P. & Ors.",
+        "citation": "2026 LiveLaw (AB) 1091",
+        "caseNo": "Writ - C No. 30693 of 2026",
+        "coram": "Justice Satya Veer Singh",
+        "date": "Reported 31 Dec 2026",
+        "headline": "Revenue courts must hear cases even when lawyers abstain from work",
+        "kind": "Held",
+        "text": "A mutation application had been pending before a Naib Tehsildar in Prayagraj since 2024 and was adjourned on more than 25 dates because advocates were abstaining or the officer was busy with administrative work. The High Court held that a court which keeps adjourning for a lawyers' strike becomes part of that illegal strike, and directed the officer to decide the case within the rule's time limit, hearing parties in person or by video if advocates stay away.",
+        "why": "Any necessary adjournment now needs written reasons and a short next date.",
+        "tag": "Revenue · Lawyers' strike",
+        "src": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-mutation-case-adjourned-lawyers-abstention-presiding-officer-administrative-work-564451",
+        "srcName": "LiveLaw"
+       },
+       {
+        "caseName": "Mohd. Yaseen v. State of U.P. and 3 Others",
+        "citation": "2026 LiveLaw (AB) 1100",
+        "coram": "Justice Vinai Kumar Dwivedi",
+        "date": "Reported 31 Dec 2026",
+        "headline": "Relatives in dowry-death case need not be summoned as extra accused on general allegations",
+        "kind": "Held",
+        "text": "The deceased's brother asked the trial court under Section 319 CrPC to summon three of the husband's relatives as additional accused. The High Court upheld the refusal, holding that this extraordinary power must be used with great caution in matrimonial cases and only where the evidence shows a definite role in the crime.",
+        "tag": "Criminal · S. 319 CrPC",
+        "src": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-section-319-crpc-caution-matrimonial-cases-564504",
+        "srcName": "LiveLaw"
+       },
+       {
+        "caseName": "Arvind Kumar Nirmal v. State of U.P. and 3 Others",
+        "citation": "2026 LiveLaw (AB) 1099",
+        "coram": "Justice Lakshmi Kant Shukla",
+        "date": "Reported 31 Dec 2026",
+        "headline": "Maintenance taking over 70% of husband's take-home pay set aside as inequitable",
+        "kind": "Held",
+        "text": "A Bareilly Family Court had ordered a private-sector employee earning ₹10,890 a month to pay ₹8,000 a month to his wife and two children. The High Court held that maintenance must be payable within the payer's means, found the order contrary to Rajnesh v. Neha, and sent the case back for a fresh decision.",
+        "tag": "Family · Maintenance",
+        "src": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-maintenance-order-over-70-percent-husbands-salary-564501",
+        "srcName": "LiveLaw"
+       },
+       {
+        "caseName": "Arif Khan v. State of U.P.",
+        "citation": "2026:AHC:259990-DB",
+        "coram": "Justice Manoj Bajaj and Justice Harvir Singh",
+        "date": "Reported 1 Jan 2027",
+        "headline": "Dying declaration not to be discarded only because the victim had 100% burns",
+        "kind": "Held",
+        "text": "A woman was allegedly set on fire over dowry demands in January 2016, and her husband and mother-in-law were sentenced to life imprisonment. The Division Bench upheld the conviction, noting that the doctor had found her conscious and fit to give a statement and that the question-and-answer format did not make the recording improper.",
+        "tag": "Criminal · Dying declaration",
+        "src": "https://www.verdictum.in/allahabad-high-court/arif-khan-v-state-of-up-2026ahc259990-db-deceased-statement-burn-injuries-dowry-death-1628835",
+        "srcName": "Verdictum"
+       }
+      ]
+     },
+     {
+      "court": "Andhra Pradesh",
+      "items": [
+       {
+        "caseName": "State of Andhra Pradesh v. Dokku Rama Rao",
+        "coram": "Justice Alapati Giridhar",
+        "date": "Reported 31 Dec 2026",
+        "headline": "Courts must act on their own against witnesses who give false evidence",
+        "kind": "Held",
+        "text": "A Junior Assistant was acquitted of taking a ₹500 bribe after the complainant turned hostile at trial. Dismissing the State's appeal, the High Court said the presumption under Section 7 of the PC Act did not arise, but held that courts must themselves start action against a witness who gives false evidence even if police or prosecutors do not apply under Section 340 CrPC.",
+        "tag": "Anti-corruption · Perjury",
+        "src": "https://www.livelaw.in/high-court/andhra-pradesh-high-court/ap-high-court-upholds-acquittal-bribery-case-564466",
+        "srcName": "LiveLaw"
+       }
+      ]
+     },
+     {
+      "court": "Bombay",
+      "items": [
+       {
+        "caseName": "Pramod Dinkar Pawar v. The State of Maharashtra",
+        "citation": "2026:BHC-AS:50795",
+        "caseNo": "Criminal Revision Application No. 8 of 2010",
+        "coram": "Justice Shivkumar Dige",
+        "date": "Reported 31 Dec 2026",
+        "headline": "No sanction needed to prosecute officer for beating suspect during interrogation",
+        "kind": "Held",
+        "text": "A theft suspect allegedly beaten by a police officer later died by suicide in the lock-up. The High Court held that custodial beating is not part of official duty, so sanction under Section 197 CrPC was not required, and upheld the refusal to discharge the officer; the order is stayed for four weeks.",
+        "tag": "Criminal · Custodial violence",
+        "src": "https://www.verdictum.in/bombay-high-court/pramod-dinkar-pawar-v-the-state-of-maharashtra-2026bhc-as50795-abetment-1628759",
+        "srcName": "Verdictum"
+       }
+      ]
+     },
+     {
+      "court": "Calcutta",
+      "items": [
+       {
+        "caseName": "Jatin Anup Ladwal v. The State of West Bengal",
+        "coram": "Justice Arijit Banerjee and Justice Rishad Medora",
+        "date": "Reported 31 Dec 2026",
+        "headline": "No bail pending appeal for convict in ₹1 crore 'digital arrest' scam",
+        "kind": "Held",
+        "text": "Ladwal was sentenced to life imprisonment by a Kalyani sessions court for his part in a scam in which a 74-year-old man lost about ₹1 crore to callers posing as police officers. The High Court refused to suspend his sentence, calling such scams organised economic crime and holding that a person need not be the mastermind to be responsible.",
+        "tag": "Criminal · Cyber fraud",
+        "src": "https://www.barandbench.com/news/litigation/calcutta-high-court-refuses-to-suspend-sentence-of-convict-in-1-crore-digital-arrest-scam",
+        "srcName": "Bar & Bench"
+       }
+      ]
+     },
+     {
+      "court": "Delhi",
+      "items": [
+       {
+        "caseName": "Dr Pravin Singhal v. State of NCT of Delhi",
+        "caseNo": "Bail Application No. 5480 of 2026",
+        "coram": "Justice Arun Bhardwaj",
+        "date": "Reported 31 Dec 2026",
+        "headline": "Bail for lawyer accused of disrupting Supreme Court hearing and attacking CJI's integrity",
+        "kind": "Held",
+        "text": "The lawyer was arrested in November after allegedly shouting in the Supreme Court, questioning the Chief Justice's integrity and handing out pamphlets. Granting bail on a ₹50,000 bond, the High Court said the conduct deserved serious disapproval but noted the offences are triable by a Magistrate and mostly bailable, and the time already spent in custody.",
+        "why": "The bail does not affect the separate criminal case or the pending contempt proceedings.",
+        "tag": "Criminal · Bail",
+        "src": "https://www.verdictum.in/delhi-high-court/dr-pravin-singhal-v-state-of-nct-of-delhi-advocate-remarks-chief-justice-of-india-1628836",
+        "srcName": "Verdictum"
+       }
+      ]
+     },
+     {
+      "court": "Gujarat",
+      "items": [
+       {
+        "caseName": "Uvesh S/o Ilyashbhai Chopra v. State of Gujarat & Ors.",
+        "citation": "2026 LiveLaw (Guj) 358",
+        "coram": "Justice Mool Chand Tyagi",
+        "date": "Reported 31 Dec 2026",
+        "headline": "Police cannot freeze a bank account under Sections 94 or 106 BNSS",
+        "kind": "Held",
+        "text": "A savings account had been debit-frozen after a police inspector emailed the bank notices under Sections 94 and 106 BNSS. The High Court held that Section 94 only deals with producing documents and that a seizure under Section 106 must follow the Magistrate-reporting process, and let the petitioner operate the account on furnishing a bond and surety for the disputed amount.",
+        "tag": "Criminal procedure · BNSS",
+        "src": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-bank-account-freeze-sections-94-106-bnss-564491",
+        "srcName": "LiveLaw"
+       }
+      ]
+     },
+     {
+      "court": "Jammu & Kashmir and Ladakh",
+      "items": [
+       {
+        "caseName": "M/s Abdul Salam Mir Construction Company Pvt. Ltd. v. Union Territory of J&K & Ors.",
+        "coram": "Justice Wasim Sadiq Nargal",
+        "date": "Reported 31 Dec 2026",
+        "headline": "Bidder cannot add documents to a tender after the deadline",
+        "kind": "Held",
+        "text": "A construction company disqualified from a ₹113.42 crore works tender tried to submit older certificates and bills after rejection. The High Court upheld the disqualification, holding that a bid stands or falls on what was uploaded before the deadline and that a missing mandatory affidavit could not be cured after bids were opened.",
+        "tag": "Tenders · Public procurement",
+        "src": "https://www.livelaw.in/high-court/jammu-kashmir/bidder-cannot-supplement-tender-after-deadline-even-with-pre-existing-documents-jkl-high-court-564505",
+        "srcName": "LiveLaw"
+       }
+      ]
+     },
+     {
+      "court": "Karnataka",
+      "items": [
+       {
+        "caseName": "Pranava K.N. v. Vice-Chancellor, Karnataka State Law University",
+        "citation": "2026:KHC:70039",
+        "caseNo": "W.P. No. 34700 of 2026",
+        "coram": "Justice S. Sunil Dutt Yadav",
+        "date": "Reported 31 Dec 2026",
+        "headline": "Law students allowed challenge valuation; earlier rulings that missed a rule not binding",
+        "kind": "Held",
+        "text": "Two LL.B. students sought challenge valuation after revaluation, and the university relied on earlier High Court rulings barring it. The Court held those rulings were not binding on the point because they overlooked clauses of the ordinance that provide for challenge valuation, and directed the university to expedite it.",
+        "tag": "Education · Precedent",
+        "src": "https://www.verdictum.in/karnataka-high-court/pranava-kn-v-vice-chancellor-2026khc70039-change-valuation-precedent-1628828",
+        "srcName": "Verdictum"
+       }
+      ]
+     },
+     {
+      "court": "Kerala",
+      "items": [
+       {
+        "caseName": "Justina P. John v. Central Bank of India and Ors.",
+        "citation": "2026 LiveLaw (Ker) 709",
+        "caseNo": "WP(C) No. 34871 of 2026",
+        "coram": "Justice P. Gopinath",
+        "date": "Reported 31 Dec 2026",
+        "headline": "Caregiver protection from transfer also covers transfer on promotion",
+        "kind": "Held",
+        "text": "A bank officer who is the primary caregiver of her son with autism and 60% disability was promoted and transferred to Bangalore. The High Court held that the transfer-policy protection for caregivers, which follows the RPwD Act, also applies to transfers on promotion, set aside the transfer and directed that she be posted in the Kochi Region.",
+        "tag": "Service · Disability rights",
+        "src": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-transfer-orders-glaring-injustice-caregiver-person-with-disability-564464",
+        "srcName": "LiveLaw"
+       }
+      ]
+     },
+     {
+      "court": "Meghalaya",
+      "items": [
+       {
+        "caseName": "Sanbor Shullai v. State of Meghalaya and Others",
+        "citation": "2026:MLHC:1467",
+        "caseNo": "AB No. 39 of 2026",
+        "coram": "Justice W. Diengdoh",
+        "date": "Reported 31 Dec 2026",
+        "headline": "Anticipatory bail for Cabinet Minister in POCSO case, with strict conditions",
+        "kind": "Held",
+        "text": "The minister faces allegations of sexual assault on the complainant from 2013, when she was a school student, which he denies. The High Court granted anticipatory bail, holding that conditions such as no contact with the complainant, no public statements and surrender of his passport can address the risk of influencing the probe, and stressed that bail is not a clean chit.",
+        "tag": "Criminal · POCSO · Bail",
+        "src": "https://www.verdictum.in/meghalaya-high-court/sanbor-shullai-v-state-of-meghalaya-and-others-2026mlhc1467-minster-1628817",
+        "srcName": "Verdictum"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "dc",
+    "num": "III",
+    "title": "District & Sessions Courts",
+    "short": "District Courts",
+    "tab": "District",
+    "pages": [
+     {
+      "title": "Reported rulings",
+      "note": "No district or sessions court ruling passed in this window was reported."
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Revenue courts must hear cases even when lawyers abstain from work",
+    "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-mutation-case-adjourned-lawyers-abstention-presiding-officer-administrative-work-564451"
+   },
+   {
+    "title": "Relatives in dowry-death case need not be summoned as extra accused on general allegations",
+    "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-section-319-crpc-caution-matrimonial-cases-564504"
+   },
+   {
+    "title": "Maintenance taking over 70% of husband's take-home pay set aside as inequitable",
+    "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-maintenance-order-over-70-percent-husbands-salary-564501"
+   },
+   {
+    "title": "Dying declaration not to be discarded only because the victim had 100% burns",
+    "url": "https://www.verdictum.in/allahabad-high-court/arif-khan-v-state-of-up-2026ahc259990-db-deceased-statement-burn-injuries-dowry-death-1628835"
+   },
+   {
+    "title": "Courts must act on their own against witnesses who give false evidence",
+    "url": "https://www.livelaw.in/high-court/andhra-pradesh-high-court/ap-high-court-upholds-acquittal-bribery-case-564466"
+   },
+   {
+    "title": "No sanction needed to prosecute officer for beating suspect during interrogation",
+    "url": "https://www.verdictum.in/bombay-high-court/pramod-dinkar-pawar-v-the-state-of-maharashtra-2026bhc-as50795-abetment-1628759"
+   },
+   {
+    "title": "No bail pending appeal for convict in ₹1 crore 'digital arrest' scam",
+    "url": "https://www.barandbench.com/news/litigation/calcutta-high-court-refuses-to-suspend-sentence-of-convict-in-1-crore-digital-arrest-scam"
+   },
+   {
+    "title": "Bail for lawyer accused of disrupting Supreme Court hearing and attacking CJI's integrity",
+    "url": "https://www.verdictum.in/delhi-high-court/dr-pravin-singhal-v-state-of-nct-of-delhi-advocate-remarks-chief-justice-of-india-1628836"
+   },
+   {
+    "title": "Police cannot freeze a bank account under Sections 94 or 106 BNSS",
+    "url": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-bank-account-freeze-sections-94-106-bnss-564491"
+   },
+   {
+    "title": "Bidder cannot add documents to a tender after the deadline",
+    "url": "https://www.livelaw.in/high-court/jammu-kashmir/bidder-cannot-supplement-tender-after-deadline-even-with-pre-existing-documents-jkl-high-court-564505"
+   },
+   {
+    "title": "Law students allowed challenge valuation; earlier rulings that missed a rule not binding",
+    "url": "https://www.verdictum.in/karnataka-high-court/pranava-kn-v-vice-chancellor-2026khc70039-change-valuation-precedent-1628828"
+   },
+   {
+    "title": "Caregiver protection from transfer also covers transfer on promotion",
+    "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-transfer-orders-glaring-injustice-caregiver-person-with-disability-564464"
+   },
+   {
+    "title": "Anticipatory bail for Cabinet Minister in POCSO case, with strict conditions",
+    "url": "https://www.verdictum.in/meghalaya-high-court/sanbor-shullai-v-state-of-meghalaya-and-others-2026mlhc1467-minster-1628817"
+   }
+  ]
+ },
+ {
+  "edition": {
    "vol": "Vol. I · No. 54",
    "badge": "",
    "dateLong": "Thursday, 31 December 2026",
